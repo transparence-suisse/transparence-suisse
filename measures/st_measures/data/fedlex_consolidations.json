@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "cc/1978/688_688_688": {
+   "consolidation": "2022-10-23",
+   "in_force_until": null,
+   "short": "BPR",
+   "short_fr": "LDP",
+   "title": "Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte (BPR)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/1978/688_688_688/de"
+  },
+  "cc/2003/510": {
+   "consolidation": "2026-03-02",
+   "in_force_until": "2026-12-31",
+   "short": "ParlG",
+   "short_fr": "LParl",
+   "title": "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/2003/510/de"
+  },
+  "cc/2005/542": {
+   "consolidation": "2023-12-04",
+   "in_force_until": null,
+   "short": "VlG",
+   "short_fr": "LCo",
+   "title": "Bundesgesetz vom 18. März 2005 über das Vernehmlassungsverfahren (Vernehmlassungsgesetz, VlG)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/2005/542/de"
+  },
+  "cc/2006/355": {
+   "consolidation": "2023-11-01",
+   "in_force_until": null,
+   "short": "BGÖ",
+   "short_fr": "LTrans",
+   "title": "Bundesgesetz vom 17. Dezember 2004 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz, BGÖ)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/2006/355/de"
+  },
+  "cc/2012/613": {
+   "consolidation": "2021-11-01",
+   "in_force_until": null,
+   "short": "VPiB",
+   "short_fr": "ORInt",
+   "title": "Verordnung der Bundesversammlung vom 28. September 2012 über die Pflege der internationalen Beziehungen des Parlamentes (VPiB)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/2012/613/de"
+  },
+  "cc/2020/126": {
+   "consolidation": "2026-01-01",
+   "in_force_until": null,
+   "short": "BöB",
+   "short_fr": "LMP",
+   "title": "Bundesgesetz vom 21. Juni 2019 über das öffentliche Beschaffungswesen (BöB)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/2020/126/de"
+  },
+  "cc/2020/127": {
+   "consolidation": "2023-09-01",
+   "in_force_until": null,
+   "short": "VöB",
+   "short_fr": "OMP",
+   "title": "Verordnung vom 12. Februar 2020 über das öffentliche Beschaffungswesen (VöB)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/2020/127/de"
+  },
+  "cc/27/317_321_377": {
+   "consolidation": "2026-10-01",
+   "in_force_until": "2027-06-30",
+   "short": "OR",
+   "short_fr": "CO",
+   "title": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+   "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+  }
+ },
+ "retrieved": "2026-12-02",
+ "schema": 1,
+ "source": "Fedlex (SPARQL, https://fedlex.data.admin.ch/sparqlendpoint)"
+}

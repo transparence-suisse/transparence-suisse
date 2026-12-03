@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# uv
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# Env & secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Data — large/raw artifacts are not version-controlled (provenance refs are)
+data/snapshots/*
+!data/snapshots/.gitkeep
+data/raw/
+*.duckdb
+*.sqlite
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Generated derived-view cache (content-addressed by graph_digest)
+data/cache/

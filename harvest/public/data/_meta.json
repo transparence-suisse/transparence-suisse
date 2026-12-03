@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-09-10T12:02:58.523Z",
+  "source": "https://www.parlament.ch/en/services/open-data-web-services",
+  "counts": {
+    "politicians": 254,
+    "mandates": 7578,
+    "committees": 181,
+    "committee_memberships": 932,
+    "political_parties": 12,
+    "organizations": 2668,
+    "parliamentary_votes": 1203,
+    "interest_groups": 139,
+    "sectors": 14,
+    "party_finance": 32,
+    "vote_records": 8000,
+    "vote_records_full": 223495
+  }
+}

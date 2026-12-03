@@ -1,0 +1,1351 @@
+{
+  "_about": "Hand-curated gap definitions for st_measures.register_gaps. Numbers are never typed here: evidence values are resolved from harvest/public/data/*.json at run time (for the intercantonal gap: from the in-process intercantonal measurements, file 'build/measures/<name>.json') and prose refers to them as {{evidence_id}} tokens (Rule 2). Legal references carry a verified flag with the Fedlex consolidation that was read.",
+  "generic_claim": {
+    "claim": "Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.",
+    "source": "hypothesis (Leitfrage der Registerlücken-Schicht)"
+  },
+  "gaps": [
+    {
+      "slug": "intervention_drafting",
+      "title": "Wer eine parlamentarische Intervention verfasst hat",
+      "question": "Welche Angabe zur Urheberschaft einer Intervention oder eines Entwurfs enthält ein Bundesregister?",
+      "what_is_not_recorded": "Verzeichnet sind die einreichende Person und die Mitunterzeichnenden, nicht aber, wer den Text verfasst hat, in wessen Auftrag und mit welchem Mandat. Auch für Entwürfe der Verwaltung gibt es kein Register der beteiligten externen Stellen; nur {{pd_share}} der untersuchten Botschaften legen externe Mitwirkung am Entwurf selbst offen.",
+      "legal_basis": [
+        {
+          "ref": "ParlG Art. 11",
+          "says": "Offenlegungspflicht der Ratsmitglieder: berufliche Tätigkeiten, Gremien, Beratungs- und Expertentätigkeiten, Interessengruppen, Bundesorgane. Keine Kategorie «Auftragstexte» oder «Verfasser von Vorstössen».",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut Abs. 1 Bst. a-e und Abs. 1bis auf Fedlex gelesen."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "pd_share",
+          "label": "Anteil der ausgewerteten Botschaften, die externe Mitwirkung am Entwurf offenlegen",
+          "file": "pre_draft.json",
+          "path": "coverage.share",
+          "fmt": "pct_frac",
+          "role": "effect"
+        },
+        {
+          "id": "pd_n",
+          "label": "Botschaften mit offengelegter externer Mitwirkung",
+          "file": "pre_draft.json",
+          "path": "coverage.messages_disclosing_external_participation",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "pd_read",
+          "label": "Gelesene Botschaften im Index",
+          "file": "pre_draft.json",
+          "path": "coverage.messages_read",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "dr_fact",
+          "label": "Was fehlt (Beschreibung des Projekts)",
+          "file": "leads.json",
+          "path": "three_things_no_swiss_federal_register_records[0].fact",
+          "fmt": "text",
+          "role": "context"
+        },
+        {
+          "id": "dr_rec",
+          "label": "Was die Register stattdessen verzeichnen",
+          "file": "leads.json",
+          "path": "three_things_no_swiss_federal_register_records[0].registers_record",
+          "fmt": "text",
+          "role": "context"
+        },
+        {
+          "id": "pd_why",
+          "label": "Begründung im Datensatz: kein Register der Beteiligten am Vorentwurf",
+          "file": "pre_draft.json",
+          "path": "why_it_matters",
+          "fmt": "text",
+          "role": "context"
+        }
+      ],
+      "base_rate_ids": [
+        "pd_share"
+      ],
+      "base_rate_reading": "Die Rate misst die Selbstauskunft von Botschaften, nicht den Umfang externer Mitwirkung. Ein niedriger Wert zeigt, dass das Register fehlt und die Botschaft die einzige Spur ist, nicht dass wenig mitgewirkt wird.",
+      "reform": {
+        "proposal": "Pflichtfeld «Verfasser/Auftraggeber» bei jeder Intervention (Name der verfassenden Stelle oder «eigene Ausarbeitung»), plus ein Verzeichnis der externen Stellen, die an Vorentwürfen der Verwaltung mitwirken (Gremium, Organisation, Zeitraum).",
+        "closes": "Auftragsarbeit an Vorstössen und Entwürfen wird als Feld sichtbar, ohne Lobbyisten zu registrieren.",
+        "comparative": [
+          {
+            "jurisdiction": "EU-Parlament",
+            "what": "Berichterstatter weisen im Bericht ihre Treffen mit Interessenvertretern aus (legislativer Fussabdruck); Kontext, keine Aussage über Wirkung."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "19.491",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "24.4235",
+          "relevance": "adjacent"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Die Register nennen die einreichende Person, nicht die verfassende Stelle; bei Entwürfen der Verwaltung nennt nur ein Bruchteil der Botschaften ({{pd_share}}) externe Mitwirkung. Die Kette von privatem Interesse zum Text ist an dieser Stelle nicht sichtbar."
+      },
+      "caveats": [
+        "Die Botschaftsanalyse liest Selbstauskünfte der Verwaltung; Organisationsnamen in den Passagen sind per Muster extrahiert und unzuverlässig.",
+        "Die Lücke ist in der Literatur lange dokumentiert; dieses Projekt zitiert sie, es hat sie nicht entdeckt."
+      ],
+      "sources": [
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "gifts_hospitality",
+      "title": "Geschenke, Einladungen und Reisen von Dritten",
+      "question": "Welche Angabe zu Geschenken und gesponserten Einladungen enthält das Register der Interessenbindungen?",
+      "what_is_not_recorded": "Das Register kennt pro Mandat nur die Angabe bezahlt oder ehrenamtlich, keinen Betrag. Geschenke, Einladungen und gesponserte Reisen sind in Art. 11 ParlG keine Meldekategorie. Offizielle Auslandreisen sind separat geregelt und nicht Teil dieser Lücke.",
+      "legal_basis": [
+        {
+          "ref": "ParlG Art. 11 Abs. 1 Bst. a-e, Abs. 1bis",
+          "says": "Meldekategorien sind Tätigkeiten und Gremien; für Mandate nach Bst. b-e wird nur angegeben, ob sie ehrenamtlich oder bezahlt sind. Geschenke und Einladungen kommen im Wortlaut nicht vor.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen; die Aussage über das Fehlen ist ein Befund aus diesem Wortlaut."
+        },
+        {
+          "ref": "VPiB Art. 9a",
+          "says": "Die Parlamentsdienste führen ein öffentliches Register über amtliche Auslandreisen von Ratsmitgliedern (Organ, Grund, Zielort, Teilnehmende, jährliche Kosten).",
+          "eli": "cc/2012/613",
+          "consolidation": null,
+          "verified": true,
+          "note": "Wortlaut von Art. 9a auf Fedlex gelesen (SR 171.117)."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "gift_rec",
+          "label": "Was die Register verzeichnen",
+          "file": "leads.json",
+          "path": "three_things_no_swiss_federal_register_records[1].registers_record",
+          "fmt": "text",
+          "role": "context"
+        },
+        {
+          "id": "gift_fact",
+          "label": "Beschreibung der Lücke",
+          "file": "leads.json",
+          "path": "three_things_no_swiss_federal_register_records[1].fact",
+          "fmt": "text",
+          "role": "context"
+        },
+        {
+          "id": "gift_shown",
+          "label": "Belegt durch (Quelle im Datensatz)",
+          "file": "leads.json",
+          "path": "three_things_no_swiss_federal_register_records[1].shown_by",
+          "fmt": "text",
+          "role": "context"
+        }
+      ],
+      "base_rate_ids": [],
+      "base_rate_note": "Keine Rate aus veröffentlichten Daten: Was nicht erfasst wird, kann nicht gezählt werden. Die Lücke ist strukturell (kein Feld), nicht statistisch.",
+      "base_rate_reading": "Eine Basisrate existiert nicht, weil das Register keine Felder dafür hat; das ist selbst der Befund.",
+      "reform": {
+        "proposal": "Meldekategorie «Geschenke, Einladungen, gesponserte Reisen von Dritten über einem Bagatellwert» in Art. 11 ParlG, mit Geber, Anlass und Wertklasse.",
+        "closes": "Sachleistungen Dritter an Ratsmitglieder werden öffentlich sichtbar.",
+        "comparative": [
+          {
+            "jurisdiction": "EU-Parlament",
+            "what": "Der Verhaltenskodex für Abgeordnete regelt Geschenke und Einladungen oberhalb eines Wertes; Kontext, nicht gegen die Primärquelle geprüft."
+          },
+          {
+            "jurisdiction": "GRECO (Europarat)",
+            "what": "Die vierte Evaluierungsrunde zur Schweiz (Bericht 2016, Addenda 2022 und 2024) betrifft die Korruptionsprävention bei Parlamentsmitgliedern; ob und wie sie Regeln zu Geschenken und gesponserten Reisen empfiehlt, wurde nicht gegen den Wortlaut geprüft (nicht verifiziert). Kontext."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "06.480",
+          "relevance": "direct"
+        },
+        {
+          "n": "15.453",
+          "relevance": "direct"
+        },
+        {
+          "n": "18.490",
+          "relevance": "direct"
+        },
+        {
+          "n": "18.492",
+          "relevance": "direct"
+        },
+        {
+          "n": "18.4349",
+          "relevance": "direct"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Das Register hat kein Feld für Geschenke oder Einladungen; ob und wie oft sie vorkommen, lässt sich aus Registerdaten nicht beurteilen. Das ist eine Aussage über die Struktur des Registers, nicht über das Verhalten Einzelner."
+      },
+      "caveats": [
+        "Keine Zahl zur Häufigkeit: Die Lücke ist belegt durch die Registerstruktur und durch Empfehlungen, nicht durch Messung.",
+        "Das Projekt behauptet nicht, dass Geschenke häufig oder problematisch sind."
+      ],
+      "sources": [
+        "parliament_odata",
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "member_shareholdings",
+      "title": "Kapitalbeteiligungen von Ratsmitgliedern",
+      "question": "Welche Angabe zu Kapitalbeteiligungen an Unternehmen enthält das Register der Interessenbindungen?",
+      "what_is_not_recorded": "Art. 11 ParlG knüpft an Tätigkeiten in Gremien an, nicht an Eigentum. Wer eine Beteiligung an einem regulierten Unternehmen hält, ohne dort ein Amt auszuüben, ist nicht meldepflichtig. Der Vorstoss für eine Meldepflicht bei Medienbeteiligungen wurde vom Nationalrat abgelehnt.",
+      "legal_basis": [
+        {
+          "ref": "ParlG Art. 11 Abs. 1 Bst. b",
+          "says": "Gemeldet werden Tätigkeiten in Führungs- und Aufsichtsgremien sowie Beiräten; Eigentum ohne Gremienfunktion ist kein Tatbestand.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen. Ob blosse Gesellschafter ohne Gremienfunktion erfasst sind, ist nicht abschliessend geklärt."
+        },
+        {
+          "ref": "OR Art. 734d",
+          "says": "Bei Gesellschaften mit börsenkotierten Aktien sind im Vergütungsbericht die Beteiligungsrechte und Optionen jedes Mitglieds des Verwaltungsrats, der Geschäftsleitung und des Beirats mit Namen und Funktion anzugeben. Die Offenlegung liegt damit bei der Gesellschaft, nicht beim Aktionär.",
+          "eli": "cc/27/317_321_377",
+          "verified": true,
+          "note": "Wortlaut auf Fedlex gelesen. Der frühere Art. 663c OR ist seit dem 1. Januar 2023 aufgehoben (Aktienrechtsrevision); die Pflicht gilt nur für Gesellschaften mit börsenkotierten Aktien (Art. 732 OR), nicht für Gesellschafter von nicht kotierten Unternehmen."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "sh_rec",
+          "label": "Was die Register verzeichnen",
+          "file": "leads.json",
+          "path": "three_things_no_swiss_federal_register_records[2].registers_record",
+          "fmt": "text",
+          "role": "context"
+        },
+        {
+          "id": "sh_fact",
+          "label": "Beschreibung der Lücke",
+          "file": "leads.json",
+          "path": "three_things_no_swiss_federal_register_records[2].fact",
+          "fmt": "text",
+          "role": "context"
+        }
+      ],
+      "base_rate_ids": [],
+      "base_rate_note": "Keine Rate aus veröffentlichten Daten: Beteiligungen werden nicht erfasst.",
+      "base_rate_reading": "Eine Basisrate existiert nicht; die Lücke ist rechtlich bewusst gezogen und von der Rats-Mehrheit bestätigt worden.",
+      "reform": {
+        "proposal": "Meldepflicht für Beteiligungen ab einer Schwelle (Anteil oder Wertklasse) an Unternehmen in Branchen, die der Kommission des Mitglieds unterstehen, mit Ausnahmeklausel für kollektive Anlagen.",
+        "closes": "Finanzielle Eigeninteressen ohne Amt werden sichtbar.",
+        "comparative": [
+          {
+            "jurisdiction": "Deutschland",
+            "what": "Der Bundestag kennt Anzeigepflichten für Beteiligungen an Kapital- und Personengesellschaften ab einem Anteil; Kontext, nicht gegen die Primärquelle geprüft."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "11.4209",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "06.462",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "07.467",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "21.474",
+          "relevance": "adjacent"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Beteiligungen ohne Gremienfunktion sind weder meldepflichtig noch im Register; aus den Registern lässt sich finanzielles Eigeninteresse über Eigentum nicht ablesen."
+      },
+      "caveats": [
+        "Keine Zahl zur Häufigkeit von Beteiligungen.",
+        "Eine Beteiligung ist rechtmässig und im Milizsystem normal; die Lücke betrifft Sichtbarkeit, nicht Verhalten."
+      ],
+      "sources": [
+        "parliament_odata",
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "mandate_income_bands",
+      "title": "Einkommen aus Mandaten in Bandbreiten",
+      "question": "Welche Angabe zur Höhe der Vergütung enthält das Register der Interessenbindungen?",
+      "what_is_not_recorded": "Gemeldet wird nur, ob ein Mandat bezahlt oder ehrenamtlich ist. Eine Betragsangabe oder Bandbreite fehlt. Bei den Gremien der Bundesverwaltung und verwandten Strukturen ist ein erheblicher Teil der Einträge als bezahlt markiert ({{ab_paid_share}}), ohne dass die Höhe erkennbar wäre.",
+      "legal_basis": [
+        {
+          "ref": "ParlG Art. 11 Abs. 1bis",
+          "says": "Bei Tätigkeiten nach Abs. 1 Bst. b-e ist anzugeben, ob das Mandat ehrenamtlich oder bezahlt ist; Spesen fallen nicht in Betracht.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        },
+        {
+          "ref": "ParlG Art. 11 Abs. 2",
+          "says": "Die Parlamentsdienste erstellen ein öffentliches Register über die Angaben.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ab_paid_n",
+          "label": "Als bezahlt deklarierte Einträge in Bundesgremien-Strukturen",
+          "file": "advisory_bodies.json",
+          "path": "coverage.paid_declarations",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "ab_all_n",
+          "label": "Deklarationen, die einer Bundesgremien-Struktur zugeordnet sind",
+          "file": "advisory_bodies.json",
+          "path": "coverage.matching_an_advisory_structure",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "ab_paid_share",
+          "label": "Anteil bezahlt unter diesen Einträgen",
+          "file": "advisory_bodies.json",
+          "path": "coverage.share_paid",
+          "fmt": "pct_frac",
+          "role": "effect"
+        },
+        {
+          "id": "inc_rec",
+          "label": "Was das Register zu einem Beiratssitz nicht verzeichnet (Befund des Datensatzes)",
+          "file": "advisory_bodies.json",
+          "path": "caveats[2]",
+          "fmt": "text",
+          "role": "context"
+        }
+      ],
+      "base_rate_ids": [
+        "ab_paid_share"
+      ],
+      "base_rate_reading": "Der Anteil bezahlter Mandate ist die Ausgangslage: Bezahlte Mandate sind im Milizparlament üblich und kein Hinweis auf Fehlverhalten. Er zeigt, wie viele Einträge ohne Betrag bleiben.",
+      "reform": {
+        "proposal": "Pflichtfeld «Einkommensklasse pro Jahr» je bezahltem Mandat (zum Beispiel Stufen von gering bis hoch), jährlich zum Stichtag nach Art. 11 Abs. 1 ParlG; Summenklasse pro Mitglied.",
+        "closes": "Das Gewicht bezahlter Mandate wird erkennbar, ohne genaue Beträge offenzulegen (Verhältnismässigkeit im Milizsystem).",
+        "comparative": [
+          {
+            "jurisdiction": "Deutschland",
+            "what": "Nebeneinkünfte von Bundestagsabgeordneten werden in zehn Stufen veröffentlicht; Kontext, nicht gegen die Primärquelle geprüft."
+          },
+          {
+            "jurisdiction": "EU-Parlament",
+            "what": "Abgeordnete melden Nebeneinkünfte in Bandbreiten; Kontext, nicht gegen die Primärquelle geprüft."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "01.3124",
+          "relevance": "direct"
+        },
+        {
+          "n": "95.3113",
+          "relevance": "direct"
+        },
+        {
+          "n": "10.419",
+          "relevance": "direct"
+        },
+        {
+          "n": "12.423",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "15.437",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "15.441",
+          "relevance": "direct"
+        },
+        {
+          "n": "15.446",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "15.449",
+          "relevance": "direct"
+        },
+        {
+          "n": "15.463",
+          "relevance": "direct"
+        },
+        {
+          "n": "19.462",
+          "relevance": "direct"
+        },
+        {
+          "n": "19.473",
+          "relevance": "direct"
+        },
+        {
+          "n": "21.474",
+          "relevance": "direct"
+        },
+        {
+          "n": "22.474",
+          "relevance": "direct"
+        },
+        {
+          "n": "22.485",
+          "relevance": "direct"
+        },
+        {
+          "n": "25.471",
+          "relevance": "direct"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Das Register zeigt, ob ein Mandat bezahlt ist, nicht wie viel; wie stark finanzielle Bindungen ins Gewicht fallen, ist daraus nicht ablesbar."
+      },
+      "caveats": [
+        "Der Anteil bezahlter Einträge bezieht sich auf die Teilmenge, die einer Bundesgremien-Struktur zugeordnet werden konnte, nicht auf alle Mandate.",
+        "Bezahlt heisst nicht unangemessen; die Zahl ist eine Ausgangslage."
+      ],
+      "sources": [
+        "parliament_odata",
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "register_versioning",
+      "title": "Versionierte, maschinenlesbare Register",
+      "question": "Welche Register sind als historisierte, maschinenlesbare Daten verfügbar?",
+      "what_is_not_recorded": "Das Zutrittsregister erscheint als PDF, das sich selbst überschreibt: Der amtliche Bestand zeigt nur den aktuellen Zustand. Die Reihe musste aus Web-Archiv-Schnappschüssen rekonstruiert werden. Kantonale Register der Interessenbindungen sind nur in wenigen Kantonen maschinenlesbar ({{cant_mr}} von {{cant_all}}). Angaben zu Beruf und Interessenbindungen stehen in getrennten Registern; {{occ_invisible}} der deklarierten Arbeitgeber-Zeilen erscheinen im Interessenregister desselben Mitglieds nicht.",
+      "legal_basis": [
+        {
+          "ref": "ParlG Art. 69 Abs. 2",
+          "says": "Personen mit Zutrittskarte und ihre Funktionen sind in ein öffentlich einsehbares Register einzutragen. Eine Pflicht zur Historisierung oder zu maschinenlesbarer Publikation steht nicht im Text.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        },
+        {
+          "ref": "ParlG Art. 11 Abs. 2",
+          "says": "Die Parlamentsdienste erstellen ein öffentliches Register; Format und Historie sind nicht geregelt.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "bh_versions",
+          "label": "Aus dem Web-Archiv rekonstruierte Versionen des Zutrittsregisters",
+          "file": "badge_history.json",
+          "path": "coverage.archived_versions",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "bh_parsed",
+          "label": "Davon lesbar",
+          "file": "badge_history.json",
+          "path": "coverage.parsed",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "bh_from",
+          "label": "Erste rekonstruierte Version",
+          "file": "badge_history.json",
+          "path": "coverage.span[0]",
+          "fmt": "text",
+          "role": "effect"
+        },
+        {
+          "id": "bh_to",
+          "label": "Letzte rekonstruierte Version",
+          "file": "badge_history.json",
+          "path": "coverage.span[1]",
+          "fmt": "text",
+          "role": "effect"
+        },
+        {
+          "id": "bh_rel",
+          "label": "Verschiedene Paare aus Passgebendem und Arbeitgeber, die in mindestens einer rekonstruierten Version vorkommen",
+          "file": "badge_history.json",
+          "path": "coverage.distinct_sponsor_employer_relationships",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "bh_rel3",
+          "label": "Davon Paare, die in mindestens drei rekonstruierten Versionen vorkommen",
+          "file": "badge_history.json",
+          "path": "relationships",
+          "agg": "len",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "bh_why",
+          "label": "Begründung im Datensatz",
+          "file": "badge_history.json",
+          "path": "why_this_is_not_otherwise_available",
+          "fmt": "text",
+          "role": "context"
+        },
+        {
+          "id": "cant_mr",
+          "label": "Kantone mit maschinenlesbarem Register der Interessenbindungen (Nenner: alle Kantone, siehe unten)",
+          "file": "cantonal_findings.json",
+          "path": "coverage.cantons_publishing_a_machine_readable_register",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "cant_all",
+          "label": "Kantone insgesamt",
+          "file": "cantonal_findings.json",
+          "path": "coverage.of_cantons",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "occ_invisible",
+          "label": "Anteil deklarierter Arbeitgeber-Zeilen, die im Interessenregister desselben Mitglieds nicht vorkommen",
+          "file": "occupation_findings.json",
+          "path": "findings.employer_invisible_in_the_interest_register.share_invisible",
+          "fmt": "pct_frac",
+          "role": "effect"
+        },
+        {
+          "id": "occ_end",
+          "label": "Berufsangaben mit Enddatum",
+          "file": "occupation_findings.json",
+          "path": "census.rows_carrying_an_end_date",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "occ_rows",
+          "label": "Berufsangaben insgesamt",
+          "file": "occupation_findings.json",
+          "path": "census.rows",
+          "fmt": "int",
+          "role": "effect"
+        }
+      ],
+      "base_rate_ids": [
+        "occ_invisible",
+        "cant_mr"
+      ],
+      "base_rate_reading": "Der Anteil der Arbeitgeber, die im Interessenregister nicht vorkommen, ist kein Verstoss: Beruf und Interessenbindung sind getrennte Pflichten (Datensatz-Hinweis). Er zeigt, wie unvollständig das Dokument ist, das die Öffentlichkeit tatsächlich liest.",
+      "reform": {
+        "proposal": "Pflicht der Parlamentsdienste, Zutritts-, Interessen- und Gruppenregister als versionierte offene Daten (stabile Kennung, Gültig-von/bis, Änderungsprotokoll, Schema) zu publizieren; ältere Stände bleiben abrufbar.",
+        "closes": "Veränderungen im Zeitverlauf werden belegbar, ohne dass Dritte Archive rekonstruieren müssen.",
+        "comparative": [
+          {
+            "jurisdiction": "Deutschland",
+            "what": "Das Lobbyregister des Bundestags wird als Datenbank mit Änderungshistorie geführt (Lobbyregistergesetz); Kontext, nicht gegen die Primärquelle geprüft."
+          },
+          {
+            "jurisdiction": "EU",
+            "what": "Das Transparenzregister stellt Daten als offene Daten bereit; Kontext, nicht gegen die Primärquelle geprüft."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "09.3835",
+          "relevance": "direct"
+        },
+        {
+          "n": "09.486",
+          "relevance": "direct"
+        },
+        {
+          "n": "11.448",
+          "relevance": "direct"
+        },
+        {
+          "n": "12.430",
+          "relevance": "direct"
+        },
+        {
+          "n": "15.433",
+          "relevance": "direct"
+        },
+        {
+          "n": "15.438",
+          "relevance": "direct"
+        },
+        {
+          "n": "15.3453",
+          "relevance": "direct"
+        },
+        {
+          "n": "13.4040",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "14.472",
+          "relevance": "direct"
+        },
+        {
+          "n": "15.464",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "15.4055",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "18.476",
+          "relevance": "direct"
+        },
+        {
+          "n": "11.3871",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "17.4192",
+          "relevance": "adjacent"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Wer wissen will, wer wann Zugang hatte, findet im amtlichen Bestand nur den aktuellen Zustand; ältere Stände existieren nur, weil sie aus Archiven rekonstruiert wurden ({{bh_parsed}} lesbare Versionen)."
+      },
+      "caveats": [
+        "Die Rekonstruktion hängt vom Web-Archiv ab; Lücken in den Schnappschüssen sind möglich.",
+        "Der Arbeitgeber-Anteil ist ein Mindestwert für Unvollständigkeit; der Abgleich unterschätzt eher als er überschätzt."
+      ],
+      "sources": [
+        "parl_access_register",
+        "parliament_odata",
+        "cantonal_interest_registers",
+        "internet_archive",
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "legislative_footprint",
+      "title": "Legislativer Fussabdruck für Entwürfe der Verwaltung",
+      "question": "Welche Spuren hinterlässt das Mitwirken privater Stellen an Entwürfen der Verwaltung im Verfahren?",
+      "what_is_not_recorded": "Es gibt kein Verzeichnis, wer wann an einem Entwurf beteiligt war oder wen die Verwaltung angehört hat. Sichtbar sind nur die Vernehmlassung (bei den seit dem 1. April 2016 eröffneten Verfahren liegt die Frist bei {{cp_2016_pct}} unter dem damals geltenden Minimum, {{cp_2016_below}} von {{cp_2016_n}}; bei den von 2005 bis März 2016 eröffneten bei {{cp_2005_pct}} unter drei Monaten) und einzelne Sätze in Botschaften ({{pd_share}} offenbaren externe Mitwirkung). Teilnehmerlisten waren nur in {{rs_parsed}} von {{rs_read}} untersuchten Berichten lesbar.",
+      "legal_basis": [
+        {
+          "ref": "VlG Art. 7",
+          "says": "Die Vernehmlassungsfrist beträgt mindestens drei Monate (so seit 1. April 2016; von 2005 bis 2016: drei Monate) und wird über Ferien- und Feiertage verlängert; seit 2016 verlängert sich die Mindestfrist um drei Wochen über den 15. Juli bis 15. August, um zwei Wochen über Weihnachten und Neujahr und um eine Woche über Ostern. Bei Dringlichkeit kann sie ausnahmsweise verkürzt werden.",
+          "eli": "cc/2005/542",
+          "consolidation": null,
+          "verified": true,
+          "note": "Wortlaut beider Fassungen auf Fedlex gelesen (Fassung 2005: Abs. 2 und 3; Fassung 2016: Abs. 3 und 4, AS 2016 925)."
+        },
+        {
+          "ref": "ParlG Art. 11 Abs. 1 Bst. c, e",
+          "says": "Beratungs- und Expertentätigkeiten für Bundesstellen und Mitwirkung in Bundesorganen sind meldepflichtig, aber nur für Ratsmitglieder, nicht für Dritte im Entwurfsprozess.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "cp_2016_pct",
+          "label": "Vernehmlassungen mit Eröffnung seit dem 1. April 2016: Anteil mit Frist unter dem damals geltenden Minimum (VlG Art. 7 Abs. 3)",
+          "file": "build/measures/consultation_periods.json",
+          "path": "results.regimes.vlg_2016.pct_below_minimum",
+          "fmt": "pct",
+          "role": "effect"
+        },
+        {
+          "id": "cp_2016_below",
+          "label": "Vernehmlassungen seit dem 1. April 2016 mit Frist unter dem Minimum",
+          "file": "build/measures/consultation_periods.json",
+          "path": "results.regimes.vlg_2016.below_minimum",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "cp_2016_n",
+          "label": "Vernehmlassungen mit Eröffnung seit dem 1. April 2016 und datierter Frist",
+          "file": "build/measures/consultation_periods.json",
+          "path": "results.regimes.vlg_2016.consultations",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "cp_2005_pct",
+          "label": "Vernehmlassungen mit Eröffnung vom 1. September 2005 bis 31. März 2016: Anteil mit Frist unter drei Monaten (VlG Art. 7 Abs. 2)",
+          "file": "build/measures/consultation_periods.json",
+          "path": "results.regimes.vlg_2005.pct_below_minimum",
+          "fmt": "pct",
+          "role": "effect"
+        },
+        {
+          "id": "cp_2005_below",
+          "label": "Vernehmlassungen von 2005 bis März 2016 mit Frist unter drei Monaten",
+          "file": "build/measures/consultation_periods.json",
+          "path": "results.regimes.vlg_2005.below_minimum",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "cp_2005_n",
+          "label": "Vernehmlassungen mit Eröffnung vom 1. September 2005 bis 31. März 2016 und datierter Frist",
+          "file": "build/measures/consultation_periods.json",
+          "path": "results.regimes.vlg_2005.consultations",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "cp_pre_n",
+          "label": "Vernehmlassungen vor dem 1. September 2005 (kein Minimum unterstellt, nicht beurteilt)",
+          "file": "build/measures/consultation_periods.json",
+          "path": "results.regimes.before_vlg.consultations",
+          "fmt": "int",
+          "role": "context"
+        },
+        {
+          "id": "pd_share",
+          "label": "Anteil der ausgewerteten Botschaften, die externe Mitwirkung am Entwurf offenlegen",
+          "file": "pre_draft.json",
+          "path": "coverage.share",
+          "fmt": "pct_frac",
+          "role": "effect"
+        },
+        {
+          "id": "rs_read",
+          "label": "Untersuchte Vernehmlassungsberichte",
+          "file": "respondents.json",
+          "path": "coverage.reports_examined",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "rs_parsed",
+          "label": "Berichte mit lesbarer Teilnehmerliste",
+          "file": "respondents.json",
+          "path": "coverage.parsed",
+          "fmt": "int",
+          "role": "effect"
+        }
+      ],
+      "base_rate_ids": [
+        "cp_2005_pct",
+        "cp_2016_pct"
+      ],
+      "base_rate_reading": "Der Anteil kurzer Fristen wird je nach Regelzeitraum getrennt ausgewiesen, weil das Minimum sich geändert hat: bis 31. März 2016 drei Monate, seither drei Monate plus gesetzliche Verlängerungen. Er ist eine Ausgangslage für Fristenfragen, kein Urteil über einzelne Verfahren; eine Verkürzung ist bei Dringlichkeit zulässig. Vernehmlassungen vor dem 1. September 2005 ({{cp_pre_n}}) werden nicht beurteilt.",
+      "reform": {
+        "proposal": "Legislativer Fussabdruck: Für jede Vorlage der Verwaltung ein öffentliches Verzeichnis der angehörten und beteiligten externen Stellen (Organisation, Datum, Form, Dokument), mit der Botschaft zu publizieren; für parlamentarische Kommissionen analog die angehörten Organisationen.",
+        "closes": "Der Weg privater Interessen in den Entwurf wird nachvollziehbar.",
+        "comparative": [
+          {
+            "jurisdiction": "EU-Parlament",
+            "what": "Berichterstatter legen ihre Treffen mit Interessenvertretern im Bericht offen (legislativer Fussabdruck); Kontext, nicht gegen die Primärquelle geprüft."
+          },
+          {
+            "jurisdiction": "Deutschland",
+            "what": "Das Lobbyregistergesetz verlangt Angaben zu Stellungnahmen und Gutachten im Gesetzgebungsverfahren; Kontext, nicht gegen die Primärquelle geprüft."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "19.491",
+          "relevance": "direct"
+        },
+        {
+          "n": "17.3423",
+          "relevance": "direct"
+        },
+        {
+          "n": "17.3095",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "09.4011",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "09.4063",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "24.4235",
+          "relevance": "adjacent"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Der Entwurfsprozess der Verwaltung hinterlässt ausserhalb der Vernehmlassung kaum Register-Spuren; selbst dort ist die Teilnehmerliste oft nicht lesbar ({{rs_parsed}} von {{rs_read}})."
+      },
+      "caveats": [
+        "Die Fristzahlen gelten je Regelzeitraum (Eröffnungsdatum); für die Zeit vor dem 1. September 2005 wird kein Minimum unterstellt. Seit 2016 werden die gesetzlichen Verlängerungen nur gezählt, wenn die Frist die genannte Zeit vollständig umfasst; das Ergebnis ist eher unterschätzt.",
+        "Die Botschaftsanalyse ist eine Untergrenze: Nicht jede externe Mitwirkung wird in der Botschaft erwähnt."
+      ],
+      "sources": [
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "group_secretariat_funding",
+      "title": "Finanzierung der Sekretariate parlamentarischer Gruppen",
+      "question": "Welche Angabe zu Träger und Finanzierung des Sekretariats einer parlamentarischen Gruppe enthält das Gruppenregister?",
+      "what_is_not_recorded": "Das Register nennt die Gruppe, ihre Mitglieder und eine Kontaktstelle. Wer das Sekretariat führt, steht dort häufig als Adresse, wer es bezahlt und zu welchen Bedingungen, nicht. Für {{grp_ext}} der Gruppen wird das Sekretariat von einer externen Organisation gestellt; dass das die Regel ist, folgt aus dem Milizsystem, macht aber die Finanzierung zur entscheidenden, nicht erfassten Angabe.",
+      "legal_basis": [
+        {
+          "ref": "ParlG Art. 63 Abs. 2",
+          "says": "Die Gruppen melden Konstituierung und Mitglieder den Parlamentsdiensten; diese führen ein öffentliches Register.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        },
+        {
+          "ref": "ParlG Art. 63 Abs. 3",
+          "says": "Die Gruppen erhalten, soweit möglich, administrative Arbeitserleichterungen und Sitzungszimmer; kein Budget, keine Offenlegung ihrer Finanzierung.",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        },
+        {
+          "ref": "BPR Art. 76b, 76c",
+          "says": "Offenlegungspflichten gelten für Parteien und für Kampagnen; parlamentarische Gruppen und ihre Sekretariatsträger sind nicht erfasst.",
+          "eli": "cc/1978/688_688_688",
+          "verified": true,
+          "note": "Wortlaut gelesen; die Aussage über das Fehlen der Gruppen ist ein Befund aus diesem Wortlaut."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "grp_ext",
+          "label": "Anteil registrierter Gruppen mit Sekretariat durch eine externe Organisation",
+          "file": "refutations.json",
+          "path": "refutations[0].base_rate",
+          "fmt": "pct_frac",
+          "role": "base_rate"
+        },
+        {
+          "id": "grp_overlap",
+          "label": "Wahrscheinlichkeit, dass zwei zufällig gezogene Ratsmitglieder mindestens eine Gruppe teilen",
+          "file": "refutations.json",
+          "path": "refutations[1].base_rate",
+          "fmt": "pct_frac",
+          "role": "base_rate"
+        },
+        {
+          "id": "grp_claim",
+          "label": "Zurückgezogene Aussage, die diese Rate widerlegt",
+          "file": "refutations.json",
+          "path": "refutations[0].kills.claimed",
+          "fmt": "text",
+          "role": "refuted_claim"
+        },
+        {
+          "id": "grp_subject",
+          "label": "Untersuchte Gruppen",
+          "file": "group_findings.json",
+          "path": "census.subject_groups",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "grp_host",
+          "label": "Gruppen mit erkennbarem Sekretariatsträger",
+          "file": "group_findings.json",
+          "path": "census.groups_with_an_identified_host",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "grp_company",
+          "label": "Unternehmen, die das Sekretariat einer parlamentarischen Gruppe führen",
+          "file": "group_findings.json",
+          "path": "findings.secretariats_provided_by_a_company.count",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "grp_company_groups",
+          "label": "Gruppen mit Sekretariat durch ein Unternehmen (Gruppen, nicht Unternehmen)",
+          "file": "group_findings.json",
+          "path": "findings.secretariats_provided_by_a_company.groups",
+          "agg": "sum_len_groups",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "grp_company_share",
+          "label": "Anteil dieser Gruppen an allen untersuchten Gruppen (ohne bilaterale Gruppen)",
+          "file": "group_findings.json",
+          "path": "findings.secretariats_provided_by_a_company.groups",
+          "agg": "sum_len_groups",
+          "per": "grp_subject",
+          "fmt": "pct_frac",
+          "role": "effect"
+        },
+        {
+          "id": "grp_access",
+          "label": "Gruppen, deren Träger zugleich eine Zutrittskarte im Haus hält",
+          "file": "group_findings.json",
+          "path": "findings.host_also_holds_building_access.count",
+          "fmt": "int",
+          "role": "effect"
+        }
+      ],
+      "base_rate_ids": [
+        "grp_ext",
+        "grp_overlap"
+      ],
+      "base_rate_reading": "Externe Sekretariate sind die Ausgangslage: Das Milizparlament stellt den Gruppen weder Budget noch Personal. Die Rate widerlegt den Schluss von «Organisation X führt das Sekretariat» auf besondere Nähe; sie macht die Finanzierungsangabe nicht überflüssig, sondern zeigt, wo sie fehlt.",
+      "reform": {
+        "proposal": "Pflichtangabe im Gruppenregister: Träger des Sekretariats (Organisation), Art der Leistung (Eigenleistung, Mandat, Spende) und Wertklasse pro Jahr; jährlich zu aktualisieren.",
+        "closes": "Wer die Infrastruktur der Gruppen stellt und bezahlt, wird sichtbar; die Basisrate bleibt als Referenz.",
+        "comparative": [
+          {
+            "jurisdiction": "Deutschland",
+            "what": "Das Lobbyregister verlangt von Interessenvertretern Angaben zu Aufwendungen und Auftraggebern; Kontext, nicht gegen die Primärquelle geprüft."
+          },
+          {
+            "jurisdiction": "EU",
+            "what": "Das Transparenzregister erfasst Mitgliedschaften und Finanzierungsangaben der Organisationen; Kontext, nicht gegen die Primärquelle geprüft."
+          }
+        ]
+      },
+      "history_businesses": [],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Das Gruppenregister zeigt, dass externe Sekretariate die Regel sind ({{grp_ext}}), nicht, wer sie finanziert; die Einflusskette bleibt an dieser Stelle unsichtbar."
+      },
+      "extra_claims": [
+        {
+          "claim_ref": "grp_claim",
+          "source": "retraction ledger: slate-secretariats",
+          "verdict": "not supported",
+          "why": "Der Schluss von externer Sekretariatsführung auf besondere Nähe scheitert an der Basisrate ({{grp_ext}} aller Gruppen)."
+        }
+      ],
+      "caveats": [
+        "Rechtsform wird aus dem Namen im Register abgeleitet; ob ein Unternehmen entgeltlich oder als Verbandsfunktion handelt, sagt kein Register.",
+        "Die Basisrate sagt nichts über die Wirkung von Sekretariaten, nur über deren Normalität.",
+        "Die Basisrate ({{grp_ext}}) gilt für alle registrierten Gruppen. Der Anteil der Gruppen mit erkennbarem Sekretariatsträger ({{grp_host}} von {{grp_subject}} untersuchten Gruppen, ohne bilaterale Gruppen) ist eine andere Grösse und wird nicht als Basisrate verwendet."
+      ],
+      "sources": [
+        "parl_groups_register",
+        "parl_access_register",
+        "parliament_odata",
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "cooling_off",
+      "title": "Karenzfristen beim Seitenwechsel",
+      "question": "Welche Angaben erlauben es, Wechsel zwischen Amt und regulierter Branche nachzuvollziehen?",
+      "what_is_not_recorded": "Das Berufsregister verzeichnet aktuelle Tätigkeiten, keine Laufbahnen: Nur wenige Einträge tragen ein Enddatum ({{occ_end}} von {{occ_rows}}). Ein Wechsel aus dem Parlament oder der Verwaltung in eine regulierte Branche ist daher nicht messbar. Eine allgemeine Karenzfrist nach Amtsende kennt das Parlamentsrecht nicht; ParlG Art. 14 regelt Unvereinbarkeiten während des Amtes.",
+      "legal_basis": [
+        {
+          "ref": "ParlG Art. 14",
+          "says": "Unvereinbarkeiten: wer der Bundesversammlung nicht angehören darf (während des Mandats).",
+          "eli": "cc/2003/510",
+          "verified": true,
+          "note": "Anfang des Artikels gelesen."
+        },
+        {
+          "ref": "Fehlen einer Karenzregel nach Amtsende",
+          "says": "Ein negativer Befund (kein Artikel) lässt sich nicht durch Nachschlagen eines Artikels belegen.",
+          "eli": null,
+          "consolidation": null,
+          "verified": false,
+          "note": "Nicht verifiziert: Abwesenheit einer Norm wurde nicht systematisch in allen Erlassen geprüft.",
+          "ref_fr": "Absence de règle de carence après la fin du mandat"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "occ_end",
+          "label": "Berufsangaben mit Enddatum",
+          "file": "occupation_findings.json",
+          "path": "census.rows_carrying_an_end_date",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "occ_rows",
+          "label": "Berufsangaben insgesamt",
+          "file": "occupation_findings.json",
+          "path": "census.rows",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "rd_answerable",
+          "label": "Lässt sich der Seitenwechsel aus dem Register messen",
+          "file": "occupation_findings.json",
+          "path": "findings.revolving_door.answerable",
+          "fmt": "bool_de",
+          "role": "effect"
+        }
+      ],
+      "base_rate_ids": [],
+      "base_rate_note": "Keine Rate: Der Seitenwechsel ist mit den vorhandenen Daten nicht messbar, und es wird kein Ersatzmass eingesetzt.",
+      "base_rate_reading": "Es gibt keine Ausgangsrate, weil der Datensatz sie nicht hergibt; der Datensatz selbst verzichtet bewusst auf einen Ersatz.",
+      "reform": {
+        "proposal": "Meldepflicht für Amtsträger und Ratsmitglieder: neue Tätigkeiten in regulierten Branchen während einer Frist nach Amtsende melden; Karenzfrist für Mandate mit Bezug zum früheren Zuständigkeitsbereich.",
+        "closes": "Laufbahnen werden registriert; Seitenwechsel werden messbar.",
+        "comparative": [
+          {
+            "jurisdiction": "Deutschland",
+            "what": "Für ausscheidende Regierungsmitglieder gilt eine Karenzzeit mit Genehmigungspflicht; Kontext, nicht gegen die Primärquelle geprüft."
+          },
+          {
+            "jurisdiction": "EU",
+            "what": "Für ehemalige Kommissionsmitglieder gelten Karenzzeiten nach dem Verhaltenskodex; Kontext, nicht gegen die Primärquelle geprüft."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "10.511",
+          "relevance": "direct"
+        },
+        {
+          "n": "18.463",
+          "relevance": "direct"
+        },
+        {
+          "n": "11.4029",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "23.3276",
+          "relevance": "direct"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Der Wechsel zwischen öffentlichem Amt und Branche ist aus den Registern nicht rekonstruierbar: Das Berufsregister führt nur aktuelle Tätigkeiten ({{occ_end}} Einträge mit Enddatum)."
+      },
+      "caveats": [
+        "Das Projekt behauptet nicht, dass Seitenwechsel häufig oder problematisch sind; es zeigt, dass sie nicht gemessen werden können.",
+        "Die Frage der Wirksamkeit einer Karenzfrist ist politisch und wird hier nicht beurteilt."
+      ],
+      "sources": [
+        "parliament_odata",
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "procurement_below_threshold_ocds",
+      "title": "Vergaben unter CHF 50’000 und auf kantonaler und kommunaler Ebene (OCDS)",
+      "question": "Welche Vergaben sind als strukturierte, einheitliche Daten veröffentlicht?",
+      "what_is_not_recorded": "Der Bund veröffentlicht Vergaben ab CHF 50’000 einmal jährlich als Liste; darunter nichts. Für Kantone und Gemeinden gibt es keine einheitliche Datenpublikation. Die vorhandene Bundesliste umfasst {{pr_contracts}} Verträge; {{pr_direct_count}} davon sind freihändig vergeben, nach Wert aber nur {{pr_direct_value}}.",
+      "legal_basis": [
+        {
+          "ref": "BöB Art. 48",
+          "says": "Publikation von Vorankündigung, Ausschreibung, Zuschlag und Abbruch im offenen und selektiven Verfahren sowie von freihändigen Zuschlägen ab dem massgebenden Schwellenwert auf der gemeinsamen Plattform.",
+          "eli": "cc/2020/126",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        },
+        {
+          "ref": "VöB Art. 27",
+          "says": "Die Auftraggeberinnen informieren mindestens einmal jährlich elektronisch über ihre dem BöB unterstellten öffentlichen Aufträge ab CHF 50’000 (Name, Gegenstand, Wert, Verfahren, Zeitraum).",
+          "eli": "cc/2020/127",
+          "verified": true,
+          "note": "Wortlaut gelesen."
+        },
+        {
+          "ref": "BöB Art. 16 und Anhang 4",
+          "says": "Die Verfahrenswahl richtet sich nach Schwellenwerten.",
+          "eli": "cc/2020/126",
+          "verified": true,
+          "note": "Art. 16 Abs. 1 und der Verweis auf Anhang 4 (Schwellenwerte) auf Fedlex gelesen."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "pr_contracts",
+          "label": "Verträge der Bundesliste (ab der Schwelle)",
+          "file": "procurement.json",
+          "path": "coverage.contracts",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "pr_direct_count",
+          "label": "Anteil freihändiger Vergaben nach Anzahl",
+          "file": "build/measures/procurement_direct_awards.json",
+          "path": "results.federal_pooled.share_count",
+          "fmt": "pct_frac",
+          "role": "base_rate"
+        },
+        {
+          "id": "pr_direct_value",
+          "label": "Anteil freihändiger Vergaben nach Wert",
+          "file": "build/measures/procurement_direct_awards.json",
+          "path": "results.federal_pooled.share_value",
+          "fmt": "pct_frac",
+          "role": "base_rate"
+        },
+        {
+          "id": "pr_legal",
+          "label": "Rechtsgrundlage laut Datensatz",
+          "file": "procurement.json",
+          "path": "legal_basis",
+          "fmt": "text",
+          "role": "context"
+        },
+        {
+          "id": "pr_withheld",
+          "label": "Verträge ohne veröffentlichten Lieferantennamen (natürliche Personen oder nicht als juristische Person erkennbar)",
+          "file": "procurement.json",
+          "path": "coverage.suppliers_withheld_contracts",
+          "fmt": "int",
+          "role": "context"
+        },
+        {
+          "id": "pr_withheld_share",
+          "label": "Anteil der Verträge ohne veröffentlichten Lieferantennamen",
+          "file": "procurement.json",
+          "path": "coverage.suppliers_withheld_contracts",
+          "per": "pr_contracts",
+          "fmt": "pct_frac",
+          "role": "context"
+        },
+        {
+          "id": "pr_withheld_chf",
+          "label": "Vertragswert der Verträge ohne veröffentlichten Lieferantennamen (CHF)",
+          "file": "procurement.json",
+          "path": "coverage.suppliers_withheld_chf",
+          "fmt": "int",
+          "role": "context"
+        }
+      ],
+      "base_rate_ids": [
+        "pr_direct_count",
+        "pr_direct_value"
+      ],
+      "base_rate_reading": "Freihändige Vergabe ist im Rahmen der Schwellenwerte der rechtliche Normalfall und nach Wert deutlich seltener als nach Anzahl. Die Zahl ist eine Ausgangslage, kein Hinweis auf Einzelfälle.",
+      "reform": {
+        "proposal": "Alle Vergaben aller Ebenen als Open Contracting Data Standard (OCDS) publizieren, mit Schwelle null für den Eintrag (Mindestfelder bei Kleinvergaben), stabilen Lieferanten- und Auftraggeberkennungen und Änderungsprotokoll.",
+        "closes": "Kleinvergaben und kantonale und kommunale Vergaben werden vergleichbar; Geld und Einfluss lassen sich erstmals über Ebenen hinweg zusammenführen.",
+        "comparative": [
+          {
+            "jurisdiction": "Mehrere Staaten",
+            "what": "OCDS wird international von öffentlichen Auftraggebern verwendet; Kontext, nicht gegen die Primärquelle geprüft."
+          }
+        ]
+      },
+      "history_businesses": [
+        {
+          "n": "14.3208",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "15.3251",
+          "relevance": "direct"
+        },
+        {
+          "n": "17.019",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "13.3577",
+          "relevance": "adjacent"
+        },
+        {
+          "n": "17.4192",
+          "relevance": "adjacent"
+        }
+      ],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Die veröffentlichten Daten decken nur Vergaben ab der Bundesschwelle ab ({{pr_contracts}} Verträge); Kleinvergaben und die kantonale und kommunale Ebene sind nicht als strukturierte Daten verfügbar, die Frage nach dem Weg von Geld und Einfluss bleibt dort offen."
+      },
+      "caveats": [
+        "Das Projekt hat Bundesdaten; für Kantone und Gemeinden liegen keine Vergleichsdaten vor, die Lücke ist dort aus der Rechtslage, nicht aus Zahlen belegt.",
+        "Bei {{pr_withheld}} von {{pr_contracts}} Verträgen ({{pr_withheld_share}}, Vertragswert CHF {{pr_withheld_chf}}) ist der Lieferantenname nicht veröffentlicht, weil der Lieferant eine natürliche Person oder nicht als juristische Person erkennbar ist. Diese Verträge zählen in den Anteilen nach Anzahl und Wert mit."
+      ],
+      "sources": [
+        "bkb_procurement",
+        "parliament_odata",
+        "parl_access_register",
+        "parl_groups_register",
+        "efk_political_finance",
+        "fedlex",
+        "curia_vista"
+      ]
+    },
+    {
+      "slug": "intercantonal_level",
+      "title": "Ebene zwischen den Kantonen (Konferenzen und Konkordate)",
+      "question": "Welche Angabe zu Zugang, Rechnung und Mandaten der Sekretariate enthält ein Register oder Gesetz für die interkantonalen Konferenzen?",
+      "what_is_not_recorded": "Die Konferenzen der Kantonsregierungen und der Direktorinnen und Direktoren bereiten Bundesvorlagen und Konkordate vor und geben Stellungnahmen ab. Es gibt kein Register der Konferenzen mit Rechtsform, Finanzierung und Mandaten ihrer Sekretariate; von {{ic_n}} betrachteten Konferenzen wurde ein Verzeichnis von Interessenbindungen oder externen Mandaten des Sekretariats bei {{ic_reg_found}} gefunden, bei {{ic_reg_nf}} gesucht und nicht gefunden, bei {{ic_reg_un}} nicht geprüft. Die Interkantonale Rechtssammlung führt {{ic_conc}} Vereinbarungen, ohne Gewähr für Vollständigkeit; bei {{ic_conc_noconf}} davon nennt keine Quelle die zuständige Konferenz.",
+      "legal_basis": [
+        {
+          "ref": "Vereinbarung über die Konferenz der Kantonsregierungen (iSR 1.2-2)",
+          "says": "Errichtet die KdK als ständige Konferenz mit Plenarkonferenz, Leitendem Ausschuss und Sekretariat; keine Bestimmung zu Öffentlichkeit der Dokumente.",
+          "eli": null,
+          "consolidation": "2006-03-24",
+          "verified": true,
+          "note": "Wortlaut im PDF der interkantonalen Systematischen Rechtssammlung gelesen (lexfind.ch); Fedlex führt interkantonale Verträge nicht.",
+          "source": "lexfind",
+          "url": "https://www.lexfind.ch/tol/34564/de",
+          "ref_fr": "Convention sur la Conférence des gouvernements cantonaux (iSR 1.2-2)"
+        },
+        {
+          "ref": "BGÖ Art. 2 und 6 (SR 152.3)",
+          "says": "Zugangsrecht gilt für die Bundesverwaltung; die Konferenzen sind darin nicht genannt.",
+          "eli": "cc/2006/355",
+          "verified": true,
+          "note": "Art. 2 und 6 auf Fedlex gelesen; dass die interkantonalen Konferenzen nicht genannt sind, ist ein Befund aus diesem Wortlaut."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ic_n",
+          "label": "Geprüfte Konferenzen",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.n_conferences",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "ic_conc",
+          "label": "Vereinbarungen in der Interkantonalen Rechtssammlung",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.concordats.agreements_in_collection",
+          "fmt": "int",
+          "role": "context"
+        },
+        {
+          "id": "ic_conc_noconf",
+          "label": "Vereinbarungen ohne genannte zuständige Konferenz",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.concordats.responsible_conference_not_stated",
+          "fmt": "int",
+          "role": "context"
+        },
+        {
+          "id": "ic_reg_found",
+          "label": "Konferenzen mit gefundenem Verzeichnis von Interessenbindungen oder Mandaten",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.per_field.interest_register.yes",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "ic_fin",
+          "label": "Konferenzen mit veröffentlichter Rechnung (gefunden)",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.per_field.finances.yes",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "ic_reg_nf",
+          "label": "Konferenzen, bei denen ein Verzeichnis von Interessenbindungen oder Mandaten gesucht und nicht gefunden wurde",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.per_field.interest_register.not_found",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "ic_reg_un",
+          "label": "Konferenzen, bei denen ein Verzeichnis von Interessenbindungen oder Mandaten nicht geprüft wurde",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.per_field.interest_register.unverified",
+          "fmt": "int",
+          "role": "context"
+        },
+        {
+          "id": "ic_fin_nf",
+          "label": "Konferenzen, bei denen eine Rechnung gesucht und nicht gefunden wurde",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.per_field.finances.not_found",
+          "fmt": "int",
+          "role": "effect"
+        },
+        {
+          "id": "ic_fin_un",
+          "label": "Konferenzen, bei denen die Rechnung nicht geprüft wurde",
+          "file": "build/measures/intercantonal_publication.json",
+          "path": "results.per_field.finances.unverified",
+          "fmt": "int",
+          "role": "context"
+        },
+        {
+          "id": "ic_cons_max",
+          "label": "Anteil der SODK an den ausgewerteten Vernehmlassungen (exakter Name; höchster Wert der Konferenzen in den heutigen Daten)",
+          "file": "build/measures/intercantonal_consultations.json",
+          "path": "results.per_conference.sodk.share_exact_name",
+          "fmt": "pct_frac",
+          "role": "base_rate"
+        },
+        {
+          "id": "ic_cantons",
+          "label": "Mittlerer Anteil der Kantone an den ausgewerteten Vernehmlassungen",
+          "file": "build/measures/intercantonal_consultations.json",
+          "path": "results.base_rate.cantons_mean_share",
+          "fmt": "pct_frac",
+          "role": "base_rate"
+        }
+      ],
+      "base_rate_ids": [
+        "ic_cantons"
+      ],
+      "base_rate_reading": "Die Kantone erscheinen im Mittel in {{ic_cantons}} der ausgewerteten Vernehmlassungen als Eingebende, die SODK als häufigste Konferenz in {{ic_cons_max}}. Wer Konferenzen daran misst, liest eine Erfassungslücke der Verzeichnisse als Verhalten. Die Rate widerlegt den Schluss «Konferenz fehlt im Verzeichnis, also nimmt sie nicht Stellung»; die Verzeichnisse schneiden Namen teils ab und kennen die Eingeladenen nicht.",
+      "reform": {
+        "proposal": "Register der interkantonalen Konferenzen und Konkordate (Rechtsform, Sitz, Mitglieder, Sekretariatsträger als Organisation, Jahresrechnung), geführt vom Interkantonalen Publikationsorgan oder der KdK, mit Pflichtverzeichnis der externen Mandate des Sekretariats; Geltung eines Öffentlichkeitsgesetzes für die Konferenzen, entweder durch Konkordatsklausel oder durch das Gesetz des Sitzkantons.",
+        "closes": "Wer die Konferenzen sind, was sie kosten, wem sie Zugang geben und welche Mandate ihre Sekretariate halten, wird an einer Stelle prüfbar.",
+        "comparative": []
+      },
+      "history_businesses": [],
+      "claim": {
+        "verdict": "not supported",
+        "why": "Von {{ic_n}} betrachteten Konferenzen hat {{ic_reg_found}} ein auffindbares Verzeichnis von Interessenbindungen oder Mandaten, bei {{ic_reg_nf}} wurde keines gefunden, bei {{ic_reg_un}} wurde es nicht geprüft. Eine veröffentlichte Rechnung fand sich bei {{ic_fin}}, bei {{ic_fin_nf}} nicht, bei {{ic_fin_un}} wurde sie nicht geprüft. Ein Register der Konferenzen mit Rechtsform, Finanzierung und Mandaten der Sekretariate gibt es nicht. «Nicht gefunden» heisst nicht «nicht vorhanden», und «nicht geprüft» ist keine Aussage über das Vorhandensein; die Lücke liegt in dem, was die Register erfassen."
+      },
+      "caveats": [
+        "Nur die geprüften Konferenzen sind erfasst, die übrigen sind nur namentlich genannt; die Interkantonale Rechtssammlung zählt auch zweiseitige Vereinbarungen und sichert ihre Vollständigkeit nicht zu.",
+        "Die Anteile sind Untergrenzen der Veröffentlichung, nicht Belege für ihr Fehlen; Seiten hinter Anmeldung oder mit Zugriffssperre wurden nicht gelesen.",
+        "Das Fehlen eines Verzeichnisses sagt nichts über Interessenbindungen selbst; Sekretariate werden nur als Organisation genannt, keine Person.",
+        "Der Vernehmlassungsabgleich beruht auf exaktem Namen ohne feste Kennung und unterschätzt; er trägt kein Urteil über das Verhalten der Konferenzen."
+      ],
+      "sources": [
+        "intercantonal_conferences",
+        "fedlex",
+        "curia_vista"
+      ]
+    }
+  ]
+}

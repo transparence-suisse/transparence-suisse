@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+.next/
+.turbo/
+*.tsbuildinfo
+dist/
+dist-ssr/
+*.local
+logs/
+*.log
+npm-debug.log*
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+
+# Data (core)
+core/data/snapshots/*
+!core/data/snapshots/.gitkeep
+core/data/raw/
+core/data/cache/
+*.duckdb
+*.sqlite
+*.sqlite-*
+
+# Data cache (harvest): symlink to the 4.8 GB local cache, never committed
+harvest/db
+harvest/db/
+
+# Large files (>50 MB) excluded from import: none were found
+# (add paths here if any appear)
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.codegraph/
+
+# merged-tool build outputs (ledger snapshots etc.)
+build/
+.claude/worktrees/
+
+# Lead and retired data files stay local (rule: layers / tracked_leads)
+harvest/public/data/access_findings.json
+harvest/public/data/access_history_findings.json
+harvest/public/data/cantonal_findings.json
+harvest/public/data/capture_history.json
+harvest/public/data/committee_pipeline.json
+harvest/public/data/consultation_outcomes.json
+harvest/public/data/disclosure_findings.json
+harvest/public/data/engagement.json
+harvest/public/data/finance_findings.json
+harvest/public/data/findings.json
+harvest/public/data/group_findings.json
+harvest/public/data/interest_groups.json
+harvest/public/data/lead_register.json
+harvest/public/data/leads.json
+harvest/public/data/longrun_consultations.json
+harvest/public/data/model_text.json
+harvest/public/data/occupation_findings.json
+harvest/public/data/participation_gap.json
+harvest/public/data/party_finance.json
+harvest/public/data/political_parties.json
+harvest/public/data/pre_draft.json
+harvest/public/data/precedent.json
+harvest/public/data/private_standards.json
+harvest/public/data/procurement_findings.json
+harvest/public/data/rapporteur_findings.json
+harvest/public/data/refutations.json
+harvest/public/data/sectors.json
+harvest/public/data/slate_attribution.json
+harvest/public/data/text_reuse.json
+harvest/public/data/watch_digest.json
+.claude/launch.json
+.claude/settings.local.json

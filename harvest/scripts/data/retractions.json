@@ -1,0 +1,77 @@
+{
+  "what_this_is": "Every claim this project has published and then retracted. It exists because a claim retracted in one file was reintroduced, nine rounds later, in another — as the project's headline. A correction recorded only in the script that made it does not survive contact with new work.",
+  "how_it_is_enforced": "scripts/findings.test.mjs fails if any pattern below matches published output. A retraction is therefore permanent unless someone deliberately removes it from this file and says why.",
+  "retractions": [
+    {
+      "id": "no-canton-discloses-finance",
+      "claimed": "No Swiss canton discloses campaign or party finance",
+      "why_false": "Ticino legislated in 1998, Geneva 1999, Neuchâtel 2014, Fribourg and Schwyz 2018, Schaffhausen 2020 — before the Confederation.",
+      "retracted": "2026-09-09",
+      "reintroduced_as": "'Campaign and party money before 2022' published 2026-09-10 as a thing no Swiss register records. Same error, different file.",
+      "forbid": ["no canton disclose", "kein Kanton", "campaign and party money before 2022"]
+    },
+    {
+      "id": "council-of-states-no-rollcalls",
+      "claimed": "The Council of States publishes no per-member roll-calls — a limitation of Swiss transparency",
+      "why_false": "Electronic voting since March 2014; all votes published as name lists since 28 February 2022. Only a database is missing. The limitation is ours.",
+      "retracted": "2026-09-09",
+      "forbid": ["publishes no per-member roll-call", "no per-member roll-calls"]
+    },
+    {
+      "id": "chamber-ratifies-committee-decides",
+      "claimed": "The chamber ratifies; the committee decides",
+      "why_false": "The chamber ratifies the parliamentary group. Retracted after practitioner review.",
+      "retracted": "2026-09-09",
+      "forbid": ["chamber ratifies; the committee decides", "chamber ratifies, the committee decides"]
+    },
+    {
+      "id": "benchmark-eleven-of-fifteen",
+      "claimed": "Our detectors re-find 11 of 15 documented cases",
+      "why_false": "Seven of the eleven were capability checks — the detector produced rows — or a sector-label match; two were marked found against case notes saying the case was outside the data.",
+      "retracted": "2026-09-10",
+      "forbid": ["11 of 15", "eleven of fifteen"]
+    },
+    {
+      "id": "benchmark-single-fraction",
+      "claimed": "4 of 15",
+      "why_false": "The denominator holds two American cases and six Swiss cases naming no organisation, for which a name-based re-find is not defined. Reported per stratum instead.",
+      "retracted": "2026-09-11",
+      "forbid": ["4 of 15"]
+    },
+    {
+      "id": "ranking-is-calibrated",
+      "claimed": "The ranking is calibrated against the documented cases",
+      "why_false": "Six prominent bodies ranking high is equally consistent with the ranking measuring organisational size; no size-matched controls were run, and the matching rule was revised four times with the result improving each time.",
+      "retracted": "2026-09-10",
+      "forbid": ["ranking_is_calibrated", "the ranking is calibrated"]
+    },
+    {
+      "id": "slate-secretariats",
+      "claimed": "In all 23 attributed slates the group's secretariat is provided by an outside organisation",
+      "why_false": "84.2% of ALL registered groups have an outside-run secretariat. Chance predicted 19.4; 19 were observed. It was the base rate, and the count was 19 of 23, not 23 of 23.",
+      "retracted": "2026-09-10",
+      "forbid": ["23 of 23", "all 23"]
+    },
+    {
+      "id": "registers-cannot-detect-capture",
+      "claimed": "These registers cannot detect capture prospectively",
+      "why_false": "A per-case field audit classified 6 of 11 unre-found cases as unwritten code over data already held. The shortfall is not attributable to the registers, and 'cannot' is a universal the evidence does not support.",
+      "retracted": "2026-09-11",
+      "forbid": ["registers cannot detect capture", "cannot detect capture prospectively"]
+    },
+    {
+      "id": "no-pre-draft-roster",
+      "claimed": "No roster of a department's pre-draft working group is registered",
+      "why_false": "Extra-parliamentary commissions are a public register under Art. 57a–57f RVOG and Art. 8k RVOV, published at admin.ch with members and, since 2016, their interest ties. The claim holds only for informal ad-hoc groups that are not APK.",
+      "retracted": "2026-09-11",
+      "forbid": ["no roster is registered"]
+    },
+    {
+      "id": "travel-unregistered",
+      "claimed": "Gifts, travel and hospitality are recorded nowhere",
+      "why_false": "Art. 9a V-PIB mandates a public register of parliamentary organs' foreign travel — destination, purpose, participants, annual cost. Gifts and hospitality remain unregistered; travel does not.",
+      "retracted": "2026-09-11",
+      "forbid": ["Gifts, travel and hospitality accepted by a member"]
+    }
+  ]
+}

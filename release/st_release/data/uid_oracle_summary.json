@@ -1,0 +1,274 @@
+{
+  "method": {
+    "seed": 20261201,
+    "n_requested": 200,
+    "pool_size": 1815,
+    "pool_by_tier": {
+      "exact": 882,
+      "fuzzy": 876,
+      "anchored": 57
+    },
+    "endpoint": "https://www.uid-wse.admin.ch/V5.0/PublicServices.svc",
+    "operation": "Search (searchMode Normal, exact-equality filter on returned names)",
+    "rate": ">= 3.2s between requests",
+    "http_requests_this_run": 0,
+    "cached_responses_total": 458,
+    "command": "python -m st_release.uid_oracle --n 200 --seed 20261201"
+  },
+  "summary": {
+    "label_resolution": {
+      "all": {
+        "labels": 431,
+        "resolve_to_one_uid": 142,
+        "ambiguous": 11,
+        "no_exact_hit": 278,
+        "share_resolved": 0.3294663573085847
+      },
+      "by_tier": {
+        "anchored": {
+          "labels": 123,
+          "resolve_to_one_uid": 55,
+          "ambiguous": 1,
+          "no_exact_hit": 67,
+          "share_resolved": 0.44715447154471544
+        },
+        "exact": {
+          "labels": 117,
+          "resolve_to_one_uid": 43,
+          "ambiguous": 6,
+          "no_exact_hit": 68,
+          "share_resolved": 0.36752136752136755
+        },
+        "fuzzy": {
+          "labels": 191,
+          "resolve_to_one_uid": 44,
+          "ambiguous": 4,
+          "no_exact_hit": 143,
+          "share_resolved": 0.23036649214659685
+        }
+      },
+      "by_legal_form": {
+        "AG/SA": {
+          "labels": 138,
+          "resolve_to_one_uid": 56,
+          "ambiguous": 8,
+          "no_exact_hit": 74,
+          "share_resolved": 0.4057971014492754
+        },
+        "Genossenschaft": {
+          "labels": 19,
+          "resolve_to_one_uid": 6,
+          "ambiguous": 1,
+          "no_exact_hit": 12,
+          "share_resolved": 0.3157894736842105
+        },
+        "GmbH/Sàrl": {
+          "labels": 10,
+          "resolve_to_one_uid": 7,
+          "ambiguous": 0,
+          "no_exact_hit": 3,
+          "share_resolved": 0.7
+        },
+        "Stiftung": {
+          "labels": 45,
+          "resolve_to_one_uid": 17,
+          "ambiguous": 0,
+          "no_exact_hit": 28,
+          "share_resolved": 0.37777777777777777
+        },
+        "Verband": {
+          "labels": 56,
+          "resolve_to_one_uid": 15,
+          "ambiguous": 0,
+          "no_exact_hit": 41,
+          "share_resolved": 0.26785714285714285
+        },
+        "Verein": {
+          "labels": 20,
+          "resolve_to_one_uid": 6,
+          "ambiguous": 0,
+          "no_exact_hit": 14,
+          "share_resolved": 0.3
+        },
+        "other/unmarked": {
+          "labels": 143,
+          "resolve_to_one_uid": 35,
+          "ambiguous": 2,
+          "no_exact_hit": 106,
+          "share_resolved": 0.24475524475524477
+        }
+      },
+      "register_legal_form_codes_of_resolved": {
+        "0109": 45,
+        "0106": 58,
+        "0110": 24,
+        "0107": 8,
+        "0221": 1,
+        "0108": 8,
+        "0151": 5,
+        "0103": 1,
+        "0223": 1,
+        "0117": 3,
+        "0224": 1
+      }
+    },
+    "sampled": 200,
+    "counts": {
+      "VERIFIED_SAME": 0,
+      "VERIFIED_DIFFERENT": 2,
+      "UNVERIFIABLE": 198
+    },
+    "coverage": {
+      "n": 200,
+      "verifiable": 2,
+      "share": 0.01
+    },
+    "precision_all_tiers": {
+      "k": 0,
+      "n": 2,
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.841886116991581
+    },
+    "by_tier": {
+      "anchored": {
+        "n": 57,
+        "verifiable": 1,
+        "share": 0.017543859649122806,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 1,
+          "UNVERIFIABLE": 56
+        },
+        "precision": {
+          "k": 0,
+          "n": 1,
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.9749999999999999
+        }
+      },
+      "exact": {
+        "n": 72,
+        "verifiable": 0,
+        "share": 0.0,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 0,
+          "UNVERIFIABLE": 72
+        },
+        "precision": {
+          "k": 0,
+          "n": 0,
+          "point": null,
+          "lo": null,
+          "hi": null
+        }
+      },
+      "fuzzy": {
+        "n": 71,
+        "verifiable": 1,
+        "share": 0.014084507042253521,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 1,
+          "UNVERIFIABLE": 70
+        },
+        "precision": {
+          "k": 0,
+          "n": 1,
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.9749999999999999
+        }
+      }
+    },
+    "by_legal_form": {
+      "AG/SA": {
+        "n": 66,
+        "verifiable": 1,
+        "share": 0.015151515151515152,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 1,
+          "UNVERIFIABLE": 65
+        }
+      },
+      "Genossenschaft": {
+        "n": 9,
+        "verifiable": 0,
+        "share": 0.0,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 0,
+          "UNVERIFIABLE": 9
+        }
+      },
+      "GmbH/Sàrl": {
+        "n": 8,
+        "verifiable": 0,
+        "share": 0.0,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 0,
+          "UNVERIFIABLE": 8
+        }
+      },
+      "Stiftung": {
+        "n": 18,
+        "verifiable": 0,
+        "share": 0.0,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 0,
+          "UNVERIFIABLE": 18
+        }
+      },
+      "Verband": {
+        "n": 18,
+        "verifiable": 1,
+        "share": 0.05555555555555555,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 1,
+          "UNVERIFIABLE": 17
+        }
+      },
+      "Verein": {
+        "n": 10,
+        "verifiable": 0,
+        "share": 0.0,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 0,
+          "UNVERIFIABLE": 10
+        }
+      },
+      "other/unmarked": {
+        "n": 71,
+        "verifiable": 0,
+        "share": 0.0,
+        "counts": {
+          "VERIFIED_SAME": 0,
+          "VERIFIED_DIFFERENT": 0,
+          "UNVERIFIABLE": 71
+        }
+      }
+    },
+    "unverifiable_reasons": {
+      "1_of_2_labels_resolve": 65,
+      "single_distinct_label": 64,
+      "0_of_4_labels_resolve": 7,
+      "1_of_5_labels_resolve": 5,
+      "1_of_4_labels_resolve": 4,
+      "0_of_2_labels_resolve": 23,
+      "1_of_3_labels_resolve": 15,
+      "0_of_5_labels_resolve": 1,
+      "1_of_6_labels_resolve": 1,
+      "0_of_3_labels_resolve": 9,
+      "0_of_6_labels_resolve": 1,
+      "1_of_11_labels_resolve": 1,
+      "1_of_7_labels_resolve": 2
+    }
+  }
+}

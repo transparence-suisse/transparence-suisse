@@ -1,0 +1,931 @@
+[
+ {
+  "name": "Die Schweizerische Post AG",
+  "alt_names": [
+   "Schweizerische Post AG"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "EFV-Liste: Bund 100 %, spezialgesetzliche Aktiengesellschaft",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schweizerische Bundesbahnen SBB",
+  "alt_names": [
+   "SBB AG",
+   "Schweizerische Bundesbahnen SBB AG"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "EFV-Liste: Bund 100 %, spezialgesetzliche Aktiengesellschaft",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Swisscom AG",
+  "alt_names": [
+   "Swisscom"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 51.0,
+  "ownership_basis": "EFV-Liste: Bund 51 %, spezialgesetzliche Aktiengesellschaft",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Skyguide, Schweizerische Aktiengesellschaft für zivile und militärische Flugsicherung",
+  "alt_names": [
+   "Skyguide"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 99.95,
+  "ownership_basis": "EFV-Liste: Bund 99,95 %, Aktiengesellschaft",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "RUAG MRO Holding AG",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "EFV-Liste: Bund 100 %, Aktiengesellschaft",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "RUAG International Holding AG",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "EFV-Liste: Bund 100 %, Aktiengesellschaft",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "SIFEM AG",
+  "alt_names": [
+   "Swiss Investment Fund for Emerging Markets"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "EFV-Liste: Bund 100 %, Aktiengesellschaft des Bundes (Swiss Investment Fund for Emerging Markets)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Identitas AG",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "federal_enterprise",
+  "ownership_share_pct": 51.0,
+  "ownership_basis": "EFV-Liste: Bund 51 %, daneben 17 weitere Organisationen",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schweizerische Exportrisikoversicherung SERV",
+  "alt_names": [
+   "SERV"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "insurance",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "ETH-Bereich",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Institution des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schweizerisches Nationalmuseum",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Swissmedic",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Pro Helvetia",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Stiftung des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Eidgenössisches Institut für Geistiges Eigentum",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Eidgenössische Revisionsaufsichtsbehörde RAB",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Eidgenössisches Institut für Metrologie METAS",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schweizerisches Institut für Rechtsvergleichung",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes ohne eigene Rechnung (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Eidgenössische Finanzmarktaufsicht FINMA",
+  "alt_names": [
+   "FINMA"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Eidgenössische Hochschule für Berufsbildung EHB",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Innosuisse",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Eidgenössisches Nuklearsicherheitsinspektorat ENSI",
+  "alt_names": [
+   "ENSI"
+  ],
+  "uid": "CHE-114.916.288",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "Bund",
+  "owner_level": "federal",
+  "category": "other",
+  "ownership_share_pct": null,
+  "ownership_basis": "EFV-Liste: öffentlich-rechtliche Anstalt des Bundes (kein Prozentsatz ausgewiesen)",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Zürcher Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "ZH",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Selbständige Anstalt des kantonalen Rechts; Grundkapital besteht aus dem vom Kanton gestellten Dotationskapital (ZKB-Gesetz §§ 1, 4, 4a, Fassung 2024)",
+  "source_url": "https://www.zkb.ch/media/zkb/dokumente/legal/001_Gesetz_ueber_die_Zuercher_Kantonalbank_2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Berner Kantonalbank AG",
+  "alt_names": [
+   "BEKB"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BE",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Kanton Bern bleibt Mehrheitsaktionär (Eignerstrategie des Kantons); Prozentsatz im geöffneten Dokument nicht genannt",
+  "source_url": "https://www.fin.be.ch/content/dam/fin/dokumente/de/generalsekretariat/beteiligungscontrolling/beteiligungen-kreis1-eignerstrategie-bekb-de.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Luzerner Kantonalbank AG",
+  "alt_names": [
+   "LUKB"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "LU",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 61.5,
+  "ownership_basis": "Kanton hält 61,5 % der Aktien (31.12.2024); gesetzlich verpflichtet, mindestens 51 % zu halten",
+  "source_url": "https://www.lukb.ch/.dam/6bc67289-9150-403c-afdf-09d0eb276d56/LUKB-Geschaeftsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Urner Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "UR",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Kanton Uri besitzt 100 % des Grundkapitals von CHF 30 Mio. (Geschäftsbericht 2025)",
+  "source_url": "https://www.ukb.ch/dam/jcr:07008276-5836-4bc5-806e-10534a9aa647/UKB-Geschaeftsbericht-2025.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schwyzer Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "SZ",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Kanton ist Alleineigentümer (Regierungsrat Schwyz, Beschluss zur Staatsgarantie)",
+  "source_url": "https://www.sz.ch/public/upload/assets/88780/P_Staatsgarantie.pdf?fp=1",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Obwaldner Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "OW",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Kanton stellt das Dotationskapital (CHF 25 Mio.); daneben Partizipationskapital (Kantonalbankgesetz OW 661.1, Art. 6 und 7); Prozentsatz nicht genannt",
+  "source_url": "https://ow.lexwork.naz.ch/de/dta/661.1.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Nidwaldner Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "NW",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Kantonalbankgesetz NW 866.1 sieht Dotationskapital (Art. 4a) und Partizipationskapital (Art. 4b) vor; Prozentsatz im geöffneten Dokument nicht genannt (nur Inhaltsverzeichnis gelesen)",
+  "source_url": "https://www.lexaris.de/de/library/tableofcontents/282028",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Glarner Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "GL",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 58.15,
+  "ownership_basis": "Kanton hält 58,15 % der Aktien per 31.12.2022 (Protokoll der Generalversammlung 2023)",
+  "source_url": "https://glkb.ch/.dam/44e43997-2f51-47a1-a8ff-7bde1044a071/glkb-gv-protokoll-2023.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Zuger Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "ZG",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 50.1,
+  "ownership_basis": "Kanton hält 50,1 % der Aktien; Stimmrechtsanteil des Kantons 33 bzw. 20 % (Geschäftsbericht 2020, zwei Berichtsjahre)",
+  "source_url": "https://www.zugerkb.ch/docs/default-source/die-zgkb/geschaeftsbericht-2020.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Banque cantonale de Fribourg",
+  "alt_names": [
+   "Freiburger Kantonalbank"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "FR",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Öffentlich-rechtliche Anstalt; Dotationskapital von CHF 70 Mio. vollständig vom Staat Freiburg gestellt (Rapport financier 2024)",
+  "source_url": "https://rg.bcf.ch/wp-content/uploads/2025/04/Rapport-financier-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Basler Kantonalbank",
+  "alt_names": [],
+  "uid": "CHE-108.954.493",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 85.5,
+  "ownership_basis": "Anteil Kanton 85,5 % per 31.12.2024 (Beteiligungsspiegel, beherrschte Beteiligung)",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Basellandschaftliche Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BL",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 73.7,
+  "ownership_basis": "Kanton besitzt rund 73,7 % des Grundkapitals und 100 % der Mitwirkungsrechte (Faktenblatt 2022)",
+  "source_url": "https://bl-api.webcloud7.ch/politik-und-behorden/direktionen/finanz-und-kirchendirektion/finanzverwaltung/faktenblaetter-oeff-rechtl-institutionen-alleinige-traegerschaft/faktenblatt-blkb-2022.pdf/%40%40download/file",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schaffhauser Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "SH",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Selbständige Anstalt; der Staat stellt das Grundkapital (Gesetz SH 951.100, Art. 5); Prozentsatz nicht genannt",
+  "source_url": "https://www.lexfind.ch/tol/14651/de",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Appenzeller Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "AI",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Selbständige Anstalt; der Kanton stellt das Dotationskapital von CHF 30 Mio. (Gesetz AI 951.000, Art. 6); Prozentsatz nicht genannt",
+  "source_url": "https://www.lexfind.ch/tol/1281/de",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "St. Galler Kantonalbank AG",
+  "alt_names": [
+   "St.Galler Kantonalbank AG",
+   "St.Galler Kantonalbank"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "SG",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 51.0,
+  "ownership_basis": "Kanton St. Gallen hält als Mehrheitsaktionär 51 % des Aktienkapitals (Medienmitteilung der Bank zur Eigentümerstrategie)",
+  "source_url": "https://sgkb.ch/.dam/37d745f8-bdc5-4ab1-af33-8b1d01771910/SGKB-Medienmitteilung-Eigentuemerstrategie-080125.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Graubündner Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "GR",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 84.6,
+  "ownership_basis": "Kanton Graubünden hält 84,6 % des Kapitals (31.12.2024)",
+  "source_url": "https://report.gkb.ch/2024/app/uploads/GKB_2024_Geschaeftsbericht-DE.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Aargauische Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "AG",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Dotationskapital CHF 200 Mio., Buchwert beim Kanton CHF 200 Mio. (Datenblatt Beteiligungsreport des Kantons)",
+  "source_url": "https://www.ag.ch/media/kanton-aargau/dfr/dokumente/finanzen/beteiligungen/beteiligungsreport-und-datenblaetter/aargauische-kantonalbank.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Thurgauer Kantonalbank",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "TG",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 80.0,
+  "ownership_basis": "Grundkapital CHF 320 Mio. (Kanton) und Partizipationskapital CHF 80 Mio.: Verhältnis 80 % zu 20 % (Eigentümerstrategie)",
+  "source_url": "https://www.tkb.ch/.dam/fe4b7548-dee5-4cbe-8181-8230e9cd7f50/Eigentuemerstrategie_TKB.pdf?624BD9",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Banca dello Stato del Cantone Ticino",
+  "alt_names": [
+   "BancaStato"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "TI",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Staatsbank; der Staat stellt das Dotationskapital (Legge 960.100, Art. 6); Prozentsatz im Gesetz nicht genannt",
+  "source_url": "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/pdfatto/atto/622",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Banque Cantonale Vaudoise",
+  "alt_names": [
+   "BCV"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "VD",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": 66.95,
+  "ownership_basis": "Etat de Vaud hält 57 622 520 Aktien, 66,95 % des Aktienkapitals (Protokoll der Generalversammlung 2025)",
+  "source_url": "https://www.bcv.ch/content/dam/bcv/fichiers/assemblees-generales/2025/Procès_verbal_AG_2025.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Walliser Kantonalbank",
+  "alt_names": [
+   "Banque Cantonale du Valais"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "VS",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Mindestens 51 Prozent der Aktien und des Stimmrechts bleiben im Besitz des Kantons (Gesetz VS 620.1, Art. 7)",
+  "source_url": "https://www.lexfind.ch/tol/18741/de",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Banque Cantonale Neuchâteloise",
+  "alt_names": [
+   "BCN"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "NE",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Dotationskapital von CHF 100 Mio. vom Staat gestellt; Staatsgarantie (Rapport de gestion 2024); Prozentsatz nicht genannt",
+  "source_url": "https://www.bcn.ch/sites/default/files/brochures_institutionnelles/bcn-rapport-de-gestion-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Banque cantonale de Genève",
+  "alt_names": [
+   "BCGE"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "GE",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Kanton und Gemeinden halten zusammen die Mehrheit der Stimmen (Loi sur la BCGE, RSG D 2 05)",
+  "source_url": "https://silgeneve.ch/legis/data/rsg_d2_05.htm",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Banque Cantonale du Jura SA",
+  "alt_names": [
+   "BCJ"
+  ],
+  "uid": null,
+  "uid_source": null,
+  "owner": "JU",
+  "owner_level": "cantonal",
+  "category": "cantonal_bank",
+  "ownership_share_pct": null,
+  "ownership_basis": "Kanton hält mindestens 51 % des Gesellschaftskapitals und darf diese Beteiligung nicht veräussern (Loi 951.1, Art. 4)",
+  "source_url": "https://www.lexfind.ch/tolv/48656/fr",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "IWB Industrielle Werke Basel",
+  "alt_names": [],
+  "uid": "CHE-108.955.038",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "energy",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Anteil Kanton 100 % (beherrschte Beteiligung), Beteiligungsspiegel 31.12.2024",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Basler Verkehrs-Betriebe",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "transport",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Anteil Kanton 100 % (beherrschte Beteiligung), Beteiligungsspiegel 31.12.2024",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Basler Personenschifffahrt AG",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "transport",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Anteil Kanton 100 % (beherrschte Beteiligung), Beteiligungsspiegel 31.12.2024",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schweizerische Rheinhäfen",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "transport",
+  "ownership_share_pct": 66.0,
+  "ownership_basis": "Anteil Kanton Basel-Stadt 66,0 % (gemeinschaftlich mit Basel-Landschaft geführt), Beteiligungsspiegel 31.12.2024",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Universitätsspital Basel",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "hospital",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Anteil Kanton 100 % (beherrschte Beteiligung), Beteiligungsspiegel 31.12.2024",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Universitäre Psychiatrische Kliniken Basel",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "hospital",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Anteil Kanton 100 % (beherrschte Beteiligung), Beteiligungsspiegel 31.12.2024",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Universitäres Zentrum für Zahnmedizin Basel",
+  "alt_names": [],
+  "uid": null,
+  "uid_source": null,
+  "owner": "BS",
+  "owner_level": "cantonal",
+  "category": "hospital",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Anteil Kanton 100 % (beherrschte Beteiligung), Beteiligungsspiegel 31.12.2024",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Axpo Holding AG",
+  "alt_names": [],
+  "uid": "CHE-101.846.968",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "ZH+AG+SG+TG+SH+GL+ZG",
+  "owner_level": "cantonal",
+  "category": "energy",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Alle Aktien gehören den Kantonen der Nordostschweiz und den kantonalen Energieversorgern (Aktionärsliste Stand 19.12.2014)",
+  "source_url": "https://www.axpo.com/group/en/about-us/axpo-group/owners.html",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Hôpitaux universitaires de Genève",
+  "alt_names": [
+   "Les Hôpitaux universitaires de Genève",
+   "HUG"
+  ],
+  "uid": "CHE-108.907.884",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "GE",
+  "owner_level": "cantonal",
+  "category": "hospital",
+  "ownership_share_pct": null,
+  "ownership_basis": "Öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit des Kantons Genf (Loi sur les établissements publics médicaux K 2 05, Art. 1 und 5)",
+  "source_url": "https://silgeneve.ch/legis/data/rsg_k2_05.htm",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Energie Wasser Bern",
+  "alt_names": [
+   "ewb"
+  ],
+  "uid": "CHE-109.954.395",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "Stadt Bern",
+  "owner_level": "municipal",
+  "category": "energy",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Selbständige öffentlich-rechtliche Anstalt, gehört zu 100 % der Stadt Bern (Faktenblatt Beteiligungen der Stadt Bern, Stand 2024-06-01)",
+  "source_url": "https://www.bern.ch/themen/stadt-recht-und-politik/finanzen/public-corporate-governance-pcg/informationen-zu-beteiligungen/20240601-faktenblatt-1-energie-wasser-bern-ewb.pdf/at_download/file",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Energie 360 Grad AG",
+  "alt_names": [
+   "Energie 360° AG"
+  ],
+  "uid": "CHE-106.839.415",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "Stadt Zürich",
+  "owner_level": "municipal",
+  "category": "energy",
+  "ownership_share_pct": 95.87,
+  "ownership_basis": "Stadt Zürich Mehrheitsaktionärin mit 95,87 % per 1.10.2020 (Eigentümerstrategie der Stadt Zürich)",
+  "source_url": "https://www.Stadt-zuerich.ch/content/dam/stzh/fd/Deutsch/Finanzen/Weitere%20Dokumente/beteiligungsmanagement/Eigent%c3%bcmerstrategie_Energie_360_Grad_AG.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Energie Thun AG",
+  "alt_names": [],
+  "uid": "CHE-102.720.608",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "Stadt Thun",
+  "owner_level": "municipal",
+  "category": "energy",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Gehört zu 100 % der Stadt Thun (Medienmitteilung Verband Wirtschaft Thun-Oberland 2024; Sekundärquelle, kein Eignerdokument)",
+  "source_url": "https://www.bern-cci.ch/files/sektion-thun/medienmitteilungen/2024-06-10_MM_Verband_Wirtschaft_Thun_Oberland_Energiefooederfonds.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "LUKS Spitalbetriebe AG",
+  "alt_names": [],
+  "uid": "CHE-386.374.602",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "LU",
+  "owner_level": "cantonal",
+  "category": "hospital",
+  "ownership_share_pct": 100.0,
+  "ownership_basis": "Tochter der Luzerner Kantonsspital AG, die zu 100 % dem Kanton Luzern gehört (Faktenblatt Kanton Luzern 2019; Auslagerung der Spitalbetriebe 2021 laut LUKS); 100 % über die Muttergesellschaft",
+  "source_url": "https://www.lu.ch/-/media/Kanton/Dokumente/FD/Beteiligungen/Faktenblaetter_2019/Luzerner_Kantonsspital.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Hôpital du Valais",
+  "alt_names": [],
+  "uid": "CHE-109.566.047",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "VS",
+  "owner_level": "cantonal",
+  "category": "hospital",
+  "ownership_share_pct": null,
+  "ownership_basis": "Établissement autonome de droit public des Kantons Wallis (Urteil Tribunal cantonal 5.4.2024; Gesetz LEIS RS 800.10); Prozentsatz nicht anwendbar",
+  "source_url": "https://api-justsearche.vs.ch/api/documents/e605ae76644510573e10f6af1c7af24a/file/",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Stadtspital Zürich",
+  "alt_names": [],
+  "uid": "CHE-485.983.905",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "Stadt Zürich",
+  "owner_level": "municipal",
+  "category": "hospital",
+  "ownership_share_pct": null,
+  "ownership_basis": "Dienstabteilung der Stadt Zürich (Reglement über die Organisation des Stadtspitals Zürich 2021); Betrieb der Stadt, kein Prozentsatz",
+  "source_url": "https://www.stadt-zuerich.ch/dam/web/de/politik-verwaltung/politik-recht/amtliche-sammlung/813/125/813.125%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Stadtspitals%20Z%C3%BCrich%202021_V3.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Aéroport International de Genève",
+  "alt_names": [
+   "Genève Aéroport"
+  ],
+  "uid": "CHE-108.913.293",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "GE",
+  "owner_level": "cantonal",
+  "category": "transport",
+  "ownership_share_pct": null,
+  "ownership_basis": "Établissement autonome de droit public mit Rechtspersönlichkeit (Loi sur l'Aéroport international de Genève, RSG H 3 25)",
+  "source_url": "https://silgeneve.ch/legis/data/rsg_h3_25.htm",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Gebäudeversicherung des Kantons Graubünden",
+  "alt_names": [
+   "Gebäudeversicherung Graubünden"
+  ],
+  "uid": "CHE-452.719.750",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "GR",
+  "owner_level": "cantonal",
+  "category": "insurance",
+  "ownership_share_pct": null,
+  "ownership_basis": "Selbständige öffentlich-rechtliche Anstalt (Gebäudeversicherungsgesetz BR 830.100)",
+  "source_url": "https://gr.lexwork.naz.ch/de/dta/830.100.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Etablissement Cantonal d'Assurance du Canton de Vaud",
+  "alt_names": [
+   "Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA)",
+   "ECA Vaud"
+  ],
+  "uid": "CHE-108.955.251",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "VD",
+  "owner_level": "cantonal",
+  "category": "insurance",
+  "ownership_share_pct": null,
+  "ownership_basis": "Institution de droit public mit Rechtspersönlichkeit unter staatlicher Aufsicht (Loi du 17 novembre 1952, LAIEN); Neuregelung des Status im Gang",
+  "source_url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/nouveau-statut-et-contrat-de-prestations-892745522",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Retraites Populaires",
+  "alt_names": [],
+  "uid": "CHE-108.954.441",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "VD",
+  "owner_level": "cantonal",
+  "category": "insurance",
+  "ownership_share_pct": null,
+  "ownership_basis": "Institution de droit public mit Rechtspersönlichkeit unter Kontrolle und Garantie des Staates (Loi LRP, RSV 831.41)",
+  "source_url": "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/238_LRP_adoptee.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Schweizerische Südostbahn AG",
+  "alt_names": [
+   "SOB"
+  ],
+  "uid": "CHE-109.387.941",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "Bund+SG+SZ+ZH",
+  "owner_level": "mixed",
+  "category": "transport",
+  "ownership_share_pct": 69.27,
+  "ownership_basis": "Bund 35,83 %, Kanton St. Gallen 23,84 %, Schwyz 5,79 %, Zürich 3,81 % (Summe 69,27 %), Privatkapital 15,27 % (Geschäftsbericht 2025); der Bund allein hält keine Mehrheit",
+  "source_url": "https://www.sob.ch/fileadmin/images/pdf/unternehmen/publikationen/Geschaeftsbericht_SOB_2025_Einzelseiten_Webversion.pdf",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Transports publics fribourgeois Holding (TPF) SA",
+  "alt_names": [
+   "TPF"
+  ],
+  "uid": "CHE-105.901.632",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "FR",
+  "owner_level": "cantonal",
+  "category": "transport",
+  "ownership_share_pct": 75.1,
+  "ownership_basis": "Kanton Freiburg 75,1 %, Stadt Freiburg 16,24 %, CFF 5 % (Abstimmungsunterlage vom 3.3.2024)",
+  "source_url": "https://www.fr.ch/etat-et-droit/votations-elections-et-droits-politiques/votation-du-3-mars-2024-augmentation-de-la-participation-financiere-de-letat-de-fribourg-au-capital-actions-de-la-societe-transports-publics-fribourgeois-holding-tpf-sa",
+  "checked_on": "2026-12-01"
+ },
+ {
+  "name": "Transports Publics Neuchâtelois SA",
+  "alt_names": [
+   "transN"
+  ],
+  "uid": "CHE-150.621.570",
+  "uid_source": "harvest/public/data/organizations.json (UID der Organisation mit identischem Namen)",
+  "owner": "NE",
+  "owner_level": "mixed",
+  "category": "transport",
+  "ownership_share_pct": null,
+  "ownership_basis": "Hauptaktionäre sind Kanton Neuenburg, Gemeinden und Bund (Auditbericht 2025); Prozentsätze nicht genannt",
+  "source_url": "https://www.ne.ch/medias/Documents/25/10/Rapport_AUDIT_FJA_PRYO_%20transN_Phase_2.pdf",
+  "checked_on": "2026-12-01"
+ }
+]

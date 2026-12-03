@@ -1,0 +1,53 @@
+{
+ "since": "2026-01-01",
+ "votes_analyzed": 495,
+ "members_analyzed": 200,
+ "min_shared": 30,
+ "party_cohesion": [
+  {
+   "party": "Evangelische Volkspartei der Schweiz",
+   "cohesion": 0.998,
+   "pairs": 1
+  },
+  {
+   "party": "Sozialdemokratische Partei der Schweiz",
+   "cohesion": 0.992,
+   "pairs": 820
+  },
+  {
+   "party": "GRÜNE Schweiz",
+   "cohesion": 0.992,
+   "pairs": 231
+  },
+  {
+   "party": "Eidgenössisch-Demokratische Union",
+   "cohesion": 0.99,
+   "pairs": 1
+  },
+  {
+   "party": "Grünliberale Partei",
+   "cohesion": 0.982,
+   "pairs": 55
+  },
+  {
+   "party": "Schweizerische Volkspartei",
+   "cohesion": 0.978,
+   "pairs": 1830
+  },
+  {
+   "party": "FDP.Die Liberalen",
+   "cohesion": 0.971,
+   "pairs": 325
+  },
+  {
+   "party": "Die Mitte",
+   "cohesion": 0.94,
+   "pairs": 406
+  },
+  {
+   "party": "Mouvement Citoyens Genevois",
+   "cohesion": 0.883,
+   "pairs": 1
+  }
+ ]
+}

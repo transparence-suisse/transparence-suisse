@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/swiss-transparency/kit/gemeinde_vergaben.schema.json",
+  "title": "Gemeinde-Vergaben (Entwurf, an OCDS angelehnt)",
+  "description": "Schema für eine Liste von Vergaben einer Gemeinde. Feldnamen folgen wo möglich dem Open Contracting Data Standard (OCDS 1.1, Release): ocid, buyer, tender, awards, suppliers, value, procurementMethod. Felder mit Präfix x_ sind Erweiterungen dieses Kits, die OCDS nicht kennt. Das Schema beschreibt Dokumente, die eine Gemeinde oder Dritte aus Gesuchen (Öffentlichkeitsprinzip) zusammenstellen; es enthält absichtlich keine Felder zu natürlichen Personen.",
+  "type": "object",
+  "required": ["version", "gemeinde", "stand", "vergaben"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Version dieses Schemas.",
+      "const": "0.1.0"
+    },
+    "gemeinde": {
+      "type": "object",
+      "description": "Die auftraggebende Gemeinde.",
+      "required": ["name", "kanton"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "kanton": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "Zweibuchstabiges Kantonskürzel." },
+        "bfs_nummer": { "type": ["integer", "null"], "minimum": 1, "description": "BFS-Gemeindenummer, falls bekannt." }
+      }
+    },
+    "stand": {
+      "type": "string",
+      "format": "date",
+      "description": "Datum, an dem die Liste zusammengestellt wurde (ISO 8601)."
+    },
+    "quelle": {
+      "type": "object",
+      "description": "Woher die Daten stammen (Gesuch, Publikation, Webseite).",
+      "additionalProperties": false,
+      "properties": {
+        "art": { "enum": ["gesuch_oeffentlichkeitsprinzip", "simap_publikation", "gemeinde_webseite", "andere"] },
+        "referenz": { "type": "string", "description": "Aktenzeichen, URL oder Bezeichnung des Dokuments." },
+        "datum": { "type": "string", "format": "date" }
+      }
+    },
+    "vergaben": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/vergabe" }
+    }
+  },
+  "$defs": {
+    "value": {
+      "type": "object",
+      "description": "Betrag wie in OCDS (Value).",
+      "required": ["amount", "currency"],
+      "additionalProperties": false,
+      "properties": {
+        "amount": { "type": "number", "minimum": 0 },
+        "currency": { "type": "string", "const": "CHF" },
+        "x_inklMwst": { "type": ["boolean", "null"], "description": "Ob der Betrag Mehrwertsteuer enthält; null, wenn unbekannt." }
+      }
+    },
+    "identifier": {
+      "type": "object",
+      "description": "Wie OCDS Identifier. Für Unternehmen: Scheme CH-UID und die Unternehmens-Identifikationsnummer (UID) aus dem UID-Register.",
+      "required": ["scheme", "id"],
+      "additionalProperties": false,
+      "properties": {
+        "scheme": { "enum": ["CH-UID", "CH-BFS-GDE", "andere"] },
+        "id": { "type": "string" },
+        "legalName": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "scheme": { "const": "CH-UID" } } },
+          "then": { "properties": { "id": { "pattern": "^CHE-[0-9]{3}\\.[0-9]{3}\\.[0-9]{3}$" } } }
+        }
+      ]
+    },
+    "organisation": {
+      "type": "object",
+      "description": "Wie OCDS OrganizationReference. Nur juristische Personen; Einzelpersonen werden nicht erfasst.",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "identifier": { "$ref": "#/$defs/identifier" },
+        "x_rechtsform": { "type": ["string", "null"], "description": "Zum Beispiel AG, GmbH, Genossenschaft, Verein; null, wenn unbekannt." }
+      }
+    },
+    "vergabe": {
+      "type": "object",
+      "description": "Eine Vergabe (angelehnt an ein OCDS-Release).",
+      "required": ["ocid", "id", "buyer", "tender", "awards"],
+      "additionalProperties": false,
+      "properties": {
+        "ocid": {
+          "type": "string",
+          "description": "Eindeutige Kennung der Vergabe. Ohne eigenes OCID-Präfix eine lokale Kennung vergeben, die die Gemeinde (BFS-Nummer) und eine Laufnummer enthält.",
+          "minLength": 1
+        },
+        "id": { "type": "string", "description": "Kennung dieses Eintrags in der Liste." },
+        "date": { "type": "string", "format": "date", "description": "Datum des Eintrags oder der Bekanntmachung." },
+        "buyer": { "$ref": "#/$defs/organisation" },
+        "tender": {
+          "type": "object",
+          "required": ["title", "procurementMethod"],
+          "additionalProperties": false,
+          "properties": {
+            "id": { "type": "string" },
+            "title": { "type": "string", "minLength": 1 },
+            "description": { "type": "string" },
+            "mainProcurementCategory": { "enum": ["goods", "works", "services"], "description": "Lieferung, Bau oder Dienstleistung (OCDS-Codeliste)." },
+            "x_beratung": { "type": ["boolean", "null"], "description": "Ob es sich um einen Beratungs- oder Planungsauftrag handelt; null, wenn unbekannt." },
+            "procurementMethod": {
+              "enum": ["open", "selective", "limited", "direct"],
+              "description": "OCDS-Codeliste. open: offenes Verfahren; selective: selektives Verfahren; limited: Einladungsverfahren; direct: freihändige Vergabe."
+            },
+            "procurementMethodDetails": {
+              "enum": ["Offenes Verfahren", "Selektives Verfahren", "Einladungsverfahren", "Freihändiges Verfahren", "Andere"],
+              "description": "Verfahrensart in den Worten des Vergaberechts."
+            },
+            "procurementMethodRationale": {
+              "type": ["string", "null"],
+              "description": "OCDS-Feld: Begründung der Verfahrenswahl, insbesondere bei freihändiger Vergabe, so wie sie in den Akten steht."
+            },
+            "x_rechtsgrundlage": {
+              "type": ["object", "null"],
+              "description": "Rechtsgrundlage der Verfahrenswahl (insbesondere freihändige Vergabe): Erlass, Artikel, kurze Wiedergabe. Pflicht, wenn procurementMethod direct oder limited ist.",
+              "required": ["erlass", "artikel"],
+              "additionalProperties": false,
+              "properties": {
+                "erlass": { "type": "string", "description": "Zum Beispiel kantonales Submissionsgesetz oder Gemeindereglement, mit Systematiknummer." },
+                "artikel": { "type": "string" },
+                "wortlaut": { "type": ["string", "null"] }
+              }
+            },
+            "x_schwellenwert": {
+              "type": ["object", "null"],
+              "description": "Schwelle, bei der die Verfahrensart nach dem anwendbaren Recht gilt. Betrag und Quelle stammen aus dem Erlass, nicht aus diesem Kit.",
+              "additionalProperties": false,
+              "properties": {
+                "value": { "$ref": "#/$defs/value" },
+                "quelle": { "type": "string" }
+              }
+            }
+          },
+          "allOf": [
+            {
+              "if": { "properties": { "procurementMethod": { "enum": ["direct", "limited"] } }, "required": ["procurementMethod"] },
+              "then": { "required": ["x_rechtsgrundlage"], "properties": { "x_rechtsgrundlage": { "type": "object" } } }
+            }
+          ]
+        },
+        "awards": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "suppliers", "value"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string" },
+              "date": { "type": "string", "format": "date", "description": "Zuschlagsdatum." },
+              "title": { "type": "string" },
+              "status": { "enum": ["pending", "active", "cancelled", "unsuccessful"], "description": "OCDS-Codeliste für Zuschläge." },
+              "value": { "$ref": "#/$defs/value" },
+              "suppliers": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "$ref": "#/$defs/organisation" }
+              },
+              "contractPeriod": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "startDate": { "type": "string", "format": "date" },
+                  "endDate": { "type": "string", "format": "date" }
+                }
+              },
+              "documents": {
+                "type": "array",
+                "description": "Belege (Protokoll, Zuschlagsverfügung, Vertrag), wie OCDS Document.",
+                "items": {
+                  "type": "object",
+                  "required": ["title"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "title": { "type": "string" },
+                    "documentType": { "type": "string" },
+                    "url": { "type": "string" },
+                    "datePublished": { "type": "string", "format": "date" }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x_hinweis": { "type": ["string", "null"], "description": "Freier Hinweis zu Lücken oder Schwärzungen im Ausgangsdokument." }
+      }
+    }
+  }
+}

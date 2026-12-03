@@ -1,0 +1,30 @@
+[
+  {"kind": "person", "left": "Hans Müller", "right": "Hans Mueller", "left_birth": "1965", "right_birth": "1965", "left_canton": "Zürich", "right_canton": "Zürich", "same": true, "note": "umlaut spelling variant + same DOB/canton"},
+  {"kind": "person", "left": "Maria Beispiel", "right": "Maria Beispiel", "left_birth": "1972", "right_birth": "1972", "same": true, "note": "identical name + DOB"},
+  {"kind": "person", "left": "Jean-Pierre Roux", "right": "Jean-Pierre Roux", "left_canton": "Vaud", "right_canton": "Vaud", "same": true, "note": "identical, canton match"},
+  {"kind": "person", "left": "Andrea Rossi", "right": "Andrea Rossi", "left_birth": "1980", "right_birth": "1955", "same": false, "note": "homonyms, different DOB"},
+  {"kind": "person", "left": "Hans Muster", "right": "Maria Beispiel", "same": false, "note": "clearly different"},
+  {"kind": "person", "left": "Peter Meier", "right": "Petra Meier", "left_birth": "1970", "right_birth": "1991", "same": false, "note": "same surname, different person"},
+  {"kind": "person", "left": "Ueli Müller", "right": "Ueli Mueller", "left_birth": "1958", "right_birth": "1958", "left_canton": "Bern", "right_canton": "Bern", "same": true, "note": "spelling variant + corroboration"},
+  {"kind": "person", "left": "Sophie Favre", "right": "Sophie Favre", "left_canton": "Genève", "right_canton": "Valais", "same": false, "note": "same name, different canton — ambiguous, labelled distinct"},
+
+  {"kind": "org", "left": "Movendo, Bern", "right": "Movendo", "same": true, "note": "trailing place qualifier"},
+  {"kind": "org", "left": "Union syndicale suisse, Berne", "right": "Union syndicale suisse", "same": true, "note": "trailing place qualifier (FR)"},
+  {"kind": "org", "left": "Muster Holding AG", "right": "Muster Holding", "same": true, "note": "legal-form suffix"},
+  {"kind": "org", "left": "Zürcher Sprachheilschule, Unterägeri", "right": "Zürcher Sprachheilschule", "same": true, "note": "trailing place"},
+  {"kind": "org", "left": "economiesuisse", "right": "Economiesuisse", "same": true, "note": "case only"},
+  {"kind": "org", "left": "economiesuisse", "right": "Pro Natura", "same": false, "note": "different orgs"},
+  {"kind": "org", "left": "Stiftung Musterfonds", "right": "Verein für Beispielkultur", "same": false, "note": "different orgs"},
+  {"kind": "org", "left": "Gruyère Energie SA", "right": "Groupe Mutuel", "same": false, "note": "different companies"},
+
+  {"kind": "person", "left": "Hans-Peter Müller", "right": "Hanspeter Mueller", "left_birth": "1960", "right_birth": "1960", "left_canton": "Aargau", "right_canton": "Aargau", "same": true, "note": "hyphenation + umlaut variant + corroboration"},
+  {"kind": "person", "left": "Élisabeth Favre", "right": "Elisabeth Favre", "left_birth": "1975", "right_birth": "1975", "same": true, "note": "accent variant + DOB"},
+  {"kind": "person", "left": "Thomas Aebi", "right": "Thomas Aebischer", "left_birth": "1980", "right_birth": "1980", "same": false, "note": "different surname, shared given+DOB"},
+  {"kind": "person", "left": "Marco Bianchi", "right": "Marco Bianchi", "left_canton": "Ticino", "right_canton": "Ticino", "left_birth": "1968", "right_birth": "1968", "same": true, "note": "identical + full corroboration"},
+  {"kind": "person", "left": "Anna Keller", "right": "Anna Keller", "left_birth": "1955", "right_birth": "1988", "same": false, "note": "homonym, DOB apart"},
+  {"kind": "org", "left": "Schweizerischer Gewerkschaftsbund", "right": "Schweizerischer Gewerkschaftsbund SGB", "same": true, "note": "abbrev suffix"},
+  {"kind": "org", "left": "Pro Natura, Basel", "right": "Pro Natura", "same": true, "note": "trailing place (Basel)"},
+  {"kind": "org", "left": "Helvetia Versicherungen AG", "right": "Helvetia Versicherungen", "same": true, "note": "legal-form suffix"},
+  {"kind": "org", "left": "Raiffeisen Schweiz", "right": "Credit Suisse", "same": false, "note": "different banks"},
+  {"kind": "org", "left": "Verein Tierschutz Schweiz", "right": "Stiftung Klimaschutz", "same": false, "note": "different associations"}
+]

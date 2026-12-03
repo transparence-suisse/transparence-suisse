@@ -1,0 +1,40 @@
+[
+  {
+    "Language": "DE",
+    "ID": "pi-1",
+    "PersonNumber": "4001",
+    "FirstName": "Hans",
+    "LastName": "Muster",
+    "Function": "Verwaltungsratspräsident",
+    "Description": "Muster Holding AG",
+    "DateJoining": "2018-04-01"
+  },
+  {
+    "Language": "DE",
+    "ID": "pi-2",
+    "PersonNumber": "4001",
+    "FirstName": "Hans",
+    "LastName": "Muster",
+    "Function": "Vorstandsmitglied",
+    "Description": "Verein für Beispielkultur"
+  },
+  {
+    "Language": "DE",
+    "ID": "pi-3",
+    "PersonNumber": "4002",
+    "FirstName": "Maria",
+    "LastName": "Beispiel",
+    "Function": "Mitglied",
+    "Description": "Stiftung Musterfonds"
+  },
+  {
+    "Language": "DE",
+    "ID": "pi-4",
+    "PersonNumber": "4003",
+    "FirstName": "Luca",
+    "LastName": "Esempio",
+    "Function": "Verwaltungsrat",
+    "Description": "Muster Holding AG",
+    "DateJoining": "2020-01-15"
+  }
+]

@@ -1,0 +1,394 @@
+{
+  "schema": "evidence-layer/known-cases@1",
+  "what_this_is": "A cited corpus of lobbying cases and techniques that journalists and researchers established BEFORE this project existed. It is not a list of allegations and it re-asserts nothing: each entry records what was reported, by whom, and which technique it exemplifies. Individuals are not named — techniques and organisations are — per ADR-0008.",
+  "why_it_exists": "Prior reporting is the only ground truth a lobbying watchdog can have. Nobody publishes a labelled dataset of influence, so the cases journalists already proved are the closest thing to one. Used as a benchmark they answer the question that matters most about any detector: would it have found what is already known to be true?",
+  "compilation_sources": [
+    {
+      "title": "Lobbying in der Schweiz — Verdeckter Einfluss, heikle Verflechtungen",
+      "publisher": "Transparency International Schweiz",
+      "year": 2019,
+      "url": "https://transparency.ch/wp-content/uploads/2019/02/Bericht-Lobbying.pdf",
+      "note": "Most cases below are cited in this report, which carries the original outlet references in its footnotes."
+    },
+    {
+      "title": "GIJN Guide to Investigating Foreign Lobbying",
+      "publisher": "Global Investigative Journalism Network",
+      "year": 2025,
+      "url": "https://gijn.org/resource/guide-investigating-foreign-lobbying/"
+    },
+    {
+      "title": "Copy. Paste. Legislate.",
+      "publisher": "USA TODAY / The Arizona Republic / Center for Public Integrity",
+      "year": 2019,
+      "url": "https://publicintegrity.org/politics/state-politics/copy-paste-legislate/"
+    }
+  ],
+  "cases": [
+    {
+      "id": "advisory-board-health-insurer",
+      "year": 2017,
+      "technique": "standing advisory body",
+      "what_was_reported": "A health insurer maintains a standing 'Groupe de réflexion' on health policy with sitting parliamentarians as paid members. Reported by Beobachter and Blick; the insurer subsequently halved the sums paid.",
+      "organisations": [
+        "Groupe Mutuel"
+      ],
+      "sources": [
+        {
+          "outlet": "Beobachter",
+          "title": "Groupe Mutuel – der Filz zahlt sich aus",
+          "url": "https://www.beobachter.ch/politik/lobbying-groupe-mutuel-der-filz-zahlt-sich-aus"
+        },
+        {
+          "outlet": "Blick",
+          "date": "2017-12-10",
+          "title": "Krankenkasse halbiert Lobby-Gelder für Parlamentarier"
+        }
+      ],
+      "detector": "advisory_bodies",
+      "probe": {
+        "file": "advisory_bodies.json",
+        "path": "findings.all_bodies",
+        "field": "organisation",
+        "match": "Groupe Mutuel"
+      }
+    },
+    {
+      "id": "advisory-board-meat-marketing",
+      "year": 2019,
+      "technique": "standing advisory body",
+      "what_was_reported": "The meat-marketing organisation runs a 'Groupe de Réflexion' seating parliamentarians; documented in the Transparency International Switzerland survey of lobby structures in Bern.",
+      "organisations": [
+        "Proviande"
+      ],
+      "sources": [
+        {
+          "outlet": "Transparency International Schweiz",
+          "date": "2019-02",
+          "title": "Lobbying in der Schweiz",
+          "url": "https://transparency.ch/wp-content/uploads/2019/02/Bericht-Lobbying.pdf"
+        }
+      ],
+      "detector": "advisory_bodies",
+      "probe": {
+        "file": "advisory_bodies.json",
+        "path": "findings.all_bodies",
+        "field": "organisation",
+        "match": "Proviande"
+      }
+    },
+    {
+      "id": "front-group-soft-drinks",
+      "year": 2019,
+      "technique": "front group / industry information group",
+      "what_was_reported": "Industry-run 'Informationsgruppen' and 'IG' structures named as vehicles that carry an industry position under a neutral, civic-sounding name.",
+      "organisations": [
+        "Informationsgruppe Erfrischungsgetränke"
+      ],
+      "sources": [
+        {
+          "outlet": "Transparency International Schweiz",
+          "date": "2019-02",
+          "title": "Lobbying in der Schweiz",
+          "url": "https://transparency.ch/wp-content/uploads/2019/02/Bericht-Lobbying.pdf"
+        }
+      ],
+      "detector": "advisory_bodies",
+      "probe": {
+        "file": "advisory_bodies.json",
+        "path": "findings.all_bodies",
+        "field": "organisation",
+        "match": "Erfrischungsgetränke"
+      }
+    },
+    {
+      "id": "public-affairs-agency-secretariats",
+      "year": 2019,
+      "technique": "commercial agency running parliamentary group secretariats",
+      "what_was_reported": "Commercial public-affairs agencies provide the secretariats of parliamentary groups, giving a paying client a standing convening structure inside parliament.",
+      "organisations": [
+        "Farner Consulting AG",
+        "furrerhugi"
+      ],
+      "sources": [
+        {
+          "outlet": "Transparency International Schweiz",
+          "date": "2019-02",
+          "title": "Lobbying in der Schweiz",
+          "url": "https://transparency.ch/wp-content/uploads/2019/02/Bericht-Lobbying.pdf"
+        }
+      ],
+      "detector": "group_findings",
+      "probe": {
+        "file": "group_findings.json",
+        "path": "findings.secretariats_run_by_the_same_body.bodies",
+        "field": "host",
+        "match": "Farner"
+      }
+    },
+    {
+      "id": "single-funded-referendum-committee",
+      "year": 2018,
+      "technique": "campaign committee with no attributable sender",
+      "what_was_reported": "Referendum campaigns funded through committees whose backers were not identifiable — including, in the 2018 gambling-act referendum, a foreign online-casino association funding a No campaign. Transparency International names committees 'ohne klar zuweisbaren Absender' as a core gap of the post-parliamentary phase.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "SRF",
+          "date": "2018-05-29",
+          "title": "Ausländischer Online-Casino-Verband zahlte für Nein-Kampagne"
+        },
+        {
+          "outlet": "Transparency International Schweiz",
+          "date": "2019-02",
+          "title": "Lobbying in der Schweiz",
+          "url": "https://transparency.ch/wp-content/uploads/2019/02/Bericht-Lobbying.pdf"
+        }
+      ],
+      "detector": "finance_findings",
+      "probe": {
+        "file": "finance_findings.json",
+        "path": "findings.who_is_behind_the_committee.single_funded",
+        "field": "committee",
+        "match": null,
+        "expect_nonempty": true
+      },
+      "period_note": "The technique is detectable only from 2023, when federal disclosure rules came into force. The 2018 case itself is outside the data."
+    },
+    {
+      "id": "ghostwritten-intervention",
+      "year": 2015,
+      "technique": "outside drafting of a parliamentary intervention",
+      "what_was_reported": "A parliamentary interpellation was drafted by a public-relations agency working for a foreign client. It surfaced through leaked e-mail correspondence; the parliamentary bureau later found the disclosure breach minor. No register recorded any of it.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "NZZ",
+          "date": "2015-05",
+          "title": "reporting on the Kazakhstan affair"
+        },
+        {
+          "outlet": "Année Politique Suisse",
+          "title": "Kasachstan-Affäre",
+          "url": "https://anneepolitique.swiss/prozesse/57189-kasachstan-affare"
+        }
+      ],
+      "detector": "text_reuse",
+      "probe": null,
+      "known_limitation": "Our text detector finds a text filed SEVERAL times. A single intervention drafted for a single member leaves no textual trace at all, so this case would not be caught."
+    },
+    {
+      "id": "external-actors-in-a-pre-draft-working-group",
+      "year": 2018,
+      "technique": "external participation in the administration's pre-draft",
+      "what_was_reported": "A department convened an internal working group on foreign-policy strategy that included executives of two large private companies. Transparency International records that no rules govern such participation and that nowhere in the federal administration is there an overview of how many such groups exist.",
+      "organisations": [
+        "ABB",
+        "Swiss Re"
+      ],
+      "sources": [
+        {
+          "outlet": "NZZ",
+          "date": "2018-09-28",
+          "title": "Cassis lädt ABB und Swiss Re in eine Arbeitsgruppe zur «Aussenpolitischen Vision 2028»"
+        },
+        {
+          "outlet": "Transparency International Schweiz",
+          "date": "2019-02",
+          "title": "Lobbying in der Schweiz",
+          "url": "https://transparency.ch/wp-content/uploads/2019/02/Bericht-Lobbying.pdf"
+        }
+      ],
+      "detector": "pre_draft",
+      "known_limitation": "Partly closed. The messages themselves disclose external participation in 23 of 300 read, and those passages are now extracted — but this measures DISCLOSURE, not participation. A working group a message does not mention still leaves nothing to find, and that is the whole reason the stage is a blind spot.",
+      "probe": {
+        "file": "pre_draft.json",
+        "path": "findings.messages",
+        "field": "message",
+        "match": null,
+        "expect_nonempty": true
+      }
+    },
+    {
+      "id": "association-in-the-drafting-commission",
+      "year": 1999,
+      "technique": "external participation in the administration's pre-draft",
+      "what_was_reported": "A professional association took part in the administration's internal ad-hoc commission drafting a federal act. The participation is disclosed — in three sentences of a 65-page Federal Council message.",
+      "organisations": [
+        "Schweizerischer Anwaltsverband"
+      ],
+      "sources": [
+        {
+          "outlet": "Bundesblatt",
+          "date": "1999-04-28",
+          "title": "Botschaft zum Anwaltsgesetz (BGFA), BBl 1999 6030"
+        }
+      ],
+      "detector": "pre_draft",
+      "known_limitation": "Partly closed by the same capability, with the same limit. The 1999 message itself predates the HTML portion of the Fedlex archive, so this specific case is outside the corpus read.",
+      "probe": {
+        "file": "pre_draft.json",
+        "path": "findings.messages",
+        "field": "message",
+        "match": null,
+        "expect_nonempty": true
+      }
+    },
+    {
+      "id": "undeclared-mandates",
+      "year": 2018,
+      "technique": "incomplete declaration in the register of interests",
+      "what_was_reported": "Journalists established that a member held at least 20 reportable mandates while declaring nine, including several paid by a health insurer. An earlier case in 2001 involved 48 mandates of which ten were declared. Both were found by chance or by targeted enquiry, not systematically.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "Beobachter",
+          "date": "2018-06-07",
+          "title": "Transparenz: Note ungenügend"
+        },
+        {
+          "outlet": "Transparency International Schweiz",
+          "date": "2019-02",
+          "title": "Lobbying in der Schweiz",
+          "url": "https://transparency.ch/wp-content/uploads/2019/02/Bericht-Lobbying.pdf"
+        }
+      ],
+      "detector": null,
+      "known_limitation": "Still blind, and now verified as an ACCESS problem rather than a method problem: Zefix's public REST endpoints return HTTP 401 for company and person search, and no Swiss open dataset lists company officers by name (the cantonal commercial-register datasets on opendata.swiss are aggregate statistics). The check is one API key away."
+    },
+    {
+      "id": "gifts-travel-hospitality",
+      "year": 2018,
+      "technique": "gifts, travel and hospitality",
+      "what_was_reported": "Repeated cases of members accepting invitations and trips of significant value, in some instances from federally-linked companies that the same members oversee in committee.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "Der Bund",
+          "date": "2018-05-18",
+          "title": "Mit der Lotto-Lobby gratis im VIP-Heli über Zermatt"
+        },
+        {
+          "outlet": "NZZ am Sonntag",
+          "date": "2018-08-04",
+          "title": "Lustig ist das Parlamentarierleben – wenn es auf Kosten von Post, SBB oder Swisscom geht"
+        }
+      ],
+      "detector": null,
+      "known_limitation": "Switzerland keeps no register of gifts, travel or hospitality for parliamentarians. There is nothing to compute over: this is a documented gap in the law, not in our method."
+    },
+    {
+      "id": "committee-density-health",
+      "year": 2018,
+      "technique": "concentration of tied members on the committee that regulates them",
+      "what_was_reported": "A television documentary on the health committees showed how insurers and health-sector bodies are represented through members sitting on the very committees that legislate for them, and how a surveillance act was passed within three months of a court ruling.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "RTS Temps présent",
+          "date": "2018-09-06",
+          "title": "Attention, ce parlement peut nuire à votre santé"
+        }
+      ],
+      "detector": "committee_pipeline",
+      "probe": {
+        "file": "committee_pipeline.json",
+        "path": "findings.rooms_tested",
+        "field": "sector",
+        "match": "Gesundheit"
+      }
+    },
+    {
+      "id": "cantonal-lobbying",
+      "year": 2017,
+      "technique": "cantons and their conferences as lobbyists",
+      "what_was_reported": "Cantons, their government conferences and regional coalitions were described as the most effective lobbyists in Bern, working through Council of States members, standing conferences and parliamentary groups. Over 100 cantonal, municipal and regional bodies represent interests federally.",
+      "organisations": [
+        "Schweizerische Arbeitsgemeinschaft für die Berggebiete"
+      ],
+      "sources": [
+        {
+          "outlet": "NZZ",
+          "date": "2017-01-09",
+          "title": "Die effizientesten Lobbyisten"
+        },
+        {
+          "outlet": "Aargauer Zeitung",
+          "date": "2018-06-22",
+          "title": "Ein Abo für das Bundeshaus: Wie die Kantone in Bern lobbyieren"
+        }
+      ],
+      "detector": "cantonal_findings",
+      "probe": {
+        "file": "cantonal_findings.json",
+        "path": "findings.organisations_at_both_levels.cases",
+        "field": "organisation",
+        "match": null,
+        "expect_nonempty": true
+      }
+    },
+    {
+      "id": "model-legislation",
+      "year": 2019,
+      "technique": "model text supplied to legislators",
+      "what_was_reported": "A two-year investigation compared roughly one million US state bills against 2,100 known lobby-drafted model bills and found more than 10,000 copies, of which over 2,100 became law. The method — a corpus of known interest-group text, six-word matching, and a similarity score — is the most directly transferable technique in the field.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "USA TODAY / The Arizona Republic / Center for Public Integrity",
+          "date": "2019-04",
+          "title": "Copy. Paste. Legislate.",
+          "url": "https://publicintegrity.org/politics/state-politics/copy-paste-legislate/"
+        }
+      ],
+      "detector": "model_text",
+      "probe": {
+        "file": "model_text.json",
+        "path": "findings.consultations",
+        "field": "title",
+        "match": null,
+        "expect_nonempty": true
+      },
+      "known_limitation": "Tested and NEGATIVE for Switzerland. The one-sided version is now built — consultation submissions matched against the text an amendment added, with the before-and-after consolidations subtracted so that quoted statute cannot score. Across 1,799 segmented submissions, four incidental phrases. The two systems draft differently: a US state bill can be introduced substantially as received, a Swiss federal text is rewritten by the administration's legislative drafters. A null for verbatim copying is not a null for influence."
+    },
+    {
+      "id": "state-as-client",
+      "year": 2025,
+      "technique": "the lobbied body also being a paid supplier",
+      "what_was_reported": "GIJN's lobbying guides recommend reading procurement and contract records alongside lobbying records, because a firm that advises a ministry and lobbies it sits on both sides of the same file.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "Global Investigative Journalism Network",
+          "date": "2025-06",
+          "title": "Guide to Investigating Foreign Lobbying",
+          "url": "https://gijn.org/resource/guide-investigating-foreign-lobbying/"
+        }
+      ],
+      "detector": "procurement_findings",
+      "probe": {
+        "file": "procurement_findings.json",
+        "path": "findings.suppliers_that_also_appear_in_an_influence_register.cases",
+        "field": "supplier",
+        "match": null,
+        "expect_nonempty": true
+      }
+    },
+    {
+      "id": "legislator-shareholdings",
+      "year": 2017,
+      "technique": "financial holdings in regulated companies",
+      "what_was_reported": "US disclosure lets reporters see which legislators own shares in a company they are regulating; OpenSecrets publishes it as a routine field alongside lobbying and donations.",
+      "organisations": [],
+      "sources": [
+        {
+          "outlet": "Journalist's Resource",
+          "date": "2017-04-27",
+          "title": "Reporting on lobbying: An introduction, tips and examples",
+          "url": "https://journalistsresource.org/politics-and-government/reporting-lobbying-campaign-finance-tip-sheet/"
+        }
+      ],
+      "detector": null,
+      "known_limitation": "Swiss members are not required to declare shareholdings at all — only mandates and functions. There is no Swiss equivalent to compute over. A gap in the law, not in the method."
+    }
+  ]
+}

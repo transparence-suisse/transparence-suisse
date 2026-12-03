@@ -1,0 +1,51 @@
+{
+  "name": "swiss-lobbyrinth-observatory",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "build:all": "node scripts/build_all.mjs",
+    "build:plan": "node scripts/build_all.mjs --dry-run",
+    "harvest:all": "node scripts/build_all.mjs --harvest",
+    "leads": "node scripts/build_leads.mjs",
+    "test": "vitest run",
+    "refresh": "node scripts/build_local_data.mjs",
+    "spine": "node scripts/fetch_wikidata_spine.mjs",
+    "enrich": "node scripts/enrich_classify.mjs",
+    "datapackage": "node scripts/build_datapackage.mjs",
+    "observatory": "npm run refresh && npm run spine && npm run enrich && npm run datapackage && npm test",
+    "db:build": "node scripts/build_sqlite.mjs",
+    "consultations": "node scripts/fetch_consultations.mjs && node scripts/fetch_consultation_docs.mjs",
+    "consultation:analyse": "node scripts/build_consultation_findings.mjs && node scripts/build_participation.mjs --both --limit=520 && node scripts/build_respondents.mjs --both --limit=520 && node scripts/build_participation_gap.mjs && node scripts/build_engagement.mjs && node scripts/build_consultation_outcomes.mjs",
+    "register": "node scripts/fetch_register.mjs",
+    "badges": "node scripts/fetch_badges.mjs && node scripts/fetch_badge_history.mjs",
+    "access": "node scripts/build_access_findings.mjs",
+    "pathways": "node scripts/build_capture_history.mjs && node scripts/build_rapporteur_findings.mjs && node scripts/build_private_standards.mjs",
+    "watch": "node scripts/watch.mjs",
+    "committee": "node scripts/build_committee_pipeline.mjs && node scripts/build_occupation_findings.mjs",
+    "committee:fetch": "node scripts/fetch_preconsultation.mjs",
+    "influence": "npm run register && npm run badges && npm run access && npm run pathways && npm run committee && npm run groups && npm run finance && npm run procurement && npm run advisory && npm run accessmap && npm run network && npm run cantonal && npm run historic && npm run predraft && npm run modeltext && npm run precedent && npm run datapackage && npm test",
+    "groups": "node scripts/fetch_parl_groups.mjs && node scripts/build_group_findings.mjs",
+    "accessmap": "node scripts/build_access_map.mjs",
+    "network": "node scripts/build_interlocks.mjs",
+    "finance": "node scripts/fetch_finance.mjs && node scripts/build_finance_findings.mjs",
+    "advisory": "node scripts/build_advisory_bodies.mjs",
+    "texts": "node scripts/fetch_business_texts.mjs --periods=50,51,52 && node scripts/build_text_reuse.mjs",
+    "procurement": "node scripts/fetch_procurement.mjs && node scripts/build_procurement_findings.mjs",
+    "precedent": "node scripts/build_precedent.mjs",
+    "cantonal": "node scripts/fetch_cantonal.mjs && node scripts/build_cantonal_findings.mjs",
+    "predraft": "node scripts/fetch_botschaften.mjs --limit=400 && node scripts/build_pre_draft.mjs",
+    "historic": "node scripts/fetch_historic_consultations.mjs && node scripts/build_longrun_consultations.mjs",
+    "modeltext": "node scripts/fetch_submission_corpus.mjs --limit=25 && node scripts/build_model_text.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "fflate": "^0.8.3"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.1"
+  }
+}

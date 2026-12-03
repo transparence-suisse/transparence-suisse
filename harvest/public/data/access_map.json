@@ -1,0 +1,2947 @@
+{
+ "schema": "evidence-layer/access-map@1",
+ "generated_at": "2026-12-01T16:08:14.097Z",
+ "question": "Switzerland has no lobbyist register. It has five separate entitlements in five separate registers. How many does one organisation hold at once?",
+ "channels": {
+  "pay": "A paid mandate held by a sitting parliamentarian (official register of interests).",
+  "access": "An Art. 69 ParlG pass to the non-public parts of the parliament building, sponsored by a member.",
+  "convene": "The secretariat of an Art. 63 ParlG parliamentary group.",
+  "invited": "A place on consultation addressee lists in at least 20 consultations — a standing entitlement rather than an ad-hoc invitation.",
+  "answered": "A submission the administration argues with, in the body of at least two result reports.",
+  "fund": "A disclosed contribution to a party or a campaign under Art. 76b ff. BPR — which begins at CHF 15,000, so everything smaller is invisible here by law."
+ },
+ "coverage": {
+  "organisations_per_channel": {
+   "pay": 875,
+   "access": 178,
+   "convene": 105,
+   "invited": 141,
+   "answered": 23,
+   "fund": 638
+  },
+  "distinct_organisations_after_matching": 1426,
+  "channel_count_distribution": {
+   "1": 1283,
+   "2": 98,
+   "3": 29,
+   "4": 14,
+   "5": 2
+  },
+  "interest_bodies_holding_three_or_more": 41,
+  "cantons_state_bodies_and_parties_holding_three_or_more": 4,
+  "typing": "Cantons, state bodies and political parties are typed and reported separately. A canton is invited to every consultation because the constitution requires it, and a governing party is argued with in result reports because it is a governing party; counting either as lobbying access would be a category error."
+ },
+ "findings": {
+  "multi_channel_interest_bodies": [
+   {
+    "type": "interest body",
+    "organisation": "GastroSuisse",
+    "aliases": [
+     "Groupe parlementaire hôtellerie et restauration / Gastrosuisse, Zurich",
+     "Palamentarische Gruppe Gastgewerbe (GastroSuisse)",
+     "GastroSuisse, Zürich",
+     "Gastrosuisse"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 5,
+    "paid_mandates_with": [
+     "Damien Cottier",
+     "Esther Friedli",
+     "Werner Salzmann",
+     "Lorenz Hess"
+    ],
+    "pass_sponsored_by": [
+     "Imark Christian"
+    ],
+    "groups_convened": [
+     "Gastgewerbe (GastroSuisse)"
+    ],
+    "consultation_standing": "44 consultations",
+    "disclosed_contributions": [
+     "CHF 120’000",
+     "CHF 558’968"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizer Gewerbeverband",
+    "aliases": [
+     "Schweizerischer Gewerbeverband sgv (Mitglied Gewerbekammer)",
+     "Schweizerischer Gewerbeverband (sgv), Bern (Gewerbekammer)",
+     "Schweizerischer Gewerbeverband (sgv), Bern",
+     "Schweizerischer Gewerbeverband, Bern",
+     "Schweizerischer Gewerbeverband sgv",
+     "Schweizerischer Gewerbeverband (SGV)",
+     "Schweizerischer Gewerbeverband",
+     "Schweizerischer Gewerbeverband - SGV",
+     "SGV Schweizerischer Gewerbeverband"
+    ],
+    "channels": [
+     "access",
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 5,
+    "paid_mandates_with": [
+     "Matthias Samuel Jauslin",
+     "Peter Schilliger",
+     "Daniela Schneeberger",
+     "Leo Müller"
+    ],
+    "pass_sponsored_by": [
+     "Gutjahr Diana"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "134 consultations",
+    "disclosed_contributions": [
+     "CHF 3’173’290",
+     "CHF 884’331",
+     "CHF 17’490",
+     "CHF 17’600",
+     "CHF 16’470"
+    ],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Arbeitgeberverband",
+    "aliases": [
+     "Präsident Schweizerischer Arbeitgeberverband",
+     "Schweizerischer Arbeitgeberverband",
+     "Schweiz. Arbeitgeberverband (überparteiliche Kampagne Allianz \"Ja zur BVG-Reform\")",
+     "Schweizerischer Arbeitgeberverband SAV",
+     "Schweiz. Arbeitgeberverband",
+     "Schweiz. Arbeitgeberverband (Wahlen 2023)",
+     "Arbeitgeberverband der Banken in der Schweiz",
+     "Der Schweizerische Arbeitgeberverband",
+     "schweiz. Arbeitgeberverband"
+    ],
+    "channels": [
+     "access",
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Sauter Regine",
+     "Schneider-Schneiter Elisabeth"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "241 consultations",
+    "disclosed_contributions": [
+     "CHF 80’000",
+     "CHF 50’000",
+     "CHF 170’000",
+     "CHF 4’151’040",
+     "CHF 70’000",
+     "CHF 40’000"
+    ],
+    "argued_with_in": "4 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "economiesuisse",
+    "aliases": [
+     "Economiesuisse, Zürich",
+     "Leiterin Public Affairs, Mitglied der GL, economiesuisse",
+     "Mitglied der Geschäftsleitung economiesuisse, Leiter Energie, Infrastruktur und Umwelt",
+     "Economiesuisse",
+     "economiesuisse (Unterstützungsbeitrag 2024)",
+     "economiesuisse (überparteiliche Kampagne 13. AHV)",
+     "Economiesuisse (Abstimmungskampagne 2022)",
+     "Economiesuisse (Abstimmungskampagne 2023)",
+     "Economiesuisse (Unterstützungsbeitrag 2023)",
+     "economiesuisse Verband der Schweizer Unternehmen"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Martin Schmid"
+    ],
+    "pass_sponsored_by": [
+     "Bertschy Kathrin",
+     "Cottier Damien",
+     "Portmann Hans-Peter",
+     "Walti Beat",
+     "Michel Simon"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "241 consultations",
+    "disclosed_contributions": [
+     "CHF 777’482",
+     "CHF 35’451’452",
+     "CHF 153’548",
+     "CHF 20’000",
+     "CHF 100’000",
+     "CHF 154’933",
+     "CHF 1’200’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Hauseigentümerverband Schweiz",
+    "aliases": [
+     "Hauseigentümerverband (HEV) Schweiz, Zürich",
+     "Hauseigentümerverband (HEV) Schweiz",
+     "Hauseigentümerverband Schweiz (HEV), Zürich",
+     "HEV Hauseigentümerverband Schweiz, Zürich",
+     "Hauseigentümerverband Schweiz (HEV)",
+     "Hauseigentümerverband Schweiz (Unterstützungsbeitrag 2024)",
+     "Schweizerischer Hauseigentümerverband",
+     "Hauseigentümerverband Schweiz (HEV Schweiz)"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Brigitte Häberli-Koller",
+     "Yvonne Bürgin",
+     "Roland Rino Büchel",
+     "Gregor Rutz",
+     "Maja Riniker",
+     "Philipp Matthias Bregy"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Wohn- und Grundeigentum"
+    ],
+    "consultation_standing": "27 consultations",
+    "disclosed_contributions": [
+     "CHF 1’163’193",
+     "CHF 25’000",
+     "CHF 85’000",
+     "CHF 236’628",
+     "CHF 11’042’216"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweiz. Gewerkschaftsbund",
+    "aliases": [
+     "Schweizerischer Gewerkschaftsbund (SGB)",
+     "Schweizerischer Gewerkschaftsbund SGB",
+     "Schweizerischer Gewerkschaftsbund",
+     "Schweiz. Gewerkschaftsbund (SGB)",
+     "SGB - Schweizerischer Gewerkschaftsbund"
+    ],
+    "channels": [
+     "access",
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Bendahan Samuel",
+     "Docourt Martine",
+     "Roth David",
+     "Kälin Irène",
+     "Meyer Mattea"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "126 consultations",
+    "disclosed_contributions": [
+     "CHF 182’886",
+     "CHF 99’356"
+    ],
+    "argued_with_in": "9 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizer Bauernverband",
+    "aliases": [
+     "Landwirtschaftskammer Schweizer Bauernverband",
+     "Schweiz. Bauernverband (SBV)",
+     "Schweizer Bauernverband (überparteiliche Kampagne Biodiversität)",
+     "Schweizer Bauernverband (SBV)"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Christian Glur"
+    ],
+    "pass_sponsored_by": [
+     "Ritter Markus"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "220 consultations",
+    "disclosed_contributions": [
+     "CHF 26’800",
+     "CHF 1’462’080",
+     "CHF 50’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizer Tourismus-Verband",
+    "aliases": [
+     "Schweizer Tourismus Verband, Bern",
+     "Direktor Schweizer Tourismus-Verband",
+     "Schweizer Tourismus-Verband (STV)"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Mathias Zopfi",
+     "Reto Nause"
+    ],
+    "pass_sponsored_by": [
+     "Paganini Nicolò"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "24 consultations",
+    "disclosed_contributions": [
+     "CHF 100’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerische Volkspartei",
+    "aliases": [
+     "Schweizerische Volkspartei SVP",
+     "Schweizerische Volkspartei (SVP)",
+     "Schweizerische Volkspartei (SVP Schweiz)"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Marcel Dettling"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "244 consultations",
+    "disclosed_contributions": [
+     "CHF 50’000",
+     "CHF 5’400’000",
+     "CHF 100’000",
+     "CHF 56’300"
+    ],
+    "argued_with_in": "6 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Spitex Schweiz",
+    "aliases": [
+     "Spitex Verband Schweiz, Bern"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Erich Ettlin",
+     "Ursula Zybach"
+    ],
+    "pass_sponsored_by": [
+     "Zybach Ursula"
+    ],
+    "groups_convened": [
+     "Pflege"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 201’500"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swiss Retail Federation",
+    "aliases": [
+     "Geschäftsführer Swiss Retail Federation"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Daniela Schneeberger"
+    ],
+    "pass_sponsored_by": [
+     "Schneeberger Daniela"
+    ],
+    "groups_convened": [
+     "Mittelständischer Detailhandel"
+    ],
+    "consultation_standing": "33 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Touring Club Schweiz",
+    "aliases": [
+     "Touring Club Schweiz (TCS)",
+     "Touring Club Schweiz (TCS) Sektion Waldstätte",
+     "TCS Touring Club Schweiz"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Peter Schilliger"
+    ],
+    "pass_sponsored_by": [
+     "Schilliger Peter"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "20 consultations",
+    "disclosed_contributions": [
+     "CHF 17’500"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Travail.Suisse",
+    "aliases": [
+     "Travail.Suisse, Bern",
+     "Responsable de la politique de formation, Travail.Suisse"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Léonore Porchet"
+    ],
+    "pass_sponsored_by": [
+     "Dobler Loïc",
+     "Fonio Giorgio",
+     "Gysin Greta",
+     "Porchet Léonore"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "212 consultations",
+    "disclosed_contributions": [
+     "CHF 15’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "aeesuisse",
+    "aliases": [
+     "aeesuisse, Dachverband der Wirtschaft für erneuerbare Energien und Energieeffizienz",
+     "aeesuisse – Dachorganisation der Wirtschaft für erneuerbare Energien und Energieeffizienz"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Barbara Schaffner",
+     "Gabriela Suter"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Erneuerbare Energien"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 32’000",
+     "CHF 411’600"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Aerosuisse",
+    "aliases": [
+     "Aerosuisse und centrepatronal",
+     "Dachverband der schweizerischen Luft- und Raumfahrt / c/o AEROSUISSE"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Thomas Hurter"
+    ],
+    "pass_sponsored_by": [
+     "Hurter Thomas"
+    ],
+    "groups_convened": [
+     "Luft- und Raumfahrt PGLR"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Astag",
+    "aliases": [
+     "ASTAG Schweizerischer Nutzfahrzeugverband, Bern",
+     "Schweizerischer Nutzfahrzeugverband (ASTAG)",
+     "ASTAG"
+    ],
+    "channels": [
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Thierry Burkart"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "23 consultations",
+    "disclosed_contributions": [
+     "CHF 605’521",
+     "CHF 16’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "AXPO",
+    "aliases": [
+     "Axpo Holding AG, Baden",
+     "Axpo Holding AG",
+     "Axpo",
+     "Axpo Services AG"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Martin Bäumle",
+     "Jakob Stark"
+    ],
+    "pass_sponsored_by": [
+     "Meier Andreas",
+     "Weber Céline"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 500’000",
+     "CHF 13’200"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Centre patronal",
+    "aliases": [
+     "Centre Patronal"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Nantermod Philippe"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "29 consultations",
+    "disclosed_contributions": [
+     "CHF 735’980"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Cinésuisse",
+    "aliases": [],
+    "channels": [
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Fabien Fivaz"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Film"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 20’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Evangelische Volkspartei der Schweiz",
+    "aliases": [
+     "Evangelische Volkspartei der Schweiz EVP"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "220 consultations",
+    "disclosed_contributions": [
+     "CHF 54’000"
+    ],
+    "argued_with_in": "4 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "GaraNto",
+    "aliases": [
+     "Garanto",
+     "garanto"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Jean-Luc Addor"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Zoll und Grenzsicherheit"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 10’876"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Handelskammer beider Basel",
+    "aliases": [],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Elisabeth Schneider-Schneiter"
+    ],
+    "pass_sponsored_by": [
+     "Schneider-Schneiter Elisabeth"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 320’216"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "hotelleriesuisse",
+    "aliases": [
+     "HotellerieSuisse"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Nause Reto"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "27 consultations",
+    "disclosed_contributions": [
+     "CHF 30’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Intergenerika",
+    "aliases": [
+     "Intergenerika, Liestal"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Thomas de Courten"
+    ],
+    "pass_sponsored_by": [
+     "de Courten Thomas"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 40’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Kleinbauern-Vereinigung",
+    "aliases": [
+     "Kleinbauern-Vereinigung VKMB, Bern",
+     "Kleinbauern-Vereinigung VKMB"
+    ],
+    "channels": [
+     "access",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Kilian Baumann"
+    ],
+    "pass_sponsored_by": [
+     "Baumann Kilian"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "20 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Konsumentenschutz",
+    "aliases": [
+     "Stiftung für Konsumentenschutz",
+     "Stiftung für Konsumentenschutz SKS",
+     "Stiftung für Konsumentenschutz (SKS)"
+    ],
+    "channels": [
+     "access",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Nadine Masshardt"
+    ],
+    "pass_sponsored_by": [
+     "Masshardt Nadine"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "33 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Pro Familia Schweiz",
+    "aliases": [
+     "Pro Familia Suisse, Berne"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Valérie Piller Carrard"
+    ],
+    "pass_sponsored_by": [
+     "Kutter Philipp"
+    ],
+    "groups_convened": [
+     "Familienpolitik"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Pro Natura",
+    "aliases": [],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Brenzikofer Florence",
+     "Candan Hasan",
+     "Töngi Michael"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "33 consultations",
+    "disclosed_contributions": [
+     "CHF 4’041’681"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Raiffeisen",
+    "aliases": [
+     "Banca Raiffeisen del Malcantone, Caslano",
+     "Raiffeisen Schweiz Genossenschaft",
+     "Raiffeisen Schweiz Genossenschaft (Unterstützungsbeitrag 2024)",
+     "Raiffeisen Schweiz Genossenschaft (Unterstützungsbeitrag 2023)",
+     "Raiffeisen Schweiz"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Piero Marchesi"
+    ],
+    "pass_sponsored_by": [
+     "Weber Céline"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 584’551",
+     "CHF 57’945",
+     "CHF 54’656",
+     "CHF 111’205"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerische Energiestiftung",
+    "aliases": [
+     "Schweizerische Energiestiftung (SES)",
+     "Schweizerische Energiestiftung SES"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Kälin Irène"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "23 consultations",
+    "disclosed_contributions": [
+     "CHF 264’000",
+     "CHF 17’754"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerischer Gemeindeverband",
+    "aliases": [
+     "Schweizerischer Gemeindeverband, Bern"
+    ],
+    "channels": [
+     "answered",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Mathias Zopfi"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "244 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerischer Mieterinnen- und Mieterverband",
+    "aliases": [
+     "Schweizerischer Mieterinnen- und Mieterverband (SMV)",
+     "SMV Schweizerischer Mieterinnen- und Mieterverband"
+    ],
+    "channels": [
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Michael Töngi"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "22 consultations",
+    "disclosed_contributions": [
+     "CHF 24’640"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerischer Versicherungsverband",
+    "aliases": [
+     "Schweizerischer Versicherungsverband SVV",
+     "Schweizerischer Versicherungsverband (SVV)",
+     "Schweizerischer Versicherungsverband ASA / SVV",
+     "Schweizerischer Versicherungsverband ASA/SVV (Unterstützungsbeitrag 2023)",
+     "Der Schweizerische Versicherungsverband SVV"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "22 consultations",
+    "disclosed_contributions": [
+     "CHF 247’900",
+     "CHF 27’400",
+     "CHF 24’200",
+     "CHF 1’427’100",
+     "CHF 260’000"
+    ],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "scienceindustries",
+    "aliases": [
+     "Scienceindustries"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Bildung, Forschung und Innovation (BFI)"
+    ],
+    "consultation_standing": "26 consultations",
+    "disclosed_contributions": [
+     "CHF 96’714"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swiss Medtech",
+    "aliases": [
+     "SWISS MEDTECH - Schweizer Medizintechnikverband"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Damian Müller"
+    ],
+    "pass_sponsored_by": [
+     "Schneeberger Daniela"
+    ],
+    "groups_convened": [
+     "Medizintechnik"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swiss Olympic",
+    "aliases": [
+     "Swiss Olympic Association"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Zryd Andrea"
+    ],
+    "groups_convened": [
+     "Sport",
+     "TC Bundeshaus"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 163’355"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "swisscleantech",
+    "aliases": [
+     "Swisscleantech"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "de Montmollin Simone"
+    ],
+    "groups_convened": [
+     "Cleantech"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 40’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swissmem",
+    "aliases": [
+     "swissmem"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Sauter Regine"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "37 consultations",
+    "disclosed_contributions": [
+     "CHF 435’544",
+     "CHF 17’300"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swissolar",
+    "aliases": [
+     "Swissolar - Schweizerischer Fachverband für Sonnenenergie, Zürich",
+     "Geschäftsführer Swissolar",
+     "stv. Geschäftsführer Swissolar",
+     "Swissolar – Schweizerischer Fachverband für Sonnenenergie"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Jürg Grossen",
+     "Gabriela Suter"
+    ],
+    "pass_sponsored_by": [
+     "Badertscher Christine",
+     "Suter Gabriela"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 282’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Unia",
+    "aliases": [
+     "Gewerkschaft Unia",
+     "UNIA"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Piller Carrard Valérie"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "22 consultations",
+    "disclosed_contributions": [
+     "CHF 819’238",
+     "CHF 602’810",
+     "CHF 571’572"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "WWF Schweiz",
+    "aliases": [],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Schlatter Marionna",
+     "Stämpfli Fabienne"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "34 consultations",
+    "disclosed_contributions": [
+     "CHF 1’116’759"
+    ],
+    "argued_with_in": null
+   }
+  ],
+  "multi_channel_cantons_state_bodies_and_parties": [
+   {
+    "type": "political party",
+    "organisation": "Die Mitte",
+    "aliases": [
+     "Präsidium Die Mitte Schweiz",
+     "Präsidium Mitte Frauen Schweiz",
+     "Die Mitte Sense (Kantonalbeitrag)",
+     "Die Mitte AI (Kantonalbeitrag)",
+     "Die Mitte Oberwallis (Kantonalbeitrag)",
+     "Partei Die Mitte Glarnerland (Kantonalbeitrag)",
+     "Die Mitte Kanton St. Gallen (Kantonalbeitrag)",
+     "Die Mitte Ausserrhoden (Kantonalbeitrag)",
+     "Die Mitte Sense (Kantonalbeitrag 2024)",
+     "Die Mitte AI (Kantonalbeitrag 2024)",
+     "Die Mitte Kanton St. Gallen (Kantonalbeitrag 2024)",
+     "Die Mitte Oberwallis (Kantonalbeitrag 2024)",
+     "Die Mitte Ausserrhoden (Kantonalbeitrag 2024)",
+     "DIE MITTE-FRAKTION. DIE MITTE. EVP. (Sonderbeitrag Wahlen 2023)",
+     "die Mitte Kanton St. Gallen (Kantonalbeitrag 2023)",
+     "Die Mitte Sense (Kantonalbeitrag 2023)",
+     "Die Mitte Oberwallis (Kantonalbeitrag 2023)",
+     "DIE MITTE-FRAKTION. DIE MITTE. EVP. (M-E)"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Marianne Binder-Keller"
+    ],
+    "pass_sponsored_by": [
+     "Barandun Nicole"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "240 consultations",
+    "disclosed_contributions": [
+     "CHF 2’041",
+     "CHF 2’500",
+     "CHF 7’017",
+     "CHF 14’405",
+     "CHF 1’489",
+     "CHF 200’000",
+     "CHF 13’526",
+     "CHF 5’818"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "political party",
+    "organisation": "FDP. Die Liberalen",
+    "aliases": [
+     "FDP.Die Liberalen Schweiz"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Susanne Vincenz-Stauffacher",
+     "Benjamin Mühlemann"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "236 consultations",
+    "disclosed_contributions": [
+     "CHF 177’070"
+    ],
+    "argued_with_in": "3 reports"
+   },
+   {
+    "type": "political party",
+    "organisation": "Grüne Schweiz",
+    "aliases": [
+     "GRÜNE Schweiz",
+     "Junge Grüne Schweiz"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Michael Töngi"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "240 consultations",
+    "disclosed_contributions": [
+     "CHF 64’050",
+     "CHF 233’654",
+     "CHF 18’000"
+    ],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "political party",
+    "organisation": "Sozialdemokratische Partei Schweiz",
+    "aliases": [
+     "Sozialdemokratische Partei der Schweiz SPS",
+     "Sozialdemokratische Partei der Schweiz SP",
+     "Sozialdemokratische Partei der Schweiz"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "233 consultations",
+    "disclosed_contributions": [
+     "CHF 159’243",
+     "CHF 23’593"
+    ],
+    "argued_with_in": "6 reports"
+   }
+  ],
+  "top_by_channel_count": [
+   {
+    "type": "interest body",
+    "organisation": "GastroSuisse",
+    "aliases": [
+     "Groupe parlementaire hôtellerie et restauration / Gastrosuisse, Zurich",
+     "Palamentarische Gruppe Gastgewerbe (GastroSuisse)",
+     "GastroSuisse, Zürich",
+     "Gastrosuisse"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 5,
+    "paid_mandates_with": [
+     "Damien Cottier",
+     "Esther Friedli",
+     "Werner Salzmann",
+     "Lorenz Hess"
+    ],
+    "pass_sponsored_by": [
+     "Imark Christian"
+    ],
+    "groups_convened": [
+     "Gastgewerbe (GastroSuisse)"
+    ],
+    "consultation_standing": "44 consultations",
+    "disclosed_contributions": [
+     "CHF 120’000",
+     "CHF 558’968"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizer Gewerbeverband",
+    "aliases": [
+     "Schweizerischer Gewerbeverband sgv (Mitglied Gewerbekammer)",
+     "Schweizerischer Gewerbeverband (sgv), Bern (Gewerbekammer)",
+     "Schweizerischer Gewerbeverband (sgv), Bern",
+     "Schweizerischer Gewerbeverband, Bern",
+     "Schweizerischer Gewerbeverband sgv",
+     "Schweizerischer Gewerbeverband (SGV)",
+     "Schweizerischer Gewerbeverband",
+     "Schweizerischer Gewerbeverband - SGV",
+     "SGV Schweizerischer Gewerbeverband"
+    ],
+    "channels": [
+     "access",
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 5,
+    "paid_mandates_with": [
+     "Matthias Samuel Jauslin",
+     "Peter Schilliger",
+     "Daniela Schneeberger",
+     "Leo Müller"
+    ],
+    "pass_sponsored_by": [
+     "Gutjahr Diana"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "134 consultations",
+    "disclosed_contributions": [
+     "CHF 3’173’290",
+     "CHF 884’331",
+     "CHF 17’490",
+     "CHF 17’600",
+     "CHF 16’470"
+    ],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Arbeitgeberverband",
+    "aliases": [
+     "Präsident Schweizerischer Arbeitgeberverband",
+     "Schweizerischer Arbeitgeberverband",
+     "Schweiz. Arbeitgeberverband (überparteiliche Kampagne Allianz \"Ja zur BVG-Reform\")",
+     "Schweizerischer Arbeitgeberverband SAV",
+     "Schweiz. Arbeitgeberverband",
+     "Schweiz. Arbeitgeberverband (Wahlen 2023)",
+     "Arbeitgeberverband der Banken in der Schweiz",
+     "Der Schweizerische Arbeitgeberverband",
+     "schweiz. Arbeitgeberverband"
+    ],
+    "channels": [
+     "access",
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Sauter Regine",
+     "Schneider-Schneiter Elisabeth"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "241 consultations",
+    "disclosed_contributions": [
+     "CHF 80’000",
+     "CHF 50’000",
+     "CHF 170’000",
+     "CHF 4’151’040",
+     "CHF 70’000",
+     "CHF 40’000"
+    ],
+    "argued_with_in": "4 reports"
+   },
+   {
+    "type": "political party",
+    "organisation": "Die Mitte",
+    "aliases": [
+     "Präsidium Die Mitte Schweiz",
+     "Präsidium Mitte Frauen Schweiz",
+     "Die Mitte Sense (Kantonalbeitrag)",
+     "Die Mitte AI (Kantonalbeitrag)",
+     "Die Mitte Oberwallis (Kantonalbeitrag)",
+     "Partei Die Mitte Glarnerland (Kantonalbeitrag)",
+     "Die Mitte Kanton St. Gallen (Kantonalbeitrag)",
+     "Die Mitte Ausserrhoden (Kantonalbeitrag)",
+     "Die Mitte Sense (Kantonalbeitrag 2024)",
+     "Die Mitte AI (Kantonalbeitrag 2024)",
+     "Die Mitte Kanton St. Gallen (Kantonalbeitrag 2024)",
+     "Die Mitte Oberwallis (Kantonalbeitrag 2024)",
+     "Die Mitte Ausserrhoden (Kantonalbeitrag 2024)",
+     "DIE MITTE-FRAKTION. DIE MITTE. EVP. (Sonderbeitrag Wahlen 2023)",
+     "die Mitte Kanton St. Gallen (Kantonalbeitrag 2023)",
+     "Die Mitte Sense (Kantonalbeitrag 2023)",
+     "Die Mitte Oberwallis (Kantonalbeitrag 2023)",
+     "DIE MITTE-FRAKTION. DIE MITTE. EVP. (M-E)"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Marianne Binder-Keller"
+    ],
+    "pass_sponsored_by": [
+     "Barandun Nicole"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "240 consultations",
+    "disclosed_contributions": [
+     "CHF 2’041",
+     "CHF 2’500",
+     "CHF 7’017",
+     "CHF 14’405",
+     "CHF 1’489",
+     "CHF 200’000",
+     "CHF 13’526",
+     "CHF 5’818"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "economiesuisse",
+    "aliases": [
+     "Economiesuisse, Zürich",
+     "Leiterin Public Affairs, Mitglied der GL, economiesuisse",
+     "Mitglied der Geschäftsleitung economiesuisse, Leiter Energie, Infrastruktur und Umwelt",
+     "Economiesuisse",
+     "economiesuisse (Unterstützungsbeitrag 2024)",
+     "economiesuisse (überparteiliche Kampagne 13. AHV)",
+     "Economiesuisse (Abstimmungskampagne 2022)",
+     "Economiesuisse (Abstimmungskampagne 2023)",
+     "Economiesuisse (Unterstützungsbeitrag 2023)",
+     "economiesuisse Verband der Schweizer Unternehmen"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Martin Schmid"
+    ],
+    "pass_sponsored_by": [
+     "Bertschy Kathrin",
+     "Cottier Damien",
+     "Portmann Hans-Peter",
+     "Walti Beat",
+     "Michel Simon"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "241 consultations",
+    "disclosed_contributions": [
+     "CHF 777’482",
+     "CHF 35’451’452",
+     "CHF 153’548",
+     "CHF 20’000",
+     "CHF 100’000",
+     "CHF 154’933",
+     "CHF 1’200’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "political party",
+    "organisation": "FDP. Die Liberalen",
+    "aliases": [
+     "FDP.Die Liberalen Schweiz"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Susanne Vincenz-Stauffacher",
+     "Benjamin Mühlemann"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "236 consultations",
+    "disclosed_contributions": [
+     "CHF 177’070"
+    ],
+    "argued_with_in": "3 reports"
+   },
+   {
+    "type": "political party",
+    "organisation": "Grüne Schweiz",
+    "aliases": [
+     "GRÜNE Schweiz",
+     "Junge Grüne Schweiz"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Michael Töngi"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "240 consultations",
+    "disclosed_contributions": [
+     "CHF 64’050",
+     "CHF 233’654",
+     "CHF 18’000"
+    ],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Hauseigentümerverband Schweiz",
+    "aliases": [
+     "Hauseigentümerverband (HEV) Schweiz, Zürich",
+     "Hauseigentümerverband (HEV) Schweiz",
+     "Hauseigentümerverband Schweiz (HEV), Zürich",
+     "HEV Hauseigentümerverband Schweiz, Zürich",
+     "Hauseigentümerverband Schweiz (HEV)",
+     "Hauseigentümerverband Schweiz (Unterstützungsbeitrag 2024)",
+     "Schweizerischer Hauseigentümerverband",
+     "Hauseigentümerverband Schweiz (HEV Schweiz)"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Brigitte Häberli-Koller",
+     "Yvonne Bürgin",
+     "Roland Rino Büchel",
+     "Gregor Rutz",
+     "Maja Riniker",
+     "Philipp Matthias Bregy"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Wohn- und Grundeigentum"
+    ],
+    "consultation_standing": "27 consultations",
+    "disclosed_contributions": [
+     "CHF 1’163’193",
+     "CHF 25’000",
+     "CHF 85’000",
+     "CHF 236’628",
+     "CHF 11’042’216"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweiz. Gewerkschaftsbund",
+    "aliases": [
+     "Schweizerischer Gewerkschaftsbund (SGB)",
+     "Schweizerischer Gewerkschaftsbund SGB",
+     "Schweizerischer Gewerkschaftsbund",
+     "Schweiz. Gewerkschaftsbund (SGB)",
+     "SGB - Schweizerischer Gewerkschaftsbund"
+    ],
+    "channels": [
+     "access",
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Bendahan Samuel",
+     "Docourt Martine",
+     "Roth David",
+     "Kälin Irène",
+     "Meyer Mattea"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "126 consultations",
+    "disclosed_contributions": [
+     "CHF 182’886",
+     "CHF 99’356"
+    ],
+    "argued_with_in": "9 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizer Bauernverband",
+    "aliases": [
+     "Landwirtschaftskammer Schweizer Bauernverband",
+     "Schweiz. Bauernverband (SBV)",
+     "Schweizer Bauernverband (überparteiliche Kampagne Biodiversität)",
+     "Schweizer Bauernverband (SBV)"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Christian Glur"
+    ],
+    "pass_sponsored_by": [
+     "Ritter Markus"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "220 consultations",
+    "disclosed_contributions": [
+     "CHF 26’800",
+     "CHF 1’462’080",
+     "CHF 50’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizer Tourismus-Verband",
+    "aliases": [
+     "Schweizer Tourismus Verband, Bern",
+     "Direktor Schweizer Tourismus-Verband",
+     "Schweizer Tourismus-Verband (STV)"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Mathias Zopfi",
+     "Reto Nause"
+    ],
+    "pass_sponsored_by": [
+     "Paganini Nicolò"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "24 consultations",
+    "disclosed_contributions": [
+     "CHF 100’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerische Volkspartei",
+    "aliases": [
+     "Schweizerische Volkspartei SVP",
+     "Schweizerische Volkspartei (SVP)",
+     "Schweizerische Volkspartei (SVP Schweiz)"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Marcel Dettling"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "244 consultations",
+    "disclosed_contributions": [
+     "CHF 50’000",
+     "CHF 5’400’000",
+     "CHF 100’000",
+     "CHF 56’300"
+    ],
+    "argued_with_in": "6 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Spitex Schweiz",
+    "aliases": [
+     "Spitex Verband Schweiz, Bern"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Erich Ettlin",
+     "Ursula Zybach"
+    ],
+    "pass_sponsored_by": [
+     "Zybach Ursula"
+    ],
+    "groups_convened": [
+     "Pflege"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 201’500"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swiss Retail Federation",
+    "aliases": [
+     "Geschäftsführer Swiss Retail Federation"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Daniela Schneeberger"
+    ],
+    "pass_sponsored_by": [
+     "Schneeberger Daniela"
+    ],
+    "groups_convened": [
+     "Mittelständischer Detailhandel"
+    ],
+    "consultation_standing": "33 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Touring Club Schweiz",
+    "aliases": [
+     "Touring Club Schweiz (TCS)",
+     "Touring Club Schweiz (TCS) Sektion Waldstätte",
+     "TCS Touring Club Schweiz"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Peter Schilliger"
+    ],
+    "pass_sponsored_by": [
+     "Schilliger Peter"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "20 consultations",
+    "disclosed_contributions": [
+     "CHF 17’500"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Travail.Suisse",
+    "aliases": [
+     "Travail.Suisse, Bern",
+     "Responsable de la politique de formation, Travail.Suisse"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 4,
+    "paid_mandates_with": [
+     "Léonore Porchet"
+    ],
+    "pass_sponsored_by": [
+     "Dobler Loïc",
+     "Fonio Giorgio",
+     "Gysin Greta",
+     "Porchet Léonore"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "212 consultations",
+    "disclosed_contributions": [
+     "CHF 15’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "aeesuisse",
+    "aliases": [
+     "aeesuisse, Dachverband der Wirtschaft für erneuerbare Energien und Energieeffizienz",
+     "aeesuisse – Dachorganisation der Wirtschaft für erneuerbare Energien und Energieeffizienz"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Barbara Schaffner",
+     "Gabriela Suter"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Erneuerbare Energien"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 32’000",
+     "CHF 411’600"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Aerosuisse",
+    "aliases": [
+     "Aerosuisse und centrepatronal",
+     "Dachverband der schweizerischen Luft- und Raumfahrt / c/o AEROSUISSE"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Thomas Hurter"
+    ],
+    "pass_sponsored_by": [
+     "Hurter Thomas"
+    ],
+    "groups_convened": [
+     "Luft- und Raumfahrt PGLR"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Astag",
+    "aliases": [
+     "ASTAG Schweizerischer Nutzfahrzeugverband, Bern",
+     "Schweizerischer Nutzfahrzeugverband (ASTAG)",
+     "ASTAG"
+    ],
+    "channels": [
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Thierry Burkart"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "23 consultations",
+    "disclosed_contributions": [
+     "CHF 605’521",
+     "CHF 16’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "AXPO",
+    "aliases": [
+     "Axpo Holding AG, Baden",
+     "Axpo Holding AG",
+     "Axpo",
+     "Axpo Services AG"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Martin Bäumle",
+     "Jakob Stark"
+    ],
+    "pass_sponsored_by": [
+     "Meier Andreas",
+     "Weber Céline"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 500’000",
+     "CHF 13’200"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Centre patronal",
+    "aliases": [
+     "Centre Patronal"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Nantermod Philippe"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "29 consultations",
+    "disclosed_contributions": [
+     "CHF 735’980"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Cinésuisse",
+    "aliases": [],
+    "channels": [
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Fabien Fivaz"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Film"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 20’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Evangelische Volkspartei der Schweiz",
+    "aliases": [
+     "Evangelische Volkspartei der Schweiz EVP"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "220 consultations",
+    "disclosed_contributions": [
+     "CHF 54’000"
+    ],
+    "argued_with_in": "4 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "GaraNto",
+    "aliases": [
+     "Garanto",
+     "garanto"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Jean-Luc Addor"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Zoll und Grenzsicherheit"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 10’876"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Handelskammer beider Basel",
+    "aliases": [],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Elisabeth Schneider-Schneiter"
+    ],
+    "pass_sponsored_by": [
+     "Schneider-Schneiter Elisabeth"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 320’216"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "hotelleriesuisse",
+    "aliases": [
+     "HotellerieSuisse"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Nause Reto"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "27 consultations",
+    "disclosed_contributions": [
+     "CHF 30’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Intergenerika",
+    "aliases": [
+     "Intergenerika, Liestal"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Thomas de Courten"
+    ],
+    "pass_sponsored_by": [
+     "de Courten Thomas"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 40’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Kleinbauern-Vereinigung",
+    "aliases": [
+     "Kleinbauern-Vereinigung VKMB, Bern",
+     "Kleinbauern-Vereinigung VKMB"
+    ],
+    "channels": [
+     "access",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Kilian Baumann"
+    ],
+    "pass_sponsored_by": [
+     "Baumann Kilian"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "20 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Konsumentenschutz",
+    "aliases": [
+     "Stiftung für Konsumentenschutz",
+     "Stiftung für Konsumentenschutz SKS",
+     "Stiftung für Konsumentenschutz (SKS)"
+    ],
+    "channels": [
+     "access",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Nadine Masshardt"
+    ],
+    "pass_sponsored_by": [
+     "Masshardt Nadine"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "33 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Pro Familia Schweiz",
+    "aliases": [
+     "Pro Familia Suisse, Berne"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Valérie Piller Carrard"
+    ],
+    "pass_sponsored_by": [
+     "Kutter Philipp"
+    ],
+    "groups_convened": [
+     "Familienpolitik"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Pro Natura",
+    "aliases": [],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Brenzikofer Florence",
+     "Candan Hasan",
+     "Töngi Michael"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "33 consultations",
+    "disclosed_contributions": [
+     "CHF 4’041’681"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Raiffeisen",
+    "aliases": [
+     "Banca Raiffeisen del Malcantone, Caslano",
+     "Raiffeisen Schweiz Genossenschaft",
+     "Raiffeisen Schweiz Genossenschaft (Unterstützungsbeitrag 2024)",
+     "Raiffeisen Schweiz Genossenschaft (Unterstützungsbeitrag 2023)",
+     "Raiffeisen Schweiz"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Piero Marchesi"
+    ],
+    "pass_sponsored_by": [
+     "Weber Céline"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 584’551",
+     "CHF 57’945",
+     "CHF 54’656",
+     "CHF 111’205"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerische Energiestiftung",
+    "aliases": [
+     "Schweizerische Energiestiftung (SES)",
+     "Schweizerische Energiestiftung SES"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Kälin Irène"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "23 consultations",
+    "disclosed_contributions": [
+     "CHF 264’000",
+     "CHF 17’754"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerischer Gemeindeverband",
+    "aliases": [
+     "Schweizerischer Gemeindeverband, Bern"
+    ],
+    "channels": [
+     "answered",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Mathias Zopfi"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "244 consultations",
+    "disclosed_contributions": [],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerischer Mieterinnen- und Mieterverband",
+    "aliases": [
+     "Schweizerischer Mieterinnen- und Mieterverband (SMV)",
+     "SMV Schweizerischer Mieterinnen- und Mieterverband"
+    ],
+    "channels": [
+     "fund",
+     "invited",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Michael Töngi"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "22 consultations",
+    "disclosed_contributions": [
+     "CHF 24’640"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Schweizerischer Versicherungsverband",
+    "aliases": [
+     "Schweizerischer Versicherungsverband SVV",
+     "Schweizerischer Versicherungsverband (SVV)",
+     "Schweizerischer Versicherungsverband ASA / SVV",
+     "Schweizerischer Versicherungsverband ASA/SVV (Unterstützungsbeitrag 2023)",
+     "Der Schweizerische Versicherungsverband SVV"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "22 consultations",
+    "disclosed_contributions": [
+     "CHF 247’900",
+     "CHF 27’400",
+     "CHF 24’200",
+     "CHF 1’427’100",
+     "CHF 260’000"
+    ],
+    "argued_with_in": "2 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "scienceindustries",
+    "aliases": [
+     "Scienceindustries"
+    ],
+    "channels": [
+     "convene",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Bildung, Forschung und Innovation (BFI)"
+    ],
+    "consultation_standing": "26 consultations",
+    "disclosed_contributions": [
+     "CHF 96’714"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "political party",
+    "organisation": "Sozialdemokratische Partei Schweiz",
+    "aliases": [
+     "Sozialdemokratische Partei der Schweiz SPS",
+     "Sozialdemokratische Partei der Schweiz SP",
+     "Sozialdemokratische Partei der Schweiz"
+    ],
+    "channels": [
+     "answered",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": "233 consultations",
+    "disclosed_contributions": [
+     "CHF 159’243",
+     "CHF 23’593"
+    ],
+    "argued_with_in": "6 reports"
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swiss Medtech",
+    "aliases": [
+     "SWISS MEDTECH - Schweizer Medizintechnikverband"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Damian Müller"
+    ],
+    "pass_sponsored_by": [
+     "Schneeberger Daniela"
+    ],
+    "groups_convened": [
+     "Medizintechnik"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swiss Olympic",
+    "aliases": [
+     "Swiss Olympic Association"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Zryd Andrea"
+    ],
+    "groups_convened": [
+     "Sport",
+     "TC Bundeshaus"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 163’355"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "swisscleantech",
+    "aliases": [
+     "Swisscleantech"
+    ],
+    "channels": [
+     "access",
+     "convene",
+     "fund"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "de Montmollin Simone"
+    ],
+    "groups_convened": [
+     "Cleantech"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 40’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swissmem",
+    "aliases": [
+     "swissmem"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Sauter Regine"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "37 consultations",
+    "disclosed_contributions": [
+     "CHF 435’544",
+     "CHF 17’300"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Swissolar",
+    "aliases": [
+     "Swissolar - Schweizerischer Fachverband für Sonnenenergie, Zürich",
+     "Geschäftsführer Swissolar",
+     "stv. Geschäftsführer Swissolar",
+     "Swissolar – Schweizerischer Fachverband für Sonnenenergie"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "pay"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [
+     "Jürg Grossen",
+     "Gabriela Suter"
+    ],
+    "pass_sponsored_by": [
+     "Badertscher Christine",
+     "Suter Gabriela"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 282’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Unia",
+    "aliases": [
+     "Gewerkschaft Unia",
+     "UNIA"
+    ],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Piller Carrard Valérie"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "22 consultations",
+    "disclosed_contributions": [
+     "CHF 819’238",
+     "CHF 602’810",
+     "CHF 571’572"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "WWF Schweiz",
+    "aliases": [],
+    "channels": [
+     "access",
+     "fund",
+     "invited"
+    ],
+    "channel_count": 3,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Schlatter Marionna",
+     "Stämpfli Fabienne"
+    ],
+    "groups_convened": [],
+    "consultation_standing": "34 consultations",
+    "disclosed_contributions": [
+     "CHF 1’116’759"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Allianz Sicherheit Schweiz",
+    "aliases": [],
+    "channels": [
+     "convene",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Reto Nause"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Sicherheitspolitik"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "ASLOCA",
+    "aliases": [
+     "Association suisse des locataires-Fédération romande (ASLOCA-Romande), Lausanne",
+     "Association suisse des locataires (ASLOCA-Suisse), Berne"
+    ],
+    "channels": [
+     "access",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Carlo Sommaruga"
+    ],
+    "pass_sponsored_by": [
+     "Dandrès Christian"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Auto-Schweiz",
+    "aliases": [
+     "auto schweiz",
+     "auto-schweiz"
+    ],
+    "channels": [
+     "fund",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Fabio Regazzi"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 762’521",
+     "CHF 12’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "auto-schweiz Vereinigung Schweizer Automobil-Importeure",
+    "aliases": [
+     "Vereinigung Schweizer Automobil-Importeure (Auto-Schweiz)",
+     "Vereinigung Schweizer Automobil-Importeure (auto-schweiz), Bern"
+    ],
+    "channels": [
+     "fund",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Marcel Dettling",
+     "Gregor Rutz"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 145’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "BirdLife Schweiz",
+    "aliases": [],
+    "channels": [
+     "access",
+     "fund"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Gugger Niklaus-Samuel"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 345’010"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "BKW Management AG",
+    "aliases": [
+     "B13 Management GmbH",
+     "SWISS RE MANAGEMENT LTD.",
+     "Swiss Re Management Ltd",
+     "Swiss Re Management Ltd."
+    ],
+    "channels": [
+     "fund",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Martin Candinas"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 30’132",
+     "CHF 100’266",
+     "CHF 512’800",
+     "CHF 86’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Casafair",
+    "aliases": [
+     "Casafair Schweiz"
+    ],
+    "channels": [
+     "access",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Ursula Zybach"
+    ],
+    "pass_sponsored_by": [
+     "Zybach Ursula"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Cemsuisse",
+    "aliases": [
+     "Cemsuisse Verband der Schweizerischen Cementindustrie, Bern",
+     "CEMSUISSE"
+    ],
+    "channels": [
+     "access",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Gerhard Pfister"
+    ],
+    "pass_sponsored_by": [
+     "Meier Andreas",
+     "Nause Reto"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Chambre vaudoise immobilière",
+    "aliases": [
+     "Chambre immobilière valaisanne",
+     "CVI Chambre vaudoise immobilière",
+     "Chambre genevoise immobilière"
+    ],
+    "channels": [
+     "fund",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Benjamin Roduit",
+     "Olivier Feller"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 400’000",
+     "CHF 50’000",
+     "CHF 34’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "CIVIVA",
+    "aliases": [
+     "CIVIVA Schweizerischer Zivildienstverband"
+    ],
+    "channels": [
+     "access",
+     "convene"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Schlatter Marionna"
+    ],
+    "groups_convened": [
+     "Zivildienst"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   },
+   {
+    "type": "canton or state body",
+    "organisation": "Die Junge Mitte Kanton Luzern",
+    "aliases": [
+     "Die Mitte Kanton Luzern (Kantonalbeitrag)"
+    ],
+    "channels": [
+     "access",
+     "fund"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [
+     "Wismer-Felder Priska"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 20’494"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "EIT.swiss",
+    "aliases": [
+     "eit.swiss"
+    ],
+    "channels": [
+     "convene",
+     "fund"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [],
+    "pass_sponsored_by": [],
+    "groups_convened": [
+     "Berufsbildung"
+    ],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 50’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "Elektra Baselland (EBL), Liestal",
+    "aliases": [
+     "EBL (Genossenschaft Elektra Baselland)"
+    ],
+    "channels": [
+     "fund",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Thomas de Courten"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 50’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "enalpin AG",
+    "aliases": [
+     "EnAlpin AG, Visp"
+    ],
+    "channels": [
+     "fund",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Philipp Matthias Bregy"
+    ],
+    "pass_sponsored_by": [],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [
+     "CHF 30’000"
+    ],
+    "argued_with_in": null
+   },
+   {
+    "type": "interest body",
+    "organisation": "EXPERTsuisse",
+    "aliases": [
+     "EXPERTsuisse, Zürich",
+     "EXPERTsuisse, Public Affairs Ausschuss",
+     "EXPERTsuisse, Direktor"
+    ],
+    "channels": [
+     "access",
+     "pay"
+    ],
+    "channel_count": 2,
+    "paid_mandates_with": [
+     "Erich Ettlin",
+     "Patricia von Falkenstein",
+     "Paolo Pamini",
+     "Beat Walti",
+     "Martin Schmid",
+     "Thomas Aeschi",
+     "Pirmin Schwander"
+    ],
+    "pass_sponsored_by": [
+     "Pamini Paolo"
+    ],
+    "groups_convened": [],
+    "consultation_standing": null,
+    "disclosed_contributions": [],
+    "argued_with_in": null
+   }
+  ]
+ },
+ "caveats": [
+  "This counts CHANNELS, not influence. Holding four lawful routes into the process is not evidence that any of them was used, or that using them changed anything. No register records outcomes.",
+  "Every channel here is lawful, ordinary, and published by the state. The point of the count is that no register joins to any other, so the total is not visible anywhere — not that any individual entitlement is improper.",
+  "Organisation names are matched with a deliberately conservative rule (scripts/lib/orgmatch.mjs). A body appearing under two sufficiently different names is counted as two bodies, so channel counts UNDER-state and never over-state.",
+  "The \"invited\" channel uses a threshold of 20 consultations to separate a standing place on the addressee lists from a one-off invitation. The threshold is a judgement; the underlying counts are published in participation.json.",
+  "The \"answered\" channel rests on the engagement measure, which counts mentions and cannot distinguish agreement from rejection.",
+  "The money channel only exists from 2023, when federal disclosure rules came into force, and only above the statutory thresholds. An organisation that funded politics before then, or funds it in amounts below CHF 15,000, holds this door without appearing to.",
+  "Coverage differs sharply between channels: the pass and group registers are current snapshots, the consultation data spans thirty years. An organisation active in the 1990s and gone today can score on invitation without holding any current channel.",
+  "Absence means nothing. A body with one channel may simply be matched under a name the other registers spell differently."
+ ],
+ "sources": {
+  "interests": "https://ws.parlament.ch/odata.svc/PersonInterest",
+  "passes": "https://www.parlament.ch/centers/documents/de/zutrittsberechtigte-nr.pdf",
+  "groups": "https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf",
+  "consultations": "https://fedlex.data.admin.ch",
+  "finance": "https://politikfinanzierung.efk.admin.ch"
+ }
+}

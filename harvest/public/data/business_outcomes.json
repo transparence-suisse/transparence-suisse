@@ -1,0 +1,187 @@
+{
+ "schema": "evidence-layer/business-outcomes@1",
+ "generated_at": "2026-09-11T12:02:38.964Z",
+ "question": "How does parliamentary business actually end — and how much of it dies quietly rather than in a recorded decision?",
+ "result": "NEGATIVE — the question cannot be answered from this field. BusinessStatus is effectively CONSTANT: across ~67,000 businesses only two codes occur and both are labelled \"Erledigt\" (completed), covering 62,960 of them. Whether a motion was adopted, rejected, withdrawn or written off is simply not carried there; it lives in free-text fields such as Proceedings, or in the resolution records. The instrument-type counts below are sound and useful as reference (15,855 interpellations, 11,838 motions, 5,496 postulates, 2,861 parliamentary initiatives), but the mortality profile this script was written to produce is not obtainable this way. Recorded so the attempt is not repeated.",
+ "method": "Counts obtained by probing each (BusinessType, BusinessStatus) cell with $inlinecount. The Business entity rejects deep $skip paging, so the corpus is never downloaded.",
+ "reproducibility": "Recomputable from the parlament.ch OData Business entity; every cell is one countable query.",
+ "coverage": {
+  "status_codes_found": 2,
+  "type_codes_found": 13,
+  "cross_cells": 8
+ },
+ "caveats": [
+  "Status vocabulary is the parliament's own; \"Erledigt\" (completed) covers several distinct endings and is not by itself informative about how a proposal fared.",
+  "Counts are current-state: a business shows its latest status, not its full path.",
+  "No inference about WHY anything ended is made or possible from this data."
+ ],
+ "status_vocabulary": [
+  {
+   "code": 229,
+   "text": "Erledigt",
+   "businesses": 62960
+  },
+  {
+   "code": 27,
+   "text": "Erledigt",
+   "businesses": 1
+  }
+ ],
+ "type_vocabulary": [
+  {
+   "code": 8,
+   "name": "Interpellation",
+   "businesses": 17258
+  },
+  {
+   "code": 14,
+   "name": "Fragestunde. Frage",
+   "businesses": 17078
+  },
+  {
+   "code": 5,
+   "name": "Motion",
+   "businesses": 13513
+  },
+  {
+   "code": 6,
+   "name": "Postulat",
+   "businesses": 6269
+  },
+  {
+   "code": 4,
+   "name": "Parlamentarische Initiative",
+   "businesses": 3075
+  },
+  {
+   "code": 1,
+   "name": "Geschäft des Bundesrates",
+   "businesses": 2762
+  },
+  {
+   "code": 12,
+   "name": "Einfache Anfrage",
+   "businesses": 1254
+  },
+  {
+   "code": 10,
+   "name": "Petition",
+   "businesses": 1166
+  },
+  {
+   "code": 2,
+   "name": "Geschäft des Parlaments",
+   "businesses": 905
+  },
+  {
+   "code": 3,
+   "name": "Standesinitiative",
+   "businesses": 698
+  },
+  {
+   "code": 9,
+   "name": "Dringliche Interpellation",
+   "businesses": 453
+  },
+  {
+   "code": 13,
+   "name": "Dringliche Einfache Anfrage",
+   "businesses": 202
+  },
+  {
+   "code": 7,
+   "name": "Empfehlung",
+   "businesses": 139
+  }
+ ],
+ "outcomes_by_instrument": [
+  {
+   "type": "Interpellation",
+   "total": 15855,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 15855,
+     "share_pct": 100
+    }
+   ]
+  },
+  {
+   "type": "Motion",
+   "total": 11838,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 11838,
+     "share_pct": 100
+    }
+   ]
+  },
+  {
+   "type": "Postulat",
+   "total": 5496,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 5496,
+     "share_pct": 100
+    }
+   ]
+  },
+  {
+   "type": "Parlamentarische Initiative",
+   "total": 2861,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 2861,
+     "share_pct": 100
+    }
+   ]
+  },
+  {
+   "type": "Einfache Anfrage",
+   "total": 1254,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 1254,
+     "share_pct": 100
+    }
+   ]
+  },
+  {
+   "type": "Standesinitiative",
+   "total": 632,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 632,
+     "share_pct": 100
+    }
+   ]
+  },
+  {
+   "type": "Dringliche Interpellation",
+   "total": 453,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 453,
+     "share_pct": 100
+    }
+   ]
+  },
+  {
+   "type": "Dringliche Einfache Anfrage",
+   "total": 202,
+   "outcomes": [
+    {
+     "status": "Erledigt",
+     "businesses": 202,
+     "share_pct": 100
+    }
+   ]
+  }
+ ]
+}

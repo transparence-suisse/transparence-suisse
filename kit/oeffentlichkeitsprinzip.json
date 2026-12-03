@@ -1,0 +1,1216 @@
+{
+  "_about": "Öffentlichkeitsprinzip in den 26 Kantonen. Jedes Feld nennt die amtliche Quelle. status: geprueft (im amtlichen Text oder auf der Amtsseite gelesen), teilweise_verifiziert (Quelle nur indirekt oder nicht abrufbar), keine_regel_gefunden (Gesetzestext gelesen, die Regel kommt nicht vor), nicht_verifiziert (wert null). Kein Feld wurde geraten.",
+  "stand": "2026-12-01",
+  "hinweise": [
+    "Alle 26 Kantone haben eine Regelung zum Zugang zu amtlichen Dokumenten; ein Kanton ohne Gesetz wurde nicht gefunden. Schaffhausen regelt den Zugang im Organisationsgesetz, Luzern im Organisationsgesetz (Titel 5a).",
+    "Nidwalden: Gesetz am 2025-11-26 beschlossen, Inkraftsetzung nicht verifiziert.",
+    "Graubünden: Gemeinden nicht erfasst. Uri: Gemeinden seit 2026-01-01 erfasst.",
+    "Zürich: Totalrevision verabschiedet, laut Kanton Inkrafttreten im Juli 2027 (vorläufig).",
+    "Das Kit ist keine Rechtsberatung. Vor einem Gesuch den aktuellen Text in der verlinkten Gesetzessammlung prüfen.",
+    "Weitere Quelle zur Orientierung (kein amtlicher Text): Verein öffentlichkeitsgesetz.ch (Jahresbericht 2025 nennt Nidwalden als letzten Kanton mit neuem Gesetz)."
+  ],
+  "kantone": [
+    {
+      "kanton": "AG",
+      "name": "Aargau",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen",
+        "abkuerzung": "IDAG",
+        "systematische_nummer": "SAR 150.700",
+        "beschlossen": "2006-10-24",
+        "in_kraft": "2008-07-01",
+        "text_url": "https://gesetzessammlungen.ag.ch/app/de/texts_of_law/150.700",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/1371/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://gesetzessammlungen.ag.ch/app/de/texts_of_law/150.700",
+        "hinweis": "Textfassung enthält kein Wort 'Gemeinde' in der geprüften Ausgabe; Geltung für Gemeinden nicht amtlich verifiziert."
+      },
+      "gebuehren": {
+        "wert": "Angemessene Gebühr kann in den im Gesetz aufgezählten Fällen erhoben werden (Abschnitt 'Kosten und Gebühren').",
+        "status": "geprueft",
+        "quelle": "https://gesetzessammlungen.ag.ch/app/de/texts_of_law/150.700"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://gesetzessammlungen.ag.ch/app/de/texts_of_law/150.700",
+        "hinweis": "Keine zahlenmässige Frist für die Entscheidung gefunden. Frist 30 Tage ab Mitteilung, um eine anfechtbare Verfügung zu verlangen."
+      },
+      "beauftragte": {
+        "wert": "Beauftragte für Öffentlichkeit und Datenschutz (ÖDB)",
+        "url": "https://www.ag.ch/de/ueber-uns/verwaltung/unabhaengige-fachorgane/beauftragte-fuer-oeffentlichkeit-und-datenschutz-(oedb)",
+        "rolle": "Vermittlung zwischen Behörden und Privaten, Empfehlungen (Amtsseite)",
+        "status": "geprueft",
+        "quelle": "https://www.ag.ch/de/ueber-uns/verwaltung/unabhaengige-fachorgane/beauftragte-fuer-oeffentlichkeit-und-datenschutz-(oedb)"
+      },
+      "rechtsweg": {
+        "wert": "Anfechtbare Verfügung innert 30 Tagen nach der Mitteilung der Behörde verlangen",
+        "status": "geprueft",
+        "quelle": "https://gesetzessammlungen.ag.ch/app/de/texts_of_law/150.700"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "AI",
+      "name": "Appenzell Innerrhoden",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Datenschutz-, Informations- und Archivgesetz",
+        "abkuerzung": "DIAG",
+        "systematische_nummer": "GS 172.800",
+        "beschlossen": "2019-04-28",
+        "in_kraft": "2020-01-01",
+        "text_url": "https://ai.clex.ch/app/de/texts_of_law/172.800",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/1199/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://ai.clex.ch/app/de/texts_of_law/172.800",
+        "hinweis": "Gilt für Kanton, Bezirke, Gemeinden, öffentlich-rechtliche Korporationen (Art. 2)."
+      },
+      "gebuehren": {
+        "wert": "Gebühren nach Arbeits- und Materialaufwand und Barauslagen; in aufgezählten Fällen keine Gebühren (Abschnitt 'Gebühren').",
+        "status": "geprueft",
+        "quelle": "https://ai.clex.ch/app/de/texts_of_law/172.800"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://ai.clex.ch/app/de/texts_of_law/172.800",
+        "hinweis": "Keine Frist für den Entscheid gefunden."
+      },
+      "beauftragte": {
+        "wert": "Datenschutzbeauftragter des Kantons Appenzell Innerrhoden",
+        "url": "https://www.ai.ch/verwaltung/justiz-polizei-und-militaerdepartement/datenschutzbeauftragter",
+        "rolle": "Einigungsverfahren bei verweigertem Zugang, Antrag innert 30 Tagen (Gesetzestext); die Amtsseite erwähnt dies nicht",
+        "status": "geprueft",
+        "quelle": "https://ai.clex.ch/app/de/texts_of_law/172.800"
+      },
+      "rechtsweg": {
+        "wert": "Einigungsverfahren beim Datenschutzbeauftragten innert 30 Tagen nach Verweigerung; danach Verfügung auf einfaches schriftliches Verlangen",
+        "status": "geprueft",
+        "quelle": "https://ai.clex.ch/app/de/texts_of_law/172.800"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "AR",
+      "name": "Appenzell Ausserrhoden",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über Information und Akteneinsicht",
+        "abkuerzung": "Informationsgesetz",
+        "systematische_nummer": "bGS 133.1",
+        "beschlossen": "1996-04-28",
+        "in_kraft": "1996-05-01",
+        "text_url": "https://ar.clex.ch/app/de/texts_of_law/133.1",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/2340/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://ar.clex.ch/app/de/texts_of_law/133.1",
+        "hinweis": "Gilt für Behörden und Organe des Kantons, der Gemeinden und von Gemeindeverbindungen. Sitzungen der Gemeinderäte sind nicht öffentlich."
+      },
+      "gebuehren": {
+        "wert": "Für besonderen Aufwand kann eine Gebühr erhoben werden.",
+        "status": "geprueft",
+        "quelle": "https://ar.clex.ch/app/de/texts_of_law/133.1"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://ar.clex.ch/app/de/texts_of_law/133.1",
+        "hinweis": "Keine Frist für den Entscheid gefunden."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://ar.clex.ch/app/de/texts_of_law/133.1",
+        "hinweis": "Im Gesetzestext ist keine Beauftragte oder Schlichtungsstelle genannt."
+      },
+      "rechtsweg": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://ar.clex.ch/app/de/texts_of_law/133.1",
+        "hinweis": "Nur gefunden: Verfügungen von Organen des Kantonsrates können innert 20 Tagen an den Kantonsrat weitergezogen werden."
+      },
+      "hinweis": "Voraussetzungen des Zugangs (z.B. berechtigtes Interesse) im Gesetzestext nicht geprüft."
+    },
+    {
+      "kanton": "BE",
+      "name": "Bern",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information und die Medienförderung",
+        "abkuerzung": "IMG",
+        "systematische_nummer": "BSG 107.1",
+        "beschlossen": "1993-11-02",
+        "in_kraft": "1995-01-01",
+        "text_url": "https://www.belex.sites.be.ch/app/de/texts_of_law/107.1",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/23090/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.belex.sites.be.ch/app/de/texts_of_law/107.1",
+        "hinweis": "Gilt für alle Behörden des Kantons, der Gemeinden und der Landeskirchen."
+      },
+      "gebuehren": {
+        "wert": "Die Behörde kann für besonderen Aufwand eine Gebühr erheben.",
+        "status": "geprueft",
+        "quelle": "https://www.belex.sites.be.ch/app/de/texts_of_law/107.1"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.belex.sites.be.ch/app/de/texts_of_law/107.1",
+        "hinweis": "Keine Frist im Gesetzestext gefunden."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.belex.sites.be.ch/app/de/texts_of_law/107.1",
+        "hinweis": "Im IMG ist keine Beauftragte oder Schlichtungsstelle genannt."
+      },
+      "rechtsweg": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://www.belex.sites.be.ch/app/de/texts_of_law/107.1"
+      },
+      "hinweis": "Aktuelle Version des Gesetzes seit 2026-09-01 laut Gesetzessammlung."
+    },
+    {
+      "kanton": "BL",
+      "name": "Basel-Landschaft",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz)",
+        "abkuerzung": "IDG",
+        "systematische_nummer": "SGS 162",
+        "beschlossen": "2011-02-10",
+        "in_kraft": "2013-01-01",
+        "text_url": "https://bl.clex.ch/app/de/texts_of_law/162",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/3003/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://bl.clex.ch/app/de/texts_of_law/162",
+        "hinweis": "Organisationseinheiten des Kantons und der Gemeinden, die eine öffentliche Aufgabe erfüllen."
+      },
+      "gebuehren": {
+        "wert": "In der Regel keine Gebühren; angemessene Gebühr nach Aufwand kann erhoben werden, nie für eigene Personendaten; Gebührentarif durch den Regierungsrat.",
+        "status": "geprueft",
+        "quelle": "https://bl.clex.ch/app/de/texts_of_law/162"
+      },
+      "antwortfrist": {
+        "wert": "30 Tage nach Eingang des Gesuchs",
+        "status": "geprueft",
+        "quelle": "https://bl.clex.ch/app/de/texts_of_law/162"
+      },
+      "beauftragte": {
+        "wert": "Aufsichtsstelle Datenschutz Basel-Landschaft (kantonale Datenschutzbeauftragte)",
+        "url": "https://www.baselland.ch/politik-und-behorden/besondere-behoerden/datenschutz/",
+        "rolle": "Beratung und Vermittlung (Aussage der Webseite laut Suchtreffer; Seite war beim Abruf nicht erreichbar)",
+        "status": "teilweise_verifiziert",
+        "quelle": "https://www.baselland.ch/politik-und-behorden/besondere-behoerden/datenschutz/"
+      },
+      "rechtsweg": {
+        "wert": "Anfechtbare Verfügung innert 30 Tagen nach Eingang der Mitteilung verlangen",
+        "status": "geprueft",
+        "quelle": "https://bl.clex.ch/app/de/texts_of_law/162"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "BS",
+      "name": "Basel-Stadt",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz)",
+        "abkuerzung": "IDG",
+        "systematische_nummer": "SG 153.260",
+        "beschlossen": "2010-06-09",
+        "in_kraft": "2012-01-01",
+        "text_url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/153.260",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/32090/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/153.260",
+        "hinweis": "Organisationseinheiten des Kantons und der Gemeinden, die eine öffentliche Aufgabe erfüllen."
+      },
+      "gebuehren": {
+        "wert": "In der Regel keine Gebühren; angemessene Gebühr nach Aufwand kann erhoben werden, nie für eigene Personendaten; Gebührentarif durch den Regierungsrat.",
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/153.260"
+      },
+      "antwortfrist": {
+        "wert": "30 Tage nach Eingang des Gesuchs",
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/153.260"
+      },
+      "beauftragte": {
+        "wert": "Datenschutzbeauftragte des Kantons Basel-Stadt",
+        "url": "https://www.bs.ch/datenschutzbeauftragte",
+        "rolle": "Aufsichtsstelle für Datenschutz und Öffentlichkeitsprinzip, berät; Vermittlung auf der Amtsseite nicht erwähnt",
+        "status": "geprueft",
+        "quelle": "https://www.bs.ch/datenschutzbeauftragte"
+      },
+      "rechtsweg": {
+        "wert": "Anfechtbare Verfügung innert 30 Tagen nach Eingang der Mitteilung verlangen",
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/153.260"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "FR",
+      "name": "Freiburg",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information und den Zugang zu Dokumenten",
+        "abkuerzung": "InfoG",
+        "systematische_nummer": "SGF 17.5",
+        "beschlossen": "2009-09-09",
+        "in_kraft": "2011-01-01",
+        "text_url": "https://bdlf.fr.ch/app/de/texts_of_law/17.5",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/6424/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://bdlf.fr.ch/app/de/texts_of_law/17.5",
+        "hinweis": "Organe des Staates, der Gemeinden und der übrigen juristischen Personen des öffentlichen Rechts (Art. 2)."
+      },
+      "gebuehren": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://bdlf.fr.ch/app/de/texts_of_law/17.5",
+        "hinweis": "Abschnitt 'Unentgeltlichkeit und Gebühren' vorhanden, Wortlaut nicht ausgelesen."
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://bdlf.fr.ch/app/de/texts_of_law/17.5",
+        "hinweis": "Text nennt eine 'der Natur der Angelegenheit angemessene Frist, in der Regel höchstens 30 Tage' ohne verifizierte Zuordnung zum Gesuch."
+      },
+      "beauftragte": {
+        "wert": "Kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation (ÖDSMB)",
+        "url": "https://www.fr.ch/de/sk/oedsb",
+        "rolle": "Schlichtung; Schlichtungsantrag innert 30 Tagen nach der Stellungnahme des öffentlichen Organs, danach schriftliche Empfehlung (Gesetzestext)",
+        "status": "geprueft",
+        "quelle": "https://bdlf.fr.ch/app/de/texts_of_law/17.5"
+      },
+      "rechtsweg": {
+        "wert": "Schlichtungsantrag innert 30 Tagen nach der Stellungnahme der Behörde",
+        "status": "geprueft",
+        "quelle": "https://bdlf.fr.ch/app/de/texts_of_law/17.5"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "GE",
+      "name": "Genf",
+      "sprache": "fr",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Loi sur l'information du public, l'accès aux documents et la protection des données personnelles",
+        "abkuerzung": "LIPAD",
+        "systematische_nummer": "rs GE A 2 08",
+        "beschlossen": "2001-10-05",
+        "in_kraft": "2002-03-01",
+        "text_url": "https://silgeneve.ch/legis/data/rsg_a2_08.htm",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://silgeneve.ch/legis/data/rsg_a2_08.htm",
+        "hinweis": "Art. 3 Abs. 1 lit. b: Gemeinden, ihre Verwaltungen und abhängige Kommissionen."
+      },
+      "gebuehren": {
+        "wert": "Zugangsverfahren gratis (Art. 28 Abs. 7); Conseil d'Etat kann Emolumente für Papierkopien vorsehen; Mediation gratis (Art. 30 Abs. 6).",
+        "status": "geprueft",
+        "quelle": "https://silgeneve.ch/legis/data/rsg_a2_08.htm"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://silgeneve.ch/legis/data/rsg_a2_08.htm",
+        "hinweis": "Art. 28 Abs. 2: 'rapidement', keine Tageszahl. Mediationsantrag innert 10 Tagen (Art. 30 Abs. 2)."
+      },
+      "beauftragte": {
+        "wert": "Préposé cantonal à la protection des données et à la transparence (PPDT)",
+        "url": "https://www.ge.ch/organisation/protection-donnees-transparence",
+        "rolle": "Kostenlose Mediation, danach Empfehlung; Institution entscheidet innert 10 Tagen (Art. 30)",
+        "status": "geprueft",
+        "quelle": "https://silgeneve.ch/legis/data/rsg_a2_08.htm"
+      },
+      "rechtsweg": {
+        "wert": "Mediationsantrag beim Préposé innert 10 Tagen nach schriftlicher Bestätigung der Institution (Art. 30 Abs. 2)",
+        "status": "geprueft",
+        "quelle": "https://silgeneve.ch/legis/data/rsg_a2_08.htm"
+      },
+      "hinweis": "Änderungsgesetz L 13347 (Stand Gesetz 2025-01-11 laut Gesetzessammlung); Inkrafttreten von Änderungen nicht einzeln geprüft."
+    },
+    {
+      "kanton": "GL",
+      "name": "Glarus",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen",
+        "abkuerzung": "IDAG",
+        "systematische_nummer": "GS I F/1",
+        "beschlossen": "2021-09-05",
+        "in_kraft": "2023-01-01",
+        "text_url": "https://gesetze.gl.ch/app/de/texts_of_law/I%20F%2F1",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://gesetze.gl.ch/app/de/texts_of_law/I%20F%2F1",
+        "hinweis": "Behörden, Verwaltungen und Kommissionen des Kantons und der Gemeinden."
+      },
+      "gebuehren": {
+        "wert": "Angemessene Gebühr kann in aufgezählten Fällen erhoben werden; Höhe nach Kostenverordnung.",
+        "status": "geprueft",
+        "quelle": "https://gesetze.gl.ch/app/de/texts_of_law/I%20F%2F1"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://gesetze.gl.ch/app/de/texts_of_law/I%20F%2F1",
+        "hinweis": "Keine Frist für den Entscheid gefunden; 30 Tage nach Mitteilung, um einen anfechtbaren Entscheid zu verlangen."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://gesetze.gl.ch/app/de/texts_of_law/I%20F%2F1",
+        "hinweis": "Im Gesetzestext keine Beauftragte für den Zugang genannt."
+      },
+      "rechtsweg": {
+        "wert": "Anfechtbaren Entscheid innert 30 Tagen nach der Mitteilung verlangen",
+        "status": "geprueft",
+        "quelle": "https://gesetze.gl.ch/app/de/texts_of_law/I%20F%2F1"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "GR",
+      "name": "Graubünden",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über das Öffentlichkeitsprinzip (Öffentlichkeitsgesetz)",
+        "abkuerzung": "Öffentlichkeitsgesetz",
+        "systematische_nummer": "BR 171.000",
+        "beschlossen": "2016-04-19",
+        "in_kraft": "2016-11-01",
+        "text_url": "https://www.gr-lex.gr.ch/app/de/texts_of_law/171.000",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": false,
+        "status": "geprueft",
+        "quelle": "https://www.gr-lex.gr.ch/app/de/texts_of_law/171.000",
+        "hinweis": "Gesetzestext enthält keinen Bezug auf Gemeinden; auch der Verein öffentlichkeitsgesetz.ch nennt Graubünden als einzigen Kanton, in dem Gemeinden ausgenommen sind. Einzelne Gemeinden haben das Prinzip freiwillig übernommen (nicht amtlich geprüft)."
+      },
+      "gebuehren": {
+        "wert": "Gebühr nur bei erheblichem Aufwand; sonst gebührenfrei.",
+        "status": "geprueft",
+        "quelle": "https://www.gr-lex.gr.ch/app/de/texts_of_law/171.000"
+      },
+      "antwortfrist": {
+        "wert": "Möglichst rasch, in der Regel spätestens innert 30 Tagen seit Eingang des Gesuchs",
+        "status": "geprueft",
+        "quelle": "https://www.gr-lex.gr.ch/app/de/texts_of_law/171.000"
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.gr-lex.gr.ch/app/de/texts_of_law/171.000",
+        "hinweis": "Im Gesetzestext keine Beauftragte oder Schlichtungsstelle genannt."
+      },
+      "rechtsweg": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://www.gr-lex.gr.ch/app/de/texts_of_law/171.000"
+      },
+      "hinweis": "Gemeinden: kommunale Reglemente prüfen (Gemeinde-Website)."
+    },
+    {
+      "kanton": "JU",
+      "name": "Jura",
+      "sprache": "fr",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel",
+        "abkuerzung": "CPDT-JUNE",
+        "systematische_nummer": "RSJU 170.41",
+        "beschlossen": "2012-05-09",
+        "in_kraft": "2022-10-01",
+        "text_url": "https://rsju.jura.ch/fr/viewdocument.html?idn=20015&id=34210",
+        "weitere_quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557",
+        "hinweis": "Art. 2 lit. b: Gemeinden und von ihnen abhängige Organe."
+      },
+      "gebuehren": {
+        "wert": "Ausübung der Rechte ist gratis (Art. 81 Abs. 1); Gebühren und Auslagen in aufgezählten Fällen (Abs. 2-3).",
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557",
+        "hinweis": "Art. 76: 'avec diligence et rapidité', keine Tageszahl."
+      },
+      "beauftragte": {
+        "wert": "Préposé à la protection des données et à la transparence Jura-Neuchâtel (PPDT-JUNE)",
+        "url": "https://www.ppdt-june.ch/",
+        "rolle": "Schlichtung (Art. 40-41); bei Scheitern entscheidet die Kommission (Art. 42)",
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "rechtsweg": {
+        "wert": "Schlichtung beim Préposé, danach Weiterleitung an die Kommission zum Entscheid",
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "hinweis": "Gemeinsamer Staatsvertrag Jura/Neuchâtel; Fassung in Kraft seit 2022-10-01 (Datum der Ursprungsfassung: 2013-01-01)."
+    },
+    {
+      "kanton": "NE",
+      "name": "Neuenburg",
+      "sprache": "fr",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel",
+        "abkuerzung": "CPDT-JUNE",
+        "systematische_nummer": "RSN 150.30",
+        "beschlossen": "2012-05-09",
+        "in_kraft": "2022-10-01",
+        "text_url": "http://rsn.ne.ch/DATA/program/books/rsne/htm/150.30.htm",
+        "weitere_quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557",
+        "hinweis": "Art. 2 lit. b: Gemeinden und von ihnen abhängige Organe."
+      },
+      "gebuehren": {
+        "wert": "Ausübung der Rechte ist gratis (Art. 81 Abs. 1); Gebühren und Auslagen in aufgezählten Fällen (Abs. 2-3).",
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557",
+        "hinweis": "Art. 76: 'avec diligence et rapidité', keine Tageszahl."
+      },
+      "beauftragte": {
+        "wert": "Préposé à la protection des données et à la transparence Jura-Neuchâtel (PPDT-JUNE)",
+        "url": "https://www.ppdt-june.ch/",
+        "rolle": "Schlichtung (Art. 40-41); bei Scheitern entscheidet die Kommission (Art. 42)",
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "rechtsweg": {
+        "wert": "Schlichtung beim Préposé, danach Weiterleitung an die Kommission zum Entscheid",
+        "status": "geprueft",
+        "quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
+      },
+      "hinweis": "Gemeinsamer Staatsvertrag Jura/Neuchâtel."
+    },
+    {
+      "kanton": "LU",
+      "name": "Luzern",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz), Titel 5a 'Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip'",
+        "abkuerzung": "OG §§ 68a-68h",
+        "systematische_nummer": "SRL 20",
+        "beschlossen": "1995-03-13",
+        "in_kraft": null,
+        "text_url": "https://srl.lu.ch/app/de/texts_of_law/20",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://srl.lu.ch/app/de/texts_of_law/20",
+        "hinweis": "§§ 68a-68h betreffen die Verwaltungsorgane des Kantons (§ 68h: kantonale Aufgaben). Regelung für Gemeinden nicht verifiziert; der Verein nennt eine Übergangsfrist, die hier nicht amtlich bestätigt ist."
+      },
+      "gebuehren": {
+        "wert": "Für erheblichen Aufwand können Gebühren erhoben werden; vorgängiger Hinweis auf die Gebührenpflicht (§ 68e Abs. 4).",
+        "status": "geprueft",
+        "quelle": "https://srl.lu.ch/app/de/texts_of_law/20"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://srl.lu.ch/app/de/texts_of_law/20",
+        "hinweis": "§ 68f Abs. 5: 'raschen Verfahren', keine Tageszahl. 10 Tage ab Mitteilung, um einen beschwerdefähigen Entscheid zu verlangen (§ 68f Abs. 3)."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://srl.lu.ch/app/de/texts_of_law/20",
+        "hinweis": "Im Titel 5a keine Beauftragte genannt."
+      },
+      "rechtsweg": {
+        "wert": "Beschwerdefähigen Entscheid innert 10 Tagen verlangen; Verwaltungsgerichtsbeschwerde beim Kantonsgericht (§ 68g)",
+        "status": "geprueft",
+        "quelle": "https://srl.lu.ch/app/de/texts_of_law/20"
+      },
+      "hinweis": "Öffentlichkeitsprinzip in Kraft seit 2025-06-01 laut Verein öffentlichkeitsgesetz.ch; das Datum konnte in der Gesetzessammlung nicht verifiziert werden. Dokumente von Entscheiden, die noch nicht gefällt sind, sowie Protokolle nichtöffentlicher Sitzungen sind vom Zugang ausgenommen (§ 68c)."
+    },
+    {
+      "kanton": "NW",
+      "name": "Nidwalden",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "beschlossen_inkraftsetzung_nicht_verifiziert",
+        "titel": "Gesetz über das Öffentlichkeitsprinzip (Kantonales Öffentlichkeitsgesetz)",
+        "abkuerzung": "kÖG",
+        "systematische_nummer": "NG 232.3",
+        "beschlossen": "2025-11-26",
+        "in_kraft": null,
+        "text_url": "https://www.nw.ch/_docn/434921/10_NG_232.3_Landrat_definitiv.pdf",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.nw.ch/_docn/434921/10_NG_232.3_Landrat_definitiv.pdf",
+        "hinweis": "Art. 2 Abs. 1 Ziff. 4: kommunale Behörden und Gemeindeverbände (ohne Kommissionen)."
+      },
+      "gebuehren": {
+        "wert": "Gebühren nach Zeitaufwand; Verfahren ohne besonderen Aufwand kostenlos; Kostenvorschuss, wenn die Gebühr Fr. 200 übersteigt (Art. 14).",
+        "status": "geprueft",
+        "quelle": "https://www.nw.ch/_docn/434921/10_NG_232.3_Landrat_definitiv.pdf"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.nw.ch/_docn/434921/10_NG_232.3_Landrat_definitiv.pdf",
+        "hinweis": "Art. 15: 'ohne Verzögerung', keine Tageszahl."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.nw.ch/_docn/434921/10_NG_232.3_Landrat_definitiv.pdf",
+        "hinweis": "Im Gesetz keine Beauftragte für den Zugang gefunden. Die gemeinsame Datenschutzstelle SZ/OW/NW (kdsb.ch) wird in diesem Gesetz nicht genannt."
+      },
+      "rechtsweg": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://www.nw.ch/_docn/434921/10_NG_232.3_Landrat_definitiv.pdf"
+      },
+      "hinweis": "Vom Landrat am 2025-11-26 beschlossen; fakultatives Referendum vorbehalten; Regierungsrat legt Inkrafttreten fest. Ob das Gesetz in Kraft ist, wurde nicht verifiziert."
+    },
+    {
+      "kanton": "OW",
+      "name": "Obwalden",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über das Öffentlichkeitsprinzip (Öffentlichkeitsgesetz)",
+        "abkuerzung": "OeG",
+        "systematische_nummer": "GDB 131.3",
+        "beschlossen": "2022-12-01",
+        "in_kraft": "2023-03-01",
+        "text_url": "https://gdb.ow.ch/app/de/texts_of_law/131.3",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://gdb.ow.ch/app/de/texts_of_law/131.3",
+        "hinweis": "Gemeinderäte, kommunale Kommissionen und Verwaltungen, Zweck- und Gemeindeverbände."
+      },
+      "gebuehren": {
+        "wert": "Kostendeckende Gebühren bei nicht unerheblichem Aufwand und bei regelmässig wiederholten Gesuchen; vorgängige Information.",
+        "status": "geprueft",
+        "quelle": "https://gdb.ow.ch/app/de/texts_of_law/131.3"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://gdb.ow.ch/app/de/texts_of_law/131.3",
+        "hinweis": "Keine Frist für den Entscheid gefunden."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://gdb.ow.ch/app/de/texts_of_law/131.3",
+        "hinweis": "Im Gesetzestext keine Beauftragte genannt."
+      },
+      "rechtsweg": {
+        "wert": "Verfügung verlangen; Beschwerde innert 30 Tagen",
+        "status": "geprueft",
+        "quelle": "https://gdb.ow.ch/app/de/texts_of_law/131.3"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "SG",
+      "name": "St. Gallen",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Öffentlichkeitsgesetz",
+        "abkuerzung": "OeffG",
+        "systematische_nummer": "sGS 140.2",
+        "beschlossen": "2014-11-18",
+        "in_kraft": "2014-11-18",
+        "text_url": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/140.2",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/140.2",
+        "hinweis": "Gemeinden, selbständige öffentlich-rechtliche Gemeindeunternehmen, Gemeinde- und Zweckverbände."
+      },
+      "gebuehren": {
+        "wert": "Für das Verfahren können Gebühren erhoben werden; für Verfügungen sowie Rekurs- und Beschwerdeentscheide werden Gebühren erhoben.",
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/140.2"
+      },
+      "antwortfrist": {
+        "wert": "In der Regel innert 30 Tagen",
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/140.2"
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/140.2",
+        "hinweis": "Im Gesetzestext keine Beauftragte genannt."
+      },
+      "rechtsweg": {
+        "wert": "Verfügung innert 14 Tagen nach der schriftlichen Mitteilung verlangen",
+        "status": "geprueft",
+        "quelle": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/140.2"
+      },
+      "hinweis": "Datum 2014-11-18 = Datum laut Gesetzessammlung."
+    },
+    {
+      "kanton": "SH",
+      "name": "Schaffhausen",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Organisation der Regierungs- und Verwaltungstätigkeit (Organisationsgesetz), Abschnitt 1.2 'Information und Akteneinsicht'",
+        "abkuerzung": "OG",
+        "systematische_nummer": "SHR 172.100",
+        "beschlossen": "1985-02-18",
+        "in_kraft": null,
+        "text_url": "https://rechtsbuch.sh.ch/app/de/texts_of_law/172.100",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://rechtsbuch.sh.ch/app/de/texts_of_law/172.100",
+        "hinweis": "Persönlicher Geltungsbereich im geprüften Text nicht ausdrücklich definiert; Gemeinden nur in anderem Zusammenhang genannt."
+      },
+      "gebuehren": {
+        "wert": "Für besonderen Aufwand kann eine Gebühr erhoben werden.",
+        "status": "geprueft",
+        "quelle": "https://rechtsbuch.sh.ch/app/de/texts_of_law/172.100"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://rechtsbuch.sh.ch/app/de/texts_of_law/172.100",
+        "hinweis": "Keine Frist gefunden."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://rechtsbuch.sh.ch/app/de/texts_of_law/172.100",
+        "hinweis": "Im Gesetzestext keine Beauftragte genannt."
+      },
+      "rechtsweg": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://rechtsbuch.sh.ch/app/de/texts_of_law/172.100"
+      },
+      "hinweis": "Kein eigenes Öffentlichkeitsgesetz: Recht auf Einsicht in amtliche Akten im Organisationsgesetz; Fassung der Bestimmung in Kraft seit 2004-09-01. Gesuche sind schriftlich einzureichen."
+    },
+    {
+      "kanton": "SO",
+      "name": "Solothurn",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Informations- und Datenschutzgesetz",
+        "abkuerzung": "InfoDG",
+        "systematische_nummer": "BGS 114.1",
+        "beschlossen": "2001-02-21",
+        "in_kraft": "2003-01-01",
+        "text_url": "https://bgs.so.ch/app/de/texts_of_law/114.1",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://bgs.so.ch/app/de/texts_of_law/114.1",
+        "hinweis": "Behörden, Dienststellen und Kommissionen des Kantons und der Gemeinden."
+      },
+      "gebuehren": {
+        "wert": "Zugang, Schlichtungs- und Verfügungsverfahren grundsätzlich ohne Gebühren (§ 37); Vorbehalt in Abs. 2.",
+        "status": "geprueft",
+        "quelle": "https://bgs.so.ch/app/de/texts_of_law/114.1",
+        "hinweis": "Wortlaut von Abs. 2 nicht ausgelesen."
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://bgs.so.ch/app/de/texts_of_law/114.1",
+        "hinweis": "Keine Tageszahl für den Entscheid gefunden."
+      },
+      "beauftragte": {
+        "wert": "Beauftragte für Information und Datenschutz des Kantons Solothurn",
+        "url": "https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/",
+        "rolle": "Schlichtungsverfahren im Bereich Öffentlichkeitsprinzip, danach schriftliche Empfehlung (§ 36)",
+        "status": "geprueft",
+        "quelle": "https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/"
+      },
+      "rechtsweg": {
+        "wert": "Schriftlicher Schlichtungsantrag bei der Beauftragten; danach Verfügung",
+        "status": "geprueft",
+        "quelle": "https://bgs.so.ch/app/de/texts_of_law/114.1"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "SZ",
+      "name": "Schwyz",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz",
+        "abkuerzung": "ÖDSG",
+        "systematische_nummer": "SRSZ 140.410",
+        "beschlossen": "2007-05-23",
+        "in_kraft": null,
+        "text_url": "https://www.sz.ch/public/upload/assets/7255/140_410.pdf?fp=5",
+        "weitere_quelle": "https://www.lexfind.ch/fe/de/tol/16595/de"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.sz.ch/public/upload/assets/7255/140_410.pdf?fp=5",
+        "hinweis": "Öffentliche Organe des Kantons, der Bezirke und Gemeinden (§ 7); nicht für die gesetzgebenden Behörden inkl. Gemeindeversammlungen."
+      },
+      "gebuehren": {
+        "wert": "Gebühr nach Gebührenordnung, ausser bei geringem Aufwand; Schlichtung ohne Verfahrenskosten (§ 37).",
+        "status": "geprueft",
+        "quelle": "https://www.sz.ch/public/upload/assets/7255/140_410.pdf?fp=5"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.sz.ch/public/upload/assets/7255/140_410.pdf?fp=5",
+        "hinweis": "Keine Frist für den Entscheid gefunden."
+      },
+      "beauftragte": {
+        "wert": "Beauftragte Person für Öffentlichkeit und Datenschutz Schwyz/Obwalden/Nidwalden",
+        "url": "https://www.kdsb.ch",
+        "rolle": "Schlichtungsverfahren (§ 34), schriftliche Empfehlung",
+        "status": "geprueft",
+        "quelle": "https://www.sz.ch/public/upload/assets/7255/140_410.pdf?fp=5"
+      },
+      "rechtsweg": {
+        "wert": "Verfügung oder Schlichtungsverfahren innert 20 Tagen nach der Stellungnahme verlangen (§ 33 Abs. 3)",
+        "status": "geprueft",
+        "quelle": "https://www.sz.ch/public/upload/assets/7255/140_410.pdf?fp=5"
+      },
+      "hinweis": "Gesetzestext in der Fassung SRSZ 1.2.2021 gelesen."
+    },
+    {
+      "kanton": "TG",
+      "name": "Thurgau",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über das Öffentlichkeitsprinzip (Öffentlichkeitsgesetz)",
+        "abkuerzung": "ÖffG",
+        "systematische_nummer": "RB 170.6",
+        "beschlossen": "2022-02-16",
+        "in_kraft": "2022-06-01",
+        "text_url": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.6",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.6",
+        "hinweis": "Politische Gemeinden und Schulgemeinden."
+      },
+      "gebuehren": {
+        "wert": "Einsicht grundsätzlich kostenlos; bei erheblichem Aufwand angemessene Verfahrensgebühr, Kostenvorschuss möglich, vorgängige Information.",
+        "status": "geprueft",
+        "quelle": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.6"
+      },
+      "antwortfrist": {
+        "wert": "20 Tage; einmal um 20 Tage verlängerbar",
+        "status": "geprueft",
+        "quelle": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.6"
+      },
+      "beauftragte": {
+        "wert": "Datenschutz- und Öffentlichkeitsbeauftragter des Kantons Thurgau",
+        "url": "https://www.datenschutz-tg.ch/oe/",
+        "rolle": "Schlichtungsverfahren; Antrag innert 20 Tagen nach Stellungnahme, danach Empfehlung",
+        "status": "geprueft",
+        "quelle": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.6"
+      },
+      "rechtsweg": {
+        "wert": "Schlichtungsantrag innert 20 Tagen nach der Stellungnahme; danach Entscheid innert 20 Tagen nach der Empfehlung verlangen",
+        "status": "geprueft",
+        "quelle": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.6"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "TI",
+      "name": "Tessin",
+      "sprache": "it",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Legge sull'informazione e sulla trasparenza dello Stato",
+        "abkuerzung": "LIT",
+        "systematische_nummer": "RL 1.6.3.1 (Fassung 2020)",
+        "beschlossen": "2011-03-15",
+        "in_kraft": null,
+        "text_url": "https://www.lexfind.ch/tolv/130710/it",
+        "weitere_quelle": "https://www3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/vid/01_62"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/130710/it",
+        "hinweis": "Gemeindeversammlungen, Gemeinderäte, Gemeindeexekutiven und Gemeindeverwaltungen (Art. 2)."
+      },
+      "gebuehren": {
+        "wert": "Konsultation gratis; Gebühr bei Kopien, bei Zugang mit gewichtigem administrativem Aufwand und bei Drucksachen (Art. 16); Tarif durch den Staatsrat.",
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/130710/it"
+      },
+      "antwortfrist": {
+        "wert": "Spätestens 15 Tage nach Eingang; verlängerbar um 15 Tage bei aufwendigen Gesuchen (Art. 15)",
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/130710/it"
+      },
+      "beauftragte": {
+        "wert": "Unabhängige Mediationskommission LIT (Commissione di mediazione)",
+        "url": "https://www4.ti.ch/can/sgcds/trasparenza/trasparenza/mediazione/",
+        "rolle": "Freiwillige, kostenlose Mediation; Antrag schriftlich innert 15 Tagen (Art. 18)",
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/130710/it"
+      },
+      "rechtsweg": {
+        "wert": "Mediationsantrag oder Antrag auf formellen Entscheid innert 15 Tagen (Art. 18-19)",
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/130710/it"
+      },
+      "hinweis": "Gelesen wurde die Fassung von 2020 (lexfind); die offizielle Gesetzessammlung des Kantons war beim Abruf nicht erreichbar. Nummerierung in der aktuellen Sammlung (162.100 laut Suchtreffer) nicht verifiziert."
+    },
+    {
+      "kanton": "UR",
+      "name": "Uri",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über das Öffentlichkeitsprinzip (Öffentlichkeitsgesetz)",
+        "abkuerzung": "OeG",
+        "systematische_nummer": "RB 2.2711",
+        "beschlossen": "2006-11-26",
+        "in_kraft": "2007-04-01",
+        "text_url": "https://rechtsbuch.ur.ch/app/de/texts_of_law/2.2711",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://rechtsbuch.ur.ch/app/de/texts_of_law/2.2711",
+        "hinweis": "Aktuelle Version seit 2026-01-01 nennt Gemeinderat, Gemeindeverwaltung sowie Anstalten und Körperschaften der Einwohnergemeinden. Frühere Fassungen galten nur für den Kanton."
+      },
+      "gebuehren": {
+        "wert": "Einsicht vor Ort; Kopien ausnahmsweise gegen Gebühr; bei nicht unerheblichem Aufwand und wiederholten Gesuchen kostendeckende Gebühren; vorgängige Information.",
+        "status": "geprueft",
+        "quelle": "https://rechtsbuch.ur.ch/app/de/texts_of_law/2.2711"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://rechtsbuch.ur.ch/app/de/texts_of_law/2.2711",
+        "hinweis": "Keine Frist gefunden."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://rechtsbuch.ur.ch/app/de/texts_of_law/2.2711",
+        "hinweis": "Die aktuelle Fassung des Gesetzes nennt keine Beauftragte; ältere Beschreibungen (Verein öffentlichkeitsgesetz.ch) nannten eine Schlichtungsstelle."
+      },
+      "rechtsweg": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://rechtsbuch.ur.ch/app/de/texts_of_law/2.2711"
+      },
+      "hinweis": "Revision in Kraft seit 2026-01-01 (Beschlussdatum 2025-11-30 laut Gesetzessammlung)."
+    },
+    {
+      "kanton": "VD",
+      "name": "Waadt",
+      "sprache": "fr",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Loi sur l'information",
+        "abkuerzung": "LInfo",
+        "systematische_nummer": "BLV 170.21",
+        "beschlossen": "2002-09-24",
+        "in_kraft": "2003-09-01",
+        "text_url": "https://prestations.vd.ch/pub/blv-publication/actes/consolide/170.21",
+        "weitere_quelle": "https://www.lexfind.ch/tolv/111052/fr"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/111052/fr",
+        "hinweis": "Art. 2 lit. e: Gemeindebehörden und ihre Verwaltungen."
+      },
+      "gebuehren": {
+        "wert": "In der Regel gratis; Emolument bei umfangreicher Arbeit, wiederholten Gesuchen oder verlangter Kopie; vorgängige Information; Medien gratis (Art. 11).",
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/111052/fr"
+      },
+      "antwortfrist": {
+        "wert": "So rasch wie möglich, spätestens 15 Tage nach Eingang; ausnahmsweise um 15 Tage verlängerbar (Art. 12)",
+        "status": "geprueft",
+        "quelle": "https://www.lexfind.ch/tolv/111052/fr"
+      },
+      "beauftragte": {
+        "wert": "Préposé à la protection des données et à l'information (Autorité de protection des données et de droit à l'information)",
+        "url": "https://www.vd.ch/etat-droit-finances/protection-des-donnees-et-droit-a-linformation/droit-a-linformation",
+        "rolle": "Rekurs/Konziliation bei kantonalen Stellen; bei Gemeindestellen geht der Rekurs direkt an das Kantonsgericht (Amtsseite)",
+        "status": "geprueft",
+        "quelle": "https://www.vd.ch/etat-droit-finances/protection-des-donnees-et-droit-a-linformation/droit-a-linformation"
+      },
+      "rechtsweg": {
+        "wert": "Bei kantonalen Stellen Rekurs an den Préposé innert 30 Tagen; bei Gemeindestellen Beschwerde an das Kantonsgericht (CDAP)",
+        "status": "geprueft",
+        "quelle": "https://www.vd.ch/etat-droit-finances/protection-des-donnees-et-droit-a-linformation/droit-a-linformation"
+      },
+      "hinweis": "Gelesen wurde die Gesetzesfassung Stand 2014-01-01 (lexfind); die aktuelle konsolidierte Fassung war beim Abruf nicht lesbar. Aktualität der Zahlen daher prüfen."
+    },
+    {
+      "kanton": "VS",
+      "name": "Wallis",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung",
+        "abkuerzung": "GIDA",
+        "systematische_nummer": "SGS 170.2",
+        "beschlossen": "2008-10-09",
+        "in_kraft": "2011-01-01",
+        "text_url": "https://lex.vs.ch/app/de/texts_of_law/170.2",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://lex.vs.ch/app/de/texts_of_law/170.2",
+        "hinweis": "Das Gesetz erwähnt Gemeinde- und Burgerexekutiven und -legislativen; Protokolle der Exekutivsitzungen sind nicht zugänglich."
+      },
+      "gebuehren": {
+        "wert": "Gebühr möglich bei grossem Arbeitsaufwand oder missbräuchlichen Gesuchen; Staatsrat bestimmt den Tarif.",
+        "status": "geprueft",
+        "quelle": "https://lex.vs.ch/app/de/texts_of_law/170.2"
+      },
+      "antwortfrist": {
+        "wert": "Sorgfältig und rasch, spätestens 30 Tage nach Erhalt des Gesuchs",
+        "status": "geprueft",
+        "quelle": "https://lex.vs.ch/app/de/texts_of_law/170.2"
+      },
+      "beauftragte": {
+        "wert": "Kantonaler Datenschutz- und Öffentlichkeitsbeauftragter (Préposé cantonal à la protection des données et à la transparence)",
+        "url": "https://www.vs.ch/de/web/prepose-cantonal-a-la-protection-des-donnees-et-a-la-transparence/accueil",
+        "rolle": "Mediation; bei Scheitern Weiterleitung an die Kantonale Datenschutz- und Öffentlichkeitskommission (vs.ch/de/web/ccpdt)",
+        "status": "geprueft",
+        "quelle": "https://www.vs.ch/de/web/prepose-cantonal-a-la-protection-des-donnees-et-a-la-transparence/accueil"
+      },
+      "rechtsweg": {
+        "wert": "Mediation beim Beauftragten; danach Kommission",
+        "status": "teilweise_verifiziert",
+        "quelle": "https://www.vs.ch/de/web/prepose-cantonal-a-la-protection-des-donnees-et-a-la-transparence/accueil"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "ZG",
+      "name": "Zug",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz)",
+        "abkuerzung": "ÖffG",
+        "systematische_nummer": "BGS 158.1",
+        "beschlossen": "2014-02-20",
+        "in_kraft": "2014-05-10",
+        "text_url": "https://bgs.zg.ch/app/de/texts_of_law/158.1",
+        "weitere_quelle": null
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://bgs.zg.ch/app/de/texts_of_law/158.1",
+        "hinweis": "Behörden und Verwaltung des Kantons und der Gemeinden (Einwohner-, Bürger-, Korporations- und Kirchgemeinden)."
+      },
+      "gebuehren": {
+        "wert": "Verfahren in der Regel kostenlos; bei erheblichem Aufwand kostendeckende Gebühren; vorgängige Information.",
+        "status": "geprueft",
+        "quelle": "https://bgs.zg.ch/app/de/texts_of_law/158.1"
+      },
+      "antwortfrist": {
+        "wert": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://bgs.zg.ch/app/de/texts_of_law/158.1",
+        "hinweis": "Keine Tageszahl gefunden."
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://bgs.zg.ch/app/de/texts_of_law/158.1",
+        "hinweis": "Im Gesetzestext keine Beauftragte oder Schlichtungsstelle genannt."
+      },
+      "rechtsweg": {
+        "wert": null,
+        "status": "nicht_verifiziert",
+        "quelle": "https://bgs.zg.ch/app/de/texts_of_law/158.1"
+      },
+      "hinweis": null
+    },
+    {
+      "kanton": "ZH",
+      "name": "Zürich",
+      "sprache": "de",
+      "gesetz": {
+        "vorhanden": true,
+        "status": "in_kraft",
+        "titel": "Gesetz über die Information und den Datenschutz",
+        "abkuerzung": "IDG",
+        "systematische_nummer": "LS 170.4",
+        "beschlossen": "2007-02-12",
+        "in_kraft": "2008-10-01",
+        "text_url": "https://www.zh.ch/de/politik-staat/gesetze-beschluesse/gesetzessammlung/zhlex-ls/erlass-170_4-2007_02_12-2008_10_01-125.html",
+        "weitere_quelle": "https://www.zh.ch/de/politik-staat/kanton/kantonale-verwaltung/oeffentlichkeitsprinzip.html"
+      },
+      "gilt_fuer_gemeinden": {
+        "wert": true,
+        "status": "geprueft",
+        "quelle": "https://www2.zhlex.zh.ch/appl/zhlex_r.nsf/WebView/E8DBD53582C9856EC125856E0024020B/$File/170.4_12.2.07_109.pdf",
+        "hinweis": "Gemäss Auszug aus der Gesetzessammlung (Fassung 109) gelten Gemeindebehörden und Gemeindeversammlungen als öffentliche Organe; Beratungen von Gemeindebehörden sind nicht öffentlich."
+      },
+      "gebuehren": {
+        "wert": "Grundsätzlich kostenlos; bei erheblichem Aufwand angemessene Gebühr mit vorheriger Bekanntgabe (Amtsseite).",
+        "status": "geprueft",
+        "quelle": "https://www.zh.ch/de/politik-staat/kanton/kantonale-verwaltung/oeffentlichkeitsprinzip.html"
+      },
+      "antwortfrist": {
+        "wert": "30 Tage (Angabe der Amtsseite zum Informationszugang)",
+        "status": "geprueft",
+        "quelle": "https://www.zh.ch/de/politik-staat/kanton/kantonale-verwaltung/oeffentlichkeitsprinzip.html"
+      },
+      "beauftragte": {
+        "wert": null,
+        "url": null,
+        "rolle": null,
+        "status": "keine_regel_gefunden",
+        "quelle": "https://www.zh.ch/de/politik-staat/kanton/kantonale-verwaltung/oeffentlichkeitsprinzip.html",
+        "hinweis": "Die Amtsseite verweist für Fragen zum IDG an die Staatskanzlei, Koordinationsstelle IDG (idg@sk.zh.ch), ohne Entscheidbefugnis; die Datenschutzbeauftragte ist nur für die eigenen Personendaten genannt."
+      },
+      "rechtsweg": {
+        "wert": "Bei Ablehnung ergeht eine Verfügung (Amtsseite)",
+        "status": "teilweise_verifiziert",
+        "quelle": "https://www.zh.ch/de/politik-staat/kanton/kantonale-verwaltung/oeffentlichkeitsprinzip.html"
+      },
+      "hinweis": "Totalrevision des IDG am 2026-03-23 vom Kantonsrat verabschiedet; Inkrafttreten gemäss Kanton im Juli 2027 (nur eine Quelle, vorläufig). Bis dahin gilt das IDG von 2007."
+    }
+  ]
+}

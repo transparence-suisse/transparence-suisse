@@ -1,0 +1,27 @@
+name: Data or text error
+description: A wrong number, a wrong organisation record, a broken source link or a wrong sentence.
+title: "Data error: "
+labels: [data-error]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include personal data here. If the error concerns a natural person, use the private
+        report form instead: https://github.com/transparence-suisse/transparence-suisse/security/advisories/new
+  - type: input
+    id: where
+    attributes:
+      label: Page, file or record
+      description: URL of the page, or file and source_record_id / observation id.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what the source says
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the source

@@ -1,0 +1,1502 @@
+{
+ "oracle": "model (Claude Opus 5.5, WP24, 2026-12-02); not an independent human reviewer",
+ "method": "Zefix REST firm search (www.zefix.ch/ZefixREST/api/v1/firm/search.json), label text, roles, legal forms; tier not shown",
+ "labels": {
+  "49bbae9c-2b0c-5794-9515-97077e7d8d52": {
+   "verdict": "same",
+   "note": "All labels are spellings/truncations of one Sàrl; Zefix has one firm of that name.",
+   "evidence": [
+    "Zefix search 'Philip Morris Switzerland Sàrl': CHE-105.901.856 Lausanne (only hit)"
+   ]
+  },
+  "887c5429-b777-5086-bc26-01b82f32dda9": {
+   "verdict": "same",
+   "note": "Second label is the same AG with contact-person names appended; Zefix has one AquaPlus AG.",
+   "evidence": [
+    "Zefix search 'AquaPlus AG': CHE-106.634.675 Zug (only hit)"
+   ]
+  },
+  "060ee4b0-4943-5693-883b-59e08f9abb05": {
+   "verdict": "unclear",
+   "note": "STEP is an international society with Swiss branches; 'Basel' may denote the Basel branch while the consultation invitee is the national body; not in Zefix.",
+   "evidence": [
+    "Zefix search 'Society of Trust and Estate Practitioners': no hit"
+   ]
+  },
+  "e98573e5-09c7-56f9-b746-81e7ccbdb2f2": {
+   "verdict": "same",
+   "note": "Both labels name the Association des Amis du Carmel du Pâquier (lobbywatch adds the German name).",
+   "evidence": [
+    "Zefix search: no hit (unregistered association); label text identical"
+   ]
+  },
+  "04d947b3-e5be-55ca-bde0-669d0b946660": {
+   "verdict": "same",
+   "note": "Second label is Leicom AG plus a business description; one Leicom AG in Zefix.",
+   "evidence": [
+    "Zefix search 'Leicom AG': CHE-214.638.279 Winterthur (only hit)"
+   ]
+  },
+  "84a7006b-16b2-5850-8142-9cdd02ca75f0": {
+   "verdict": "different",
+   "note": "'Regensdorf' is a place name (lobbywatch), the other a branch of WBI AG located in Regensdorf; not the same body.",
+   "evidence": [
+    "Label text; Zefix 'Regensdorf' returns >30 unrelated firms"
+   ]
+  },
+  "ca549c13-e3b4-5709-bb14-89e1e4fc462a": {
+   "verdict": "same",
+   "note": "Swiss Olympic with and without seat Ittigen; one registered association.",
+   "evidence": [
+    "Zefix search 'Swiss Olympic': Swiss Olympic Association CHE-112.292.181 Ittigen (only hit)"
+   ]
+  },
+  "ede301fe-6f44-533f-80ce-7cf35ec17888": {
+   "verdict": "unclear",
+   "note": "Label 'Aktiengesellschaft' is a bare legal form (truncated), cannot be identified; Zefix lists two 'Aktiengesellschaft Cilander' entries.",
+   "evidence": [
+    "Zefix 'Aktiengesellschaft': >30 hits; 'Aktiengesellschaft Cilander': CHE-197.038.395 Flawil, CHE-105.971.319 Herisau (both in liquidation)"
+   ]
+  },
+  "102f4f32-b63c-5100-9c34-2d766d9d9904": {
+   "verdict": "same",
+   "note": "LITRA and its French full name are the same association (Informationsdienst für den öffentlichen Verkehr); unregistered or not found in Zefix.",
+   "evidence": [
+    "Zefix 'LITRA': only unrelated firms (Litra GmbH, Litra Holding AG); label text"
+   ]
+  },
+  "93cac1d6-5e90-5cfd-8580-42cc33321249": {
+   "verdict": "same",
+   "note": "Entwicklung Schweiz, Bern, with French name; one registered association.",
+   "evidence": [
+    "Zefix 'Entwicklung Schweiz': CHE-110.206.207 Bern"
+   ]
+  },
+  "434611ca-066b-537a-bc41-302544a29419": {
+   "verdict": "same",
+   "note": "All labels are furrerhugi.ag (with a role prefix 'Partner'); one firm.",
+   "evidence": [
+    "Zefix 'furrerhugi': furrerhugi.ag CHE-371.877.923 Bern (only hit)"
+   ]
+  },
+  "45751196-05d3-55f9-873a-d8f02798afe8": {
+   "verdict": "same",
+   "note": "Identical foundation name, seat Seedorf added.",
+   "evidence": [
+    "Zefix: Stiftung Vier-Quellen-Weg im Gotthardmassiv CHE-115.480.655 Seedorf (UR)"
+   ]
+  },
+  "227345be-bdd8-5cf6-95d8-f863ade84c1b": {
+   "verdict": "same",
+   "note": "Second label is Post CH AG plus a department (Logistik Services / Fakturierung).",
+   "evidence": [
+    "Zefix 'Post CH AG': CHE-435.551.225 Bern (only hit)"
+   ]
+  },
+  "eecd66ef-1b63-5b1c-a86f-69443edeb619": {
+   "verdict": "different",
+   "note": "ERR Raumplaner AG is a planning firm; 'Schweizer Raumplaner-' is a truncated federation name (e.g. Schweizer Raumplanerverband); different bodies.",
+   "evidence": [
+    "Zefix: no hit for either string; label text"
+   ]
+  },
+  "93d53486-c759-5de6-9c22-d53939ca342d": {
+   "verdict": "same",
+   "note": "Blumenhaus Buchegg is the registered Verein Blumenhaus Buchegg.",
+   "evidence": [
+    "Zefix: Verein Blumenhaus Buchegg CHE-105.983.386 Buchegg (only hit)"
+   ]
+  },
+  "88675017-ae53-5e26-8ebf-af794dc625dc": {
+   "verdict": "different",
+   "note": "Mixes a regional IG Öffentlicher Verkehr Wil (SG) with a national 'Interessengemeinschaft öffentlicher Verkehr Schweiz'; distinct bodies.",
+   "evidence": [
+    "Label text; Zefix: no hit for 'IG Öffentlicher Verkehr'"
+   ]
+  },
+  "a5965988-4139-5a32-84b8-e8150b0ad2f9": {
+   "verdict": "same",
+   "note": "Ringier AG / Ringier SA, one company.",
+   "evidence": [
+    "Zefix 'Ringier AG': CHE-298.430.158 Zofingen (only hit)"
+   ]
+  },
+  "d61b4372-7ac5-54f6-a81f-d1d4cd76a80c": {
+   "verdict": "same",
+   "note": "Syna Zentralsekretariat is the central office of the trade union Syna, not a separate body.",
+   "evidence": [
+    "Label text; Zefix 'Syna Zentralsekretariat': no hit (Syna-Leistungsfonds CHE-110.119.287 is separate but not in cluster)"
+   ]
+  },
+  "e23f4cb8-7974-5c23-be01-04c6f1e6b7e4": {
+   "verdict": "same",
+   "note": "Same institute, acronym placed before or after.",
+   "evidence": [
+    "Zefix: Nationales Testinstitut für Cybersicherheit NTC CHE-413.424.707 Zug (only hit)"
+   ]
+  },
+  "7ef97cd3-a6ac-55d4-82ac-a707bf2f439b": {
+   "verdict": "same",
+   "note": "Ribbert AG with a business description; Zefix has Ribbert AG Maienfeld plus same-name entries (branches).",
+   "evidence": [
+    "Zefix 'Ribbert AG': CHE-105.864.830 Maienfeld, CHE-432.774.680 Mels, branch Stäfa"
+   ]
+  },
+  "323cf39e-2362-5d9c-bd56-46f99997ce60": {
+   "verdict": "same",
+   "note": "All labels are EBL (Genossenschaft Elektra Baselland), one with a business line appended.",
+   "evidence": [
+    "Zefix: EBL (Genossenschaft Elektra Baselland) CHE-105.966.413 Liestal (only hit)"
+   ]
+  },
+  "aa6b259d-1f6d-503c-9793-c6a59bafe717": {
+   "verdict": "unclear",
+   "note": "'Sportmittelschule Engelberg' without legal form could be the AG or the separately registered Stiftung Schweizerische Sportmittelschule Engelberg.",
+   "evidence": [
+    "Zefix 'Sportmittelschule Engelberg': AG CHE-419.692.212 and Stiftung CHE-113.968.294, both Engelberg"
+   ]
+  },
+  "e8ff48c4-c9d0-5f48-a2aa-06a7d911cf18": {
+   "verdict": "same",
+   "note": "Same firm with and without professional titles (ETH SIA BSA).",
+   "evidence": [
+    "Zefix: Liechti Graf Zumsteg Architekten ETH SIA BSA AG CHE-107.128.222 Baden (only hit)"
+   ]
+  },
+  "f266de30-8e76-54d9-aac8-104dbcb76047": {
+   "verdict": "same",
+   "note": "Spelling/acronym variants of the association Ärztinnen und Ärzte für Umweltschutz (AefU).",
+   "evidence": [
+    "Zefix: no hit (unregistered association); label text"
+   ]
+  },
+  "3c150f28-dc99-537b-ba19-2b5fec9793a5": {
+   "verdict": "same",
+   "note": "'Vorstand InCine' is a role prefix on the same association.",
+   "evidence": [
+    "Zefix 'InCine': no hit; label text"
+   ]
+  },
+  "a75ebccf-cf09-58a6-955f-42f5cdbefd2c": {
+   "verdict": "same",
+   "note": "Securitas AG / SA, with full name Securitas AG Schweizerische Bewachungsgesellschaft; same-name Zefix entries are branches of one company.",
+   "evidence": [
+    "Zefix 'Securitas AG': Securitas AG Schweizerische Bewachungsgesellschaft CHE-106.832.531 Bern and 15 same-name entries in other cities"
+   ]
+  },
+  "c9f2dabd-cbc5-57eb-a834-c466d0fdad9e": {
+   "verdict": "same",
+   "note": "Identical cooperative name, seat added.",
+   "evidence": [
+    "Zefix: Société coopérative de l'abattoir régional d'Orbe CHE-336.891.166 Orbe"
+   ]
+  },
+  "4cd1d321-ccca-527e-bb96-245779edf395": {
+   "verdict": "same",
+   "note": "German and French names of the same association of professional compensation funds.",
+   "evidence": [
+    "Zefix: no hit; lobbywatch label gives both names"
+   ]
+  },
+  "9c3aa5d1-1217-501e-b0bc-de4d69c45e75": {
+   "verdict": "same",
+   "note": "Case/duplication variants of scienceindustries.",
+   "evidence": [
+    "Zefix 'scienceindustries': CHE-107.301.437 Zürich (only hit)"
+   ]
+  },
+  "7b0a3f49-8abe-5fb2-8a8c-2b746863c2db": {
+   "verdict": "same",
+   "note": "Dash variants and a truncation of Frieda – die feministische Friedensorganisation.",
+   "evidence": [
+    "Zefix: Frieda - die feministische Friedensorganisation CHE-106.111.940 Bern (only hit, also for 'Friedensorganisation')"
+   ]
+  },
+  "c82481ca-c721-5e5f-9af5-5156f70d570f": {
+   "verdict": "same",
+   "note": "Lungenliga Schweiz with acronym LL CH.",
+   "evidence": [
+    "Zefix 'Lungenliga Schweiz': CHE-107.810.762 Köniz (only hit)"
+   ]
+  },
+  "c988a28a-a3ad-56b5-a5d0-12afd7d9520e": {
+   "verdict": "same",
+   "note": "IG = Interessengemeinschaft; same name.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "59c6ed60-bb05-5e01-a777-f299341469c2": {
+   "verdict": "same",
+   "note": "Ecoplan AG with business descriptions appended; one firm.",
+   "evidence": [
+    "Zefix 'Ecoplan': Ecoplan AG CHE-106.037.841 Bern"
+   ]
+  },
+  "b9342840-c172-5254-a062-0b59c32b2b14": {
+   "verdict": "unclear",
+   "note": "Second label joins polsan AG with Jungfreisinnige (two bodies in one string); cannot say the label denotes polsan AG alone.",
+   "evidence": [
+    "Zefix 'polsan AG': CHE-113.339.170 Bern, CHE-303.939.406 Zürich"
+   ]
+  },
+  "921b6851-70e5-5eb2-97bf-010d59366273": {
+   "verdict": "same",
+   "note": "Identical name, seat Wiler added.",
+   "evidence": [
+    "Zefix: Home in Wiler AG CHE-110.092.470 Wiler (Lötschen)"
+   ]
+  },
+  "60ebeda5-fe1f-5bf5-ac81-9a50fb860d05": {
+   "verdict": "same",
+   "note": "Scania Schweiz AG plus a department.",
+   "evidence": [
+    "Zefix: Scania Schweiz AG CHE-105.749.910 Kloten (only hit)"
+   ]
+  },
+  "2401b820-00c6-5f64-b7a2-e13273946fc1": {
+   "verdict": "same",
+   "note": "Pädagogische Hochschule Zürich, with/without abbreviation PH (public-law institution).",
+   "evidence": [
+    "Zefix: no hit (public-law body); label text"
+   ]
+  },
+  "2c81a8f3-4872-56c7-9d36-5432744a7bf4": {
+   "verdict": "same",
+   "note": "Petit-Lancy is the locality of the Lancy head office.",
+   "evidence": [
+    "Zefix: Induni & Cie SA CHE-105.923.668 Lancy (plus branches Crissier, Sion)"
+   ]
+  },
+  "79a617d9-223e-5200-9753-4eb472444861": {
+   "verdict": "unclear",
+   "note": "Bare 'Hauptstadtregion' may mean the association Hauptstadtregion Schweiz; lobbywatch label is the parliamentary group of that name, a different body.",
+   "evidence": [
+    "Zefix 'Hauptstadtregion': no matching entity; label text"
+   ]
+  },
+  "77862ab2-05b8-56de-9164-5f24413310c5": {
+   "verdict": "same",
+   "note": "Identical name, seat added.",
+   "evidence": [
+    "Zefix: KMU Performer AG CHE-442.951.707 Schwerzenbach"
+   ]
+  },
+  "ba48cfa3-9404-5131-9b21-96fc6ab1e26f": {
+   "verdict": "same",
+   "note": "Same cantonal office (AWEL, Abteilung Wasserbau), abbreviation variants.",
+   "evidence": [
+    "Label text (public administration, not in Zefix)"
+   ]
+  },
+  "9f4ec4ed-ba84-5fce-ae8b-9a5ec34143c1": {
+   "verdict": "same",
+   "note": "Personalverband des Bundes with acronym PVB.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "ffe04b95-12cd-5108-9566-c29b9ca10c3f": {
+   "verdict": "same",
+   "note": "Address appended to Schweizerischer Städteverband.",
+   "evidence": [
+    "Zefix: no hit (association); label text"
+   ]
+  },
+  "c460642a-03d1-5bb0-9721-0360250dae81": {
+   "verdict": "same",
+   "note": "Detecon (Schweiz) AG plus 'Consulting'.",
+   "evidence": [
+    "Zefix: Detecon (Schweiz) AG CHE-103.648.971 Zürich (only hit)"
+   ]
+  },
+  "7ad281c2-da7e-5c83-8fc2-d0d8c64d00cf": {
+   "verdict": "same",
+   "note": "Acronym with/without parentheses.",
+   "evidence": [
+    "Zefix: Schweizerischer Verband für Weiterbildung (SVEB) CHE-105.838.821 Zürich"
+   ]
+  },
+  "74a76e67-9772-5a43-9ee9-e65259dad90e": {
+   "verdict": "same",
+   "note": "'Schweizer' vs 'Schweizerischer' Kartoffelproduzenten: same association (VSKP).",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "c225ea52-0e26-5c9d-bdd4-dff270712ef1": {
+   "verdict": "same",
+   "note": "ABA Bautec AG, Bauunternehmung is the registered name.",
+   "evidence": [
+    "Zefix: ABA Bautec AG, Bauunternehmung CHE-107.002.621 Saas-Balen (only hit)"
+   ]
+  },
+  "78eb9c4e-76a8-5fca-942c-d0725340393d": {
+   "verdict": "same",
+   "note": "Pro Velo Schweiz in DE/FR/IT.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "0080cafc-6592-5aaa-a999-adbf0ae536a2": {
+   "verdict": "same",
+   "note": "MP Multipack AG plus business description.",
+   "evidence": [
+    "Zefix: MP Multipack AG CHE-103.556.547 Oftringen (only hit)"
+   ]
+  },
+  "ad3f865e-a461-5dec-8d77-32356da2a1c1": {
+   "verdict": "same",
+   "note": "'Präsident' is a role prefix on the same association.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "5649f0d6-d50b-5582-8664-86b2ca2e0ddd": {
+   "verdict": "same",
+   "note": "Sicherheitsfonds BVG with seat and multilingual name.",
+   "evidence": [
+    "Zefix: Sicherheitsfonds BVG CHE-110.388.433 Bern (only hit)"
+   ]
+  },
+  "c6c8b14b-43b6-50ba-ba68-ac766f25fa80": {
+   "verdict": "unclear",
+   "note": "Bare 'Hospiz Zentralschweiz, Luzern' could be the Stiftung or the separately registered Hospiz Zentralschweiz Betriebs AG.",
+   "evidence": [
+    "Zefix 'Hospiz Zentralschweiz': Stiftung CHE-373.978.179, Betriebs AG CHE-233.543.107, Praxis GmbH CHE-189.784.160 (all Luzern)"
+   ]
+  },
+  "86fee281-a96e-5d45-ae33-65883c03a854": {
+   "verdict": "same",
+   "note": "Spelling variants of the nurses' association SBK (Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner).",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "51c42e15-6c9f-51fe-86d0-fb88e6f1e9c9": {
+   "verdict": "same",
+   "note": "Leu & Helfenstein AG plus business description.",
+   "evidence": [
+    "Zefix: Leu & Helfenstein AG CHE-107.280.189 Knutwil (only hit)"
+   ]
+  },
+  "a77dd716-f444-5431-90dd-08c8b1c41a5d": {
+   "verdict": "same",
+   "note": "Hirslanden AG and its corporate office (a department, not a separate firm).",
+   "evidence": [
+    "Zefix 'Hirslanden AG': CHE-113.796.171 Opfikon (only hit)"
+   ]
+  },
+  "e3fa4446-3883-55d1-8058-b38533b40e2d": {
+   "verdict": "same",
+   "note": "Powerloop with/without its descriptor Schweizer(ischer) Fachverband.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "35d63184-e819-5157-9908-0665f6e79695": {
+   "verdict": "same",
+   "note": "Seat Suhr appended.",
+   "evidence": [
+    "Zefix: Soliday Stiftung Aargau CHE-114.504.690 Suhr"
+   ]
+  },
+  "312fd0a2-6968-5ca8-bd75-a08739fdd7d3": {
+   "verdict": "same",
+   "note": "Registered name includes the acronym RZU.",
+   "evidence": [
+    "Zefix: RZU / Planungsdachverband Region Zürich und Umgebung CHE-107.823.084 Zürich"
+   ]
+  },
+  "1e1c0e91-8770-51db-bd53-cca9e9d63ebb": {
+   "verdict": "same",
+   "note": "Seat Maienfeld appended; label means the head office.",
+   "evidence": [
+    "Zefix: Zindel + Co. AG CHE-107.052.174 Maienfeld (plus branches)"
+   ]
+  },
+  "e8572765-0ba3-56db-9692-18a6b1c6818e": {
+   "verdict": "same",
+   "note": "BVB acronym before or after.",
+   "evidence": [
+    "Zefix: Basler Verkehrs-Betriebe (BVB) CHE-108.955.044 Basel"
+   ]
+  },
+  "8e4bf063-433d-5a4c-b1a7-82784818d015": {
+   "verdict": "same",
+   "note": "French name of SQS with/without acronym; registered under German name.",
+   "evidence": [
+    "Zefix: Schweizerische Vereinigung für Qualitäts- und Management-Systeme (SQS) CHE-106.270.366 Zollikofen"
+   ]
+  },
+  "46ec3ff0-0daf-5fa6-8b12-c2a1a6f36712": {
+   "verdict": "same",
+   "note": "Case variants and truncation of Aerosuisse (Dachverband der schweizerischen Luft- und Raumfahrt).",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "e573f170-7a2c-5897-a246-4d4d07a00ab0": {
+   "verdict": "different",
+   "note": "'LABOR' is a generic word, not Baugeologie und Geo-Bau-Labor AG.",
+   "evidence": [
+    "Zefix: Baugeologie und Geo-Bau-Labor AG CHE-221.172.754 Chur; 'LABOR' >30 unrelated hits"
+   ]
+  },
+  "ed49548a-7825-5651-9d5d-d969035cfc8b": {
+   "verdict": "same",
+   "note": "Weita AG plus 'Handelsgesellschaft'.",
+   "evidence": [
+    "Zefix: Weita AG CHE-106.484.594 Aesch (BL) (only hit)"
+   ]
+  },
+  "649180ad-39e3-58f6-9822-fa583947581b": {
+   "verdict": "different",
+   "note": "The simap label is a contracting authority (Gemeinde Pfäffikon ZH, Bau und Umwelt) with its representative F. Preisig AG in brackets; merged with the supplier Preisig AG. A municipality is not a company; F. Preisig AG and Preisig AG are also distinct names.",
+   "evidence": [
+    "build/ledger.json: simap source_record_id 'authority/Gemeinde Pfäffikon ZH, Bau und Umwelt (F. Preisig AG ...) (ZH)'; Zefix 'Preisig AG': CHE-102.195.033 Zürich and three other Preisig firms"
+   ]
+  },
+  "c0d89645-0770-5faa-a70e-bf1877f7ee68": {
+   "verdict": "same",
+   "note": "Case variants and business description of ALMAT AG.",
+   "evidence": [
+    "Zefix 'Almat AG': ALMAT AG CHE-274.413.181 Lindau (only hit)"
+   ]
+  },
+  "f20817b8-d61f-5d13-a3ec-2d20d939ddcf": {
+   "verdict": "different",
+   "note": "Sogaval SA is a separate company managed by OIKEN SA, not OIKEN SA itself.",
+   "evidence": [
+    "Zefix: OIKEN SA CHE-182.207.803 Sion; Sogaval SA CHE-103.959.951 Sion"
+   ]
+  },
+  "6dbf6cc1-d554-5c93-85c9-cc8d3e28d631": {
+   "verdict": "same",
+   "note": "Greenpeace / Greenpeace Schweiz / head office: in Swiss registers the one body Greenpeace Schweiz.",
+   "evidence": [
+    "Zefix 'Greenpeace': Greenpeace Schweiz CHE-106.028.233 Zürich (only hit)"
+   ]
+  },
+  "6716102f-ca25-57e7-a70b-8d772eb4d9e9": {
+   "verdict": "same",
+   "note": "Same network in DE/FR/IT.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "b0487102-36fb-50dd-8b82-cbd52c576037": {
+   "verdict": "unclear",
+   "note": "'Théatre du Jura' (no legal form) may mean the theatre or its operator rather than the Fondation pour le Théâtre du Jura.",
+   "evidence": [
+    "Zefix: Fondation pour le Théâtre du Jura CHE-425.561.765 Delémont; 'Théatre du Jura': no hit"
+   ]
+  },
+  "91bbfef4-eee2-5499-b60e-eca537aab6a1": {
+   "verdict": "same",
+   "note": "Seat appended.",
+   "evidence": [
+    "Zefix: Airproduct AG CHE-105.537.928 Oberwil-Lieli"
+   ]
+  },
+  "28356af0-ea67-5390-8ecf-6139cba85332": {
+   "verdict": "same",
+   "note": "GastroSuisse with address/seat/case variants.",
+   "evidence": [
+    "Zefix: GastroSuisse CHE-107.820.275 Zürich"
+   ]
+  },
+  "3e73ca51-2228-576f-906e-74c44bb574d4": {
+   "verdict": "same",
+   "note": "Trailing dot missing.",
+   "evidence": [
+    "Zefix: Constructions Métalliques Schnetzler S.A. CHE-102.358.186 Givisiez (only hit)"
+   ]
+  },
+  "b888041b-360a-5502-9354-8cc6a68e4a49": {
+   "verdict": "same",
+   "note": "ProCinema with its full registered name.",
+   "evidence": [
+    "Zefix: ProCinema, Schweizerischer Verband für Kino und Filmverleih CHE-106.783.890 Bern (only hit)"
+   ]
+  },
+  "c1b0db36-37ad-58f7-9c01-2e5789a81640": {
+   "verdict": "different",
+   "note": "The Sterbekasse (death benefit fund) is a separately registered body; the Verband Kantonspolizei Thurgau is the police association itself.",
+   "evidence": [
+    "Zefix: Sterbekasse Verband Kantonspolizei Thurgau CHE-110.187.691 Frauenfeld is the only hit for both names; the Verband has no own entry"
+   ]
+  },
+  "4eb6cade-93ee-5f7d-993c-5ede6d12815f": {
+   "verdict": "unclear",
+   "note": "'Genossenschaft Elektra' (bkb) is truncated and matches 18 different Elektra cooperatives; the other labels are Genossenschaft Elektra Birseck (EBM).",
+   "evidence": [
+    "Zefix 'Genossenschaft Elektra': 18 hits (Augst, Itingen, Fislisbach, ...)"
+   ]
+  },
+  "e1fe4e6f-93d0-5fd0-a828-535ce830c2bd": {
+   "verdict": "different",
+   "note": "The simap label is a contracting authority (Gemeinde Erlenbach mit Schule) with its representative Enerpeak AG in brackets; merged with the supplier Enerpeak AG.",
+   "evidence": [
+    "simap authority-label format (see ledger source_record_id 'authority/...'); Zefix: Enerpeak AG CHE-100.779.890 Dübendorf"
+   ]
+  },
+  "561a8f3f-74a6-541f-83a7-48040de1dbe5": {
+   "verdict": "different",
+   "note": "'Sampietro SA' is a separately registered company, not Maturi e Sampietro SA.",
+   "evidence": [
+    "Zefix: MATURI E SAMPIETRO SA CHE-102.235.164 Mezzovico-Vira; Sampietro SA CHE-264.410.910 Val Mara"
+   ]
+  },
+  "b32ec28b-2371-5566-8cf9-f79a257bfa38": {
+   "verdict": "same",
+   "note": "jobtimal.ch, a programme run c/o Kompetenzzentrum Arbeit in Bern; all labels name it.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "8961f8b9-3691-5b6b-8869-0549f3659a76": {
+   "verdict": "same",
+   "note": "Same foundation in DE/FR/IT, seat added.",
+   "evidence": [
+    "Zefix: Schweizer Stiftung Pro Aero CHE-101.688.132 Zürich"
+   ]
+  },
+  "1dc7c818-5d79-5660-aaba-89619e9536ba": {
+   "verdict": "same",
+   "note": "Winterhilfe Zug is the Stiftung Winterhilfe Zug.",
+   "evidence": [
+    "Zefix 'Winterhilfe Zug': Stiftung Winterhilfe Zug CHE-109.821.251 (only hit)"
+   ]
+  },
+  "a8411db6-887f-583e-b8e4-8ff239208016": {
+   "verdict": "different",
+   "note": "SVIT Romandie is a separately registered section; SVIT Schweiz is the national association.",
+   "evidence": [
+    "Zefix: SVIT Schweiz CHE-241.611.194 Zürich; SVIT Romandie CHE-433.902.035 Lausanne"
+   ]
+  },
+  "b64075be-60c8-5131-bf39-2efe851c95fa": {
+   "verdict": "same",
+   "note": "All labels are the MOB as contracting authority; '(Perennial SA)' is the authority's procurement representative.",
+   "evidence": [
+    "Zefix: Compagnie du Chemin de fer Montreux Oberland bernois SA CHE-105.893.889 Montreux; ledger source_record_id 'authority/...'"
+   ]
+  },
+  "af343a24-6394-5583-935c-8386cbc3d451": {
+   "verdict": "unclear",
+   "note": "Bare 'Lilith' (fedlex) cannot be tied to Lilith Zentrum für Frauen und Kinder; Zefix has several Lilith bodies incl. Trägerverein Lilith.",
+   "evidence": [
+    "Zefix 'Lilith': 7 hits incl. Trägerverein Lilith CHE-104.176.526 Oberbuchsiten"
+   ]
+  },
+  "d922b8f1-1e9d-5e29-acb5-866cabc1a00e": {
+   "verdict": "same",
+   "note": "Médecins de famille Suisse (mfe), one truncated.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "343fe41f-e1aa-57d2-bb5b-1b0270181c46": {
+   "verdict": "same",
+   "note": "All labels are ECAP (Neuchâtel cantonal insurance institution) as contracting authority/invitee; Hymexia Sàrl is its procurement representative.",
+   "evidence": [
+    "ledger source_record_id 'authority/Etablissement Cantonal ... ECAP (Hymexia Sàrl) (NE)'; Zefix: no hit (public-law body)"
+   ]
+  },
+  "f34aae10-8db9-5378-bafe-ce2c843ecf0a": {
+   "verdict": "same",
+   "note": "Alpinfra (Hilfe für Berggemeinden), seat Bern.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "7cdbbd3d-e134-58ea-af32-b8b7c157e701": {
+   "verdict": "different",
+   "note": "One label is the contracting authority Gemeinde Flims with its representative in brackets, one is a truncated generic 'Landschaftsarchitekten AG'; only one label is SKK Landschaftsarchitekten AG.",
+   "evidence": [
+    "Zefix: SKK Landschaftsarchitekten AG CHE-107.144.149 Wettingen (+ Luzern entry); 'Landschaftsarchitekten AG': no exact hit"
+   ]
+  },
+  "74c7be03-6dba-5345-9e15-051c2034ec7c": {
+   "verdict": "same",
+   "note": "Case and abbreviation variants of the registered name.",
+   "evidence": [
+    "Zefix: Rosenthaler + Partner AG Management und Informatik CHE-101.614.441 Basel (only hit)"
+   ]
+  },
+  "43c8da89-65cd-50df-b943-ae56c14d72ff": {
+   "verdict": "same",
+   "note": "Seat appended.",
+   "evidence": [
+    "Zefix: Genossenschaft Faire Milch Säuliamt CHE-494.606.637 Bonstetten"
+   ]
+  },
+  "5a1f9734-f05e-525b-82ec-5523a8436ece": {
+   "verdict": "same",
+   "note": "Spitex Basel is the short name of the registered foundation SPITEX BASEL, Stiftung für Hilfe und Pflege zu Hause.",
+   "evidence": [
+    "Zefix: CHE-105.920.598 Basel (Spitex beider Basel GmbH and Spitex Baselbiet GmbH are other names)"
+   ]
+  },
+  "157e4b7e-95de-5980-97f3-755b833412d9": {
+   "verdict": "same",
+   "note": "Same Lugano transport company, acronym placement.",
+   "evidence": [
+    "Zefix: no hit for these strings; label text"
+   ]
+  },
+  "ce6f5991-f921-5a5f-bea9-03c0c7892024": {
+   "verdict": "same",
+   "note": "Same society, lobbywatch adds FR/IT names.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "bd4d2dad-c808-5b54-a45a-2b0b3378700e": {
+   "verdict": "different",
+   "note": "Fondation Terre des hommes (Lausanne foundation) and terre des hommes schweiz (Basel association) are distinct organisations.",
+   "evidence": [
+    "Zefix: terre des hommes schweiz (Sektion deutsche Schweiz) CHE-105.815.576 Basel; Fondation Terre des hommes - Valais CHE-103.514.336 (a third body); Tdh Lausanne not matched by this search"
+   ]
+  },
+  "47ff35f2-ad26-54e4-85ac-2f4df959bf86": {
+   "verdict": "same",
+   "note": "GELIKO acronym variants.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "0a6edc39-7bea-5e59-9bdb-030c2f6f27ec": {
+   "verdict": "same",
+   "note": "ecobau is the Verein ecobau.",
+   "evidence": [
+    "Zefix: no hit for 'Verein ecobau' (other ecobau* firms unrelated); label text"
+   ]
+  },
+  "2f47137e-0a1e-588b-b8a6-2d2327e2bfff": {
+   "verdict": "same",
+   "note": "Hyphen variant, seat added.",
+   "evidence": [
+    "Zefix: Lido-F&B SA CHE-466.969.282 Locarno (only hit)"
+   ]
+  },
+  "675fe556-5f1f-576b-a760-4ebdac6e521e": {
+   "verdict": "same",
+   "note": "Seat Männedorf added.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "c8c02075-e272-5528-b556-c75dd40972d4": {
+   "verdict": "same",
+   "note": "'FD -' prefixes the city department under which the foundation appears as contracting authority; same foundation.",
+   "evidence": [
+    "Zefix: Stiftung Wohnungen für kinderreiche Familien (SWkF) CHE-104.051.333 Zürich"
+   ]
+  },
+  "896279e0-089a-57eb-aab3-778ecf603636": {
+   "verdict": "different",
+   "note": "Commerce Suisse (trade association) and itp commerce ag (company) are unrelated.",
+   "evidence": [
+    "Zefix 'itp commerce ag': no hit; 'Commerce Suisse': many unrelated; label text"
+   ]
+  },
+  "b1fcd5a0-65e8-5a0d-85f6-671105aae9de": {
+   "verdict": "different",
+   "note": "Gruner Holding AG is the parent of the operating Gruner AG / Gruner SA; parent vs subsidiary.",
+   "evidence": [
+    "Zefix: Gruner Holding AG CHE-105.934.399 Basel; Gruner AG CHE-138.421.310 Basel (and same-name branches)"
+   ]
+  },
+  "4d090476-efb9-5b4a-86b9-8768ead69846": {
+   "verdict": "same",
+   "note": "Name order and dot variants of Laurent Membrez S.A.",
+   "evidence": [
+    "Zefix: Laurent Membrez S.A. CHE-101.252.326 Aclens (plus branches)"
+   ]
+  },
+  "77b312c8-2f5b-51c5-a955-c5a342b6653c": {
+   "verdict": "same",
+   "note": "Seat appended.",
+   "evidence": [
+    "Zefix: EMS-CHEMIE HOLDING AG CHE-101.285.490 Domat/Ems"
+   ]
+  },
+  "895d0310-aa6c-545f-a368-dc766fcb5740": {
+   "verdict": "same",
+   "note": "savoirsuisse with the descriptor 'Bildungsorganisation'.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "acdb2b88-fd30-5e0d-87d5-78b9bc5416ef": {
+   "verdict": "same",
+   "note": "All labels refer to the Bürgergemeinderat (parliament) of the Bürgergemeinde der Stadt Basel; 'Büro' is its presidium.",
+   "evidence": [
+    "Zefix: no hit (public-law body); label text"
+   ]
+  },
+  "d9dc5192-1457-51e7-ba9f-c148879516cf": {
+   "verdict": "same",
+   "note": "Seat added; Zefix has one EFTEC AG (now Domat/Ems, formerly Romanshorn).",
+   "evidence": [
+    "Zefix 'EFTEC AG': CHE-108.170.215 (only hit)"
+   ]
+  },
+  "60d198be-b6e2-50c2-a537-4c3a66ee722f": {
+   "verdict": "same",
+   "note": "Single identical label in two sources; one firm of that name.",
+   "evidence": [
+    "Zefix: Ascom Solutions AG CHE-115.055.269 Mägenwil (only hit)"
+   ]
+  },
+  "045b9caf-c088-51f2-ac80-5f4215e0c3c9": {
+   "verdict": "same",
+   "note": "Transports Publics Neuchâtelois SA (transN), authority and supplier labels.",
+   "evidence": [
+    "Zefix: Transports Publics Neuchâtelois SA CHE-150.621.570 La Chaux-de-Fonds (only hit)"
+   ]
+  },
+  "fecc9e12-4f69-511d-9988-8244ec2e1948": {
+   "verdict": "same",
+   "note": "Single identical label; one firm of that name.",
+   "evidence": [
+    "Zefix: Allbau Kläsi GmbH CHE-106.173.728 Ostermundigen (only hit)"
+   ]
+  },
+  "752764dc-9588-566d-98eb-a299a78d79b5": {
+   "verdict": "same",
+   "note": "Single identical label; one firm of that name.",
+   "evidence": [
+    "Zefix: von Büren Schreinerei AG CHE-107.094.209 Berg (TG) (only hit)"
+   ]
+  },
+  "9e2359a0-1a68-545e-84e6-d58b0b73c68c": {
+   "verdict": "same",
+   "note": "Case variant.",
+   "evidence": [
+    "Zefix: CROSSINVEST SA CHE-103.866.137 Lugano (only hit)"
+   ]
+  },
+  "14d84957-2e4d-5b65-967d-80bdf7acb86d": {
+   "verdict": "same",
+   "note": "Single label 'Präsident Junge Mitte Schweiz' in two sources: the party youth organisation with a role prefix.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "75b05638-9655-59b3-bf10-15a1aa756300": {
+   "verdict": "same",
+   "note": "Canton suffix (BE) only; one company.",
+   "evidence": [
+    "Zefix: Kraftwerke Oberhasli AG CHE-105.947.143 Innertkirchen (only hit)"
+   ]
+  },
+  "0cf47bc6-c069-5e91-acc6-9ede5b193f2e": {
+   "verdict": "same",
+   "note": "Single identical label; head office Weinfelden, other same-name entries are branches (Zefix legal form 9).",
+   "evidence": [
+    "Zefix: Ellenbroek Hugentobler AG CHE-105.949.509 Weinfelden (AG) plus branches Frauenfeld, Kreuzlingen, Romanshorn"
+   ]
+  },
+  "80a6aa52-6f56-5621-b1d7-b61cc6b762ed": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Sprecher Security GmbH CHE-351.880.767 Tamins (only hit)"
+   ]
+  },
+  "b0da8671-da61-55c1-8981-d463b3993976": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: National Protection Service 24 AG CHE-195.478.719 Ostermundigen (only hit)"
+   ]
+  },
+  "b6150d4b-987c-5221-838f-a130530c81f6": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Brasser Kälte AG CHE-106.820.516 Rhäzüns (only hit)"
+   ]
+  },
+  "bcb13e68-cf11-5899-81b4-68cf83283913": {
+   "verdict": "same",
+   "note": "Techdata AG / Techdata SA with canton suffixes (BE)/(VD): the head office is Techdata AG Bern; the Zürich, Genève and Lausanne entries are branches (Zefix legal form 9) of the same legal person. If branches are counted as distinct, this would be 'different'.",
+   "evidence": [
+    "Zefix: Techdata AG CHE-103.235.155 Bern (AG); branches CHE-264.365.184 Zürich, Techdata SA CHE-419.032.091 Genève, CHE-365.623.432 Lausanne"
+   ]
+  },
+  "255ac128-e60f-572e-a5e7-cec3ac0fdabf": {
+   "verdict": "same",
+   "note": "Case variant; one head office (Liestal), Sisseln is a branch.",
+   "evidence": [
+    "Zefix: ZIEGLER AG CHE-105.812.224 Liestal (AG), CHE-414.653.185 Sisseln (branch)"
+   ]
+  },
+  "b61a9d36-ebdb-5b3f-bd63-40941f517225": {
+   "verdict": "same",
+   "note": "Single identical label in two procurement sources; AG firm names are unique nationwide (Art. 951 OR); not found in Zefix (probably deleted or renamed).",
+   "evidence": [
+    "Zefix 'Suter Entfeuchtungstechnik AG': no hit"
+   ]
+  },
+  "9cacd872-783f-5d10-a406-a1073e34882a": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Comdat Datasystems AG CHE-103.881.177 Risch (only hit)"
+   ]
+  },
+  "94bc17c1-5dc3-5d0c-8150-a65a93fd16d7": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Switzerland Cheese Marketing AG CHE-104.749.178 Bern (only hit)"
+   ]
+  },
+  "f7176e37-59b6-5d68-9826-7d19f2ee0ce3": {
+   "verdict": "same",
+   "note": "Single identical label; head office Aigle, others are branches.",
+   "evidence": [
+    "Zefix: Cuénod et Payot Chablais SA CHE-103.085.683 Aigle (+ branches Bex, Collombey-Muraz)"
+   ]
+  },
+  "bffa1f82-5e90-5f66-a14e-797de2d46426": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Baumgartner Kühlanlagen AG CHE-105.790.195 Uster (only hit)"
+   ]
+  },
+  "65f4eff9-7fa2-515a-9504-b28349eb0702": {
+   "verdict": "same",
+   "note": "Punctuation variant, seat added.",
+   "evidence": [
+    "Zefix: Gen Suisse - Schweizerische Stiftung für Gentechnik CHE-109.599.992 Zürich (only hit)"
+   ]
+  },
+  "c895cb92-f5d1-5759-b4ab-184b1522aca7": {
+   "verdict": "same",
+   "note": "Single identical label; head office Meilen, Zürich is a branch.",
+   "evidence": [
+    "Zefix: hmb partners AG CHE-115.270.477 Meilen (+ branch Zürich)"
+   ]
+  },
+  "03657944-6802-5092-9ee9-e69e6d9e7002": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: bossinfo.ch AG CHE-105.996.271 Farnern (only hit)"
+   ]
+  },
+  "4cef2b5d-2bfb-509a-90f8-58af0c08c8e1": {
+   "verdict": "same",
+   "note": "Case variant.",
+   "evidence": [
+    "Zefix: ECOVALBOIS SA CHE-113.739.411 Collombey-Muraz (only hit)"
+   ]
+  },
+  "11669b3f-6cc5-5190-9e02-4ef78d2d37bb": {
+   "verdict": "same",
+   "note": "Spacing variant of KMU- und Gewerbeverband Kanton Zürich.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "96c08451-485e-5928-9de9-e559c54160ed": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: Chech AG CHE-101.358.982 Schwende-Rüte (Appenzell district)"
+   ]
+  },
+  "348b3ac6-cfa0-58f3-92bf-d44bb97e2871": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Infralab SA CHE-110.585.608 Servion (only hit)"
+   ]
+  },
+  "5c423d2a-b871-5bed-985d-88a5bf1a3e17": {
+   "verdict": "same",
+   "note": "Case variant, seat added.",
+   "evidence": [
+    "Zefix: Eftec Europe Holding AG CHE-102.858.833 Zug (only hit)"
+   ]
+  },
+  "5227501d-a5c5-5d7c-83fb-bd2711129217": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: Aids-Hilfe Schweiz CHE-105.915.077 Zürich (only hit)"
+   ]
+  },
+  "bc8b0b20-57d8-5bb6-b93c-19730c0823e2": {
+   "verdict": "same",
+   "note": "Single label 'Generalsekretär Groupe Mutuel' (role prefix) identical in two related sources; which group entity is meant is open but both mentions mean the same.",
+   "evidence": [
+    "Zefix: no hit for the string; label text"
+   ]
+  },
+  "f808f189-27a7-5b19-896d-23f1bf6b8b8c": {
+   "verdict": "same",
+   "note": "Single identical label; head office Sion, others branches.",
+   "evidence": [
+    "Zefix: Grichting & Valterio Electro SA CHE-114.764.015 Sion (+ branches)"
+   ]
+  },
+  "0ebae1a1-8efc-5842-9da1-70cbd14cf4fd": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: PROBUS BERATEN PROJEKTIEREN BAUEN GmbH CHE-400.423.207 Pfeffingen (only hit)"
+   ]
+  },
+  "314544d0-3e52-569a-bfa4-e019d02ecc6f": {
+   "verdict": "same",
+   "note": "Single identical label; head office Luzern, others are named branches.",
+   "evidence": [
+    "Zefix: Marti Bauunternehmung AG Luzern CHE-108.751.576 Luzern"
+   ]
+  },
+  "f416578a-6a88-5d08-94e6-c0eed243633b": {
+   "verdict": "same",
+   "note": "Dot variant.",
+   "evidence": [
+    "Zefix: GVH Tramelan S.A. CHE-105.940.218 Tramelan (only hit)"
+   ]
+  },
+  "e7b18619-a281-551a-beea-6969c749a7d6": {
+   "verdict": "same",
+   "note": "Single identical label; one foundation.",
+   "evidence": [
+    "Zefix: Schweizerzeit-Stiftung CHE-465.962.254 Zug (only hit)"
+   ]
+  },
+  "4aa49a7c-91dc-5535-afcd-ef573a4f732c": {
+   "verdict": "same",
+   "note": "Single identical label; head office Basel, Lausen branch.",
+   "evidence": [
+    "Zefix: Hydrojet AG CHE-106.021.030 Basel (+ branch Lausen)"
+   ]
+  },
+  "b2621421-9def-562c-899b-454bd98bda56": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Müpa AG CHE-109.359.689 Birmensdorf (ZH) (only hit)"
+   ]
+  },
+  "5e5c1e4e-fcb0-5224-897b-5c83ae9419c7": {
+   "verdict": "same",
+   "note": "Single identical label; Marti AG Solothurn Schadstoffsanierung(en) are differently named firms not in the cluster.",
+   "evidence": [
+    "Zefix: Marti AG Solothurn CHE-105.807.973 Solothurn"
+   ]
+  },
+  "839e7d26-826b-5c48-ace2-73356a3e761b": {
+   "verdict": "same",
+   "note": "Canton suffix only.",
+   "evidence": [
+    "Zefix: Verkehrsbetriebe Luzern AG CHE-103.178.209 Luzern (only hit)"
+   ]
+  },
+  "70749423-4ded-593b-86c8-59825e153d06": {
+   "verdict": "same",
+   "note": "Case variant; head office Hefenhofen, others are named branches.",
+   "evidence": [
+    "Zefix: STUTZ AG Bauunternehmung CHE-107.091.814 Hefenhofen"
+   ]
+  },
+  "c7b75144-d33d-5ffd-a383-b4757f82face": {
+   "verdict": "same",
+   "note": "Single identical label (fedlex invitee, simap); head office Sursee, Bern and Bussigny are branches.",
+   "evidence": [
+    "Zefix: EnKom AG CHE-113.940.462 Sursee (AG) + branches CHE-465.460.337 Bern, CHE-192.907.492 Bussigny"
+   ]
+  },
+  "2cca4be3-4783-5581-920d-2b3acd5915c3": {
+   "verdict": "same",
+   "note": "Dot variant; head office Lonay, Genève is a branch.",
+   "evidence": [
+    "Zefix: Travaux spéciaux Biollay S.A. CHE-106.347.313 Lonay (AG) + branch CHE-411.225.605 Genève"
+   ]
+  },
+  "2bac780f-6229-5921-9991-753f0fe4722b": {
+   "verdict": "same",
+   "note": "Single identical label; head office Wallisellen, Ticino branch.",
+   "evidence": [
+    "Zefix: Koelliker Büroautomation AG CHE-105.952.569 Wallisellen"
+   ]
+  },
+  "1d28dc14-3436-5c2d-8b22-929028ae6834": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: Hockey Club Lugano SA CHE-105.620.400 Lugano (only hit)"
+   ]
+  },
+  "5a1f3371-5d23-52ab-9ece-f47c41acd031": {
+   "verdict": "same",
+   "note": "Single identical label; head office Warth-Weiningen, others branches.",
+   "evidence": [
+    "Zefix: Karl Geiges AG Tiefbauunternehmungen CHE-105.773.334 (AG) + branches Frauenfeld, Felben-Wellhausen"
+   ]
+  },
+  "396f8678-ed98-50c3-8310-6caa83bb7e7b": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Transgourmet Schweiz AG CHE-105.792.797 Basel (only hit)"
+   ]
+  },
+  "9834b756-3aae-5f2c-9188-9c4423f7d242": {
+   "verdict": "same",
+   "note": "Single identical label (SW!SS REHA association) in two sources.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "d7b19cdb-c700-5194-a739-b7d6b6e3e216": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: RVK Rück AG CHE-102.255.764 Luzern (only hit)"
+   ]
+  },
+  "931a2769-ab51-5601-8dc7-7276f8d2be03": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: B & L Valsangiacomo SA CHE-103.569.053 Mendrisio (only hit)"
+   ]
+  },
+  "eae15ec1-3df0-572a-a217-6f73712146a2": {
+   "verdict": "same",
+   "note": "Single identical label; head office Regensdorf, Nyon branch.",
+   "evidence": [
+    "Zefix: Amberg Engineering AG CHE-105.890.980 Regensdorf (AG) + branch CHE-484.221.796 Nyon"
+   ]
+  },
+  "35cda318-e307-5baf-ac50-4497d2cbe8e5": {
+   "verdict": "same",
+   "note": "Single identical label (political movement) in two sources.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "9dba0e11-2d1d-541b-b10c-bf39657172e8": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Intep Integrale Planung GmbH CHE-110.029.023 Zürich (only hit)"
+   ]
+  },
+  "6dbb2711-33f0-5925-987e-0e5382bbb17f": {
+   "verdict": "same",
+   "note": "German/French legal form of one company.",
+   "evidence": [
+    "Zefix 'MIDUCA SA' and 'Miduca AG': Miduca AG CHE-219.180.336 Zürich (only hit)"
+   ]
+  },
+  "d9d2e0b8-92e9-55c5-ae46-c269b40a746a": {
+   "verdict": "same",
+   "note": "Acronym in brackets; registered as Schweizer Heimatschutz SHS.",
+   "evidence": [
+    "Zefix: Schweizer Heimatschutz SHS CHE-106.422.363 Zürich (only hit)"
+   ]
+  },
+  "91c56c2f-9a41-53ed-bab4-ae67ba5a3d75": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Gasser + Bertschy Elektro AG CHE-106.820.491 Bern (only hit)"
+   ]
+  },
+  "06fb5c58-5d6c-50f5-9638-a0582b44d14d": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Druckerei Odermatt AG CHE-106.903.734 Dallenwil (only hit)"
+   ]
+  },
+  "e5607ad1-85ea-593f-8eb1-610a6ef028d7": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: Kultur-Stiftung Basel H. Geiger CHE-355.203.991 Basel (only hit)"
+   ]
+  },
+  "114bce4a-b22b-51cf-97ba-8515e8bb9fe2": {
+   "verdict": "same",
+   "note": "Case variant.",
+   "evidence": [
+    "Zefix: ACE information technology ag CHE-108.258.488 Bern (only hit)"
+   ]
+  },
+  "bbbe8e44-56be-503a-919b-c7110d5da055": {
+   "verdict": "same",
+   "note": "Case variant of one Ticino engineering firm; not found under this spelling in Zefix.",
+   "evidence": [
+    "Zefix 'IFEC Ingegneria SA': no hit; label text"
+   ]
+  },
+  "dcf45ee0-2a93-5191-876b-aa1501e101d2": {
+   "verdict": "same",
+   "note": "Single identical label; one cooperative.",
+   "evidence": [
+    "Zefix: Genossenschaft Migros Ostschweiz CHE-105.784.711 Gossau (SG) (only hit)"
+   ]
+  },
+  "b8c1ac99-2f17-556c-89d4-216530058340": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: SWISSLEX - Schweizerische Juristische Datenbank AG CHE-108.730.002 Zürich (only hit)"
+   ]
+  },
+  "840edd7d-3f02-543d-a587-f846dae706b8": {
+   "verdict": "same",
+   "note": "Single label 'Leiter Politik EIT.swiss' (role prefix on the association EIT.swiss) in two related sources.",
+   "evidence": [
+    "Zefix: no hit for the string; label text"
+   ]
+  },
+  "933a80e8-788c-5b2d-b066-5bbb4dd80769": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: REJ Holding AG CHE-475.409.183 Appenzell (only hit)"
+   ]
+  },
+  "dfeb397d-babb-5fcc-a9fa-a0f2900392a0": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Schneider Stahlbau AG CHE-286.335.607 Rapperswil-Jona (only hit)"
+   ]
+  },
+  "f2feccb3-2fab-5fd4-bd82-49a84a44b777": {
+   "verdict": "same",
+   "note": "Case variant.",
+   "evidence": [
+    "Zefix: Société coopérative de la Fromagerie du Pied du Jura CHE-234.191.100 Montricher (only hit)"
+   ]
+  },
+  "15989e88-53ca-5a22-8adf-edd5e355afee": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: Panorama Chälenmattli AG CHE-417.984.253 Stans (only hit)"
+   ]
+  },
+  "a4299308-dfe9-5ecf-b930-03cac19ab3f7": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Geobrugg AG CHE-100.826.058 Romanshorn (only hit)"
+   ]
+  },
+  "592b2f36-af3f-5447-a45a-05ffaf8d5d99": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Weissgrund Kommunikation AG CHE-107.903.843 Zürich (only hit)"
+   ]
+  },
+  "6c953ab1-cd7a-51c8-bd8f-0e8162c5bd06": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: SECURIX AG CHE-108.538.574 Olten (only hit)"
+   ]
+  },
+  "4d06b5ad-efb0-590f-8a4e-0d1e32f1df32": {
+   "verdict": "same",
+   "note": "Single identical label (association, spelled 'Biofluels') in two related sources.",
+   "evidence": [
+    "Zefix: no hit; label text"
+   ]
+  },
+  "75b1139c-307c-5232-a8ab-5715ae480136": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: ConCordis GmbH CHE-442.551.242 Winterthur (only hit)"
+   ]
+  },
+  "53148511-484f-5105-977e-2cfb77b6b6b2": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Hof Weissbad AG CHE-106.090.083 Schwende-Rüte (only hit)"
+   ]
+  },
+  "f3a28db4-0a79-563a-a449-49719bdf428e": {
+   "verdict": "same",
+   "note": "Single identical label; one registered association.",
+   "evidence": [
+    "Zefix: IG Energiegase CHE-113.241.967 Root (only hit)"
+   ]
+  },
+  "61a11ebd-db8a-5f2c-99f5-8324c088d2b3": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Cereghetti-edile SA CHE-107.056.114 Mesocco (only hit)"
+   ]
+  },
+  "7e7bdc6e-4143-56fc-83e0-3a226114f732": {
+   "verdict": "same",
+   "note": "Single identical label; one body.",
+   "evidence": [
+    "Zefix: Akademie der Naturwissenschaften Schweiz SCNAT CHE-112.106.433 Bern (only hit)"
+   ]
+  },
+  "6521f443-6f95-5c38-92a2-ce1bf9b3f330": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Contrec AG CHE-107.591.057 Dietikon (only hit)"
+   ]
+  },
+  "91bd8238-0067-562a-8450-b8441e8d4097": {
+   "verdict": "same",
+   "note": "Acronym in brackets; registered under the gender-inclusive name.",
+   "evidence": [
+    "Zefix: Vereinigung Schweizerischer Unternehmensjuristinnen und Unternehmensjuristen CHE-100.686.515 Zürich"
+   ]
+  },
+  "a7237c6e-fbb0-5371-a9d1-1319eda4f421": {
+   "verdict": "same",
+   "note": "Single identical label; one firm.",
+   "evidence": [
+    "Zefix: Bedag Solutions AG CHE-365.782.817 Bern (only hit)"
+   ]
+  },
+  "d28ba4c8-6b75-573d-930e-5ea9860bcbdb": {
+   "verdict": "same",
+   "note": "Seat added.",
+   "evidence": [
+    "Zefix: Optinovum GmbH CHE-114.269.678 Bern (only hit)"
+   ]
+  },
+  "37688b9e-5a91-5b65-b84e-da1b6f4bf814": {
+   "verdict": "same",
+   "note": "Single identical label; head office Thun, Kandersteg branch.",
+   "evidence": [
+    "Zefix: Elektro Hunziker AG CHE-103.709.696 Thun (AG) + branch Kandersteg"
+   ]
+  },
+  "3ac54863-8b55-5b97-ab6e-3dacfb0f4e36": {
+   "verdict": "same",
+   "note": "Both labels name the football club FC Luzern (the Verein); the separately registered FC Luzern-Innerschweiz AG is not among the labels.",
+   "evidence": [
+    "Zefix 'FC Luzern': FC Luzern-Innerschweiz AG CHE-112.620.948, Nachwuchsstiftung CHE-114.665.146; the Verein itself is not registered"
+   ]
+  },
+  "d8a8d20b-070f-5adb-9083-173d968e7544": {
+   "verdict": "different",
+   "note": "Emil Egger Romandie SA is a separate company from Emil Egger AG (St. Gallen).",
+   "evidence": [
+    "Zefix: Emil Egger AG CHE-105.973.755 St. Gallen; Emil Egger Romandie SA CHE-107.769.467 Avenches"
+   ]
+  },
+  "69cc91a5-859e-5594-896e-89e4236a7f45": {
+   "verdict": "same",
+   "note": "The GmbH was converted into the AG under the same UID (Zefix old name 'Büeler Fischli Bauingenieure GmbH'); Zürich entry is a branch.",
+   "evidence": [
+    "Zefix firm/1265707: Büeler Fischli Bauingenieure AG CHE-202.983.143 Schwyz, old names [Büeler Fischli Bauingenieure GmbH]"
+   ]
+  },
+  "6990c49b-083d-5d96-ac81-71e14a66ff0c": {
+   "verdict": "same",
+   "note": "'TCS Swiss Ambulance Rescue SA' is the former name of TCS Ambulance Holding SA; 'TCS Ambulance Rescue SA' matches no other register name and reads as the same name without 'Swiss'. Cantonal subsidiaries (Genève, Vaud) carry a canton in their names.",
+   "evidence": [
+    "Zefix firm/1515882: TCS Ambulance Holding SA CHE-223.795.989 Vernier, old name TCS Swiss Ambulance Rescue SA; 'TCS Ambulance': Genève SA, Vaud SA, Aargau AG etc. are distinct"
+   ]
+  },
+  "1ef93efb-5dbf-5e09-a666-efb4345e654a": {
+   "verdict": "same",
+   "note": "All labels resolve to WSP Ingénieurs Conseils SA (Lausanne, formerly BG Ingénieurs Conseils SA), whose German-named branches were formerly 'BG Ingenieure und Berater AG'; 'WSP Suisse AG Ingenieure und Berater' is not in Zefix and reads as a variant. Branches are not separate legal persons.",
+   "evidence": [
+    "Zefix firm/23094: WSP Ingénieurs Conseils SA CHE-105.953.132 (21 branches); firm/917569: branch WSP Ingenieure und Berater AG CHE-282.856.391 Bern, old name BG Ingenieure und Berater AG"
+   ]
+  },
+  "b300b8fd-c28d-5111-9ee9-dce2a2b677d3": {
+   "verdict": "unclear",
+   "note": "Interaction (Geneva) is the competence centre of the Swiss Evangelical Alliance; whether StopArmut is part of it or a separate body is not settled by the registers.",
+   "evidence": [
+    "Zefix: Interaction CHE-268.719.720 Genève; 'StopArmut': no hit"
+   ]
+  },
+  "be37770e-395f-59f4-b675-6bd55e94f2f4": {
+   "verdict": "different",
+   "note": "ipso Bildung Holding AG is the parent of ipso Bildung AG; parent vs subsidiary.",
+   "evidence": [
+    "Zefix: ipso Bildung AG CHE-112.418.335 Basel; ipso Bildung Holding AG CHE-101.267.351 Basel"
+   ]
+  },
+  "b8ae3320-a99c-5674-adbb-1d5aaf9ff5de": {
+   "verdict": "different",
+   "note": "'Construction et Génie Civil S.A.', 'Génie Civil et Construction S.A.' and 'GÉNIE CIVIL CONSTRUCTION MODERNE' are three distinct firm names (generic words); none found in Zefix, nothing ties them together.",
+   "evidence": [
+    "Zefix: no hit for any of the three names; 'Génie Civil' returns many unrelated firms"
+   ]
+  },
+  "58fd5699-b5db-587d-a727-8d8ce2102193": {
+   "verdict": "different",
+   "note": "'Sonnenhof AG' and 'Tierklinik Sonnenhof AG' are different firm names; Zefix shows Tierklinik Sonnenhof AG (Derendingen) and Sonnenhof AG Schaffhausen as unrelated firms.",
+   "evidence": [
+    "Zefix: Tierklinik Sonnenhof AG CHE-339.637.256 Derendingen; 'Sonnenhof AG': Sonnenhof AG Schaffhausen CHE-102.424.699"
+   ]
+  },
+  "aa3bc647-fc4b-5318-b0a8-1caf9a97900b": {
+   "verdict": "unclear",
+   "note": "Zefix knows only Gersag Krantechnik AG with no former GmbH name; the GmbH may be a deleted predecessor (different legal person) or a source error.",
+   "evidence": [
+    "Zefix firm/1191835: Gersag Krantechnik AG CHE-150.872.356 Reiden, old names []; 'Gersag Krantechnik GmbH': no hit"
+   ]
+  },
+  "4359b854-8b83-5f70-99ae-368c758e472c": {
+   "verdict": "same",
+   "note": "'Zarn & Partner AG' is not in Zefix; the only matching firm is Hunziker, Zarn & Partner AG (Aarau, branch Domat/Ems), so the shorter label reads as a truncation.",
+   "evidence": [
+    "Zefix 'Zarn': Hunziker, Zarn & Partner AG CHE-108.376.515 Aarau (old name Hunziker - Zarn AG)"
+   ]
+  },
+  "c6d5c468-5384-587d-9fc4-a0bc9b5f0962": {
+   "verdict": "unclear",
+   "note": "'Haldimann Stiftung' (consultation invitee) is not registered under that name; whether it is the Familie Haldimann Stiftung (Weinfelden) is not settled.",
+   "evidence": [
+    "Zefix: Familie Haldimann Stiftung CHE-178.422.741 Weinfelden; 'Haldimann Stiftung': no hit"
+   ]
+  },
+  "2197a9d8-4ac2-5554-b50c-d0105a02e99f": {
+   "verdict": "same",
+   "note": "Sunrise UPC GmbH is a former name of Sunrise GmbH (same UID); bare 'Sunrise' (fedlex invitee) is the operator. Sunrise Communications AG (listed parent) is not among the labels.",
+   "evidence": [
+    "Zefix firm/594178: Sunrise GmbH CHE-106.848.147 Opfikon, old names [Cablecom GmbH, Sunrise UPC GmbH, upc cablecom GmbH, UPC Schweiz GmbH]"
+   ]
+  },
+  "b665b1fb-da42-541f-acfd-674c7ad40963": {
+   "verdict": "same",
+   "note": "The Sagl was converted to the SA under the same UID.",
+   "evidence": [
+    "Zefix firm/242040: Alpuriget SA CHE-106.666.913 Riva San Vitale, old names [Alpuriget Sagl]"
+   ]
+  },
+  "d2f29a10-f1bb-5558-ae4b-eeb5b86bc219": {
+   "verdict": "same",
+   "note": "Single identical label; head office Lausanne, other same-name entries are branches.",
+   "evidence": [
+    "Zefix: Adecco Ressources Humaines SA CHE-105.763.703 Lausanne (AG) plus branches (legal form 9)"
+   ]
+  },
+  "e0f2b95e-b6b6-52bc-a48c-5c17f8366971": {
+   "verdict": "same",
+   "note": "Single identical label in two procurement sources; firm not found in Zefix (a pension fund 'Personalvorsorgestiftung der Herzog Bau und Holzbau AG' exists in Bern); AG names are unique nationwide.",
+   "evidence": [
+    "Zefix 'HERZOG Bau': no exact hit; Personalvorsorgestiftung der Herzog Bau und Holzbau AG CHE-109.792.968 Bern"
+   ]
+  }
+ },
+ "comparison": {
+  "computed": "2026-12-02",
+  "human_labels_at_comparison": 51,
+  "overlap": 51,
+  "confusion_human_rows_model_cols": {
+   "same": {
+    "same": 36,
+    "different": 2,
+    "unclear": 4
+   },
+   "different": {
+    "same": 1,
+    "different": 1,
+    "unclear": 0
+   },
+   "unclear": {
+    "same": 3,
+    "different": 4,
+    "unclear": 0
+   }
+  },
+  "agreement_3class": 0.7255,
+  "kappa_3class": 0.1877,
+  "both_decided": 40,
+  "agreement_both_decided": 0.925,
+  "kappa_both_decided": 0.3617,
+  "precision": {
+   "human": {
+    "exact": {
+     "n_tier": 80,
+     "labelled": 21,
+     "same": 20,
+     "different": 1,
+     "unclear": 0,
+     "precision": 0.9524,
+     "ci95_lower": 0.7618,
+     "ci95_upper": 0.9988
+    },
+    "fuzzy": {
+     "n_tier": 120,
+     "labelled": 30,
+     "same": 22,
+     "different": 1,
+     "unclear": 7,
+     "precision": 0.9565,
+     "ci95_lower": 0.7805,
+     "ci95_upper": 0.9989
+    }
+   },
+   "model": {
+    "exact": {
+     "n_tier": 80,
+     "labelled": 80,
+     "same": 80,
+     "different": 0,
+     "unclear": 0,
+     "precision": 1.0,
+     "ci95_lower": 0.9549,
+     "ci95_upper": 1.0
+    },
+    "fuzzy": {
+     "n_tier": 120,
+     "labelled": 120,
+     "same": 90,
+     "different": 18,
+     "unclear": 12,
+     "precision": 0.8333,
+     "ci95_lower": 0.7494,
+     "ci95_upper": 0.8981
+    }
+   },
+   "combined": {
+    "exact": {
+     "n_tier": 80,
+     "labelled": 80,
+     "same": 79,
+     "different": 1,
+     "unclear": 0,
+     "precision": 0.9875,
+     "ci95_lower": 0.9323,
+     "ci95_upper": 0.9997
+    },
+    "fuzzy": {
+     "n_tier": 120,
+     "labelled": 120,
+     "same": 96,
+     "different": 16,
+     "unclear": 8,
+     "precision": 0.8571,
+     "ci95_lower": 0.7784,
+     "ci95_upper": 0.9161
+    }
+   }
+  },
+  "note": "combined = human verdict where it exists and is not unclear, else model verdict. The model is not an independent human reviewer."
+ }
+}

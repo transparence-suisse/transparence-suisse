@@ -1,0 +1,115 @@
+{
+  "what_this_is": "French forbid phrases for every retraction of harvest/scripts/data/retractions.json (rule 3). The build compares them, case-insensitively and with apostrophes and spaces normalised, to every French page, to every French translation and to every source line. Phrases are as specific as the retracted claim: a plain 'aucun canton' would also hit true sentences. A new retraction in the ledger needs an entry here (tested).",
+  "retractions": [
+    {
+      "id": "no-canton-discloses-finance",
+      "claimed_fr": "Aucun canton suisse ne publie le financement des campagnes ou des partis",
+      "forbid": [
+        "aucun canton ne divulgue",
+        "aucun canton ne publie",
+        "aucun canton ne rend public",
+        "aucun canton ne dévoile",
+        "aucun canton ne révèle",
+        "aucun canton suisse ne",
+        "pas un seul canton ne",
+        "argent des campagnes et des partis avant 2022",
+        "financement des campagnes et des partis avant 2022"
+      ]
+    },
+    {
+      "id": "council-of-states-no-rollcalls",
+      "claimed_fr": "Le Conseil des États ne publie aucun vote nominal par membre",
+      "forbid": [
+        "ne publie aucun vote nominal",
+        "ne publie pas de vote nominal",
+        "ne publie pas de votes nominaux",
+        "ne publie pas les votes nominaux",
+        "aucun vote nominal par membre",
+        "pas de votes nominaux par membre"
+      ]
+    },
+    {
+      "id": "chamber-ratifies-committee-decides",
+      "claimed_fr": "Le conseil ratifie; la commission décide",
+      "forbid": [
+        "le conseil ratifie; la commission décide",
+        "le conseil ratifie, la commission décide",
+        "le conseil ratifie : la commission décide",
+        "la chambre ratifie; la commission décide",
+        "la chambre ratifie, la commission décide",
+        "la chambre ratifie : la commission décide"
+      ]
+    },
+    {
+      "id": "benchmark-eleven-of-fifteen",
+      "claimed_fr": "Nos détecteurs retrouvent 11 des 15 cas documentés",
+      "forbid": [
+        "11 sur 15",
+        "11 des 15",
+        "onze sur quinze",
+        "onze des quinze"
+      ]
+    },
+    {
+      "id": "benchmark-single-fraction",
+      "claimed_fr": "4 sur 15",
+      "forbid": [
+        "4 sur 15",
+        "4 des 15",
+        "quatre sur quinze"
+      ]
+    },
+    {
+      "id": "ranking-is-calibrated",
+      "claimed_fr": "Le classement est calibré sur les cas documentés",
+      "forbid": [
+        "le classement est calibré",
+        "le classement est étalonné",
+        "classement est calibré",
+        "ranking_is_calibrated"
+      ]
+    },
+    {
+      "id": "slate-secretariats",
+      "claimed_fr": "Dans les 23 listes attribuées, le secrétariat du groupe est assuré par une organisation externe",
+      "forbid": [
+        "23 sur 23",
+        "tous les 23",
+        "toutes les 23",
+        "les 23 sur 23"
+      ]
+    },
+    {
+      "id": "registers-cannot-detect-capture",
+      "claimed_fr": "Ces registres ne peuvent pas détecter la capture de façon prospective",
+      "forbid": [
+        "registres ne peuvent pas détecter la capture",
+        "registres ne peuvent détecter la capture",
+        "ne peuvent pas détecter la capture de manière prospective",
+        "ne peuvent pas détecter la capture de façon prospective",
+        "ne permettent pas de détecter la capture de manière prospective",
+        "ne permettent pas de détecter la capture de façon prospective"
+      ]
+    },
+    {
+      "id": "no-pre-draft-roster",
+      "claimed_fr": "Aucune liste des participants du groupe de travail d’un département avant l’avant-projet n’est enregistrée",
+      "forbid": [
+        "aucune liste n'est enregistrée",
+        "aucune liste des participants n'est enregistrée",
+        "aucun répertoire n'est enregistré",
+        "aucun roster n'est enregistré"
+      ]
+    },
+    {
+      "id": "travel-unregistered",
+      "claimed_fr": "Les cadeaux, voyages et invitations ne sont enregistrés nulle part",
+      "forbid": [
+        "cadeaux, voyages et invitations acceptés par un membre",
+        "cadeaux, voyages et hospitalité acceptés par un membre",
+        "cadeaux, voyages et invitations ne sont enregistrés nulle part",
+        "cadeaux, voyages et invitations ne sont recensés nulle part"
+      ]
+    }
+  ]
+}

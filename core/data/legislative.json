@@ -1,0 +1,34 @@
+{
+ "since": "2023-12-01",
+ "members_with_activity": 239,
+ "authored_total": 6718,
+ "cosigned_total": 29027,
+ "sectors": {
+  "transport": 1577,
+  "finance": 1514,
+  "business_association": 1300,
+  "public_sector": 1021,
+  "health": 955,
+  "insurance": 887,
+  "agriculture": 761,
+  "energy": 726,
+  "technology": 661,
+  "education": 626,
+  "media": 268,
+  "pharma": 85,
+  "tourism": 84,
+  "labour_union": 58,
+  "real_estate": 28
+ },
+ "types": {
+  "Motion": 15160,
+  "Interpellation": 10352,
+  "Postulat": 5341,
+  "Fragestunde. Frage": 2616,
+  "Parlamentarische Initiative": 1909,
+  "Anfrage": 292,
+  "Dringliche Interpellation": 42,
+  "Dringliche Anfrage": 33
+ },
+ "note": "Aggregates over all members; counts are sponsorships (one item co-signed by several members counts once per member). No member is named and no per-member count is kept."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "Language": "DE",
+    "CommitteeNumber": "1",
+    "CommitteeName": "Kommission für Wirtschaft und Abgaben",
+    "Abbreviation": "WAK",
+    "CouncilName": "Nationalrat"
+  },
+  {
+    "Language": "DE",
+    "CommitteeNumber": "2",
+    "CommitteeName": "Finanzkommission",
+    "Abbreviation": "FK",
+    "CouncilName": "Ständerat"
+  }
+]

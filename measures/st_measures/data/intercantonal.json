@@ -1,0 +1,3674 @@
+{
+ "_about": "Hand-curated inventory of intercantonal conferences for st_measures.intercantonal. Each field carries value, checked_on, a source URL, and a reason when the value is null. Publication values: 'yes' (document found at the URL), 'not_found' (looked for in the named pages, not found; not proof of non-existence), 'no_by_policy' (the conference's own principles state it is not public), null (not verified, reason given). Members are cantons; secretariats are named as organisations only. No person is recorded.",
+ "checked_on": "2026-12-02",
+ "method_of_checking": "HTTP retrieval of the conference websites and the linked statutes and annual-report PDFs on 2026-12-02, text extraction and keyword search; the navigation links of each home page and up to about 14 sub-pages were listed. Pages behind a login or a 403 were not read.",
+ "federal_reference": {
+  "rules": [
+   {
+    "ref": "BGÖ (SR 152.3) Art. 2 Abs. 1 Bst. a und Art. 6",
+    "says": "Das Öffentlichkeitsgesetz des Bundes gilt für die Bundesverwaltung und gibt jeder Person ein Recht auf Zugang zu amtlichen Dokumenten, durchsetzbar über ein Schlichtungsverfahren beim EDÖB und eine Verfügung.",
+    "url": "https://www.fedlex.admin.ch/eli/cc/2006/355/de",
+    "verified": false,
+    "note": "Wortlaut in dieser Sitzung nicht auf Fedlex gelesen; ob Konferenzen vom Geltungsbereich erfasst sind, ist ebenfalls nicht geprüft."
+   },
+   {
+    "ref": "Eigene Grundsätze der Konferenzen",
+    "says": "KdK (Plenarversammlung 28.6.2018), GDK, FDK (28.9.2018) und BPUK (Merkblatt 14.6.2019) haben Grundsätze zum Öffentlichkeitsprinzip. Sie verweisen für Dokumente von Bund und Kantonen auf deren Öffentlichkeitsgesetze und regeln Dokumente der Konferenz selbst. Die KdK-Grundsätze nennen zusätzlich das Datenschutzgesetz des Sitzkantons Bern und das Archivgesetz des Kantons St. Gallen.",
+    "url": "https://kdk.ch/fileadmin/redaktion/uber_uns/zweck_und_organisation/grundsaetze-oeffentlichkeitsprinzip-d.pdf",
+    "verified": true,
+    "note": "KdK- und GDK-Text gelesen; FDK- und BPUK-Dokument nur als Titel und Link festgestellt."
+   },
+   {
+    "ref": "Rechtsform und Kontrolle (VSA A30)",
+    "says": "Die Arbeitsgruppe Bewertung des Vereins Schweizerischer Archivarinnen und Archivare bezeichnet die Rechtsform der Direktorenkonferenzen als am ehesten öffentlich-rechtliche Körperschaft sui generis, in den Statuten teilweise als Verein, und verweist auf den Vorwurf mangelhafter parlamentarischer Kontrolle und demokratischer Legitimität.",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf",
+    "verified": true,
+    "note": "Wertung der Archivfachleute mit Verweis auf Meyer 2006, keine Rechtsprechung."
+   }
+  ],
+  "open_question": "Ob ein kantonales Öffentlichkeitsgesetz (etwa des Sitzkantons Bern) die Konferenzen unmittelbar erfasst, ob die Rahmenvereinbarung IRV (iSR 1.2-1) Transparenzpflichten enthält und ob Zugangsgesuche an Konferenzen schon gerichtlich beurteilt wurden, ist nicht geprüft und bleibt offen."
+ },
+ "conferences": [
+  {
+   "id": "kdk",
+   "abbr": "KdK",
+   "name_de": "Konferenz der Kantonsregierungen",
+   "name_fr": "Conférence des gouvernements cantonaux",
+   "kind": "Konferenz der Gesamtregierungen",
+   "legal_form": {
+    "value": "Ständige Konferenz auf Grundlage einer Vereinbarung der Kantonsregierungen (iSR 1.2-2); Rechtsform im Text nicht benannt",
+    "checked_on": "2026-12-02",
+    "url": "https://kdk.ch/fileadmin/redaktion/uber_uns/zweck_und_organisation/1_vereinbarung_kdk_2006.pdf"
+   },
+   "seat": {
+    "value": "Bern (Sitzkanton laut KdK-Grundsätzen; Generalsekretariat im Haus der Kantone)",
+    "checked_on": "2026-12-02",
+    "url": "https://kdk.ch/fileadmin/redaktion/uber_uns/zweck_und_organisation/grundsaetze-oeffentlichkeitsprinzip-d.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": 26,
+    "checked_on": "2026-12-02",
+    "basis": "Art. 2 der Vereinbarung: Mitglieder sind die Regierungen der Kantone",
+    "url": "https://kdk.ch/fileadmin/redaktion/uber_uns/zweck_und_organisation/1_vereinbarung_kdk_2006.pdf"
+   },
+   "secretariat": {
+    "value": "Generalsekretariat der KdK (ständiges Sekretariat, Art. 5 der Vereinbarung); Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://kdk.ch/ueber-uns/generalsekretariat"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/ueber-uns/zweck-und-organisation",
+     "note": "Vereinbarung 2006 und Geschäftsordnung"
+    },
+    "annual_report": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/aktuell/publikationen",
+     "note": "Jahresberichte 2019 bis 2025"
+    },
+    "finances": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/fileadmin/redaktion/aktuell/jahresbericht/2025/Jahresbericht_KdK_2025_DE.pdf",
+     "note": "Jahresrechnung 2025 mit Bericht der Revisionsstelle im Jahresbericht"
+    },
+    "decisions": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/fileadmin/redaktion/uber_uns/zweck_und_organisation/grundsaetze-oeffentlichkeitsprinzip-d.pdf",
+     "note": "Grundsätze 2.2 a: Beschlüsse in der Regel öffentlich"
+    },
+    "minutes": {
+     "value": "no_by_policy",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/fileadmin/redaktion/uber_uns/zweck_und_organisation/grundsaetze-oeffentlichkeitsprinzip-d.pdf",
+     "note": "Grundsätze 2.2 a: Traktanden, Vorbereitungsunterlagen und Protokolle nicht öffentlich"
+    },
+    "consultation_responses": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/aktuell/stellungnahmen",
+     "note": "Stellungnahmen nach Jahr (2024 bis 2026 verlinkt)"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/ueber-uns/generalsekretariat",
+     "note": "In Navigation und Seiten Über uns kein Verzeichnis von Interessenbindungen oder externen Mandaten gefunden"
+    },
+    "access_principles": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://kdk.ch/fileadmin/redaktion/uber_uns/zweck_und_organisation/grundsaetze-oeffentlichkeitsprinzip-d.pdf",
+     "note": "Selbstgesetzte Grundsätze der Plenarversammlung vom 28.6.2018"
+    }
+   }
+  },
+  {
+   "id": "gdk",
+   "abbr": "GDK",
+   "name_de": "Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren",
+   "name_fr": "Conférence suisse des directrices et directeurs cantonaux de la santé",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": null,
+    "checked_on": "2026-12-02",
+    "url": "https://www.gdk-cds.ch/fileadmin/docs/public/gdk/gdk/STATUTS-20201126_dfdef.pdf",
+    "reason": "In den Statuten (Stand 2020) per Stichwortsuche kein Satz zur Rechtsform gefunden"
+   },
+   "seat": {
+    "value": "Bern (Generalsekretariat im Haus der Kantone)",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf",
+    "note": "Quelle: VSA A30, Tabelle 2022/23"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "reason": "Mitgliederliste nicht ausgewertet"
+   },
+   "secretariat": {
+    "value": "Generalsekretariat der GDK; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://www.gdk-cds.ch/de/die-gdk/generalsekretariat"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/fileadmin/docs/public/gdk/gdk/STATUTS-20201126_dfdef.pdf"
+    },
+    "annual_report": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/de/die-gdk/portraet/jahresberichte",
+     "note": "Jahresberichte 1994 bis 2025"
+    },
+    "finances": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/fileadmin/docs/public/gdk/gdk/jahresberichte/Jahresbericht_GDK_2025.pdf",
+     "note": "Bilanz und Erfolgsrechnung im Jahresbericht 2025"
+    },
+    "decisions": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/de/service/oeffentlichkeitsprinzip",
+     "note": "Grundsätze 3.2: Beschlüsse in der Regel öffentlich"
+    },
+    "minutes": {
+     "value": "no_by_policy",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/de/service/oeffentlichkeitsprinzip",
+     "note": "Grundsätze 3.2: Protokolle nicht öffentlich"
+    },
+    "consultation_responses": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/de/die-gdk/stellungnahmen"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/de/die-gdk/generalsekretariat",
+     "note": "Navigation und Porträt-Seiten durchsucht, kein Verzeichnis gefunden"
+    },
+    "access_principles": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.gdk-cds.ch/de/service/oeffentlichkeitsprinzip"
+    }
+   }
+  },
+  {
+   "id": "edk",
+   "abbr": "EDK",
+   "name_de": "Schweizerische Konferenz der kantonalen Erziehungsdirektoren",
+   "name_fr": "Conférence suisse des directeurs cantonaux de l'instruction publique",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": null,
+    "checked_on": "2026-12-02",
+    "url": "https://edudoc.ch/record/35896/files/EDK_Statut_d.pdf",
+    "reason": "Statut (edudoc-Kopie) enthält per Stichwortsuche keinen Satz zur Rechtsform"
+   },
+   "seat": {
+    "value": "Bern (Art. 1 Abs. 3 des Statuts)",
+    "checked_on": "2026-12-02",
+    "url": "https://edudoc.ch/record/35896/files/EDK_Statut_d.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "basis": "Art. 1 Abs. 1: Vorsteherinnen und Vorsteher der kantonalen Erziehungsdepartemente; Liechtenstein Gastmitglied",
+    "reason": "Anzahl nicht ausgewertet",
+    "url": "https://edudoc.ch/record/35896/files/EDK_Statut_d.pdf"
+   },
+   "secretariat": {
+    "value": "Generalsekretariat der EDK; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf",
+    "note": "Quelle: VSA A30 (Sekretariat im Haus der Kantone)"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://edudoc.ch/record/35896/files/EDK_Statut_d.pdf",
+     "note": "Kopie im Dokumentenserver edudoc, nicht auf edk.ch geprüft"
+    },
+    "annual_report": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.edk.ch/de",
+     "reason": "edk.ch lieferte für automatisierte Abrufe HTTP 403; nicht geprüft"
+    },
+    "finances": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.edk.ch/de",
+     "reason": "edk.ch lieferte für automatisierte Abrufe HTTP 403; nicht geprüft"
+    },
+    "decisions": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.edk.ch/de",
+     "reason": "edk.ch lieferte für automatisierte Abrufe HTTP 403; nicht geprüft"
+    },
+    "minutes": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.edk.ch/de",
+     "reason": "edk.ch lieferte für automatisierte Abrufe HTTP 403; nicht geprüft"
+    },
+    "consultation_responses": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.edk.ch/de",
+     "reason": "edk.ch lieferte für automatisierte Abrufe HTTP 403; nicht geprüft"
+    },
+    "interest_register": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.edk.ch/de",
+     "reason": "edk.ch lieferte für automatisierte Abrufe HTTP 403; nicht geprüft"
+    },
+    "access_principles": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.edk.ch/de",
+     "reason": "edk.ch lieferte für automatisierte Abrufe HTTP 403; nicht geprüft"
+    }
+   }
+  },
+  {
+   "id": "kkjpd",
+   "abbr": "KKJPD",
+   "name_de": "Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren",
+   "name_fr": "Conférence des directrices et directeurs des départements cantonaux de justice et police",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": "Verein nach Art. 60 ff. ZGB (Art. 1 der Statuten)",
+    "checked_on": "2026-12-02",
+    "url": "https://www.kkjpd.ch/de/dokumentation/statuten"
+   },
+   "seat": {
+    "value": "Am Ort des Sekretariats (Art. 1); Sekretariat im Haus der Kantone, Bern",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "reason": "Mitgliederliste nicht ausgewertet",
+    "url": "https://www.kkjpd.ch/de/organisation/mitglieder"
+   },
+   "secretariat": {
+    "value": "Generalsekretariat der KKJPD; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://www.kkjpd.ch/de/organisation/generalsekretariat"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/dokumentation/statuten"
+    },
+    "annual_report": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/dokumentation",
+     "reason": "Seite /de/dokumentation/jahresberichte nicht ausgewertet"
+    },
+    "finances": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/dokumentation/statuten",
+     "reason": "Die Statuten sehen die Genehmigung der Jahresrechnung vor; ob sie veröffentlicht wird, ist nicht geprüft"
+    },
+    "decisions": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/dokumentation",
+     "reason": "nicht geprüft"
+    },
+    "minutes": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/dokumentation",
+     "reason": "nicht geprüft"
+    },
+    "consultation_responses": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/dokumentation/stellungnahmen",
+     "note": "Stellungnahmen mit Datum im Dateinamen bis 2026"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/organisation",
+     "note": "Organisationsseiten durchsucht, kein Verzeichnis gefunden"
+    },
+    "access_principles": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.kkjpd.ch/de/dokumentation",
+     "reason": "nicht geprüft"
+    }
+   }
+  },
+  {
+   "id": "fdk",
+   "abbr": "FDK",
+   "name_de": "Konferenz der kantonalen Finanzdirektorinnen und Finanzdirektoren",
+   "name_fr": "Conférence des directrices et directeurs cantonaux des finances",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": null,
+    "checked_on": "2026-12-02",
+    "url": "http://www.fdk-cdf.ch/-/media/FDK_CDF/Dokumente/Organisation/170929_Statuten_DEF_UZ.pdf",
+    "reason": "Statuten-PDF (2017) ohne Textebene, mit dem verwendeten Werkzeug nicht lesbar"
+   },
+   "seat": {
+    "value": "Bern (Generalsekretariat im Haus der Kantone)",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "reason": "Mitgliederliste (xlsx) nicht ausgewertet",
+    "url": "http://www.fdk-cdf.ch"
+   },
+   "secretariat": {
+    "value": "Generalsekretariat der FDK; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch/-/media/FDK_CDF/Dokumente/Organisation/170929_Statuten_DEF_UZ.pdf"
+    },
+    "annual_report": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch",
+     "reason": "In den durchsuchten Seiten kein Jahresbericht der FDK gefunden; kein Beleg für Nichtexistenz"
+    },
+    "finances": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch",
+     "reason": "Veröffentlicht sind Finanzdaten der Kantone, nicht die Rechnung der FDK selbst; Rechnung der FDK nicht gefunden"
+    },
+    "decisions": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch",
+     "reason": "nicht geprüft"
+    },
+    "minutes": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch",
+     "reason": "nicht geprüft"
+    },
+    "consultation_responses": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch",
+     "reason": "nicht geprüft"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch",
+     "note": "Durchsuchte Seiten enthalten kein Verzeichnis"
+    },
+    "access_principles": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "http://www.fdk-cdf.ch/-/media/FDK_CDF/Dokumente/Organisation/180928_Grundstze_ffentlichkeitsprinzip_UZ.pdf",
+     "note": "Grundsätze der FDK vom 28.9.2018 (Titel und Link festgestellt, Inhalt nicht ausgewertet)"
+    }
+   }
+  },
+  {
+   "id": "endk",
+   "abbr": "EnDK",
+   "name_de": "Konferenz Kantonaler Energiedirektoren",
+   "name_fr": "Conférence des directeurs cantonaux de l'énergie",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": "Verein nach Art. 60 ff. ZGB (Art. 1 der Statuten)",
+    "checked_on": "2026-12-02",
+    "url": "https://endk.ch/wp-content/uploads/2025/07/Statuten-EnDK_DE-und-FR.pdf"
+   },
+   "seat": {
+    "value": "Am Ort der Geschäftsstelle (Art. 3); Haus der Kantone, Bern",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "reason": "Mitgliederliste nicht ausgewertet",
+    "url": "https://endk.ch"
+   },
+   "secretariat": {
+    "value": "Geschäftsstelle der EnDK; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://endk.ch"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch/wp-content/uploads/2025/07/Statuten-EnDK_DE-und-FR.pdf"
+    },
+    "annual_report": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch/publikationen",
+     "reason": "In den durchsuchten Seiten kein Jahresbericht gefunden; kein Beleg für Nichtexistenz"
+    },
+    "finances": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch/publikationen",
+     "reason": "In den durchsuchten Seiten keine Rechnung gefunden; kein Beleg für Nichtexistenz"
+    },
+    "decisions": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch/publikationen",
+     "reason": "nicht geprüft"
+    },
+    "minutes": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch/publikationen",
+     "reason": "nicht geprüft"
+    },
+    "consultation_responses": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch/publikationen",
+     "note": "Stellungnahmen als PDF unter wp-content/uploads"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch",
+     "note": "Durchsuchte Seiten enthalten kein Verzeichnis"
+    },
+    "access_principles": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://endk.ch",
+     "reason": "nicht geprüft"
+    }
+   }
+  },
+  {
+   "id": "bpuk",
+   "abbr": "BPUK",
+   "name_de": "Bau-, Planungs- und Umweltdirektoren-Konferenz",
+   "name_fr": "Conférence suisse des directeurs cantonaux des travaux publics, de l'aménagement du territoire et de l'environnement",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": "Körperschaft des öffentlichen Rechts mit beschränkter Rechtsfähigkeit (Statuten Art. 1 Abs. 2)",
+    "checked_on": "2026-12-02",
+    "url": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/statuten/Statuten.pdf"
+   },
+   "seat": {
+    "value": "Am Ort der Geschäftsstelle; Haus der Kantone, Bern",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "reason": "Mitgliederliste nicht ausgewertet",
+    "url": "https://www.bpuk.ch/bpuk/organisation/mitglieder"
+   },
+   "secretariat": {
+    "value": "Geschäftsstelle der BPUK; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://www.bpuk.ch/bpuk/organisation/geschaeftsstelle"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/bpuk/organisation/statuten"
+    },
+    "annual_report": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/bpuk/dokumentation/jahresbericht",
+     "note": "Jahresberichte 2022 bis 2025 verlinkt"
+    },
+    "finances": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/dokumentation/jahresberichte/BPUK_Jahresbereicht_2025.pdf",
+     "note": "Bilanz und Erfolgsrechnung im Jahresbericht 2025"
+    },
+    "decisions": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/bpuk/dokumentation/merkblaetter/oeffentlichkeitsprinzip",
+     "reason": "Merkblatt Öffentlichkeitsprinzip nicht inhaltlich ausgewertet"
+    },
+    "minutes": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/bpuk/dokumentation/merkblaetter/oeffentlichkeitsprinzip",
+     "reason": "Merkblatt Öffentlichkeitsprinzip nicht inhaltlich ausgewertet"
+    },
+    "consultation_responses": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/bpuk/dokumentation/stellungnahmen",
+     "note": "Stellungnahmen ab 2012 plus Archiv"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/bpuk/organisation",
+     "note": "Organisationsseiten durchsucht, kein Verzeichnis gefunden"
+    },
+    "access_principles": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.bpuk.ch/bpuk/dokumentation/merkblaetter/oeffentlichkeitsprinzip",
+     "note": "Merkblatt vom 14.6.2019"
+    }
+   }
+  },
+  {
+   "id": "vdk",
+   "abbr": "VDK",
+   "name_de": "Konferenz Kantonaler Volkswirtschaftsdirektoren",
+   "name_fr": "Conférence des chefs des départements cantonaux de l'économie publique",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": "Körperschaft des öffentlichen Rechts mit beschränkter Rechtsfähigkeit (Statuten Art. 1)",
+    "checked_on": "2026-12-02",
+    "url": "https://www.vdk.ch/files/uploads/documente_vdk/Statuten%20VDK_27032026.pdf"
+   },
+   "seat": {
+    "value": "Am Ort des Generalsekretariats (Art. 1); Haus der Kantone, Bern",
+    "checked_on": "2026-12-02",
+    "url": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "reason": "Mitgliederliste nicht ausgewertet",
+    "url": "https://www.vdk.ch/de/die-vdk/mitglieder"
+   },
+   "secretariat": {
+    "value": "Generalsekretariat der VDK; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://www.vdk.ch/de/die-vdk/generalsekretariat"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/files/uploads/documente_vdk/Statuten%20VDK_27032026.pdf"
+    },
+    "annual_report": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/de/",
+     "note": "Startseite und Navigation (Die VDK, Aktuelles, Themen) ohne Jahresbericht"
+    },
+    "finances": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/de/",
+     "note": "Startseite und Navigation ohne Rechnung"
+    },
+    "decisions": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/de/",
+     "reason": "nicht geprüft"
+    },
+    "minutes": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/de/",
+     "reason": "nicht geprüft"
+    },
+    "consultation_responses": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/de/",
+     "note": "Navigation ohne Stellungnahmen"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/de/",
+     "note": "Navigation ohne Verzeichnis"
+    },
+    "access_principles": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.vdk.ch/de/",
+     "reason": "nicht geprüft"
+    }
+   }
+  },
+  {
+   "id": "sodk",
+   "abbr": "SODK",
+   "name_de": "Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren",
+   "name_fr": "Conférence des directrices et directeurs cantonaux des affaires sociales",
+   "kind": "Fachdirektorenkonferenz",
+   "legal_form": {
+    "value": "Körperschaft des öffentlichen Rechts mit beschränkter Rechtsfähigkeit (Statuten Art. 1 Abs. 3)",
+    "checked_on": "2026-12-02",
+    "url": "https://ch-sodk.s3.amazonaws.com/media/files/76301cb8/29af/4c70/b912/be63765e97cd/2021.11.19_Statuten_2022_d.pdf"
+   },
+   "seat": {
+    "value": "Bern (Art. 1 Abs. 3)",
+    "checked_on": "2026-12-02",
+    "url": "https://ch-sodk.s3.amazonaws.com/media/files/76301cb8/29af/4c70/b912/be63765e97cd/2021.11.19_Statuten_2022_d.pdf"
+   },
+   "members": {
+    "type": "cantons",
+    "count": null,
+    "checked_on": "2026-12-02",
+    "reason": "Mitgliederliste nicht ausgewertet",
+    "url": "https://www.sodk.ch/de/organisation/"
+   },
+   "secretariat": {
+    "value": "Generalsekretariat der SODK; Organisation, keine Namen",
+    "checked_on": "2026-12-02",
+    "url": "https://www.sodk.ch/de/organisation/generalsekretariat/"
+   },
+   "publishes": {
+    "statutes": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/",
+     "note": "Statuten 2022 auf der Startseite verlinkt"
+    },
+    "annual_report": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/dokumentation/jahresberichte/",
+     "note": "Jahresberichte 2023 bis 2025 als digitaler Bericht"
+    },
+    "finances": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/dokumentation/jahresberichte/",
+     "reason": "Die Statuten verlangen Voranschlag und Rechnung; Veröffentlichung im digitalen Jahresbericht nicht geprüft"
+    },
+    "decisions": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/",
+     "reason": "nicht geprüft"
+    },
+    "minutes": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/",
+     "reason": "nicht geprüft"
+    },
+    "consultation_responses": {
+     "value": "yes",
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/dokumentation/publikationen/?q=category::2",
+     "note": "Alle Stellungnahmen"
+    },
+    "interest_register": {
+     "value": "not_found",
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/",
+     "note": "Mehrere Navigationsbereiche verlangen eine Anmeldung; öffentlich kein Verzeichnis gefunden"
+    },
+    "access_principles": {
+     "value": null,
+     "checked_on": "2026-12-02",
+     "url": "https://www.sodk.ch/de/",
+     "reason": "nicht geprüft"
+    }
+   }
+  }
+ ],
+ "further_conferences": {
+  "note": "Aus der VSA-Übersicht A30 (Stand Juni 2023); nur Name, keine Publikationsprüfung.",
+  "source": "https://vsa-aas.ch/wp-content/uploads/2025/06/A30_Direktorenkonferenzen_publiziert_de.pdf",
+  "checked_on": "2026-12-02",
+  "items": [
+   {
+    "name_de": "Schweizerische Staatsschreiberkonferenz",
+    "name_fr": "Conférence des chanceliers d'Etat"
+   },
+   {
+    "name_de": "Fachdirektorenkonferenz Geldspiele",
+    "name_fr": "Conférence spécialisée des membres de gouvernements concernés par les jeux d'argent"
+   },
+   {
+    "name_de": "Konferenz der kantonalen Direktoren des öffentlichen Verkehrs",
+    "name_fr": "Conférence des directeurs cantonaux des transports publics"
+   },
+   {
+    "name_de": "Regierungskonferenz Militär, Zivilschutz und Feuerwehr",
+    "name_fr": "Conférence suisse des directrices et directeurs cantonaux des affaires militaires et de la protection civile"
+   },
+   {
+    "name_de": "Konferenz der kantonalen Landwirtschaftsdirektoren",
+    "name_fr": "Conférence des directeurs cantonaux de l'agriculture"
+   },
+   {
+    "name_de": "Konferenz für Wald, Wildtiere und Landschaft",
+    "name_fr": "Conférence pour la forêt, la faune et le paysage"
+   },
+   {
+    "name_de": "Konferenz für Kindes- und Erwachsenenschutz",
+    "name_fr": "Conférence en matière de protection des mineurs et des adultes"
+   },
+   {
+    "name_de": "Konferenz der kantonalen Aufsichtsbehörden im Zivilstandswesen",
+    "name_fr": "Conférence des autorités cantonales de surveillance de l'état civil"
+   }
+  ]
+ },
+ "concordats": {
+  "count": 215,
+  "count_basis": "Zahl der Einträge der Interkantonalen Rechtssammlung (iSR, Intlex auf lexfind.ch) mit einer Nummer der Form «Kapitel.Unterkapitel-Laufnummer», also Vereinbarungen, Verträge, Übereinkommen, Konkordate und Beschlüsse interkantonaler Organe, auch bilaterale zwischen zwei Kantonen. Es ist keine Zahl der Konkordate im engen Sinn (Vereinbarungen vieler Kantone): Die Sammlung führt auch zweiseitige Grenz-, Gegenrechts- und Verwaltungsvereinbarungen.",
+  "count_subordinate_texts": 102,
+  "count_all_texts": 317,
+  "count_reason": null,
+  "list_complete": false,
+  "list_complete_reason": "Die Liste ist die vollständige Ausgabe der Sammlung am Prüfdatum, aber die Vollständigkeit der Sammlung selbst wird vom Herausgeber nicht zugesichert; Konkordate, die nicht in die iSR aufgenommen wurden, fehlen. Stichprobe: alle sechs im früheren Handinventar gefundenen Vereinbarungen stehen darin (6 von 6).",
+  "checked_on": "2026-12-02",
+  "source": {
+   "name": "Interkantonale Rechtssammlung (iSR, Intlex), abgerufen über lexfind.ch",
+   "method": "Die Weboberfläche lexfind.ch ruft ihre Daten aus einer öffentlichen JSON-Schnittstelle ab (https://www.lexfind.ch/api/frontend/v1/de/entities/28/systematics mit active_only=true und tols_for_systematics[] für alle Kapitel); je ein Abruf, ohne Anmeldung, ohne Umgehung. Gelesen wurden Nummer, Titel, Kapitel und lexfind-Kennung der 317 geltenden Texte; keine Volltexte.",
+   "url": "https://www.lexfind.ch/fe/de/entities/28",
+   "other_routes_tried": "isr-sri.ch: nicht erreichbar; KdK-Website: keine Konkordatsliste gefunden; kantonale Systematiken: nicht nötig, weil die iSR schon die Vereinigung bietet."
+  },
+  "fields_not_available": {
+   "date": "Die Systematik nennt kein Datum; nur im Volltext. Nicht erhoben.",
+   "parties_count": "Die Systematik nennt keine Vertragsparteien; nicht erhoben statt aus dem Titel geschätzt.",
+   "responsible_conference": "Nur dort gesetzt, wo eine Quelle die Konferenz nennt (vier Einträge); sonst null."
+  },
+  "listed": [
+   {
+    "title": "Vertrag zwischen den Ständen St.Gallen, Zürich und Schwyz betreffend die Festsetzung des Knotenpunktes, in welchem die Staatsgrenzen derselben auf dem Zürichsee bei Rapperswil zusammenlaufen",
+    "isr": "1.1-1",
+    "lexfind_id": 24576,
+    "chapter": "1.1 Gebiet",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24576/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Ständen St.Gallen und Schwyz betreffend die Festsetzung der Staatsgrenze auf dem Zürichsee",
+    "isr": "1.1-2",
+    "lexfind_id": 24574,
+    "chapter": "1.1 Gebiet",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24574/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Ständen St.Gallen und Zürich betreffend die Festsetzung der Staatsgrenze auf dem Zürichsee bei Rapperswil",
+    "isr": "1.1-3",
+    "lexfind_id": 24575,
+    "chapter": "1.1 Gebiet",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24575/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Staatsvertrag zwischen den Kantonen Zürich und Schaffhausen betreffend Festsetzung der Kantonsgrenze vom Urwerf (rechtsseitig) beziehungsweise der Ziegler’schen Tonwarenfabrik (linksseitig) bis Langwiesen",
+    "isr": "1.1-4",
+    "lexfind_id": 34554,
+    "chapter": "1.1 Gebiet",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34554/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
+    "isr": "1.2-1",
+    "lexfind_id": 24486,
+    "chapter": "1.2 Zusammenarbeit",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24486/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Konferenz der Kantonsregierungen",
+    "isr": "1.2-2",
+    "lexfind_id": 34564,
+    "chapter": "1.2 Zusammenarbeit",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34564/de",
+    "responsible_conference": "KdK",
+    "responsible_stated_in": "Vereinbarung selbst",
+    "responsible_source_url": "https://www.lexfind.ch/tol/34564/de"
+   },
+   {
+    "title": "Vereinbarung zwischen Bund und Kantonen betreffend Umsetzung, Anwendung und Entwicklung des Schengen/Dublin-Besitzstands",
+    "isr": "1.4-1",
+    "lexfind_id": 24539,
+    "chapter": "1.4 Ausländer",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24539/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland",
+    "isr": "1.5-1",
+    "lexfind_id": 24566,
+    "chapter": "1.5 Parlament",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24566/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den hohen Ständen Luzern, Bern, Solothurn und Zug für die Organisation des Bistums Basel",
+    "isr": "1.9-1",
+    "lexfind_id": 24510,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24510/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat zwischen dem Kanton Appenzell I.Rh. und dem Katholischen Konfessionsteil des Kantons St.Gallen über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen katholischer Pfarreien im Kanton St.Gallen",
+    "isr": "1.9-2",
+    "lexfind_id": 24483,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24483/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Kantonen Schaffhausen und Thurgau betreffend die evangelisch-reformierte Kirchgemeinde Burg bei Stein am Rhein",
+    "isr": "1.9-3",
+    "lexfind_id": 34555,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34555/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen dem Regierungsrat des Kantons Zürich und dem evangelischen Kirchenrat des Kantons Thurgau über die Kirchenverhältnisse der Höfe Reggtal, Meiersboden und Horn",
+    "isr": "1.9-4",
+    "lexfind_id": 34586,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34586/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regierungsrat des Kantons Zürich über die Bereinigung der Grenzen zwischen der Evangelischen Kirchgemeinde Aadorf- Aawangen und der Evangelisch-reformierten Kirchgemeinde Elgg",
+    "isr": "1.9-5",
+    "lexfind_id": 34587,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34587/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen dem Evangelischen Kirchenrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Änderung der Grenzverhältnisse zwischen der Evangelischen Kirchgemeinde Dussnang und der Evangelisch-reformierten Kirchgemeinde Sitzberg",
+    "isr": "1.9-6",
+    "lexfind_id": 34588,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34588/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzortschaften zürcherisch und thurgauisch Wilen",
+    "isr": "1.9-7",
+    "lexfind_id": 34589,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34589/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft betreffend die kirchliche Besorgung der in Grenzgebieten des Kantons St. Gallen wohnenden Evangelischen, welche für ihre kirchlichen Angelegenheiten einer benachbarten Pfarrgemeinde des Kantons Thurgau zugeteilt werden",
+    "isr": "1.9-8",
+    "lexfind_id": 34590,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34590/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen dem evangelischen Kirchenrat des Kantons St. Gallen und dem evangelischen Kirchenrat des Kantons Thurgau betreffend Aufhebung der bisherigen kirchlichen Zuteilung der Evangelischen in den politischen Gemeinden Wil und Bronschhofen zu der Gemeinde Sirnach und Einverleibung der evangelischen Einwohner der thurgauischen Ortschaft Rickenbach in die neu zu gründende Kirchgemeinde Wil",
+    "isr": "1.9-8.1",
+    "lexfind_id": 34591,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/34591/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Nachtrag zur Übereinkunft vom 11./14. Juni 1889 betreffend Zuteilung der evangelischen Einwohner zu Rickenbach und Wilen an die evangelische Kirchgemeinde Wil",
+    "isr": "1.9-8.2",
+    "lexfind_id": 34592,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/34592/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den Ständen Zürich und Thurgau betreffend definitive Regulierung der kirchlichen Verhältnisse der Höfe Renggerschwil, Scheurli und Emmerwies",
+    "isr": "1.9-9",
+    "lexfind_id": 34594,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34594/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen dem katholischen Administrationsrat des Kantons St. Gallen und dem katholischen Kirchenrat des Kantons Thurgau betreffend die Kollaturverhältnisse in Hagenwil, Sitterdorf und Rickenbach",
+    "isr": "1.9-10",
+    "lexfind_id": 34593,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34593/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Raach wohnhaften Katholiken",
+    "isr": "1.9-11",
+    "lexfind_id": 34595,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34595/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Ruggisberg wohnhaften Katholiken",
+    "isr": "1.9-12",
+    "lexfind_id": 34596,
+    "chapter": "1.9 Kirche und Staat",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34596/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht",
+    "isr": "2.2-1",
+    "lexfind_id": 24481,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24481/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über die Stiftungen",
+    "isr": "2.2-1.1",
+    "lexfind_id": 24584,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24584/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge",
+    "isr": "2.2-1.2",
+    "lexfind_id": 24585,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24585/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin",
+    "isr": "2.2-2",
+    "lexfind_id": 24447,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24447/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gebührenreglement der BVG- und Stiftungsaufsicht Tessin, Ostschweiz und Zürich",
+    "isr": "2.2-2.1",
+    "lexfind_id": 24409,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24409/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die Schaffung und den Betrieb der Westschweizer BVG- und Stiftungsaufsichtsbehörde",
+    "isr": "2.2-3",
+    "lexfind_id": 24478,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24478/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Règlement sur la surveillance LPP et des fondations",
+    "isr": "2.2-3.1",
+    "lexfind_id": 24638,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24638/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Règlement d’organisation de l’Autorité de surveillance LPP et des fondations de Suisse occidentale",
+    "isr": "2.2-3.2",
+    "lexfind_id": 24639,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24639/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Barème 2025 des émoluments de l’Autorité de surveillance LPP et des fondations de Suisse occidentale",
+    "isr": "2.2-3.3",
+    "lexfind_id": 24640,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24640/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Kanton Schaffhausen und der BVG- und Stiftungsaufsicht des Kantons Zürich betreffend die Aufsicht über Einrichtungen der beruflichen Vorsorge",
+    "isr": "2.2-4",
+    "lexfind_id": 34565,
+    "chapter": "2.2 Stiftungen, Stiftungsaufsicht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34565/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
+    "isr": "2.3-1",
+    "lexfind_id": 24507,
+    "chapter": "2.3 Sachenrecht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24507/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
+    "isr": "2.3-2",
+    "lexfind_id": 24508,
+    "chapter": "2.3 Sachenrecht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24508/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über Grundstücke, die in beiden Kantonen liegen",
+    "isr": "2.3-3",
+    "lexfind_id": 34578,
+    "chapter": "2.3 Sachenrecht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34578/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn",
+    "isr": "2.3-4",
+    "lexfind_id": 34579,
+    "chapter": "2.3 Sachenrecht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34579/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
+    "isr": "3.7-1",
+    "lexfind_id": 24471,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24471/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz",
+    "isr": "3.7-2",
+    "lexfind_id": 24472,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24472/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über den Strafvollzug in Form von Halbgefangenschaft",
+    "isr": "3.7-2.1",
+    "lexfind_id": 24492,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24492/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über den Vollzug von Freiheitsstrafen unter elektronischer Überwachung",
+    "isr": "3.7-2.2",
+    "lexfind_id": 24493,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24493/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über den Vollzug von Strafen in Form von gemeinnütziger Arbeit",
+    "isr": "3.7-2.3",
+    "lexfind_id": 24494,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24494/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Règlement concernant les sorties",
+    "isr": "3.7-2.4",
+    "lexfind_id": 24502,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24502/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Liste der Anstalten für den Vollzug der strafrechtlichen Freiheitsentzüge (Untersuchungshaft, Strafen und Massnahmen bzw. ordentlicher oder vorzeitiger Vollzug von Strafen und Massnahmen)",
+    "isr": "3.7-2.5",
+    "lexfind_id": 24504,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24504/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht",
+    "isr": "3.7-2.6",
+    "lexfind_id": 24505,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24505/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin)",
+    "isr": "3.7-3",
+    "lexfind_id": 24473,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24473/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Gewährung von Ausgangsbewilligungen für minderjährige Verurteilte",
+    "isr": "3.7-3.1",
+    "lexfind_id": 24503,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24503/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über das Disziplinarrecht für Personen in strafrechtlicher Einschliessung oder Unterbringung in geschlossenen Anstalten für Jugendliche",
+    "isr": "3.7-3.2",
+    "lexfind_id": 24491,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24491/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen",
+    "isr": "3.7-4",
+    "lexfind_id": 24470,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24470/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement des Strafvollzugskonkordats der Nordwest- und Innerschweiz",
+    "isr": "3.7-4.1",
+    "lexfind_id": 24605,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24605/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Kantonen Basel-Stadt und Zug zur Errichtung und zum Betrieb einer gemeinsamen Strafanstalt im Bostadel (Kanton Zug)",
+    "isr": "3.7-5",
+    "lexfind_id": 24567,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24567/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel",
+    "isr": "3.7-5.1",
+    "lexfind_id": 24586,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24586/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Hausordnung für die Justizvollzugsanstalt (JVA) Bostadel",
+    "isr": "3.7-5.2",
+    "lexfind_id": 24411,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24411/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement der Rekurskommission der Justizvollzugsanstalt Bostadel",
+    "isr": "3.7-5.3",
+    "lexfind_id": 33663,
+    "chapter": "3.7 Straf- und Massnahmenvollzug",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33663/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung für Schulen mit spezifisch strukturierten Angeboten für Hochbegabte",
+    "isr": "4.1-1",
+    "lexfind_id": 24417,
+    "chapter": "4.1 Allgemeines",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24417/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung für Schulen mit spezifisch strukturierten Angeboten für Hochbegabte: Anhang",
+    "isr": "4.1-1.1",
+    "lexfind_id": 24607,
+    "chapter": "4.1 Allgemeines",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24607/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens",
+    "isr": "4.1-2",
+    "lexfind_id": 24513,
+    "chapter": "4.1 Allgemeines",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24513/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die Primarschulverhältnisse von Schönengrund und St.Peterzell",
+    "isr": "4.1-3",
+    "lexfind_id": 24546,
+    "chapter": "4.1 Allgemeines",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24546/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Musikschule Appenzeller Vorderland",
+    "isr": "4.1-4",
+    "lexfind_id": 24533,
+    "chapter": "4.1 Allgemeines",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24533/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St.Gallen zum Kanton Thurgau",
+    "isr": "4.1-5",
+    "lexfind_id": 24534,
+    "chapter": "4.1 Allgemeines",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24534/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Rahmenvertrag zwischen dem Kanton Thurgau und dem Kanton Zürich über den kantonsübergreifenden Schulbesuch",
+    "isr": "4.1-6",
+    "lexfind_id": 34556,
+    "chapter": "4.1 Allgemeines",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34556/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die Schulkoordination",
+    "isr": "4.2-1",
+    "lexfind_id": 24479,
+    "chapter": "4.2 Vorschule, Primarstufe, Sekundarstufe I",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24479/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule",
+    "isr": "4.2-2",
+    "lexfind_id": 24444,
+    "chapter": "4.2 Vorschule, Primarstufe, Sekundarstufe I",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24444/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Schulbesuch der Kinder von Oberholz in Wald",
+    "isr": "4.2-3",
+    "lexfind_id": 24522,
+    "chapter": "4.2 Vorschule, Primarstufe, Sekundarstufe I",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24522/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Schulbesuch der Kinder aus dem Raum Kubel (Gemeinde Stein AR) in der Stadt St.Gallen",
+    "isr": "4.2-4",
+    "lexfind_id": 24521,
+    "chapter": "4.2 Vorschule, Primarstufe, Sekundarstufe I",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24521/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe",
+    "isr": "4.2-5",
+    "lexfind_id": 24537,
+    "chapter": "4.2 Vorschule, Primarstufe, Sekundarstufe I",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24537/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Volksschulverhältnisse des Weilers Kapf (Gemeinde Oberegg AI)",
+    "isr": "4.2-6",
+    "lexfind_id": 35147,
+    "chapter": "4.2 Vorschule, Primarstufe, Sekundarstufe I",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/35147/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung für schulische Angebote in Spitälern",
+    "isr": "4.2-7",
+    "lexfind_id": 35348,
+    "chapter": "4.2 Vorschule, Primarstufe, Sekundarstufe I",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/35348/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung",
+    "isr": "4.3-1",
+    "lexfind_id": 24436,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24436/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "BFSV Anhang: Angebote und Tarife, Stichdatum, Zahlungspflichtiger Kanton bei einer nicht formalisierten Bildung (ohne Lehrvertrag)",
+    "isr": "4.3-1.1",
+    "lexfind_id": 24598,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24598/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II",
+    "isr": "4.3-2",
+    "lexfind_id": 34668,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34668/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen Ostschweiz: Anhang 1",
+    "isr": "4.3-2.1",
+    "lexfind_id": 34669,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/34669/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen Ostschweiz: Anhang 2",
+    "isr": "4.3-2.2",
+    "lexfind_id": 34670,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/34670/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen Zentralschweiz",
+    "isr": "4.3-3",
+    "lexfind_id": 24487,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24487/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen Zentralschweiz: Anhang 1: Kantonsbeiträge",
+    "isr": "4.3-3.1",
+    "lexfind_id": 24611,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24611/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen Zentralschweiz: Anhang 2: Beitragsberechtigte Ausbildungen",
+    "isr": "4.3-3.2",
+    "lexfind_id": 24612,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24612/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Richtlinien zum Vollzug des Regionalen Schulabkommens Zentralschweiz",
+    "isr": "4.3-3.3",
+    "lexfind_id": 24610,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24610/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen",
+    "isr": "4.3-4",
+    "lexfind_id": 33537,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/33537/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen NW EDK: Anhang 1: Kantonsbeiträge",
+    "isr": "4.3-4.1",
+    "lexfind_id": 33543,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33543/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Regionales Schulabkommen NW EDK: Anhang 2: Listen",
+    "isr": "4.3-4.2",
+    "lexfind_id": 33544,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33544/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Aufnahme von Schülern in die landwirtschaftlichen Schulen Sennwald und Flawil",
+    "isr": "4.3-5",
+    "lexfind_id": 24434,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24434/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Besuch der landwirtschaftlichen Schulen Sennwald und Flawil durch Schüler aus dem Fürstentum Liechtenstein",
+    "isr": "4.3-5.1",
+    "lexfind_id": 24594,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24594/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans",
+    "isr": "4.3-6",
+    "lexfind_id": 24531,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24531/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld",
+    "isr": "4.3-7",
+    "lexfind_id": 24469,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24469/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Sekundar- und Realschulverhältnisse von Schönengrund",
+    "isr": "4.3-8",
+    "lexfind_id": 24536,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24536/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Schule für Gesundheits- und Krankenpflege Stephanshorn und die Schule für technische Operationsassistenten in St.Gallen",
+    "isr": "4.3-9",
+    "lexfind_id": 24535,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24535/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil",
+    "isr": "4.3-10",
+    "lexfind_id": 24525,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24525/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über die gegenseitige Aufnahme von Mittelschülerinnen und Mittelschülern",
+    "isr": "4.3-11",
+    "lexfind_id": 24550,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24550/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Besuch der Kantonsschule Ausserschwyz durch Schülerinnen und Schüler aus dem Kanton St.Gallen",
+    "isr": "4.3-12",
+    "lexfind_id": 24519,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24519/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene",
+    "isr": "4.3-13",
+    "lexfind_id": 34557,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34557/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Personalreglement der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene",
+    "isr": "4.3-13.1",
+    "lexfind_id": 34584,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/34584/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Maturitätsprüfungen an der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene",
+    "isr": "4.3-13.2",
+    "lexfind_id": 34695,
+    "chapter": "4.3 Mittelschule / Sekundarstufe II",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/34695/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Universitätsvereinbarung",
+    "isr": "4.4-1",
+    "lexfind_id": 24397,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24397/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Fachhochschulvereinbarung",
+    "isr": "4.4-2",
+    "lexfind_id": 24412,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24412/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "FHV Anhang: Studiengänge der Fachhochschulen",
+    "isr": "4.4-2.1",
+    "lexfind_id": 24595,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24595/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "FHV Anhang: Studiengänge der Pädagogischen Hochschulen",
+    "isr": "4.4-2.2",
+    "lexfind_id": 24596,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24596/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "FHV Anhang: Erweiterungsstudien für den Erwerb von Lehrbefähigungen für zusätzliche Fächer",
+    "isr": "4.4-2.3",
+    "lexfind_id": 24597,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24597/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
+    "isr": "4.4-3",
+    "lexfind_id": 24420,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24420/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
+    "isr": "4.4-4",
+    "lexfind_id": 24426,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24426/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Hochschulkonkordat Anhang: Vertretung im Hochschulrat",
+    "isr": "4.4-4.1",
+    "lexfind_id": 24599,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24599/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich",
+    "isr": "4.4-5",
+    "lexfind_id": 24445,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24445/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
+    "isr": "4.4-6",
+    "lexfind_id": 33804,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/33804/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung der Fachhochschule der Westschweiz",
+    "isr": "4.4-9",
+    "lexfind_id": 24416,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24416/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonaler Vertrag über die parlamentarische Aufsicht über die Fachhochschule der Westschweiz (HES-SO)",
+    "isr": "4.4-9.1",
+    "lexfind_id": 24465,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24465/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Zentralschweizer Fachhochschul-Vereinbarung",
+    "isr": "4.4-11",
+    "lexfind_id": 24581,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24581/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Zentralschweizer Fachhochschul-Verordnung",
+    "isr": "4.4-11.1",
+    "lexfind_id": 24582,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24582/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Personalverordnung der Hochschule Luzern, FH Zentralschweiz",
+    "isr": "4.4-11.2",
+    "lexfind_id": 33647,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33647/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz",
+    "isr": "4.4-11.3",
+    "lexfind_id": 35043,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/35043/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Ost – Ostschweizer Fachhochschule",
+    "isr": "4.4-12",
+    "lexfind_id": 32286,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/32286/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Hochschulstatut der Ost – Ostschweizer Fachhochschule",
+    "isr": "4.4-12.1",
+    "lexfind_id": 33569,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33569/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Personalreglement der Ost – Ostschweizer Fachhochschule",
+    "isr": "4.4-12.2",
+    "lexfind_id": 33799,
+    "chapter": "4.4 Tertiärstufe",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33799/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
+    "isr": "4.5-1",
+    "lexfind_id": 24433,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24433/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung Ausbildungsabschlüsse Anhang: Register über Gesundheitsfachpersonen",
+    "isr": "4.5-1.1",
+    "lexfind_id": 24601,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24601/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verordnung zum Register über die Gesundheitsfachpersonen NAREG",
+    "isr": "4.5-1.2",
+    "lexfind_id": 34568,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/34568/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen",
+    "isr": "4.5-1.3",
+    "lexfind_id": 24488,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24488/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen",
+    "isr": "4.5-1.4",
+    "lexfind_id": 24496,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24496/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen",
+    "isr": "4.5-1.5",
+    "lexfind_id": 24501,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24501/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)",
+    "isr": "4.5-1.7",
+    "lexfind_id": 24498,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24498/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Anerkennung von Hochschuldiplomen in Logopädie",
+    "isr": "4.5-1.10",
+    "lexfind_id": 24499,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24499/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Benennung der Diplome der schulischen Berufe der Sonderpädagogik im Rahmen der Bologna-Reform und der Weiterbildungsabschlüsse im Bereich der Lehrerinnen- und Lehrerbildung",
+    "isr": "4.5-1.11",
+    "lexfind_id": 24500,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24500/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf",
+    "isr": "4.5-1.12",
+    "lexfind_id": 24497,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24497/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Geschäftsreglement der Kommissionen für die Anerkennung der Hochschuldiplome für Lehrpersonen der Vorschul- und Primarstufe, der Sekundarstufe I, der Maturitätsschulen sowie für pädagogisch-therapeutische Lehrberufe",
+    "isr": "4.5-1.13",
+    "lexfind_id": 24602,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24602/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse",
+    "isr": "4.5-1.14",
+    "lexfind_id": 24495,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24495/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen",
+    "isr": "4.5-1.15",
+    "lexfind_id": 24613,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24613/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)",
+    "isr": "4.5-1.16",
+    "lexfind_id": 24410,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24410/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Anerkennung von Hochschuldiplomen in Psychomotoriktherapie",
+    "isr": "4.5-1.17",
+    "lexfind_id": 35149,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/35149/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz",
+    "isr": "4.5-1.18",
+    "lexfind_id": 24604,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24604/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen",
+    "isr": "4.5-1.18.1",
+    "lexfind_id": 24603,
+    "chapter": "4.5 Anerkennung von Diplomen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24603/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik",
+    "isr": "4.7-1",
+    "lexfind_id": 24458,
+    "chapter": "4.7 Sonderpädagogik",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24458/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Führung von Sonderklassen in der Region Mittelrheintal",
+    "isr": "4.7-2",
+    "lexfind_id": 24527,
+    "chapter": "4.7 Sonderpädagogik",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24527/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
+    "isr": "4.8-1",
+    "lexfind_id": 24464,
+    "chapter": "4.8 Stipendien",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24464/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen",
+    "isr": "4.9-1",
+    "lexfind_id": 24468,
+    "chapter": "4.9 Kultur",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24468/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung",
+    "isr": "4.9-2",
+    "lexfind_id": 34580,
+    "chapter": "4.9 Kultur",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34580/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in Notlagen",
+    "isr": "5.1-1",
+    "lexfind_id": 24558,
+    "chapter": "5.1 Bevölkerungsschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24558/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verwaltungsvereinbarung betreffend gemeinsame Durchführung der Grund-, Zusatz- und Kaderausbildung sowie der Weiterbildung im Zivilschutz",
+    "isr": "5.1-2",
+    "lexfind_id": 24578,
+    "chapter": "5.1 Bevölkerungsschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24578/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Sicherheitsverbund Region Wil",
+    "isr": "5.1-3",
+    "lexfind_id": 24427,
+    "chapter": "5.1 Bevölkerungsschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24427/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verwaltungsvereinbarung über die Hilfeleistung und Zusammenarbeit im A-Bereich; Strahlenwehr der Zentralschweiz",
+    "isr": "5.1-4",
+    "lexfind_id": 35349,
+    "chapter": "5.1 Bevölkerungsschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/35349/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften",
+    "isr": "5.2-1",
+    "lexfind_id": 24406,
+    "chapter": "5.2 Brandschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24406/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutznorm (1-15)",
+    "isr": "5.2-1.1",
+    "lexfind_id": 24615,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24615/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Begriffe und Definitionen (10-15)",
+    "isr": "5.2-1.1.1",
+    "lexfind_id": 24616,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24616/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Qualitätssicherung im Brandschutz (11-15)",
+    "isr": "5.2-1.1.2",
+    "lexfind_id": 24617,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24617/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Brandverhütung und organisatorischer Brandschutz (12-15)",
+    "isr": "5.2-1.1.3",
+    "lexfind_id": 24618,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24618/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Baustoffe und Bauteile (13-15)",
+    "isr": "5.2-1.1.4",
+    "lexfind_id": 24619,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24619/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Verwendung von Baustoffen (14-15)",
+    "isr": "5.2-1.1.5",
+    "lexfind_id": 24620,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24620/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Brandschutzabstände Tragwerke Brandabschnitte (15-15)",
+    "isr": "5.2-1.1.6",
+    "lexfind_id": 24621,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24621/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Flucht- und Rettungswege (16-15)",
+    "isr": "5.2-1.1.7",
+    "lexfind_id": 24622,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24622/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Kennzeichnung von Fluchtwegen Sicherheitsbeleuchtung Sicherheitsstromversorgung (17-15)",
+    "isr": "5.2-1.1.8",
+    "lexfind_id": 24623,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24623/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Löscheinrichtungen (18-15)",
+    "isr": "5.2-1.1.9",
+    "lexfind_id": 24624,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24624/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Sprinkleranlagen (19-15)",
+    "isr": "5.2-1.1.10",
+    "lexfind_id": 24634,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24634/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Brandmeldeanlagen (20-15)",
+    "isr": "5.2-1.1.11",
+    "lexfind_id": 24625,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24625/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Rauch- und Wärmeabzugsanlagen (21-15)",
+    "isr": "5.2-1.1.12",
+    "lexfind_id": 24626,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24626/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Blitzschutzsysteme (22-15)",
+    "isr": "5.2-1.1.13",
+    "lexfind_id": 24627,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24627/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Beförderungsanlagen (23-15)",
+    "isr": "5.2-1.1.14",
+    "lexfind_id": 24628,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24628/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Wärmetechnische Anlagen (24-15)",
+    "isr": "5.2-1.1.15",
+    "lexfind_id": 24629,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24629/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Lufttechnische Anlagen (25-15)",
+    "isr": "5.2-1.1.16",
+    "lexfind_id": 24630,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24630/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Gefährliche Stoffe (26-15)",
+    "isr": "5.2-1.1.17",
+    "lexfind_id": 24631,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24631/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Nachweisverfahren im Brandschutz (27-15)",
+    "isr": "5.2-1.1.18",
+    "lexfind_id": 24635,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24635/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Brandschutzrichtlinie: Anerkennungsverfahren (28-15)",
+    "isr": "5.2-1.1.19",
+    "lexfind_id": 24632,
+    "chapter": "5.2 Brandschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24632/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Staatsvertrag zwischen dem Kanton Zürich und dem Kanton Thurgau über den Zweckverband Feuerwehr Weinland",
+    "isr": "5.2-2",
+    "lexfind_id": 34558,
+    "chapter": "5.2 Brandschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34558/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft betreffend die Polizeitransporte",
+    "isr": "5.3-1",
+    "lexfind_id": 24509,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24509/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die interkantonalen Polizeieinsätze",
+    "isr": "5.3-2",
+    "lexfind_id": 24530,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24530/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
+    "isr": "5.3-3",
+    "lexfind_id": 24396,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24396/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
+    "isr": "5.3-4",
+    "lexfind_id": 24413,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24413/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz",
+    "isr": "5.3-5",
+    "lexfind_id": 33568,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/33568/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch",
+    "isr": "5.3-6",
+    "lexfind_id": 24482,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24482/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit",
+    "isr": "5.3-7",
+    "lexfind_id": 24448,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24448/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die Sicherheitsunternehmen",
+    "isr": "5.3-8",
+    "lexfind_id": 24480,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24480/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz",
+    "isr": "5.3-9",
+    "lexfind_id": 24475,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24475/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Zusammenarbeit der kantonalen Polizeikorps im Bereich Logistik",
+    "isr": "5.3-9.1",
+    "lexfind_id": 24457,
+    "chapter": "5.3 Polizei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24457/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Zusammenarbeit in den Bereichen Ordnungsdienst und Intervention",
+    "isr": "5.3-9.2",
+    "lexfind_id": 24459,
+    "chapter": "5.3 Polizei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24459/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz",
+    "isr": "5.3-10",
+    "lexfind_id": 24477,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24477/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Errichtung und den Betrieb einer Ostschweizer Polizeischule in Amriswil",
+    "isr": "5.3-11",
+    "lexfind_id": 34562,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34562/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Glarus und St.Gallen über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Bilten bis zum Anschlusswerk Doggen",
+    "isr": "5.3-12",
+    "lexfind_id": 24547,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24547/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Schwyz über die Ausübung der Autobahnpolizei auf der im Kanton Schwyz liegenden Teilstrecke der N 3, Zubringer Schmerikon, zwischen der Verzweigung Doggen und der Kantonsgrenze St.Gallen – Schwyz",
+    "isr": "5.3-13",
+    "lexfind_id": 24552,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24552/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Zürich und St.Gallen über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Schwyz – St.Gallen beim Wildbachkanal bis zum Autobahnkreuz Reichenburg",
+    "isr": "5.3-14",
+    "lexfind_id": 24562,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24562/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Zürich und Zug über die Ausübung der Polizeidienste auf der Nationalstrasse A4, Zürich-Luzern, zwischen dem Anschluss Affoltern am Albis und der Verzweigung Blegi (A4/A4a)",
+    "isr": "5.3-15",
+    "lexfind_id": 24563,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24563/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verwaltungsvereinbarung zwischen den Kantonen Schwyz und Zug über die Ausübung der Seepolizeiaufgaben auf dem Zugersee",
+    "isr": "5.3-16",
+    "lexfind_id": 34150,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34150/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Zürich und Schaffhausen über die Ausübung der Polizeidienste auf der Nationalstrasse 4 (N 4), Schaffhausen–Winterthur, Abschnitt Flurlingen",
+    "isr": "5.3-17",
+    "lexfind_id": 34567,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34567/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verwaltungsvereinbarung zwischen dem Kanton Schaffhausen und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement bzw. die Oberzolldirektion über die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung",
+    "isr": "5.3-18",
+    "lexfind_id": 34573,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34573/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verwaltungsvereinbarung zwischen dem Kanton Thurgau und der Schweizerischen Eidgenossenschaft über die Zusammenarbeit zwischen der Kantonspolizei Thurgau und dem Grenzwachtkorps beziehungsweise der Eidgenössischen Zollverwaltung",
+    "isr": "5.3-19",
+    "lexfind_id": 34581,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34581/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N 1 und der N 7",
+    "isr": "5.3-20",
+    "lexfind_id": 34585,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34585/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz",
+    "isr": "5.3-21",
+    "lexfind_id": 35347,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/35347/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Datenaustausch zum Betrieb des Lage- und Analysesystems im Bereich der seriellen Kriminalität PICAR",
+    "isr": "5.3-22",
+    "lexfind_id": 35411,
+    "chapter": "5.3 Polizei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/35411/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
+    "isr": "6.2-1",
+    "lexfind_id": 24484,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24484/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Landschaft und dem Regierungsrat des Kantons St.Gallen betreffend die Erbschafts-, Vermächtnis- und Schenkungssteuer",
+    "isr": "6.2-2",
+    "lexfind_id": 24541,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24541/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Regierungsrat des Kantons St.Gallen betreffend Steuerbefreiung für Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke",
+    "isr": "6.2-3",
+    "lexfind_id": 24545,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24545/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Regierungsrat des Kantons Luzern über Steuerbefreiung für Zuwendungen an kirchliche Zwecke",
+    "isr": "6.2-4",
+    "lexfind_id": 24543,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24543/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Stadt und dem Regierungsrat des Kantons St.Gallen über Steuerbefreiung für Zuwendungen an gemeinnützige und wohltätige Zwecke",
+    "isr": "6.2-5",
+    "lexfind_id": 24542,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24542/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Zug und St.Gallen über die Befreiung von Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke von der Erbschafts- und Schenkungssteuer",
+    "isr": "6.2-6",
+    "lexfind_id": 24560,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24560/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Kanton Schaffhausen und dem Kanton St.Gallen über die Befreiung von Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke von der Erbschafts- und Schenkungssteuer",
+    "isr": "6.2-7",
+    "lexfind_id": 24540,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24540/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Staatsrat der Republik und des Kantons Neuenburg über die Befreiung bestimmter Zuwendungen von den Erbschafts- und Schenkungssteuern",
+    "isr": "6.2-8",
+    "lexfind_id": 24544,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24544/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Neuchâtel en matière d'exonération de l'impôt sur les successions et sur les donations",
+    "isr": "6.2-9",
+    "lexfind_id": 34582,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34582/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Vaud en matière d'exonération de l'impôt sur les successions et donations",
+    "isr": "6.2-10",
+    "lexfind_id": 34583,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34583/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Regierungsrat des Kantons Thurgau betreffend Befreiung von der Erbschafts- oder Schenkungssteuer auf Zuwendungen für gemeinnützige Zwecke",
+    "isr": "6.2-11",
+    "lexfind_id": 34597,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34597/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer",
+    "isr": "6.2-12",
+    "lexfind_id": 34598,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34598/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer",
+    "isr": "6.2-13",
+    "lexfind_id": 34599,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34599/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Uri und Thurgau betreffend die Befreiung von der Erbschafts- und Schenkungssteuer",
+    "isr": "6.2-14",
+    "lexfind_id": 34600,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34600/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Thurgau und Solothurn betreffend Befreiung von der Erbschafts- und Schenkungssteuer",
+    "isr": "6.2-15",
+    "lexfind_id": 34601,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34601/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Thurgau und dem Regierungsrat des Kantons Appenzell A. Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige oder religiöse Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern",
+    "isr": "6.2-16",
+    "lexfind_id": 34602,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34602/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gegenrechtserklärung zwischen den Regierungsräten der Kantone Thurgau und Zug betreffend Befreiung von der Erbschaftssteuer",
+    "isr": "6.2-17",
+    "lexfind_id": 34603,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34603/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Wallis betreffend die Befreiung von der Erbschafts- und Schenkungssteuer",
+    "isr": "6.2-18",
+    "lexfind_id": 34604,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34604/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Luzern betreffend Befreiung von der Erbschaftssteuer",
+    "isr": "6.2-19",
+    "lexfind_id": 34605,
+    "chapter": "6.2 Steuern",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34605/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Zürich und St.Gallen über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung",
+    "isr": "6.3-1",
+    "lexfind_id": 24561,
+    "chapter": "6.3 Jagd",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24561/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich",
+    "isr": "6.3-2",
+    "lexfind_id": 24554,
+    "chapter": "6.3 Jagd",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24554/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die Fischerei im Zugersee",
+    "isr": "6.4-1",
+    "lexfind_id": 24474,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24474/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee",
+    "isr": "6.4-1.1",
+    "lexfind_id": 24404,
+    "chapter": "6.4 Fischerei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24404/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über die Zulassungs- und Vergabekriterien für die Berufsfischerei auf dem Zugersee",
+    "isr": "6.4-1.1.1",
+    "lexfind_id": 24641,
+    "chapter": "6.4 Fischerei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24641/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee",
+    "isr": "6.4-2",
+    "lexfind_id": 24512,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24512/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen über die Fischerei im Linthkanal",
+    "isr": "6.4-2.1",
+    "lexfind_id": 24401,
+    "chapter": "6.4 Fischerei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24401/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen über die Fischerei im Walensee",
+    "isr": "6.4-2.2",
+    "lexfind_id": 24402,
+    "chapter": "6.4 Fischerei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24402/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee",
+    "isr": "6.4-2.3",
+    "lexfind_id": 24403,
+    "chapter": "6.4 Fischerei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24403/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Concordat sur la pêche dans le lac Léman",
+    "isr": "6.4-3",
+    "lexfind_id": 24408,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24408/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Règlementd'exécution du concordat intercantonal sur la pêche dans le lac Léman",
+    "isr": "6.4-3.1",
+    "lexfind_id": 24589,
+    "chapter": "6.4 Fischerei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24589/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den Kantonen Zürich und St.Gallen über die Fischerei in den zürcherisch-st.gallischen Grenzgewässern",
+    "isr": "6.4-5",
+    "lexfind_id": 24511,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24511/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft zwischen den Kantonen Zürich und Zug über die Fischerei im zürcherisch-zugerischen Grenzabschnitt der Sihl",
+    "isr": "6.4-6",
+    "lexfind_id": 24466,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24466/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen über die Ausübung der Fischerei in der zürcherisch-zugerischen Grenzstrecke der Sihl",
+    "isr": "6.4-6.1",
+    "lexfind_id": 24400,
+    "chapter": "6.4 Fischerei",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24400/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkommen betreffend die Fischerei im luzernisch-zugerischen Grenzabschnitt des Aabaches",
+    "isr": "6.4-7",
+    "lexfind_id": 24467,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24467/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die fischereiliche Zuständigkeit in den Grenzgewässern",
+    "isr": "6.4-8",
+    "lexfind_id": 24461,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24461/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die Fischerei in den Grenzgewässern",
+    "isr": "6.4-9",
+    "lexfind_id": 24463,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24463/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Schwyz und St.Gallen über die Angelfischerei im schwyzerisch-st.gallischen Gebiet des Zürich-Obersees",
+    "isr": "6.4-10",
+    "lexfind_id": 24548,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24548/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei im Zürich-Obersee",
+    "isr": "6.4-11",
+    "lexfind_id": 24568,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24568/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft über die Fischerei in den zürcherisch-schaffhausischen Grenzabschnitten des Rheins",
+    "isr": "6.4-12",
+    "lexfind_id": 34560,
+    "chapter": "6.4 Fischerei",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34560/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
+    "isr": "6.5-1.1",
+    "lexfind_id": 24425,
+    "chapter": "6.5 Salzregal",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24425/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
+    "isr": "7.1-1",
+    "lexfind_id": 24443,
+    "chapter": "7.1 Baurecht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24443/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St.Gallen und Zürich über das Linthwerk",
+    "isr": "7.2-1",
+    "lexfind_id": 24462,
+    "chapter": "7.2 Wasserbau",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24462/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes",
+    "isr": "7.2-1.1",
+    "lexfind_id": 24590,
+    "chapter": "7.2 Wasserbau",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24590/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verordnung über die Benutzung der Strassen des Linthwerkes",
+    "isr": "7.2-1.2",
+    "lexfind_id": 24591,
+    "chapter": "7.2 Wasserbau",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24591/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verordnung über die Schifffahrt auf dem Linthkanal",
+    "isr": "7.2-1.3",
+    "lexfind_id": 33939,
+    "chapter": "7.2 Wasserbau",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33939/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Übereinkunft betreffend die Korrektion der Goldach bei Horn",
+    "isr": "7.2-2",
+    "lexfind_id": 34577,
+    "chapter": "7.2 Wasserbau",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34577/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Sanierung, Reinigung und Unterhalt des mittleren, begehbaren Rheinfallfelsens sowie touristische Schifffahrt zum Rheinfallbecken",
+    "isr": "7.2-3",
+    "lexfind_id": 34694,
+    "chapter": "7.2 Wasserbau",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34694/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Glarus über den Unterhalt der Brücke über den Linthkanal bei Ziegelbrücke",
+    "isr": "7.3-1",
+    "lexfind_id": 24551,
+    "chapter": "7.3 Strassen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24551/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über das Strassenunternehmen Gägelhof-Bergli",
+    "isr": "7.3-2",
+    "lexfind_id": 24422,
+    "chapter": "7.3 Strassen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24422/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über das Strassenunternehmen Landscheidi-Sönderli-Hofstetten",
+    "isr": "7.3-3",
+    "lexfind_id": 24423,
+    "chapter": "7.3 Strassen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24423/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über das Strassenunternehmen Fuchsacker",
+    "isr": "7.3-4",
+    "lexfind_id": 24421,
+    "chapter": "7.3 Strassen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24421/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Strassenkorporation «Suruggen-Flecken-Kellersegg»",
+    "isr": "7.3-5",
+    "lexfind_id": 24450,
+    "chapter": "7.3 Strassen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24450/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Birt-Strassen-Korporation",
+    "isr": "7.3-6",
+    "lexfind_id": 24438,
+    "chapter": "7.3 Strassen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24438/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
+    "isr": "7.4-1",
+    "lexfind_id": 24399,
+    "chapter": "7.4 Submission",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24399/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "IVöB Anhang 1: Schwellenwerte im Staatsvertragsbereich",
+    "isr": "7.4-1.1",
+    "lexfind_id": 24636,
+    "chapter": "7.4 Submission",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24636/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "IVöB Anhang 2: Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten Bereich",
+    "isr": "7.4-1.2",
+    "lexfind_id": 24637,
+    "chapter": "7.4 Submission",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24637/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
+    "isr": "7.4-2",
+    "lexfind_id": 33536,
+    "chapter": "7.4 Submission",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/33536/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Kantonen St.Gallen und Appenzell A.Rh. betreffend die Gründung einer Gesellschaft «St.Gallisch- Appenzellische Kraftwerke AG»",
+    "isr": "7.5-1",
+    "lexfind_id": 24569,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24569/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den St.Gallisch-Appenzellischen Kraftwerken AG in St.Gallen, im nachstehenden «SAK» genannt, und dem Kanton Appenzell I.Rh., im nachstehenden «Kanton» genannt, betreffend Beitritt des Kantons Appenzell I.Rh. zu den SAK",
+    "isr": "7.5-1.1",
+    "lexfind_id": 24577,
+    "chapter": "7.5 Energie",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24577/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Kantonen Zürich, Schwyz und Zug einerseits und den Schweizerischen Bundesbahnen anderseits über die Ausnützung der Wasserkräfte der Sihl beim Etzel",
+    "isr": "7.5-2",
+    "lexfind_id": 24570,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24570/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich",
+    "isr": "7.5-3",
+    "lexfind_id": 24428,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24428/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich",
+    "isr": "7.5-3.1",
+    "lexfind_id": 24583,
+    "chapter": "7.5 Energie",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24583/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz, Appenzell A.-Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG",
+    "isr": "7.5-4",
+    "lexfind_id": 34569,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34569/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Faulenschwendi-Oberreute-Spielberg des Bezirks Oberegg durch die Elektrizitätsversorgung der politischen Gemeinde Rebstein",
+    "isr": "7.5-5",
+    "lexfind_id": 24453,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24453/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Versorgung des Gebietes Mohren der Einwohnergemeinde Reute AR durch die Elektrizitätsversorgung der politischen Gemeinde Rebstein",
+    "isr": "7.5-6",
+    "lexfind_id": 24456,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24456/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Kapf, Honegg und Landmark des Bezirks Oberegg durch das Elektrizitätswerk der politischen Gemeinde Altstätten",
+    "isr": "7.5-7",
+    "lexfind_id": 24454,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24454/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Beldschwende und Tüfi der Einwohnergemeinde Schwellbrunn AR durch die Elektrokorporation Wald-St.Peterzell",
+    "isr": "7.5-8",
+    "lexfind_id": 24451,
+    "chapter": "7.5 Energie",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24451/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Regierungen der Kantone Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd",
+    "isr": "7.6-1",
+    "lexfind_id": 24572,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24572/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Regierungen der Kantone St.Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben",
+    "isr": "7.6-2",
+    "lexfind_id": 24571,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24571/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Betrieb der Wasserversorgung durch den Zweckverband Gruppenwasserversorgung Oberes Neckertal",
+    "isr": "7.6-3",
+    "lexfind_id": 24520,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24520/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über örtliche Korporationen im Grenzgebiet der Kantone St.Gallen und Thurgau",
+    "isr": "7.6-4",
+    "lexfind_id": 24460,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24460/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW",
+    "isr": "7.6-5",
+    "lexfind_id": 24431,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24431/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Versorgung des Gebietes Kapf des Bezirks Oberegg durch das Wasserwerk der politischen Gemeinde Altstätten",
+    "isr": "7.6-6",
+    "lexfind_id": 24455,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24455/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Versorgung der Gebiete Biäsche, Escherau, Blumenriet, Klosterguet und Unterflechsen der Ortsgemeinde Mollis mit Trink-, Brauch- und Löschwasser durch die Wasserversorgung der politischen Gemeinde Weesen",
+    "isr": "7.6-7",
+    "lexfind_id": 24452,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24452/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Staatsvertrag zwischen den Regierungen der Kantone Schaffhausen und Zürich über den Bau und Betrieb einer gemeinsamen Wassergewinnungsanlage durch die Einwohnergemeinden Buchberg und Rüdlingen sowie die Politischen Gemeinden Bülach, Eglisau, Hüntwangen, Rafz, Wasterkingen und Wil",
+    "isr": "7.6-8",
+    "lexfind_id": 34559,
+    "chapter": "7.6 Wasser",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34559/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über Bau und Betrieb der zentralen Abwasserreinigungsanlage Rosenbergsau",
+    "isr": "7.7-1",
+    "lexfind_id": 24515,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24515/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Zweckverband Kehrichtverwertung Rheintal",
+    "isr": "7.7-2",
+    "lexfind_id": 24432,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24432/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet",
+    "isr": "7.7-3",
+    "lexfind_id": 24430,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24430/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Statuten des Zweckverbandes für die Kehrichtbeseitigung im Linthgebiet",
+    "isr": "7.7-3.1",
+    "lexfind_id": 35184,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/35184/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur",
+    "isr": "7.7-4",
+    "lexfind_id": 24442,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24442/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Bereich Schalldämmung von Gebäude",
+    "isr": "7.7-5",
+    "lexfind_id": 32701,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/32701/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Regierungen der Kantone Zürich und St.Gallen über den Bau und Betrieb gemeinsamer Kehrichtverwertungsanlagen im Zürcher Oberland",
+    "isr": "7.7-6",
+    "lexfind_id": 24573,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24573/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die thurgauischen Ortsgemeinden Arbon und Frasnacht, die thurgauischen Munizipalgemeinden Horn, Roggwil und Egnach sowie die st.gallischen politischen Gemeinden Berg, Mörschwil, Steinach und Tübach",
+    "isr": "7.7-7",
+    "lexfind_id": 24555,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24555/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die st.gallischen politischen Gemeinden Rorschach, Rorschacherberg, Goldach, Thal, Rheineck und St.Margrethen sowie die appenzell-ausserrhodischen Einwohnergemeinden Heiden, Wolfhalden, Walzenhausen und Lutzenberg",
+    "isr": "7.7-8",
+    "lexfind_id": 24549,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24549/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über den Anschluss des Abwassers aus den Ortsgemeinden Rickenbach, Wilen und Busswil (Kanton Thurgau) an das Kanalnetz und die zentrale Kläranlage der politischen Gemeinde Wil (St.Gallen)",
+    "isr": "7.7-9",
+    "lexfind_id": 24553,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24553/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Aachtal",
+    "isr": "7.7-10",
+    "lexfind_id": 24556,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24556/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Oberes Murgtal",
+    "isr": "7.7-11",
+    "lexfind_id": 24557,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24557/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über Bau und Betrieb einer zentralen Abwasserreinigungsanlage Wald-Schönengrund",
+    "isr": "7.7-12",
+    "lexfind_id": 24516,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24516/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren",
+    "isr": "7.7-13",
+    "lexfind_id": 24514,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24514/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Abwasserverband Mühlehorn-Obstalden-Murg",
+    "isr": "7.7-14",
+    "lexfind_id": 24518,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24518/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Anschluss der Gemeinden Fläsch, Jenins und Maienfeld an die Abwasserreinigungsanlage Bad Ragaz",
+    "isr": "7.7-15",
+    "lexfind_id": 24424,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24424/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über den Zweckverband Abfallverwertung Bazenheid",
+    "isr": "7.7-16",
+    "lexfind_id": 24524,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24524/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Zweckverband Abwasserverband Obersee",
+    "isr": "7.7-17",
+    "lexfind_id": 24429,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24429/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Regierungen der Kantone Schaffhausen und Thurgau über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage",
+    "isr": "7.7-18",
+    "lexfind_id": 34570,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34570/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vertrag zwischen den Regierungen der Kantone Schaffhausen und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage sowie einer Kehricht- und Klärschlammbeseitigungsanlage durch die Einwohnergemeinden Schaffhausen und Neuhausen am Rheinfall und die politischen Gemeinden Feuerthalen und Flurlingen",
+    "isr": "7.7-19",
+    "lexfind_id": 34571,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34571/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Abwasserreinigungsanlage durch die Politischen Gemeinden Aadorf, Eschlikon, Bichselsee-Balterswil sowie der Gemeinde Hagenbuch",
+    "isr": "7.7-20",
+    "lexfind_id": 34574,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34574/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Niederneunforn sowie die politische Gemeinde Altikon",
+    "isr": "7.7-21",
+    "lexfind_id": 34575,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34575/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Oberneunforn sowie die politischen Gemeinden Ossingen und Truttikon",
+    "isr": "7.7-22",
+    "lexfind_id": 34576,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34576/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über den Abwasserverband Thurau",
+    "isr": "7.7-23",
+    "lexfind_id": 34696,
+    "chapter": "7.7 Umweltschutz",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34696/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte",
+    "isr": "7.8-1",
+    "lexfind_id": 24476,
+    "chapter": "7.8 Verkehr",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24476/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement über Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte",
+    "isr": "7.8-1.1",
+    "lexfind_id": 24490,
+    "chapter": "7.8 Verkehr",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24490/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee",
+    "isr": "7.8-2",
+    "lexfind_id": 24449,
+    "chapter": "7.8 Verkehr",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24449/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Zug und Aargau über die Durchführung von amtlichen, periodischen Nachprüfungen von Fahrzeugen",
+    "isr": "7.8-3",
+    "lexfind_id": 24559,
+    "chapter": "7.8 Verkehr",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24559/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die hochspezialisierte Medizin",
+    "isr": "8.1-1",
+    "lexfind_id": 24446,
+    "chapter": "8.1 Gesundheitswesen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24446/de",
+    "responsible_conference": "GDK",
+    "responsible_stated_in": "GDK-Seite zur IVHSM (Organe, Beschlüsse)",
+    "responsible_source_url": "https://www.gdk-cds.ch/de/hochspezialisierte-medizin/organisation"
+   },
+   {
+    "title": "Vereinbarung über die Zusammenarbeit im Bereich des Koordinierten Sanitätsdienstes zwischen den Kantonen Luzern, Uri, Schwyz, Nidwalden, Obwalden, Zug und Tessin",
+    "isr": "8.1-2",
+    "lexfind_id": 24538,
+    "chapter": "8.1 Gesundheitswesen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24538/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz (EKOS)",
+    "isr": "8.1-3",
+    "lexfind_id": 24526,
+    "chapter": "8.1 Gesundheitswesen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24526/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Konkordat der Kantone Uri, Schwyz und Zug betreffend die psychiatrische Versorgung",
+    "isr": "8.1-4",
+    "lexfind_id": 24485,
+    "chapter": "8.1 Gesundheitswesen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24485/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission Nordwest- und Zentralschweiz",
+    "isr": "8.1-5",
+    "lexfind_id": 34444,
+    "chapter": "8.1 Gesundheitswesen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34444/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonalen Vereinbarung über die Digitalisierung des Gesundheitswesens",
+    "isr": "8.1-6",
+    "lexfind_id": 34530,
+    "chapter": "8.1 Gesundheitswesen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34530/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Verwaltungsvereinbarung betreffend Übernahme der ethisch-medizinischen Begutachtungen humanmedizinischer Forschungsprojekte zwischen dem Kanton Zürich, vertreten durch die Gesundheitsdirektion und dem Kanton Schaffhausen, vertreten durch den Regierungsrat",
+    "isr": "8.1-7",
+    "lexfind_id": 34572,
+    "chapter": "8.1 Gesundheitswesen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34572/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
+    "isr": "8.2-1",
+    "lexfind_id": 33938,
+    "chapter": "8.2 Spitäler",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/33938/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ostschweizer Spitalvereinbarung",
+    "isr": "8.2-2",
+    "lexfind_id": 33800,
+    "chapter": "8.2 Spitäler",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/33800/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung",
+    "isr": "8.2-2.1",
+    "lexfind_id": 33801,
+    "chapter": "8.2 Spitäler",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/33801/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über das Spital Riviera-Chablais Waadt-Wallis",
+    "isr": "8.2-3",
+    "lexfind_id": 24419,
+    "chapter": "8.2 Spitäler",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24419/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Anwendungsreglement zur interkantonalen Vereinbarung über das Spital Riviera-Chablais Waadt-Wallis betreffend den Betrieb des Spitals",
+    "isr": "8.2-3.1",
+    "lexfind_id": 24592,
+    "chapter": "8.2 Spitäler",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24592/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Anwendungsbeschluss zur interkantonalen Vereinbarung über das Spital Riviera-Chablais Waadt-Wallis betreffend den Bau im Standort von Rennaz",
+    "isr": "8.2-3.2",
+    "lexfind_id": 24593,
+    "chapter": "8.2 Spitäler",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24593/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim)",
+    "isr": "8.3-1",
+    "lexfind_id": 24517,
+    "chapter": "8.3 Suchtprävention",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24517/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Ausführungsbestimmungen zur Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim)",
+    "isr": "8.3-1.1",
+    "lexfind_id": 24405,
+    "chapter": "8.3 Suchtprävention",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24405/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Berufsberatung in der Invalidenversicherung",
+    "isr": "8.4-1",
+    "lexfind_id": 24437,
+    "chapter": "8.4 Sozialversicherungsrecht",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24437/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung über die gemeinsame Koordination Vollzug Chemikalienrecht Ostschweiz und Fürstentum Liechtenstein",
+    "isr": "8.5-1",
+    "lexfind_id": 35042,
+    "chapter": "8.5 Lebensmittel, Hygiene",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/35042/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung betreffend das Interkantonale Labor",
+    "isr": "8.5-2",
+    "lexfind_id": 34561,
+    "chapter": "8.5 Lebensmittel, Hygiene",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34561/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung für soziale Einrichtungen",
+    "isr": "8.7-1",
+    "lexfind_id": 24418,
+    "chapter": "8.7 Fürsorge",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24418/de",
+    "responsible_conference": "SODK",
+    "responsible_stated_in": "SODK-Statuten (Aufgaben der Vereinbarungskonferenz)",
+    "responsible_source_url": "https://ch-sodk.s3.amazonaws.com/media/files/76301cb8/29af/4c70/b912/be63765e97cd/2021.11.19_Statuten_2022_d.pdf"
+   },
+   {
+    "title": "Verwaltungsvereinbarung der Kantone Schwyz, Nidwalden und Zug über die Organisation und die Zusammenarbeit im Rahmen des Kontrolldienstes im Bereich des ökologischen Leistungsnachweises und der Label",
+    "isr": "9.2-1",
+    "lexfind_id": 24579,
+    "chapter": "9.2 Landwirtschaft / Meliorationen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24579/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Reute-Hof-Strick",
+    "isr": "9.2-2",
+    "lexfind_id": 24587,
+    "chapter": "9.2 Landwirtschaft / Meliorationen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24587/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen",
+    "isr": "9.2-3",
+    "lexfind_id": 24415,
+    "chapter": "9.2 Landwirtschaft / Meliorationen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24415/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Reglement der Linthebene-Melioration",
+    "isr": "9.2-3.1",
+    "lexfind_id": 24489,
+    "chapter": "9.2 Landwirtschaft / Meliorationen",
+    "kind": "subordinate_text",
+    "url": "https://www.lexfind.ch/tol/24489/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Hinter der Rötelbachbrücke",
+    "isr": "9.2-4",
+    "lexfind_id": 24440,
+    "chapter": "9.2 Landwirtschaft / Meliorationen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24440/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Schurtanne-Chräloch-Töbeli",
+    "isr": "9.2-5",
+    "lexfind_id": 24441,
+    "chapter": "9.2 Landwirtschaft / Meliorationen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24441/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung über die Flurgenossenschaft Frauenholzstrasse",
+    "isr": "9.2-6",
+    "lexfind_id": 24439,
+    "chapter": "9.2 Landwirtschaft / Meliorationen",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24439/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
+    "isr": "9.4-1",
+    "lexfind_id": 24398,
+    "chapter": "9.4 Handel",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24398/de",
+    "responsible_conference": "BPUK",
+    "responsible_stated_in": "Unterseite Konkordate der BPUK",
+    "responsible_source_url": "https://www.bpuk.ch/bpuk/konkordate/ivth/oeffentlichkeitsprinzip"
+   },
+   {
+    "title": "Verwaltungsvereinbarung über die Zusammenarbeit im Bereich Messwesen",
+    "isr": "9.4-2",
+    "lexfind_id": 24580,
+    "chapter": "9.4 Handel",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24580/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Gesamtschweizerisches Geldspielkonkordat",
+    "isr": "9.5-3",
+    "lexfind_id": 24614,
+    "chapter": "9.5 Lotterien / Geldspiele",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24614/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
+    "isr": "9.5-4",
+    "lexfind_id": 24633,
+    "chapter": "9.5 Lotterien / Geldspiele",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/24633/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Westschweizer Vereinbarung über Geldspiele",
+    "isr": "9.5-5",
+    "lexfind_id": 33332,
+    "chapter": "9.5 Lotterien / Geldspiele",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/33332/de",
+    "responsible_conference": null
+   },
+   {
+    "title": "Vereinbarung zwischen den Kantonen Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Schaffhausen, St. Gallen und Thurgau sowie der Eidgenössischen Spielbankenkommission über die Zusammenarbeit bei der Verfolgung von Widerhandlungen gegen die eidgenössische Spielbankengesetzgebung",
+    "isr": "9.5-6",
+    "lexfind_id": 34566,
+    "chapter": "9.5 Lotterien / Geldspiele",
+    "kind": "agreement",
+    "url": "https://www.lexfind.ch/tol/34566/de",
+    "responsible_conference": null
+   }
+  ]
+ },
+ "claims": {
+  "publication": {
+   "claim": "Die interkantonale Ebene ist beim Zugang zu Informationen so transparent wie die Bundesebene.",
+   "source": "hypothesis (Leitfrage zur Ebene zwischen den Kantonen, docs/STRATEGY.md Abschnitt 2 Punkt 7)"
+  },
+  "consultation": {
+   "claim": "Die Direktorenkonferenzen beteiligen sich an den Vernehmlassungen des Bundes ähnlich regelmässig wie die Kantone, deren Positionen sie bündeln.",
+   "source": "hypothesis (Auftrag der KdK nach Art. 1 der Vereinbarung: Koordination und Information der Kantone in kantonsrelevanten Bundesangelegenheiten)"
+  }
+ }
+}

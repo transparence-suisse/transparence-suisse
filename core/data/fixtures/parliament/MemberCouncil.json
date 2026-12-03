@@ -1,0 +1,47 @@
+[
+  {
+    "Language": "DE",
+    "ID": "mc-1",
+    "PersonNumber": "4001",
+    "FirstName": "Hans",
+    "LastName": "Muster",
+    "GenderAsString": "m",
+    "DateOfBirth": "1965-03-12",
+    "CouncilName": "Nationalrat",
+    "PartyName": "Beispielpartei",
+    "ParlGroupName": "Fraktion B",
+    "CantonName": "Zürich",
+    "DateJoining": "2019-12-02",
+    "Active": true
+  },
+  {
+    "Language": "DE",
+    "ID": "mc-2",
+    "PersonNumber": "4002",
+    "FirstName": "Maria",
+    "LastName": "Beispiel",
+    "GenderAsString": "f",
+    "DateOfBirth": "1972-09-30",
+    "CouncilName": "Ständerat",
+    "PartyName": "Musterpartei",
+    "ParlGroupName": "Fraktion M",
+    "CantonName": "Bern",
+    "DateJoining": "2015-11-30",
+    "Active": true
+  },
+  {
+    "Language": "DE",
+    "ID": "mc-3",
+    "PersonNumber": "4003",
+    "FirstName": "Luca",
+    "LastName": "Esempio",
+    "GenderAsString": "m",
+    "DateOfBirth": "1978-06-21",
+    "CouncilName": "Ständerat",
+    "PartyName": "Beispielpartei",
+    "ParlGroupName": "Fraktion B",
+    "CantonName": "Ticino",
+    "DateJoining": "2019-12-02",
+    "Active": true
+  }
+]

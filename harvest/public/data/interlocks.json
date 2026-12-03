@@ -1,0 +1,558 @@
+{
+ "schema": "evidence-layer/interlocks@2",
+ "generated_at": "2026-09-11T12:03:27.984Z",
+ "question": "Do Swiss interest organisations form separate islands, or one connected structure?",
+ "method": "Two organisations are linked when the same parliamentarian declares both in the official register of interests. Components and articulation points are computed on that projection, twice: over all declarations, and over paid declarations only. Organisation-level throughout: no person is scored or ranked.",
+ "coverage": {
+  "declarations": 1980,
+  "paid_declarations": 932,
+  "members_with_at_least_one_declaration": 245
+ },
+ "findings": {
+  "all_declarations": {
+   "projection": "all declarations",
+   "organisations": 1824,
+   "members": 245,
+   "links": 10061,
+   "median_links_per_organisation": 9,
+   "components": 130,
+   "largest_component": 925,
+   "share_in_largest_component": 0.507,
+   "isolated_organisations": 13,
+   "component_size_distribution": [
+    925,
+    32,
+    26,
+    25,
+    23,
+    20,
+    19,
+    18,
+    17,
+    15,
+    15,
+    15
+   ],
+   "bridge_organisations": 41,
+   "top_bridges": [
+    {
+     "organisation": "Schweizer Paraplegiker-Stiftung, Nottwil",
+     "paid_by_someone": true,
+     "members_declaring_it": 9,
+     "connected_organisations": 108,
+     "sectors_it_connects": [
+      "Aussenpolitik",
+      "Bildung",
+      "Energie",
+      "Gesundheit",
+      "Kommunikation",
+      "Kultur",
+      "Landwirtschaft",
+      "Soziale Sicherheit",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 10
+    },
+    {
+     "organisation": "Schweizerische Pfadistiftung",
+     "paid_by_someone": false,
+     "members_declaring_it": 6,
+     "connected_organisations": 59,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Kommunikation",
+      "Landwirtschaft",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 6
+    },
+    {
+     "organisation": "Glasfasernetz Schweiz, Bern",
+     "paid_by_someone": true,
+     "members_declaring_it": 5,
+     "connected_organisations": 55,
+     "sectors_it_connects": [
+      "Bildung",
+      "Energie",
+      "Gesundheit",
+      "Umwelt",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 6
+    },
+    {
+     "organisation": "economiesuisse",
+     "paid_by_someone": false,
+     "members_declaring_it": 5,
+     "connected_organisations": 54,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Kommunikation",
+      "Umwelt",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 6
+    },
+    {
+     "organisation": "Informationsdienst für den öffentlichen Verkehr (LITRA), Bern",
+     "paid_by_someone": true,
+     "members_declaring_it": 4,
+     "connected_organisations": 50,
+     "sectors_it_connects": [
+      "Bildung",
+      "Energie",
+      "Kommunikation",
+      "Soziale Sicherheit",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 6
+    },
+    {
+     "organisation": "Arbeitsgruppe Ausschuss Nukleare Entsorgung",
+     "paid_by_someone": false,
+     "members_declaring_it": 3,
+     "connected_organisations": 31,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Kultur",
+      "Landwirtschaft",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 6
+    },
+    {
+     "organisation": "Hauseigentümerverband (HEV) Schweiz",
+     "paid_by_someone": true,
+     "members_declaring_it": 3,
+     "connected_organisations": 25,
+     "sectors_it_connects": [
+      "Aussenpolitik",
+      "Bildung",
+      "Kultur",
+      "Soziale Sicherheit",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 6
+    },
+    {
+     "organisation": "Schweizerischer Gemeindeverband, Bern",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 42,
+     "sectors_it_connects": [
+      "Bildung",
+      "Energie",
+      "Umwelt",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 5
+    },
+    {
+     "organisation": "Groupe de Réflexion Proviande, Proviande, Bern",
+     "paid_by_someone": true,
+     "members_declaring_it": 3,
+     "connected_organisations": 31,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Sicherheit",
+      "Umwelt",
+      "Wirtschaft"
+     ],
+     "sector_count": 5
+    },
+    {
+     "organisation": "Groupe de réflexion Groupe Mutuel",
+     "paid_by_someone": true,
+     "members_declaring_it": 3,
+     "connected_organisations": 24,
+     "sectors_it_connects": [
+      "Bildung",
+      "Energie",
+      "Gesundheit",
+      "Kultur",
+      "Wirtschaft"
+     ],
+     "sector_count": 5
+    },
+    {
+     "organisation": "Litra",
+     "paid_by_someone": false,
+     "members_declaring_it": 5,
+     "connected_organisations": 46,
+     "sectors_it_connects": [
+      "Bildung",
+      "Kultur",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "Sportmittelschule Engelberg",
+     "paid_by_someone": false,
+     "members_declaring_it": 4,
+     "connected_organisations": 41,
+     "sectors_it_connects": [
+      "Bildung",
+      "Umwelt",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "FC Helvetia",
+     "paid_by_someone": false,
+     "members_declaring_it": 3,
+     "connected_organisations": 29,
+     "sectors_it_connects": [
+      "Bildung",
+      "Energie",
+      "Gesundheit",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "Schindler Aufzüge AG, Ebikon",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 25,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Umwelt",
+      "Verkehr"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "Schweizer Zucker AG, Frauenfeld",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 25,
+     "sectors_it_connects": [
+      "Energie",
+      "Gesundheit",
+      "Landwirtschaft",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "Svizra27",
+     "paid_by_someone": true,
+     "members_declaring_it": 3,
+     "connected_organisations": 21,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Kommunikation",
+      "Umwelt",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "Deep Tech Nation Switzerland Foundation",
+     "paid_by_someone": false,
+     "members_declaring_it": 2,
+     "connected_organisations": 20,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Umwelt",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "Schweizerische Mobiliar Genossenschaft, Bern",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 15,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Landwirtschaft",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "Pro Alps",
+     "paid_by_someone": false,
+     "members_declaring_it": 2,
+     "connected_organisations": 15,
+     "sectors_it_connects": [
+      "Energie",
+      "Kommunikation",
+      "Kultur",
+      "Verkehr"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "IG Mineralwasser",
+     "paid_by_someone": false,
+     "members_declaring_it": 3,
+     "connected_organisations": 32,
+     "sectors_it_connects": [
+      "Bildung",
+      "Umwelt",
+      "Wirtschaft"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Informationsgruppe Erfrischungsgetränke",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 22,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Swiss eMobility",
+     "paid_by_someone": false,
+     "members_declaring_it": 3,
+     "connected_organisations": 20,
+     "sectors_it_connects": [
+      "Kommunikation",
+      "Soziale Sicherheit",
+      "Umwelt"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Grimselbahn AG, Innertkirchen",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 18,
+     "sectors_it_connects": [
+      "Bildung",
+      "Umwelt",
+      "Verkehr"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Fussverkehr Schweiz",
+     "paid_by_someone": false,
+     "members_declaring_it": 2,
+     "connected_organisations": 15,
+     "sectors_it_connects": [
+      "Energie",
+      "Gesundheit",
+      "Landwirtschaft"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "FDP.Die Liberalen Schweiz",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 15,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Wirtschaft"
+     ],
+     "sector_count": 3
+    }
+   ]
+  },
+  "paid_only": {
+   "projection": "paid declarations only",
+   "organisations": 873,
+   "members": 210,
+   "links": 2567,
+   "median_links_per_organisation": 5,
+   "components": 164,
+   "largest_component": 129,
+   "share_in_largest_component": 0.148,
+   "isolated_organisations": 38,
+   "component_size_distribution": [
+    129,
+    33,
+    19,
+    19,
+    17,
+    16,
+    12,
+    12,
+    12,
+    11,
+    11,
+    11
+   ],
+   "bridge_organisations": 11,
+   "top_bridges": [
+    {
+     "organisation": "Schweizer Paraplegiker-Stiftung, Nottwil",
+     "paid_by_someone": true,
+     "members_declaring_it": 7,
+     "connected_organisations": 37,
+     "sectors_it_connects": [
+      "Bildung",
+      "Gesundheit",
+      "Landwirtschaft",
+      "Soziale Sicherheit",
+      "Wirtschaft"
+     ],
+     "sector_count": 5
+    },
+    {
+     "organisation": "Glasfasernetz Schweiz, Bern",
+     "paid_by_someone": true,
+     "members_declaring_it": 5,
+     "connected_organisations": 31,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Umwelt",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 4
+    },
+    {
+     "organisation": "IG Biomedizinische Forschung und Innovation",
+     "paid_by_someone": true,
+     "members_declaring_it": 6,
+     "connected_organisations": 35,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Soziale Sicherheit",
+      "Wirtschaft"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Schindler Aufzüge AG, Ebikon",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 18,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Umwelt",
+      "Verkehr"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Politischer Beirat der SQS, Zollikofen",
+     "paid_by_someone": true,
+     "members_declaring_it": 3,
+     "connected_organisations": 13,
+     "sectors_it_connects": [
+      "Energie",
+      "Verkehr",
+      "Wirtschaft"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Schweizer Zucker AG, Frauenfeld",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 10,
+     "sectors_it_connects": [
+      "Energie",
+      "Landwirtschaft",
+      "Wirtschaft"
+     ],
+     "sector_count": 3
+    },
+    {
+     "organisation": "Parlamentarische Gruppe Gastgewerbe (Gastrosuisse)",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 14,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Verkehr"
+     ],
+     "sector_count": 2
+    },
+    {
+     "organisation": "Grimselbahn AG, Innertkirchen",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 14,
+     "sectors_it_connects": [
+      "Umwelt",
+      "Verkehr"
+     ],
+     "sector_count": 2
+    },
+    {
+     "organisation": "Informationsgruppe Erfrischungsgetränke",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 10,
+     "sectors_it_connects": [
+      "Gesundheit",
+      "Wirtschaft"
+     ],
+     "sector_count": 2
+    },
+    {
+     "organisation": "comparis.ch AG, Zürich",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 10,
+     "sectors_it_connects": [
+      "Kommunikation"
+     ],
+     "sector_count": 1
+    },
+    {
+     "organisation": "Schweizerische Konferenz der Höheren Fachschulen",
+     "paid_by_someone": true,
+     "members_declaring_it": 2,
+     "connected_organisations": 8,
+     "sectors_it_connects": [],
+     "sector_count": 0
+    }
+   ]
+  },
+  "what_the_two_show": "Including honorary and associative roles, the network is held together by charities, sports and cultural foundations — the civic life of a militia parliament, not its economy. Restricting to paid mandates changes both the size of the connected core and which bodies bridge it. The paid projection is the one to read for questions about economic interest; the full one for questions about how much of parliament's associative life is shared.",
+  "members_by_number_of_sectors_declared": {
+   "distribution": {
+    "0": 81,
+    "1": 82,
+    "2": 40,
+    "3": 31,
+    "4": 9,
+    "5": 2
+   },
+   "note": "How many distinct policy sectors a single member's declarations span. Published as a distribution; the individuals behind it are not listed, because a count of mandates is not a finding about a person."
+  }
+ },
+ "caveats": [
+  "A shared member is not a relationship between two organisations. Two bodies linked here may have nothing to do with each other beyond one person sitting in both, which in a militia parliament is unremarkable.",
+  "The register is a snapshot of current declarations, so the graph has no time dimension: a link means \"one sitting member declares both today\", never \"these bodies have worked together\".",
+  "Organisation names are merged only where they normalise to the same string — case, punctuation and a trailing head-office address. Anything beyond that is a judgement about identity, and inside a graph one wrong merge propagates through every component and every bridge, so it is not attempted. A body declared under two genuinely different spellings is still two nodes, which fragments the graph and makes every connected share a floor.",
+  "Articulation points are sensitive to exactly that fragmentation: a body that looks like a bridge may simply be the only spelling that happens to join two clusters.",
+  "The two projections are not comparable in size. Restricting to paid mandates removes most declarations, so a smaller connected core is arithmetic before it is anything else.",
+  "Nothing here is a finding about any member. Per-person network scores were computed in an earlier version of this project and deleted: ranking named individuals by a centrality metric is a verdict dressed as arithmetic."
+ ],
+ "sources": {
+  "register": "https://ws.parlament.ch/odata.svc/PersonInterest"
+ }
+}

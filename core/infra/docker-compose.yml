@@ -1,0 +1,47 @@
+# Local development stack for SwissLobby.
+#   Tier 1 (truth ledger): Postgres
+#   Tier 2 (canonical graph): Neo4j + Graph Data Science plugin
+# Usage: docker compose -f infra/docker-compose.yml up -d
+name: swisslobby
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: swisslobby-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-swisslobby}
+      POSTGRES_USER: ${POSTGRES_USER:-swisslobby}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me-in-dev-only}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-swisslobby} -d ${POSTGRES_DB:-swisslobby}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  neo4j:
+    image: neo4j:5-community
+    container_name: swisslobby-neo4j
+    environment:
+      NEO4J_AUTH: ${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-change-me-in-dev-only}
+      # Graph Data Science for centrality / community detection / interlocking directorates.
+      NEO4J_PLUGINS: '["graph-data-science"]'
+      NEO4J_dbms_security_procedures_unrestricted: "gds.*"
+      NEO4J_server_memory_heap_max__size: "2G"
+    ports:
+      - "7474:7474"   # Browser
+      - "7687:7687"   # Bolt
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:7474 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pg_data:
+  neo4j_data:

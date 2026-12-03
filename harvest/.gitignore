@@ -1,0 +1,42 @@
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env
+
+# local historical database (built via db:build, not committed)
+db/*.sqlite
+db/*.sqlite-*
+
+# harvested snapshots and caches (regenerable; keep the repo light)
+db/shab-snapshots
+db/register-snapshots
+db/badge-snapshots
+db/rapporteurs.json
+db/consultation-pdfs
+db/badge-history
+db/watch-state.json
+db/law-xml
+
+# withdrawn content (retracted claims) stays local, never public
+retired/
+.bolt/
+.claude/

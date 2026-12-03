@@ -1,0 +1,523 @@
+{
+  "name": "swiss-lobbying-voting-evidence",
+  "title": "Swiss lobbying & voting — linked evidence dataset",
+  "description": "Evidence on how private interests reach public decisions in Switzerland. Covers the PRE-PARLIAMENTARY phase (every federal consultation since 1992, who was invited, who submitted), ACCESS (the Art. 69 building-pass register, including nine years rebuilt from the Internet Archive), the OFFICIAL register of interests, the COMMITTEE STAGE (35,000 preconsultation records back to 1990), what members declare for a living, and rule-making delegated to private standards bodies — plus the complete National Council roll-call archive (4.4M records, terms 47-52). The vote archive is retained as infrastructure, not as the evidence: our own analysis found 97.9% of votes are predicted by party membership alone, so the chamber ratifies decisions taken earlier. The six vote-bloc findings that once shipped here were retired in pre-publication review: every one was null and between them they named 109 people in support of nothing. National Council only — the Council of States publishes named votes (all of them since February 2022) but only in the Amtliches Bulletin, not as a dataset, so its absence here is our limitation rather than Switzerland's. Searches that came back EMPTY are published alongside the results. Findings are descriptive associations and leads — never verdicts. See docs/METHODOLOGY.md.",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lobbywatch (interest ties, organizations — current data under CC BY-SA 4.0 per the Lobbywatch Merkblatt of 2019-12-16; historised data is copyright-protected and not used; attribution required)",
+      "path": "https://cms.lobbywatch.ch/sites/lobbywatch.ch/files/exports/lobbywatch_daten_merkblatt.pdf"
+    },
+    {
+      "title": "Swiss Parliament open data (members, committees, votes)",
+      "path": "https://www.parlament.ch/en/services/open-data-web-services"
+    },
+    {
+      "title": "EFK political finance register",
+      "path": "https://politikfinanzierung.efk.admin.ch"
+    },
+    {
+      "title": "Wikidata (person identifiers P1307, P8474)",
+      "path": "https://www.wikidata.org"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Swiss lobbying evidence observatory (derived dataset; see change notice)",
+      "role": "author"
+    }
+  ],
+  "notes": "CHANGES to source data: records are joined across sources via deterministic IDs and Wikidata QIDs; bill→sector labels added by a reviewed classifier; derived statistics (cohesion, bloc index, permutation p-values) computed by the retired findings producer (withdrawn, not published); is_paid is a proxy for Lobbywatch hauptberuflich. Popolo alignment: politicians ≈ Person (id, name, party→Membership), mandates ≈ Membership (person_id, organization, role), organizations ≈ Organization.",
+  "resources": [
+    {
+      "path": "politicians.json",
+      "format": "json",
+      "rowCount": 254,
+      "description": "Current MPs. Popolo Person-like; carries wikidata_qid + lobbywatch_id (the join spine).",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "mandates.json",
+      "format": "json",
+      "rowCount": 7578,
+      "description": "Interest ties (Lobbywatch-primary, register fallback). Popolo Membership-like; each row carries source + source_document URL.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "organizations.json",
+      "format": "json",
+      "rowCount": 2668,
+      "description": "Organizations behind the ties (Lobbywatch). Popolo Organization-like; uid = CHE/UID where known (Zefix join key).",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "vote_records.json",
+      "format": "json",
+      "rowCount": 8000,
+      "description": "A 40-per-member slice of the vote matrix, kept as the fallback input when the full gzipped CSV is unavailable.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "_meta.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Build metadata for the parlament.ch acquisition: generation time, source, and row counts per table.",
+      "layer": "record",
+      "produced_by": "scripts/build_local_data.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "committees.json",
+      "format": "json",
+      "rowCount": 181,
+      "description": "Parliamentary committees.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "committee_memberships.json",
+      "format": "json",
+      "rowCount": 932,
+      "description": "Committee seats (Popolo Membership-like).",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "parliamentary_votes.json",
+      "format": "json",
+      "rowCount": 1203,
+      "description": "Per-vote tallies, current term, National Council.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "vote_records_full.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "bytes": 4544512,
+      "description": "FULL per-member vote matrix (current term, complete) — the file findings are reproduced from.",
+      "layer": "record",
+      "produced_by": "scripts/build_local_data.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "vote_records_p47.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "bytes": 2816000,
+      "description": "Historical per-member vote matrix, legislative period 47 — same columns as vote_records_full.csv.gz.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "vote_records_p48.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "bytes": 11825152,
+      "description": "Historical per-member vote matrix, legislative period 48 — same columns as vote_records_full.csv.gz.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "vote_records_p49.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "bytes": 17168384,
+      "description": "Historical per-member vote matrix, legislative period 49 — same columns as vote_records_full.csv.gz.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "vote_records_p50.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "bytes": 20856832,
+      "description": "Historical per-member vote matrix, legislative period 50 — same columns as vote_records_full.csv.gz.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "vote_records_p51.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "bytes": 27753472,
+      "description": "Historical per-member vote matrix, legislative period 51 — same columns as vote_records_full.csv.gz.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "parliamentary_votes_all.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "bytes": 1346560,
+      "description": "Vote metadata for ALL loaded terms (titles, dates, tallies) — drives sector classification of historical bills.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "person_party_history.json",
+      "format": "json",
+      "rowCount": 6366,
+      "description": "Faction membership stints per person (parlament.ch MemberParlGroupHistory) — era-correct party labels for historical analyses.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "longitudinal.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Longitudinal analyses over six terms: faction cohesion (Rice), election-year effects, sector split scores, tied-bloc replication (confirmatory + exploratory), pivotal votes, participation, coalition geometry. Reproducible from this data package; seed 20260601.",
+      "layer": "record",
+      "produced_by": "scripts/build_longitudinal.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "person_committee_history.json",
+      "format": "json",
+      "rowCount": 10645,
+      "description": "Committee membership stints per person since 1995 (parlament.ch MemberCommitteeHistory).",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "consultations.json",
+      "format": "json",
+      "rowCount": 2567,
+      "description": "Every federal consultation since 1992 harvested from Fedlex: dates, responsible institution, status, and links to the legal acts it fed into.",
+      "layer": "record",
+      "produced_by": "scripts/build_consultation_findings.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "consultation_documents.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Index of 36,000+ documents attached to consultations, classified by kind (Ergebnisbericht, addressee list, draft, synoptic table), each with its file URL.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "consultation_structure.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Structural x-ray of the consultation phase: window lengths against the VlG Art. 7 minimum, era trend, holiday-adjusted effective time, and the ordinance-versus-statute comparison.",
+      "layer": "record",
+      "produced_by": "scripts/build_consultation_findings.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "participation.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Who the state invites into consultations, by the statutory categories of VlG Art. 4 Abs. 3, extracted from addressee lists.",
+      "layer": "record",
+      "produced_by": "scripts/build_participation.mjs",
+      "reproducible_from_published_data": false
+    },
+    {
+      "path": "respondents.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Who actually submits positions, extracted from the Verzeichnis der Eingaben in Ergebnisberichte.",
+      "layer": "record",
+      "produced_by": "scripts/build_respondents.mjs",
+      "reproducible_from_published_data": false
+    },
+    {
+      "path": "person_interest.json",
+      "format": "json",
+      "rowCount": 1980,
+      "description": "The OFFICIAL parliamentary register of interests (PersonInterest), with the statutory Paid flag and per-row modification dates.",
+      "layer": "record",
+      "produced_by": "scripts/build_access_findings.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "badges.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Current Art. 69 ParlG building-access register: which member sponsored a pass, of which type, and for which organisation. No pass holder is named (one register only; ADR-0008).",
+      "layer": "record",
+      "produced_by": "scripts/build_access_findings.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "badge_history.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Nine years of the building-access register reconstructed from Internet Archive captures, with the duration of each sponsor-to-organisation relationship.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "preconsultations.json",
+      "format": "json",
+      "rowCount": 35261,
+      "description": "Every recorded committee preconsultation sitting since 1990 — which committee took which item of business, on which day. The only public index to the closed committee stage.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "occupations.json",
+      "format": "json",
+      "rowCount": 239,
+      "description": "The parliamentary occupation register (PersonOccupation): declared job, employer and job title — the employer field that the register of interests does not carry.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "parl_groups.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "The Art. 63 ParlG register of parliamentary groups, parsed from the monthly PDF: every group, its chairs, its members, and the organisation providing its secretariat.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "finance_disclosures.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Every disclosure filed under Art. 76b ff. BPR since 2023, harvested from 1,405 separate spreadsheets and put in one table: party income, campaign donations, donor, amount and date. Private individuals carry a stable pseudonym (ADR-0008); organisations are named.",
+      "layer": "record",
+      "produced_by": "scripts/build_finance_findings.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "historic_consultations.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Federal consultations 1960-1991 from the Federal Archives metadata database — titles, lead department, dates and Federal Gazette references.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "cantonal_interests.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "The registers of members' interest ties published as open data by Basel-Stadt, Basel-Landschaft and Bern — the only three cantons that publish one a machine can read.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "former_members.json",
+      "format": "json",
+      "rowCount": 6753,
+      "description": "Official name, council, canton, faction and membership period for every PersonNumber in the faction history, committee history or Wikidata spine (parlament.ch MemberCouncilHistory, German rows).",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "simap_awards.json.gz",
+      "format": "json",
+      "compression": "gz",
+      "bytes": 2157568,
+      "rowCount": 22221,
+      "description": "Award and direct-award notices of cantons, municipalities and carriers of cantonal or communal tasks from the public simap.ch API (since the 2024-07-01 relaunch): authority, canton, procedure, CPV, value, supplier organisation, stated legal ground. Supplier names are kept only for legal persons. Not an official publication; the notices on www.simap.ch are authoritative.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "simap_awards_archive.json.gz",
+      "format": "json",
+      "compression": "gz",
+      "bytes": 738304,
+      "rowCount": 24614,
+      "description": "Award notices of cantons, municipalities and carriers of cantonal or communal tasks from archive.simap.ch, 2021-01-01 to 2024-06-30 (before the platform relaunch): authority, canton, level, procedure, CPV, publication date; value, supplier organisation and stated legal ground for a fixed 1-in-10 sample only. Supplier names are kept only for legal persons. Not an official publication; the notices on www.simap.ch are authoritative.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "subsidies.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Federal spending aggregates from the Federal Finance Administration (by type and by task area). No recipient-level data: none is published for federal subsidies.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "procurement.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Every central federal administration contract above CHF 50,000 for 2021-2023, harvested from the annual spreadsheets: department, unit, supplier, object, procedure, dates and value.",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "advisory_bodies.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Standing advisory bodies — politischer Beirat, Groupe de réflexion, Informationsgruppe — with sitting parliamentarians on them, extracted from the free text of the register of interests where they have no category of their own.",
+      "layer": "record",
+      "produced_by": "scripts/build_advisory_bodies.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "interlocks.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "The interest network projected onto organisations: two bodies linked when the same parliamentarian declares both, computed twice (all declarations, and paid mandates only) with components and bridge organisations.",
+      "layer": "record",
+      "produced_by": "scripts/build_interlocks.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "access_map.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "How many of the five formal entitlements — paid mandate, building pass, group secretariat, standing consultation invitation, being argued with in a result report — each organisation holds at once. The join no Swiss register performs.",
+      "layer": "record",
+      "produced_by": "scripts/build_access_map.mjs",
+      "reproducible_from_published_data": true
+    },
+    {
+      "path": "doc_provenance.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "NEGATIVE: PDF authorship metadata over consultation documents found no external drafting provenance. Personal names are counted and never published.",
+      "layer": "record",
+      "produced_by": "scripts/build_doc_provenance.mjs",
+      "reproducible_from_published_data": false
+    },
+    {
+      "path": "business_outcomes.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "NEGATIVE: how parliamentary business ends cannot be profiled from BusinessStatus, which is effectively constant. The instrument-type census is retained as reference data.",
+      "layer": "record",
+      "produced_by": "scripts/build_business_outcomes.mjs",
+      "reproducible_from_published_data": true
+    }
+  ],
+  "retired": [
+    {
+      "path": "rapporteur_findings.json",
+      "why": "Produced by build_rapporteur_findings.mjs and read by nothing. The script is kept.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "consultation_outcomes.json",
+      "why": "Produced by build_consultation_outcomes.mjs and read by nothing. The script is kept.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "access_findings.json",
+      "why": "Produced by build_access_findings.mjs and read by nothing — no page renders it. The script is kept.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "access_history_findings.json",
+      "why": "Withdrawn 2026-12-02 (WP28 privacy audit). It paired named members with the organisations their passes were sponsored for by overlapping names, which is an inference about named persons that no register states (rule 1). The producer script was deleted.",
+      "withdrawn": "2026-12-02"
+    },
+    {
+      "path": "text_reuse.json",
+      "why": "Withdrawn 2026-12-03 (WP31 privacy audit). It listed 753 pairs of named members with a similarity score and 514 'same member, reused' pairs: pairwise scores on named persons (rule 1). The aggregate slate counts that slate_attribution.json needs are read from harvest/retired/text_reuse.json by its producer; the producers write there.",
+      "withdrawn": "2026-12-03"
+    },
+    {
+      "path": "interest_groups.json",
+      "why": "Orphan: produced by no script, read by none. Superseded by the official Art. 11 register in person_interest.json.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "party_finance.json",
+      "why": "Orphan: produced by no script, read by none. Superseded by finance_disclosures.json, which is the EFK register.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "political_parties.json",
+      "why": "Orphan: produced by no script, read by none. Superseded by politicians.json, which carries party per member.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "sectors.json",
+      "why": "Produced by no script and read by none — an orphan from an earlier pipeline the manifest still advertised. Retired rather than deleted: a file nothing can regenerate is irreplaceable.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "findings.json",
+      "why": "Computed from the scraped Lobbywatch mandates, the source its own sibling scripts rejected as \"a thin, inconsistent slice\"; it disagreed with them on the same committees and nothing in it survived correction.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "capture_history.json",
+      "why": "Zero of 24 committee-term cells clear the corrected threshold, and one test could not have produced a positive result at any value.",
+      "withdrawn": "2026-09-11"
+    },
+    {
+      "path": "committee_pipeline.json",
+      "why": "Zero of 173 rooms clear the corrected threshold. Its framing sentence — \"the chamber ratifies; the committee decides\" — was separately retracted.",
+      "withdrawn": "2026-09-11"
+    }
+  ],
+  "local_only_leads": [
+    "engagement.json",
+    "participation_gap.json",
+    "private_standards.json",
+    "occupation_findings.json",
+    "group_findings.json",
+    "finance_findings.json",
+    "model_text.json",
+    "pre_draft.json",
+    "longrun_consultations.json",
+    "cantonal_findings.json",
+    "precedent.json",
+    "procurement_findings.json",
+    "refutations.json",
+    "leads.json",
+    "lead_register.json",
+    "slate_attribution.json",
+    "watch_digest.json",
+    "disclosure_findings.json"
+  ],
+  "layers": {
+    "retired": "Withdrawn from publication and kept on disk with the reason. Never deleted — a deletion makes a retraction permanent, and this project has reversed itself repeatedly.",
+    "record": "System one, the transparency layer: published facts with provenance. Assembles, joins and timestamps; selects nothing and concludes nothing.",
+    "lead": "System two, the watchdog: reads only record files, matches against documented technique, ranks by corroboration across registers, and compares over time. Every output is a question with named evidence, never a verdict.",
+    "counts": {
+      "record": 42
+    },
+    "not_reproducible_from_published_data": [
+      "participation.json",
+      "respondents.json",
+      "doc_provenance.json"
+    ]
+  }
+}

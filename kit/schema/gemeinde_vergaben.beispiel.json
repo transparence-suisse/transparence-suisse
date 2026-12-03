@@ -1,0 +1,102 @@
+{
+  "version": "0.1.0",
+  "gemeinde": {
+    "name": "Beispielgemeinde (erfunden)",
+    "kanton": "XX",
+    "bfs_nummer": null
+  },
+  "stand": "2026-12-01",
+  "quelle": {
+    "art": "andere",
+    "referenz": "Erfundene Beispieldaten zur Illustration des Schemas. Keine echte Gemeinde, keine echten Unternehmen, keine Personen.",
+    "datum": "2026-12-01"
+  },
+  "vergaben": [
+    {
+      "ocid": "beispiel-0000-0001",
+      "id": "1",
+      "date": "2026-03-15",
+      "buyer": {
+        "name": "Beispielgemeinde (erfunden)",
+        "identifier": { "scheme": "CH-BFS-GDE", "id": "0000", "legalName": "Beispielgemeinde (erfunden)" }
+      },
+      "tender": {
+        "id": "B-1",
+        "title": "Sanierung Beispielstrasse (erfunden)",
+        "description": "Erfundener Bauauftrag im offenen Verfahren.",
+        "mainProcurementCategory": "works",
+        "x_beratung": false,
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Offenes Verfahren",
+        "procurementMethodRationale": null,
+        "x_rechtsgrundlage": null,
+        "x_schwellenwert": null
+      },
+      "awards": [
+        {
+          "id": "1-1",
+          "date": "2026-05-02",
+          "status": "active",
+          "value": { "amount": 480000, "currency": "CHF", "x_inklMwst": true },
+          "suppliers": [
+            {
+              "name": "Beispiel AG",
+              "identifier": { "scheme": "CH-UID", "id": "CHE-000.000.000", "legalName": "Beispiel AG" },
+              "x_rechtsform": "AG"
+            }
+          ],
+          "contractPeriod": { "startDate": "2026-06-01", "endDate": "2026-10-31" },
+          "documents": [
+            { "title": "Zuschlagsverfügung (erfunden)", "documentType": "awardNotice", "datePublished": "2026-05-02" }
+          ]
+        }
+      ],
+      "x_hinweis": null
+    },
+    {
+      "ocid": "beispiel-0000-0002",
+      "id": "2",
+      "date": "2026-04-20",
+      "buyer": {
+        "name": "Beispielgemeinde (erfunden)",
+        "identifier": { "scheme": "CH-BFS-GDE", "id": "0000", "legalName": "Beispielgemeinde (erfunden)" }
+      },
+      "tender": {
+        "id": "B-2",
+        "title": "Beratung Ortsplanung (erfunden)",
+        "description": "Erfundener Beratungsauftrag, freihändig vergeben.",
+        "mainProcurementCategory": "services",
+        "x_beratung": true,
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "Freihändiges Verfahren",
+        "procurementMethodRationale": "Erfundene Begründung: Auftragswert unter der Schwelle für das Einladungsverfahren.",
+        "x_rechtsgrundlage": {
+          "erlass": "Erfundenes Submissionsgesetz des Kantons XX",
+          "artikel": "Art. 0 Abs. 0 (erfunden)",
+          "wortlaut": null
+        },
+        "x_schwellenwert": {
+          "value": { "amount": 150000, "currency": "CHF", "x_inklMwst": null },
+          "quelle": "Erfundener Wert zur Illustration; im echten Fall aus dem anwendbaren Erlass übernehmen."
+        }
+      },
+      "awards": [
+        {
+          "id": "2-1",
+          "date": "2026-04-28",
+          "status": "active",
+          "value": { "amount": 45000, "currency": "CHF", "x_inklMwst": false },
+          "suppliers": [
+            {
+              "name": "Beispiel Beratung AG",
+              "identifier": { "scheme": "CH-UID", "id": "CHE-000.000.001", "legalName": "Beispiel Beratung AG" },
+              "x_rechtsform": "AG"
+            }
+          ],
+          "documents": []
+        }
+      ],
+      "x_hinweis": "Vertrag nur teilweise vorhanden; Anhang geschwärzt (erfundenes Beispiel)."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[project]
+name = "st-rules"
+version = "0.0.1"
+description = "Publication-rules checker for the swiss-transparency monorepo"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+# only needed for `check --ledger`
+ledger = ["sl-provenance", "sl-schema", "sl-ledger"]
+test = ["pytest"]
+
+[project.scripts]
+st-rules = "st_rules.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["st_rules"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

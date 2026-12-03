@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verknüpfungen prüfen</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1a1a1a; --mut:#555; --line:#c8c8c8; --acc:#0b4f9c; --ok:#17612d; --bad:#a21c1c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16181b; --fg:#ececec; --mut:#a9a9a9; --line:#43474d; --acc:#7db4f5; --ok:#6fd08c; --bad:#f08a8a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.5 system-ui, sans-serif; }
+  main { max-width:50rem; margin:0 auto; padding:1rem; }
+  h1 { font-size:1.2rem; margin:.2rem 0 .6rem; }
+  progress { width:100%; height:1rem; }
+  .src { border:1px solid var(--line); border-radius:.4rem; padding:.5rem .8rem; margin:.7rem 0; }
+  .src h2 { font-size:.9rem; margin:0 0 .3rem; color:var(--mut); text-transform:uppercase; letter-spacing:.04em; }
+  .lab { margin:.35rem 0; }
+  .lab b { font-size:1.05rem; }
+  .meta { color:var(--mut); font-size:.9rem; }
+  .links a { margin-right:.9rem; color:var(--acc); }
+  .btns { display:flex; gap:.6rem; flex-wrap:wrap; margin:1rem 0 .5rem; }
+  button { font:inherit; padding:.6rem 1rem; border:2px solid var(--line); border-radius:.4rem; background:transparent; color:var(--fg); cursor:pointer; }
+  button:focus-visible, a:focus-visible, textarea:focus-visible { outline:3px solid var(--acc); outline-offset:2px; }
+  button[aria-pressed="true"] { border-color:var(--acc); background:color-mix(in srgb, var(--acc) 18%, transparent); font-weight:600; }
+  textarea { width:100%; box-sizing:border-box; font:inherit; background:transparent; color:var(--fg); border:1px solid var(--line); border-radius:.4rem; padding:.4rem; }
+  nav { display:flex; justify-content:space-between; margin-top:.8rem; }
+  kbd { border:1px solid var(--line); border-radius:.25rem; padding:0 .3rem; font-size:.85rem; }
+  #status { min-height:1.4rem; color:var(--mut); }
+  .err { color:var(--bad); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gehören diese Namen zur selben Organisation?</h1>
+  <progress id="bar" value="0" max="1" aria-label="Fortschritt"></progress>
+  <p id="count" role="status" aria-live="polite"></p>
+  <div id="item"></div>
+  <div class="btns" role="group" aria-label="Urteil">
+    <button type="button" data-v="same">1 · gleiche Organisation</button>
+    <button type="button" data-v="different">2 · verschiedene</button>
+    <button type="button" data-v="unclear">3 · unklar</button>
+  </div>
+  <label for="note">Notiz (optional, wird mit dem Urteil gespeichert)</label>
+  <textarea id="note" rows="2"></textarea>
+  <p id="status" role="status" aria-live="polite"></p>
+  <nav>
+    <button type="button" id="prev">← zurück</button>
+    <button type="button" id="next">weiter →</button>
+  </nav>
+  <p class="meta">Tastatur: <kbd>1</kbd> gleich, <kbd>2</kbd> verschieden, <kbd>3</kbd> unklar, <kbd>←</kbd>/<kbd>→</kbd> blättern.
+  Jede Antwort wird sofort gespeichert. Die Suchlinks öffnen externe Seiten in einem neuen Tab; diese Seite selbst lädt nichts von aussen.</p>
+</main>
+<script>
+"use strict";
+const LABELS = {same: "gleiche Organisation", different: "verschiedene", unclear: "unklar"};
+let cur = null, idx = 0, total = 0;
+const $ = (id) => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  if (!r.ok) throw new Error(path + " " + r.status);
+  return r.json();
+}
+
+function render(it) {
+  cur = it; idx = it.index;
+  const box = $("item"); box.replaceChildren();
+  const bySource = new Map();
+  for (const l of it.labels) {
+    const srcs = l.sources.length ? l.sources : it.source_ids;
+    for (const s of srcs) { if (!bySource.has(s)) bySource.set(s, []); bySource.get(s).push(l); }
+  }
+  for (const [s, labs] of bySource) {
+    const sec = el("section", null, "src");
+    sec.appendChild(el("h2", "Quelle: " + s));
+    for (const l of labs) {
+      const d = el("div", null, "lab");
+      d.appendChild(el("b", l.label));
+      d.appendChild(el("span", l.legal_forms.length ? "  Rechtsform: " + l.legal_forms.join(", ") : "  Rechtsform: keine genannt", "meta"));
+      const links = el("div", null, "links");
+      for (const [k, t] of [["zefix", "Zefix"], ["uid", "UID-Register"], ["web", "Websuche"]]) {
+        const a = el("a", t + " suchen"); a.href = l.search[k]; a.target = "_blank"; a.rel = "noopener noreferrer";
+        links.appendChild(a);
+      }
+      d.appendChild(links); sec.appendChild(d);
+    }
+    box.appendChild(sec);
+  }
+  const m = el("p", "Quellen: " + it.source_ids.join(", ") + (it.roles.length ? " · Rollen: " + it.roles.join(", ") : "") + (it.anchor ? " · Anker: " + it.anchor : ""), "meta");
+  box.appendChild(m);
+  $("note").value = it.answer ? it.answer.note : "";
+  mark(it.answer ? it.answer.verdict : null);
+  $("status").textContent = "";
+  $("count").textContent = "Fall " + (idx + 1) + " von " + total;
+}
+
+function mark(v) {
+  document.querySelectorAll("button[data-v]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v)));
+}
+
+async function show(i) {
+  if (i < 0 || i >= total) return;
+  try { render(await api("/api/item?i=" + i)); } catch (e) { $("status").textContent = "Fehler beim Laden."; $("status").className = "err"; }
+}
+
+async function answer(v) {
+  if (!cur) return;
+  $("status").className = "";
+  try {
+    const st = await api("/api/answer", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({id: cur.id, verdict: v, note: $("note").value})});
+    mark(v); cur.answer = {verdict: v, note: $("note").value};
+    progress(st);
+    $("status").textContent = "Gespeichert: " + LABELS[v] + ".";
+    if (idx + 1 < total) setTimeout(() => show(idx + 1), 250);
+    else $("status").textContent += " Das war der letzte Fall.";
+  } catch (e) { $("status").textContent = "Speichern fehlgeschlagen. Nicht weiterblättern."; $("status").className = "err"; }
+}
+
+function progress(st) { total = st.total; $("bar").max = Math.max(1, st.total); $("bar").value = st.done; $("bar").title = st.done + " von " + st.total + " beantwortet"; }
+
+document.querySelectorAll("button[data-v]").forEach((b) => b.addEventListener("click", () => answer(b.dataset.v)));
+$("prev").addEventListener("click", () => show(idx - 1));
+$("next").addEventListener("click", () => show(idx + 1));
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "1") answer("same"); else if (e.key === "2") answer("different"); else if (e.key === "3") answer("unclear");
+  else if (e.key === "ArrowLeft") show(idx - 1); else if (e.key === "ArrowRight") show(idx + 1);
+});
+
+(async () => {
+  try {
+    const st = await api("/api/state"); progress(st);
+    if (st.total === 0) { $("count").textContent = "Keine Stichprobe vorhanden."; return; }
+    await show(Math.min(st.next, st.total - 1));
+  } catch (e) { $("status").textContent = "Server nicht erreichbar."; $("status").className = "err"; }
+})();
+</script>
+</body>
+</html>

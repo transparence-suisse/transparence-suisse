@@ -1,0 +1,83 @@
+# Release
+
+How a release bundle is built. Everything is local: the pipeline writes a folder and a zip under `build/release/` and uploads nothing.
+
+```
+python -m st_release.publish --version v2026-12-01 [--out build/release] [--allow-dirty]
+python -m st_release.publish --verify build/release/v2026-12-01     # re-hash a bundle against its manifest
+```
+
+Needs the Python environment of `core/` with `release/`, `rules/` and `measures/` installed (see CI), a ledger at `build/ledger.json` (`python -m st_adapters.cli --out ../build/ledger.json`) and measurement envelopes in `build/measures/` (`python -m st_measures.cli`).
+
+## Gates (the build stops at the first failure)
+
+1. `python -m st_rules check --ledger build/ledger.json` returns 0.
+2. Every envelope in `build/measures/*.json` loads and passes `Measurement.validate()` (names the claim it tests, has a base rate, caveats, known sources, no verdict words).
+3. The git working tree is clean. `--allow-dirty` is for development: it is recorded in `MANIFEST.json` (`dirty`, `allow_dirty`, `dirty_files`) and stated in the datasheet.
+4. `st_release/allowlist.json` validates (below).
+5. After the build: no retracted sentence in any shipped Markdown file, `docs/CORRECTIONS.md` lists every retraction, the allowlist and the bundle match exactly, and the bundle verifies against its own manifest.
+
+## Allowlist-only (CLAUDE.md rule 4)
+
+`st_release/allowlist.json` lists every file that may ship, one entry per file, with a reason. No globs. An entry is a `repo` file, a `build` file (under `build/`), or a `generated` file produced by the pipeline. Anything not listed never ships.
+
+Validation rules:
+
+- A hard denylist wins over the allowlist: a path is refused if any component is `db`, `cache`, `raw`, `snapshots`, `.git`, `node_modules`, `.venv`; if the name matches `.env*`, `*.pem`, `*.key`, `credentials*`, `*.sqlite`, `*.duckdb`, `*.db`; if it is `build/ledger.json` (the unredacted ledger); or if it is absolute or leaves the repository. Both `source` and `dest` are checked. Symlinked sources are refused.
+- Harvest files must be in layer `record` in `rules/st_rules/layers.json`. `lead` and `retired` never ship.
+- Files flagged `reproducible_from_published_data: false` in `harvest/public/data/datapackage.json` ship only with an explicit `waiver` text. None has one in the current allowlist.
+- Each entry needs a reason.
+
+`excluded_with_reason` in the same file records what was considered and held back, and why (for example files that name private individuals, or large tables nothing cites yet). It documents decisions; it grants nothing.
+
+## What the bundle contains
+
+| path | what |
+|---|---|
+| `data/ledger_public.json.gz` | public ledger export |
+| `data/measures/*.json` | measurement envelopes |
+| `data/harvest/*.json` | allowlisted record-layer files |
+| `docs/gaps/README.md` | register gaps layer |
+| `docs/CORRECTIONS.md` | public correction log |
+| `DATASHEET.md` | sources and licences, coverage, gaps, ethics, how to report an error |
+| `COVERAGE.json` | machine-readable counts per source, predicate, node type, cited document hash |
+| `ACCURACY.md` | sampled accuracy audit |
+| `MANIFEST.json` | version, git commit, time, dirty flag, sha256 and size of every other file |
+
+The zip holds the same files under a top folder named after the version. The build is deterministic for a given commit, ledger and time stamp (gzip and zip carry no timestamps), so `shasum -a 256` on two builds can be compared.
+
+### Public ledger export
+
+From `build/ledger.json`:
+
+- Observation `raw` payloads are dropped. Provenance stays: source id, document URI, content hash, retrieval time, source record id, extraction method, confidence.
+- Cross-source organisation links of tier `fuzzy` never ship (MERGE_PLAN section 5: links across sources are not publishable until the precision audit clears the threshold). If the ledger carries link annotations, entries marked `fuzzy` (keys `link_tier`, `match_tier`, `org_link_tier`, `tier`) are stripped from link lists, and any observation or entity that still carries a fuzzy marker is dropped; the counts are in `COVERAGE.json` under `export`. The current ledger has no such annotations, so the counts are zero; the tests cover the case with fixtures.
+- `PSEUDONYMOUS_DONOR` nodes keep only the register's pseudonym `individual:<12 hex>` and the flags `pseudonymous` and `donor_type`. A donor node whose label is not such a pseudonym is dropped, not shipped.
+- From the badge sources (`parl_access_register`, `internet_archive`) only the sponsoring member (a PERSON in subject position of `SPONSORS_ACCESS_FOR`) may be a person; any other person node or observation from them is dropped (the ledger-integrity rule, enforced again at export). Pseudonymous PERSON nodes keep only the pseudonym.
+
+## Accuracy audit
+
+`st_release/accuracy.py` draws a seeded uniform sample (default 300, seed 20261201) of public-ledger observations and re-checks each against the harvested file it cites: `document.uri` plus `document.source_record_id`, comparing labels, attributes and validity dates. The checkers read the harvest files directly and do not import the adapters. The cited file must still have the content hash recorded at ingest, else the observation is `unchecked`. It runs offline. The report gives matches, mismatches, missing records and an exact Clopper-Pearson lower bound (the helper in `st_release/stats.py`, shared with the org-match audit), and states what it cannot show: it tests ledger against harvest, not harvest against the live registers, and says nothing about missing records.
+
+```
+python -m st_release.accuracy --ledger build/ledger.json --n 300 --seed 20261201 --out /tmp/ACCURACY.md
+```
+
+## Corrections
+
+`docs/CORRECTIONS.md` is generated once from the retraction ledger and the merge corrections (`python -m st_release.corrections --write docs/CORRECTIONS.md`) and then edited by hand under "Corrections after this release"; regeneration keeps that section. The release refuses to build if a retraction id is missing.
+
+## Tests
+
+`PYTHONPATH=release:rules:measures pytest release/tests -q` (offline, tiny fixtures): allowlist and denylist enforcement, manifest checksums, accuracy sampling determinism, fuzzy-tier exclusion, pseudonym handling, refusal when rules fail, the tree is dirty, an envelope is invalid or a retraction is missing from the log.
+
+## Not done here
+
+Nothing is uploaded or tagged. Publishing the bundle (hosting, DOI, signing) and the right-of-reply process for named organisations are separate decisions.
+
+## Publishing to the public repository
+
+The public repository (github.com/transparence-suisse/transparence-suisse) has its own history. Publish the
+current HEAD with `release/publish_public.sh <public-clone> "message"`: it copies the tree only, scans it
+with gitleaks and pushes to main, where CI runs and the Pages workflow rebuilds the site. Lead files,
+raw caches and the unredacted ledger are not tracked, so they cannot be copied.

@@ -1,0 +1,29 @@
+[
+  {
+    "Language": "DE",
+    "ID": "mcom-1",
+    "PersonNumber": "4001",
+    "CommitteeNumber": "1",
+    "CommitteeName": "Kommission für Wirtschaft und Abgaben",
+    "Function": "Mitglied",
+    "DateJoining": "2019-12-02"
+  },
+  {
+    "Language": "DE",
+    "ID": "mcom-2",
+    "PersonNumber": "4002",
+    "CommitteeNumber": "2",
+    "CommitteeName": "Finanzkommission",
+    "Function": "Präsidentin",
+    "DateJoining": "2016-01-01"
+  },
+  {
+    "Language": "DE",
+    "ID": "mcom-3",
+    "PersonNumber": "4003",
+    "CommitteeNumber": "1",
+    "CommitteeName": "Kommission für Wirtschaft und Abgaben",
+    "Function": "Mitglied",
+    "DateJoining": "2019-12-02"
+  }
+]

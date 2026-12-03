@@ -1,0 +1,3538 @@
+{
+ "businesses": {
+  "01.3124": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20013124",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "01.3124",
+   "status": "Erledigt",
+   "status_date": "2002-09-18",
+   "status_trail": [
+    {
+     "date": "2001-03-21",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2002-09-18",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2001-03-21",
+   "title": "Interessenbindungen, Löhne und Vermögen der Parlamentarier. Transparenz",
+   "type": "Postulat",
+   "type_abbreviation": "Po."
+  },
+  "06.462": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060462",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "06.462",
+   "status": "Erledigt",
+   "status_date": "2007-09-26",
+   "status_trail": [
+    {
+     "date": "2006-10-02",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2007-09-26",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2006-10-02",
+   "title": "Offenlegung der finanziellen Interessenbindungen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "06.480": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060480",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "06.480",
+   "status": "Erledigt",
+   "status_date": "2008-03-06",
+   "status_trail": [
+    {
+     "date": "2006-12-14",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2008-03-06",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2006-12-14",
+   "title": "Geschenke und andere unentgeltliche Leistungen an Parlamentarierinnen und Parlamentarier",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "07.467": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20070467",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 25,
+       "not_voting": 9,
+       "yes": 1
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 4,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Fraktion CVP/EVP/glp": {
+       "abstain": 2,
+       "no": 24,
+       "not_voting": 4,
+       "yes": 4
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 13,
+       "not_voting": 6,
+       "yes": 39
+      },
+      "Fraktionslos": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 20
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 5,
+       "yes": 37
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2009-03-11",
+     "meaning_no": "Proposition de la minorité/Fluri (ne pas donner suite)",
+     "meaning_yes": "Proposition de la majorité (donner suite)",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2009",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 3,
+      "no": 69,
+      "not_voting": 27,
+      "yes": 101
+     },
+     "vote_id": 5689
+    }
+   ],
+   "short_number": "07.467",
+   "status": "Erledigt",
+   "status_date": "2009-05-28",
+   "status_trail": [
+    {
+     "date": "2007-09-26",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2009-03-11",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2009-05-28",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2007-09-26",
+   "title": "Finanzielle Auswirkung von Interessenbindungen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "08.412": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080412",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 1
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 5,
+       "yes": 30
+      },
+      "Fraktion CVP/EVP/glp": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 32
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 5,
+       "yes": 53
+      },
+      "Fraktionslos": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 5
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 20
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 8,
+       "yes": 35
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2008-10-03",
+     "meaning_no": "",
+     "meaning_yes": "",
+     "selection": "last_votes",
+     "session": "Herbstsession 2008",
+     "subject": "Vote sur l'ensemble (concerne également 08.413, 08.414 et 08.415)",
+     "totals": {
+      "abstain": 1,
+      "no": 0,
+      "not_voting": 23,
+      "yes": 176
+     },
+     "vote_id": 5059
+    },
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 2
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 34
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 5
+      },
+      "Fraktion CVP/EVP/glp": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 3,
+       "yes": 31
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 58
+      },
+      "Fraktionslos": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 1
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 21
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 40
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2009-03-20",
+     "meaning_no": "",
+     "meaning_yes": "",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2009",
+     "subject": "Vote final",
+     "totals": {
+      "abstain": 0,
+      "no": 0,
+      "not_voting": 8,
+      "yes": 192
+     },
+     "vote_id": 5816
+    }
+   ],
+   "short_number": "08.412",
+   "status": "Erledigt",
+   "status_date": "2009-03-20",
+   "status_trail": [
+    {
+     "date": "2008-03-20",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2008-08-29",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2008-10-03",
+     "status": "Behandelt vom Nationalrat"
+    },
+    {
+     "date": "2008-12-10",
+     "status": "Von beiden Räten behandelt"
+    },
+    {
+     "date": "2009-03-20",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2008-03-20",
+   "title": "Extranet. Zugang für Fraktionssekretariate zu Unterlagen kommissionseigener Geschäfte",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "09.3835": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093835",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "09.3835",
+   "status": "Erledigt",
+   "status_date": "2011-09-30",
+   "status_trail": [
+    {
+     "date": "2009-09-23",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2011-09-30",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2009-09-23",
+   "title": "Transparentes Lobbyregister",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "09.4011": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20094011",
+   "outcome": "angenommen",
+   "roll_call_votes": [],
+   "short_number": "09.4011",
+   "status": "Erledigt",
+   "status_date": "2016-06-07",
+   "status_trail": [
+    {
+     "date": "2009-11-25",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2010-03-19",
+     "status": "Angenommen"
+    },
+    {
+     "date": "2016-06-07",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2009-11-25",
+   "title": "Transparenz bei den Expertenmandaten der Bundesverwaltung",
+   "type": "Postulat",
+   "type_abbreviation": "Po."
+  },
+  "09.4063": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20094063",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "09.4063",
+   "status": "Erledigt",
+   "status_date": "2011-12-23",
+   "status_trail": [
+    {
+     "date": "2009-12-03",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2011-12-23",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2009-12-03",
+   "title": "Eintrag in die Listen der Vernehmlassungsteilnehmerinnen und -teilnehmer. Mehr Transparenz",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "09.437": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090437",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 2
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 4,
+       "no": 9,
+       "not_voting": 2,
+       "yes": 20
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 5
+      },
+      "Fraktion CVP/EVP/glp": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 33
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 2,
+       "no": 55,
+       "not_voting": 2,
+       "yes": 1
+      },
+      "Grüne Fraktion": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 21
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 40
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2009-12-11",
+     "meaning_no": "",
+     "meaning_yes": "",
+     "selection": "final_vote",
+     "session": "Wintersession 2009",
+     "subject": "Schlussabstimmung",
+     "totals": {
+      "abstain": 8,
+      "no": 64,
+      "not_voting": 6,
+      "yes": 122
+     },
+     "vote_id": 7205
+    }
+   ],
+   "short_number": "09.437",
+   "status": "Erledigt",
+   "status_date": "2009-12-11",
+   "status_trail": [
+    {
+     "date": "2009-05-28",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2009-06-11",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2009-09-21",
+     "status": "Behandelt vom Nationalrat"
+    },
+    {
+     "date": "2009-11-23",
+     "status": "Von beiden Räten behandelt"
+    },
+    {
+     "date": "2009-12-11",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2009-05-28",
+   "title": "Erhöhung der Fraktionsbeiträge zur Deckung der Kosten der Sekretariate",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "09.486": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090486",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "09.486",
+   "status": "Erledigt",
+   "status_date": "2011-03-16",
+   "status_trail": [
+    {
+     "date": "2009-09-24",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2011-03-16",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2009-09-24",
+   "title": "Lobbying und Transparenz im Bundeshaus",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "10.419": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100419",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 1,
+       "yes": 1
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 6,
+       "yes": 27
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 3
+      },
+      "Fraktion CVP/EVP/glp": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 9,
+       "yes": 20
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 10,
+       "yes": 49
+      },
+      "Fraktionslos": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 19,
+       "not_voting": 3,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 31,
+       "not_voting": 10,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2011-04-12",
+     "meaning_no": "Proposition de la minorité (donner suite)",
+     "meaning_yes": "Proposition de la majorité (ne pas donner suite)",
+     "selection": "last_votes",
+     "session": "Sondersession April 2011",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 0,
+      "no": 59,
+      "not_voting": 41,
+      "yes": 100
+     },
+     "vote_id": 9105
+    }
+   ],
+   "short_number": "10.419",
+   "status": "Erledigt",
+   "status_date": "2011-04-12",
+   "status_trail": [
+    {
+     "date": "2010-03-18",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2011-04-12",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2010-03-18",
+   "title": "Für mehr Transparenz bei Einkünften, Entschädigungen und anderen Vorteilen von Mitgliedern der eidgenössischen Räte",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "10.511": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100511",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 0,
+       "yes": 1
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 30,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 9,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Fraktion CVP-EVP": {
+       "abstain": 0,
+       "no": 19,
+       "not_voting": 2,
+       "yes": 2
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 3,
+       "yes": 53
+      },
+      "Fraktionslos": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 1
+      },
+      "Grüne Fraktion": {
+       "abstain": 2,
+       "no": 5,
+       "not_voting": 3,
+       "yes": 5
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 12,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 3,
+       "no": 4,
+       "not_voting": 2,
+       "yes": 37
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2013-09-18",
+     "meaning_no": "Ablehnung der Vorlage",
+     "meaning_yes": "Annahme der Vorlage",
+     "selection": "final_vote",
+     "session": "Herbstsession 2013",
+     "subject": "Gesamtabstimmung",
+     "totals": {
+      "abstain": 5,
+      "no": 86,
+      "not_voting": 10,
+      "yes": 99
+     },
+     "vote_id": 13098
+    }
+   ],
+   "short_number": "10.511",
+   "status": "Erledigt",
+   "status_date": "2014-06-12",
+   "status_trail": [
+    {
+     "date": "2010-12-02",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2011-06-28",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2013-09-18",
+     "status": "Behandelt vom Nationalrat"
+    },
+    {
+     "date": "2014-03-03",
+     "status": "Von beiden Räten behandelt"
+    },
+    {
+     "date": "2014-06-12",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2010-12-02",
+   "title": "Karenzfrist bei Mandaten und Funktionen für ehemalige Bundesräte",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "11.3871": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113871",
+   "outcome": "Erstrat angenommen, Zweitrat nicht",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 1,
+       "no": 3,
+       "not_voting": 2,
+       "yes": 2
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 5,
+       "yes": 23
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 8,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Fraktion CVP-EVP": {
+       "abstain": 1,
+       "no": 14,
+       "not_voting": 2,
+       "yes": 6
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 50,
+       "not_voting": 5,
+       "yes": 1
+      },
+      "Fraktionslos": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 11
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 11
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 2,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 43
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2013-09-23",
+     "meaning_no": "Ablehnung der Motion (Punkte 1 und 3)",
+     "meaning_yes": "Annahme der Motion (Punkte 1 und 3)",
+     "selection": "last_votes",
+     "session": "Herbstsession 2013",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 4,
+      "no": 77,
+      "not_voting": 22,
+      "yes": 97
+     },
+     "vote_id": 13162
+    }
+   ],
+   "short_number": "11.3871",
+   "status": "Erledigt",
+   "status_date": "2014-06-12",
+   "status_trail": [
+    {
+     "date": "2011-09-28",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2013-09-23",
+     "status": "Motion an 2. Rat"
+    },
+    {
+     "date": "2014-06-12",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2011-09-28",
+   "title": "Öffnung der Datenbestände des Bundes. Open Government Data",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "11.4029": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114029",
+   "outcome": "Erstrat angenommen, Zweitrat nicht",
+   "roll_call_votes": [],
+   "short_number": "11.4029",
+   "status": "Erledigt",
+   "status_date": "2012-11-27",
+   "status_trail": [
+    {
+     "date": "2011-09-30",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2012-03-16",
+     "status": "Motion an 2. Rat"
+    },
+    {
+     "date": "2012-11-27",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2011-09-30",
+   "title": "Transparenzregeln auch für lobbyierende ehemalige Ratsmitglieder",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "11.4209": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114209",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 1,
+       "no": 4,
+       "not_voting": 0,
+       "yes": 3
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 3,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 23
+      },
+      "Fraktion BD": {
+       "abstain": 2,
+       "no": 1,
+       "not_voting": 3,
+       "yes": 3
+      },
+      "Fraktion CVP-EVP": {
+       "abstain": 4,
+       "no": 5,
+       "not_voting": 2,
+       "yes": 12
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 8,
+       "yes": 47
+      },
+      "Fraktionslos": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 13,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 43,
+       "not_voting": 3,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2013-03-22",
+     "meaning_no": "Antrag der Minderheit (Annahme der Motion)",
+     "meaning_yes": "Antrag der Mehrheit (Ablehnung der Motion)",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2013",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 10,
+      "no": 79,
+      "not_voting": 23,
+      "yes": 88
+     },
+     "vote_id": 12526
+    }
+   ],
+   "short_number": "11.4209",
+   "status": "Erledigt",
+   "status_date": "2013-03-22",
+   "status_trail": [
+    {
+     "date": "2011-12-23",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2013-03-22",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2011-12-23",
+   "title": "Den Einfluss auf Medien als Interessenbindung offenlegen",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "11.448": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110448",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "11.448",
+   "status": "Erledigt",
+   "status_date": "2012-03-14",
+   "status_trail": [
+    {
+     "date": "2011-06-15",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2012-03-14",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2011-06-15",
+   "title": "Lobbyismus im Schweizer Parlament. Transparenz und Regulierung",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "12.401": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120401",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "12.401",
+   "status": "Erledigt",
+   "status_date": "2012-09-24",
+   "status_trail": [
+    {
+     "date": "2012-02-27",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2012-09-24",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2012-02-27",
+   "title": "Weniger Lobbyismus im Bundeshaus",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "12.423": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120423",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 7
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 5,
+       "not_voting": 2,
+       "yes": 23
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 9
+      },
+      "Fraktion CVP-EVP": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 22
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 2,
+       "yes": 48
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 12,
+       "not_voting": 3,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 12,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 41,
+       "not_voting": 5,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2014-06-02",
+     "meaning_no": "Antrag der Urheberin (Folge geben)",
+     "meaning_yes": "Antrag der Kommission (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Sommersession 2014",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 0,
+      "no": 77,
+      "not_voting": 14,
+      "yes": 109
+     },
+     "vote_id": 14040
+    }
+   ],
+   "short_number": "12.423",
+   "status": "Erledigt",
+   "status_date": "2014-06-02",
+   "status_trail": [
+    {
+     "date": "2012-03-16",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2014-06-02",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2012-03-16",
+   "title": "Interessenbindungen. Unterscheidung zwischen bezahlten und ehrenamtlichen Tätigkeiten",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "12.430": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120430",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 7
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 4,
+       "no": 3,
+       "not_voting": 2,
+       "yes": 21
+      },
+      "Fraktion BD": {
+       "abstain": 1,
+       "no": 7,
+       "not_voting": 0,
+       "yes": 1
+      },
+      "Fraktion CVP-EVP": {
+       "abstain": 1,
+       "no": 2,
+       "not_voting": 1,
+       "yes": 19
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 2,
+       "yes": 53
+      },
+      "Grüne Fraktion": {
+       "abstain": 1,
+       "no": 11,
+       "not_voting": 3,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 12
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 41,
+       "not_voting": 5,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2014-06-02",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Sommersession 2014",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 7,
+      "no": 66,
+      "not_voting": 14,
+      "yes": 113
+     },
+     "vote_id": 14041
+    }
+   ],
+   "short_number": "12.430",
+   "status": "Erledigt",
+   "status_date": "2014-06-02",
+   "status_trail": [
+    {
+     "date": "2012-05-03",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2014-06-02",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2012-05-03",
+   "title": "Interessenvertretung im Bundeshaus. Klare Spielregeln und Transparenz",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "13.3577": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133577",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "13.3577",
+   "status": "Erledigt",
+   "status_date": "2015-06-19",
+   "status_trail": [
+    {
+     "date": "2013-06-21",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2015-06-19",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2013-06-21",
+   "title": "Freigabe von öffentlichen Finanzzahlen als Open Government Data",
+   "type": "Postulat",
+   "type_abbreviation": "Po."
+  },
+  "13.4040": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20134040",
+   "outcome": "angenommen",
+   "roll_call_votes": [],
+   "short_number": "13.4040",
+   "status": "Erledigt",
+   "status_date": "2017-06-12",
+   "status_trail": [
+    {
+     "date": "2013-12-02",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2014-03-21",
+     "status": "Motion an 2. Rat"
+    },
+    {
+     "date": "2015-03-09",
+     "status": "Angenommen"
+    },
+    {
+     "date": "2017-06-12",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2013-12-02",
+   "title": "Gleichbehandlung aller Organe bei der Publikation der Interessenbindungen",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "14.3208": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143208",
+   "outcome": "angenommen",
+   "roll_call_votes": [],
+   "short_number": "14.3208",
+   "status": "Erledigt",
+   "status_date": "2018-12-10",
+   "status_trail": [
+    {
+     "date": "2014-03-20",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2014-06-17",
+     "status": "Angenommen"
+    },
+    {
+     "date": "2018-12-10",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2014-03-20",
+   "title": "Bekämpfung der Korruption im öffentlichen Beschaffungswesen",
+   "type": "Postulat",
+   "type_abbreviation": "Po."
+  },
+  "14.472": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20140472",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "14.472",
+   "status": "Erledigt",
+   "status_date": "2017-12-12",
+   "status_trail": [
+    {
+     "date": "2014-12-12",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2015-11-16",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2017-12-12",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2014-12-12",
+   "title": "Mehr Transparenz bei der Offenlegung der Interessenbindungen von Ratsmitgliedern",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.3251": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153251",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "15.3251",
+   "status": "Erledigt",
+   "status_date": "2017-03-17",
+   "status_trail": [
+    {
+     "date": "2015-03-19",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2017-03-17",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-03-19",
+   "title": "Öffentliches Beschaffungswesen. Transparenz bei den Vergabekriterien",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "15.3453": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153453",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 18,
+       "not_voting": 3,
+       "yes": 1
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 27,
+       "not_voting": 6,
+       "yes": 0
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 6,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 43,
+       "not_voting": 4,
+       "yes": 21
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 3,
+       "yes": 6
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 5
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 5,
+       "yes": 37
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2016-09-14",
+     "meaning_no": "Ablehnung der Motion",
+     "meaning_yes": "Annahme der Motion",
+     "selection": "last_votes",
+     "session": "Herbstsession 2016",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 0,
+      "no": 105,
+      "not_voting": 25,
+      "yes": 70
+     },
+     "vote_id": 17617
+    }
+   ],
+   "short_number": "15.3453",
+   "status": "Erledigt",
+   "status_date": "2016-09-14",
+   "status_trail": [
+    {
+     "date": "2015-05-06",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-09-14",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-05-06",
+   "title": "Eidgenössische Räte. Transparentes Lobbyregister",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "15.4055": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20154055",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 1,
+       "no": 18,
+       "not_voting": 2,
+       "yes": 1
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 0,
+       "yes": 1
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 28,
+       "not_voting": 5,
+       "yes": 0
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 1,
+       "yes": 3
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 63,
+       "not_voting": 0,
+       "yes": 4
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 11
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 6
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 43
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2016-09-14",
+     "meaning_no": "Ablehnung der Motion",
+     "meaning_yes": "Annahme der Motion",
+     "selection": "last_votes",
+     "session": "Herbstsession 2016",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 2,
+      "no": 119,
+      "not_voting": 10,
+      "yes": 69
+     },
+     "vote_id": 17607
+    }
+   ],
+   "short_number": "15.4055",
+   "status": "Erledigt",
+   "status_date": "2016-09-14",
+   "status_trail": [
+    {
+     "date": "2015-09-25",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-09-14",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-09-25",
+   "title": "Interessenbindungen vor und nicht erst nach den Wahlen offenlegen",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "15.433": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150433",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "15.433",
+   "status": "Erledigt",
+   "status_date": "2019-09-27",
+   "status_trail": [
+    {
+     "date": "2015-06-03",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-08-25",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2019-09-27",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-03",
+   "title": "Transparenz über die Mandate von Lobbyisten im Bundeshaus",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.437": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150437",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "15.437",
+   "status": "Erledigt",
+   "status_date": "2017-12-12",
+   "status_trail": [
+    {
+     "date": "2015-06-10",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-05-03",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2017-12-12",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-10",
+   "title": "Register der Interessenbindungen. Unterscheidung von ehrenamtlichen und bezahlten Tätigkeiten",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.438": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150438",
+   "outcome": "Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 2,
+       "no": 8,
+       "not_voting": 8,
+       "yes": 13
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 1,
+       "no": 10,
+       "not_voting": 7,
+       "yes": 11
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 8,
+       "not_voting": 4,
+       "yes": 42
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 27,
+       "not_voting": 3,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 15,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 39,
+       "not_voting": 0,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2019-12-02",
+     "meaning_no": "Antrag der Minderheit (Eintreten)",
+     "meaning_yes": "Antrag der Mehrheit (Festhalten = Nichteintreten)",
+     "selection": "decisive_vote",
+     "session": "Wintersession 2019",
+     "subject": "Eintreten (gilt auch für Entwurf 2 Verordnung zum Parlamentsgesetz und über die Parlamentsverwaltung)",
+     "totals": {
+      "abstain": 4,
+      "no": 107,
+      "not_voting": 23,
+      "yes": 66
+     },
+     "vote_id": 23383
+    }
+   ],
+   "short_number": "15.438",
+   "status": "Erledigt",
+   "status_date": "2020-10-30",
+   "status_trail": [
+    {
+     "date": "2015-06-10",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-04-14",
+     "status": "Folge gegeben"
+    },
+    {
+     "date": "2018-12-11",
+     "status": "Behandelt vom Ständerat"
+    },
+    {
+     "date": "2019-06-18",
+     "status": "Von beiden Räten behandelt"
+    },
+    {
+     "date": "2020-10-30",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-10",
+   "title": "Eine Regelung für transparentes Lobbying im eidgenössischen Parlament",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.441": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150441",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 2,
+       "yes": 17
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 0,
+       "yes": 7
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 29
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 6
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 14,
+       "not_voting": 2,
+       "yes": 51
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 3,
+       "yes": 4
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 40,
+       "not_voting": 3,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2016-06-13",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Sommersession 2016",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 1,
+      "no": 69,
+      "not_voting": 16,
+      "yes": 114
+     },
+     "vote_id": 17322
+    }
+   ],
+   "short_number": "15.441",
+   "status": "Erledigt",
+   "status_date": "2016-06-13",
+   "status_trail": [
+    {
+     "date": "2015-06-16",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-06-13",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-16",
+   "title": "Offenlegungspflicht für Einkünfte aus Tätigkeiten, die unter die Offenlegungspflicht (Interessenbindungen) fallen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.446": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150446",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 1,
+       "no": 1,
+       "not_voting": 2,
+       "yes": 18
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 8
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 28
+      },
+      "Fraktion BD": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 5
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 3,
+       "no": 18,
+       "not_voting": 2,
+       "yes": 45
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 1,
+       "no": 4,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 1,
+       "no": 39,
+       "not_voting": 3,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2016-06-13",
+     "meaning_no": "Antrag des Urhebers (Folge geben)",
+     "meaning_yes": "Antrag der Kommission (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Sommersession 2016",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 8,
+      "no": 73,
+      "not_voting": 15,
+      "yes": 104
+     },
+     "vote_id": 17323
+    }
+   ],
+   "short_number": "15.446",
+   "status": "Erledigt",
+   "status_date": "2016-06-13",
+   "status_trail": [
+    {
+     "date": "2015-06-17",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-06-13",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-17",
+   "title": "Freiwillige Deklaration ehrenamtlicher und bezahlter Tätigkeiten, die unter die Offenlegungspflicht (Interessenbindungen) fallen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.449": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150449",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 1,
+       "no": 3,
+       "not_voting": 2,
+       "yes": 16
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 0,
+       "yes": 7
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 29
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 6
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 2,
+       "yes": 63
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 2,
+       "yes": 3
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 40,
+       "not_voting": 3,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2016-06-13",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Sommersession 2016",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 1,
+      "no": 60,
+      "not_voting": 15,
+      "yes": 124
+     },
+     "vote_id": 17324
+    }
+   ],
+   "short_number": "15.449",
+   "status": "Erledigt",
+   "status_date": "2016-06-13",
+   "status_trail": [
+    {
+     "date": "2015-06-18",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-06-13",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-18",
+   "title": "Transparenz der Einkünfte und Interessenbindungen der Parlamentsmitglieder",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.453": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150453",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 0,
+       "yes": 19
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 1,
+       "yes": 6
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 5,
+       "yes": 25
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 3,
+       "yes": 4
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 8,
+       "not_voting": 1,
+       "yes": 58
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 6,
+       "not_voting": 0,
+       "yes": 1
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 39,
+       "not_voting": 4,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2016-06-16",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Sommersession 2016",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 1,
+      "no": 71,
+      "not_voting": 15,
+      "yes": 113
+     },
+     "vote_id": 17430
+    }
+   ],
+   "short_number": "15.453",
+   "status": "Erledigt",
+   "status_date": "2016-06-16",
+   "status_trail": [
+    {
+     "date": "2015-06-18",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-06-16",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-18",
+   "title": "Mehr Transparenz. Regelung für Informationsreisen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.463": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150463",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 1,
+       "no": 2,
+       "not_voting": 3,
+       "yes": 16
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 8
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 29
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 6
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 5,
+       "not_voting": 2,
+       "yes": 60
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 1,
+       "no": 4,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 40,
+       "not_voting": 3,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2016-06-13",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Sommersession 2016",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 3,
+      "no": 62,
+      "not_voting": 16,
+      "yes": 119
+     },
+     "vote_id": 17325
+    }
+   ],
+   "short_number": "15.463",
+   "status": "Erledigt",
+   "status_date": "2016-06-13",
+   "status_trail": [
+    {
+     "date": "2015-06-19",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2016-06-13",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-19",
+   "title": "Parlamentarische Interessenbindungen mit der Angabe der finanziellen Entschädigungen ergänzen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "15.464": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150464",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 20
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 4
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 1,
+       "no": 2,
+       "not_voting": 7,
+       "yes": 23
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 1,
+       "yes": 5
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 4,
+       "not_voting": 9,
+       "yes": 54
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 10,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 6
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 36,
+       "not_voting": 7,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2017-03-15",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2017",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 2,
+      "no": 53,
+      "not_voting": 33,
+      "yes": 112
+     },
+     "vote_id": 18652
+    }
+   ],
+   "short_number": "15.464",
+   "status": "Erledigt",
+   "status_date": "2017-03-15",
+   "status_trail": [
+    {
+     "date": "2015-06-19",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2017-03-15",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2015-06-19",
+   "title": "Transparenz über das Lobbying via Tages-Zugangsbewilligungen der Parlamentarierinnen und Parlamentarier",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "17.019": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170019",
+   "outcome": "erledigt",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 16
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 13
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 32
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 7
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 68
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 11
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 2,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 6
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 41
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2019-06-21",
+     "meaning_no": "Respingere il progetto",
+     "meaning_yes": "Accettare il progetto",
+     "selection": "final_vote",
+     "session": "Sommersession 2019",
+     "subject": "Votazione finale",
+     "totals": {
+      "abstain": 2,
+      "no": 0,
+      "not_voting": 3,
+      "yes": 194
+     },
+     "vote_id": 22908
+    }
+   ],
+   "short_number": "17.019",
+   "status": "Erledigt",
+   "status_date": "2019-06-21",
+   "status_trail": [
+    {
+     "date": "2017-02-15",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2018-06-13",
+     "status": "Behandelt vom Nationalrat"
+    },
+    {
+     "date": "2018-12-10",
+     "status": "Von beiden Räten behandelt"
+    },
+    {
+     "date": "2019-06-21",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2017-02-15",
+   "title": "Bundesgesetz über das öffentliche Beschaffungswesen. Totalrevision",
+   "type": "Geschäft des Bundesrates",
+   "type_abbreviation": "BRG"
+  },
+  "17.3095": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173095",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 16,
+       "not_voting": 3,
+       "yes": 1
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 10,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 1,
+       "no": 20,
+       "not_voting": 1,
+       "yes": 11
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 2,
+       "yes": 63
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 12,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 3,
+       "no": 37,
+       "not_voting": 1,
+       "yes": 2
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2018-03-06",
+     "meaning_no": "Rejeter la motion",
+     "meaning_yes": "Adopter la motion",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2018",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 4,
+      "no": 112,
+      "not_voting": 7,
+      "yes": 77
+     },
+     "vote_id": 20340
+    }
+   ],
+   "short_number": "17.3095",
+   "status": "Erledigt",
+   "status_date": "2018-03-06",
+   "status_trail": [
+    {
+     "date": "2017-03-13",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2018-03-06",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2017-03-13",
+   "title": "Erstellung eines öffentlichen Registers über die Interessenbindungen der in die Vorbereitung politischer Entscheide eingebundenen Bundesangestellten",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "17.3423": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173423",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 15,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 10,
+       "not_voting": 2,
+       "yes": 1
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 24,
+       "not_voting": 9,
+       "yes": 0
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 6,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 7,
+       "yes": 60
+      },
+      "Grüne Fraktion": {
+       "abstain": 1,
+       "no": 10,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 40,
+       "not_voting": 2,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2019-06-13",
+     "meaning_no": "Respingere il postulato",
+     "meaning_yes": "Accettare il postulato",
+     "selection": "last_votes",
+     "session": "Sommersession 2019",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 2,
+      "no": 112,
+      "not_voting": 24,
+      "yes": 61
+     },
+     "vote_id": 22751
+    }
+   ],
+   "short_number": "17.3423",
+   "status": "Erledigt",
+   "status_date": "2019-06-13",
+   "status_trail": [
+    {
+     "date": "2017-06-12",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2019-06-13",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2017-06-12",
+   "title": "Transparenz auch beim Verwaltungslobbying",
+   "type": "Postulat",
+   "type_abbreviation": "Po."
+  },
+  "17.4192": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20174192",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "17.4192",
+   "status": "Erledigt",
+   "status_date": "2018-03-16",
+   "status_trail": [
+    {
+     "date": "2017-12-14",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2018-03-16",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2017-12-14",
+   "title": "Open Data. Bestandsaufnahme der Datenfreigabe durch die Bundesverwaltung",
+   "type": "Postulat",
+   "type_abbreviation": "Po."
+  },
+  "17.4324": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20174324",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 17,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 27,
+       "not_voting": 4,
+       "yes": 2
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 7,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 55,
+       "not_voting": 3,
+       "yes": 10
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 6,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 38,
+       "not_voting": 4,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2018-05-28",
+     "meaning_no": "Rejeter la motion",
+     "meaning_yes": "Adopter la motion",
+     "selection": "last_votes",
+     "session": "Sommersession 2018",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 0,
+      "no": 172,
+      "not_voting": 15,
+      "yes": 12
+     },
+     "vote_id": 20628
+    }
+   ],
+   "short_number": "17.4324",
+   "status": "Erledigt",
+   "status_date": "2018-05-28",
+   "status_trail": [
+    {
+     "date": "2017-12-15",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2018-05-28",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2017-12-15",
+   "title": "Bundeshaus-Lobbyismus wirksam einschränken",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "18.4349": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20184349",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "18.4349",
+   "status": "Erledigt",
+   "status_date": "2018-12-21",
+   "status_trail": [
+    {
+     "date": "2018-12-14",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2018-12-21",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2018-12-14",
+   "title": "Transparenz auch bei Lobby-Reisen",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "18.463": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180463",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "CVP-Fraktion": {
+       "abstain": 0,
+       "no": 15,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 11,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 26,
+       "not_voting": 7,
+       "yes": 0
+      },
+      "Fraktion BD": {
+       "abstain": 0,
+       "no": 6,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 13,
+       "yes": 55
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 11
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 6
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 5,
+       "yes": 37
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2019-06-03",
+     "meaning_no": "Proposta della minoranza (non dare seguito)",
+     "meaning_yes": "Proposta della maggioranza (dare seguito)",
+     "selection": "last_votes",
+     "session": "Sommersession 2019",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 0,
+      "no": 58,
+      "not_voting": 32,
+      "yes": 109
+     },
+     "vote_id": 22544
+    }
+   ],
+   "short_number": "18.463",
+   "status": "Erledigt",
+   "status_date": "2019-09-16",
+   "status_trail": [
+    {
+     "date": "2018-11-02",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2019-06-03",
+     "status": "Vorprüfung - Behandelt vom Nationalrat"
+    },
+    {
+     "date": "2019-09-16",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2018-11-02",
+   "title": "Ehemalige Mitglieder des Bundesrates. Karenzfrist",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "18.476": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180476",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 4,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 25
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 27
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 3,
+       "no": 2,
+       "not_voting": 1,
+       "yes": 49
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 28,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 3,
+       "yes": 12
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 37,
+       "not_voting": 2,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2020-09-07",
+     "meaning_no": "Proposition de la minorité (donner suite)",
+     "meaning_yes": "Proposition de la majorité (ne pas donner suite) ",
+     "selection": "last_votes",
+     "session": "Herbstsession 2020",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 9,
+      "no": 67,
+      "not_voting": 11,
+      "yes": 113
+     },
+     "vote_id": 24598
+    }
+   ],
+   "short_number": "18.476",
+   "status": "Erledigt",
+   "status_date": "2020-09-07",
+   "status_trail": [
+    {
+     "date": "2018-12-13",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2020-09-07",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2018-12-13",
+   "title": "Für eine transparentere Offenlegung der Interessenbindungen von Parlamentsmitgliedern",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "18.490": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180490",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "18.490",
+   "status": "Erledigt",
+   "status_date": "2020-07-06",
+   "status_trail": [
+    {
+     "date": "2018-12-14",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2020-07-06",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2018-12-14",
+   "title": "Mehr Transparenz. Regelung für Lobbyreisen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "18.492": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180492",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 3,
+       "not_voting": 7,
+       "yes": 21
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 1,
+       "no": 1,
+       "not_voting": 3,
+       "yes": 24
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 6,
+       "yes": 47
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 29,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 1,
+       "yes": 15
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 38,
+       "not_voting": 1,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2020-09-10",
+     "meaning_no": "Proposition de la minorité (donner suite)",
+     "meaning_yes": "Proposition de la majorité (ne pas donner suite)",
+     "selection": "last_votes",
+     "session": "Herbstsession 2020",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 1,
+      "no": 73,
+      "not_voting": 19,
+      "yes": 107
+     },
+     "vote_id": 24770
+    }
+   ],
+   "short_number": "18.492",
+   "status": "Erledigt",
+   "status_date": "2020-09-10",
+   "status_trail": [
+    {
+     "date": "2018-12-14",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2020-09-10",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2018-12-14",
+   "title": "Transparenz auch bei Lobbyreisen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "19.3191": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193191",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "19.3191",
+   "status": "Erledigt",
+   "status_date": "2019-06-21",
+   "status_trail": [
+    {
+     "date": "2019-03-21",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2019-06-21",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2019-03-21",
+   "title": "Parlamentarische Gruppen mit rassistischen oder antisemitischen Propagandazielen",
+   "type": "Postulat",
+   "type_abbreviation": "Po."
+  },
+  "19.462": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190462",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "19.462",
+   "status": "Erledigt",
+   "status_date": "2021-03-03",
+   "status_trail": [
+    {
+     "date": "2019-06-20",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2021-03-03",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2019-06-20",
+   "title": "Schutz vor Korruption. Keine überrissenen Mandate für Parlamentarierinnen und Parlamentarier",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "19.473": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190473",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 3,
+       "yes": 28
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 3,
+       "yes": 25
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 2,
+       "not_voting": 8,
+       "yes": 45
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 30,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 2,
+       "no": 10,
+       "not_voting": 2,
+       "yes": 2
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 38,
+       "not_voting": 1,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2021-03-09",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2021",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 3,
+      "no": 80,
+      "not_voting": 17,
+      "yes": 100
+     },
+     "vote_id": 26281
+    }
+   ],
+   "short_number": "19.473",
+   "status": "Erledigt",
+   "status_date": "2021-03-09",
+   "status_trail": [
+    {
+     "date": "2019-06-21",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2021-03-09",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2019-06-21",
+   "title": "Die Parlamentarische Versammlung des Europarates als Vorbild. Deklaration von Einkünften aus Mandaten und Tätigkeiten, die unter die Offenlegungspflicht fallen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "19.491": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190491",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 29
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 29
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 4,
+       "yes": 50
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 30,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 14
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 37,
+       "not_voting": 2,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2021-03-15",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2021",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 0,
+      "no": 68,
+      "not_voting": 10,
+      "yes": 122
+     },
+     "vote_id": 26380
+    }
+   ],
+   "short_number": "19.491",
+   "status": "Erledigt",
+   "status_date": "2021-03-15",
+   "status_trail": [
+    {
+     "date": "2019-09-27",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2021-03-15",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2019-09-27",
+   "title": "Mit dem \"legislativen Fussabdruck\" das Vertrauen in Verwaltung und Parlament stärken",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "20.3654": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203654",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "20.3654",
+   "status": "Erledigt",
+   "status_date": "2022-06-17",
+   "status_trail": [
+    {
+     "date": "2020-06-17",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2022-06-17",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2020-06-17",
+   "title": "Öffentliches Beschaffungsrecht. Differenzen zwischen dem Bund sowie den Kantonen und Gemeinden bezüglich Arbeitnehmerschutz beseitigen",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "21.474": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210474",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 1,
+       "no": 5,
+       "not_voting": 4,
+       "yes": 21
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 1,
+       "not_voting": 0,
+       "yes": 28
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 4,
+       "not_voting": 5,
+       "yes": 46
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 30,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 4,
+       "no": 11,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 38,
+       "not_voting": 1,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2022-12-13",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Wintersession 2022",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 5,
+      "no": 89,
+      "not_voting": 11,
+      "yes": 95
+     },
+     "vote_id": 29713
+    }
+   ],
+   "short_number": "21.474",
+   "status": "Erledigt",
+   "status_date": "2022-12-13",
+   "status_trail": [
+    {
+     "date": "2021-06-18",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2022-12-13",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2021-06-18",
+   "title": "Mehr Transparenz in der Politikfinanzierung. Offenlegung der grossen Geldflüsse an Parlamentsmitglieder",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "22.474": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220474",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 1,
+       "no": 4,
+       "not_voting": 4,
+       "yes": 22
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 3,
+       "no": 6,
+       "not_voting": 2,
+       "yes": 18
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 5,
+       "no": 29,
+       "not_voting": 2,
+       "yes": 19
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 28,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 5,
+       "no": 1,
+       "not_voting": 0,
+       "yes": 10
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 38,
+       "not_voting": 1,
+       "yes": 0
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2023-03-15",
+     "meaning_no": "Antrag der Minderheit (Folge geben)",
+     "meaning_yes": "Antrag der Mehrheit (keine Folge geben)",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2023",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 14,
+      "no": 106,
+      "not_voting": 11,
+      "yes": 69
+     },
+     "vote_id": 30202
+    }
+   ],
+   "short_number": "22.474",
+   "status": "Erledigt",
+   "status_date": "2023-12-21",
+   "status_trail": [
+    {
+     "date": "2022-09-29",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "2023-03-15",
+     "status": "Zugewiesen an die behandelnde Kommission"
+    },
+    {
+     "date": "2023-09-21",
+     "status": "Vorprüfung - in Kommission des Ständerates"
+    },
+    {
+     "date": "2023-10-20",
+     "status": "Beratung in Kommission des Ständerates abgeschlossen"
+    },
+    {
+     "date": "2023-12-21",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2022-09-29",
+   "title": "Ratsmitglieder, die für Krankenkassen lobbyieren, sollen wenigstens offenlegen müssen, wie hohe Entschädigungen sie von ihnen erhalten",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "22.485": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220485",
+   "outcome": "keine Folge gegeben",
+   "roll_call_votes": [],
+   "short_number": "22.485",
+   "status": "Erledigt",
+   "status_date": "2024-05-28",
+   "status_trail": [
+    {
+     "date": "2022-12-01",
+     "status": "Eingereicht"
+    },
+    {
+     "date": "2023-09-21",
+     "status": "Vorprüfung - in Kommission des Ständerates"
+    },
+    {
+     "date": "2023-10-20",
+     "status": "Beratung in Kommission des Ständerates abgeschlossen"
+    },
+    {
+     "date": "2023-12-21",
+     "status": "In Kommission des Nationalrats"
+    },
+    {
+     "date": "2024-02-26",
+     "status": "In Kommission des Ständerats"
+    },
+    {
+     "date": "2024-04-10",
+     "status": "Beratung in Kommission des Ständerates abgeschlossen"
+    },
+    {
+     "date": "2024-05-28",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2022-12-01",
+   "title": "Transparenz bei Einkünften aus Nebentätigkeiten von Parlamentarierinnen und Parlamentariern durch Spannbreiten",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "23.3276": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233276",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 0,
+       "no": 31,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 27,
+       "not_voting": 1,
+       "yes": 0
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 64,
+       "not_voting": 3,
+       "yes": 0
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 21
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 10,
+       "not_voting": 0,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 1,
+       "no": 0,
+       "not_voting": 2,
+       "yes": 38
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2024-03-13",
+     "meaning_no": "Ablehnung der Motion",
+     "meaning_yes": "Annahme der Motion",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2024",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 1,
+      "no": 132,
+      "not_voting": 8,
+      "yes": 59
+     },
+     "vote_id": 32205
+    }
+   ],
+   "short_number": "23.3276",
+   "status": "Erledigt",
+   "status_date": "2024-03-13",
+   "status_trail": [
+    {
+     "date": "2023-03-16",
+     "status": "Stellungnahme zum Vorstoss liegt vor"
+    },
+    {
+     "date": "2023-05-10",
+     "status": "Stellungnahme zum Vorstoss liegt vor"
+    },
+    {
+     "date": "2024-03-13",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2023-03-16",
+   "title": "Vom SECO in den Nestlé-Verwaltungsrat. Der Werdegang von hohen Bundesangestellten",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "24.3262": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243262",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "24.3262",
+   "status": "Erledigt",
+   "status_date": "2024-09-26",
+   "status_trail": [
+    {
+     "date": "2024-03-14",
+     "status": "Eingereicht"
+    },
+    {
+     "date": "2024-05-08",
+     "status": "Stellungnahme zum Vorstoss liegt vor"
+    },
+    {
+     "date": "2024-09-26",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2024-03-14",
+   "title": "Öffentliches Beschaffungsrecht. Ungleichheiten zwischen dem Bund sowie den Kantonen und Gemeinden bezüglich Arbeitnehmerschutz beseitigen",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "24.4235": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244235",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [
+    {
+     "by_group": {
+      "Die Mitte-Fraktion. Die Mitte. EVP.": {
+       "abstain": 2,
+       "no": 18,
+       "not_voting": 4,
+       "yes": 7
+      },
+      "FDP-Liberale Fraktion": {
+       "abstain": 0,
+       "no": 25,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Fraktion der Schweizerischen Volkspartei": {
+       "abstain": 0,
+       "no": 63,
+       "not_voting": 4,
+       "yes": 0
+      },
+      "Grüne Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 0,
+       "yes": 23
+      },
+      "Grünliberale Fraktion": {
+       "abstain": 0,
+       "no": 9,
+       "not_voting": 2,
+       "yes": 0
+      },
+      "Sozialdemokratische Fraktion": {
+       "abstain": 0,
+       "no": 0,
+       "not_voting": 4,
+       "yes": 37
+      }
+     },
+     "chamber_inferred": "Nationalrat",
+     "date": "2025-03-19",
+     "meaning_no": "Ablehnung der Motion (gemäss Antrag des Büros)",
+     "meaning_yes": "Annahme der Motion (gemäss Antrag der Urheberin)",
+     "selection": "last_votes",
+     "session": "Frühjahrssession 2025",
+     "subject": "(ohne Titel)",
+     "totals": {
+      "abstain": 2,
+      "no": 115,
+      "not_voting": 16,
+      "yes": 67
+     },
+     "vote_id": 34143
+    }
+   ],
+   "short_number": "24.4235",
+   "status": "Erledigt",
+   "status_date": "2025-03-19",
+   "status_trail": [
+    {
+     "date": "2024-09-27",
+     "status": "Eingereicht"
+    },
+    {
+     "date": "2024-12-02",
+     "status": "Stellungnahme zum Vorstoss liegt vor"
+    },
+    {
+     "date": "2025-03-19",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "2024-09-27",
+   "title": "Plattform für den Schriftverkehr zwischen Lobbys und Parlamentsmitgliedern zugunsten der Transparenz",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  },
+  "25.471": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250471",
+   "outcome": "hängig",
+   "roll_call_votes": [],
+   "short_number": "25.471",
+   "status": "In Nationalrat geplant",
+   "status_date": "2026-11-20",
+   "status_trail": [
+    {
+     "date": "2025-09-24",
+     "status": "Eingereicht"
+    },
+    {
+     "date": "2025-11-13",
+     "status": "Zugewiesen an die behandelnde Kommission"
+    },
+    {
+     "date": "2026-07-31",
+     "status": "Vorprüfung - in Kommission des Nationalrates"
+    },
+    {
+     "date": "2026-09-07",
+     "status": "Beratung in Kommission des Nationalrates abgeschlossen"
+    },
+    {
+     "date": "2026-11-20",
+     "status": "In Nationalrat geplant"
+    }
+   ],
+   "submitted": "2025-09-24",
+   "title": "Deklarationspflicht für Einkünfte aus ausserparlamentarischen Mandaten nach Einkommensklassen",
+   "type": "Parlamentarische Initiative",
+   "type_abbreviation": "Pa. Iv."
+  },
+  "95.3113": {
+   "available": true,
+   "link": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=19953113",
+   "outcome": "nicht angenommen",
+   "roll_call_votes": [],
+   "short_number": "95.3113",
+   "status": "Erledigt",
+   "status_date": "1996-03-22",
+   "status_trail": [
+    {
+     "date": "1995-03-14",
+     "status": "Im Rat noch nicht behandelt"
+    },
+    {
+     "date": "1996-03-22",
+     "status": "Erledigt"
+    }
+   ],
+   "submitted": "1995-03-14",
+   "title": "Offenlegung von Einkommen und Vermögen der Parlamentsmitglieder",
+   "type": "Motion",
+   "type_abbreviation": "Mo."
+  }
+ },
+ "retrieved": "2026-12-02",
+ "schema": 1,
+ "source": "Curia Vista (Parlament-OData, https://ws.parlament.ch/odata.svc)"
+}

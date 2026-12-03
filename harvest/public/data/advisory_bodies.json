@@ -1,0 +1,2615 @@
+{
+ "schema": "evidence-layer/advisory-bodies@1",
+ "generated_at": "2026-09-11T12:01:07.736Z",
+ "question": "How many organisations maintain a standing advisory body with sitting parliamentarians on it, and how many pay for the seat?",
+ "why_it_matters": "A seat on an advisory board is not a directorship. There is no company to run and often no defined work; what the organisation acquires is a standing relationship with legislators in its own policy area, and what the member acquires may be a fee. The register records these declarations in free text with no category of their own, which is why they have never been counted.",
+ "method": "Every declaration in the official register of interests whose organisation name or role matches /(politische[rn]? beirat|parlamentarische[rn]? beirat|\\bbeirat\\b|beirats|groupe de r[ée]flexion|arbeitskreis|informationsgruppe|gespr[äa]chskreis|patronatskomitee|comit[ée] de patronage|advisory board|conseil consultatif|kuratorium|denkfabrik|think ?tank)/i. Broad by design, and every match is published so the reader can see what was counted.",
+ "coverage": {
+  "declarations_in_the_register": 1980,
+  "matching_an_advisory_structure": 111,
+  "distinct_organisations": 101,
+  "parliamentarians_involved": 75,
+  "paid_declarations": 44,
+  "share_paid": 0.396,
+  "organisations_with_two_or_more": 7,
+  "by_sector": {
+   "unclassified": 75,
+   "Bildung": 8,
+   "Wirtschaft": 6,
+   "Gesundheit": 4,
+   "Soziale Sicherheit": 1,
+   "Landwirtschaft": 1,
+   "Kommunikation": 2,
+   "Umwelt": 2,
+   "Kultur": 2
+  }
+ },
+ "findings": {
+  "bodies_with_several_parliamentarians": [
+   {
+    "organisation": "Groupe Mutuel, Groupe de réflexion santé",
+    "sector": null,
+    "parliamentarians": 3,
+    "paid_declarations": 3,
+    "parties": [
+     "GLP",
+     "Mitte",
+     "SVP"
+    ],
+    "parties_represented": 3,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Martin Bäumle",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=1138"
+     },
+     {
+      "name": "Leo Müller",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4097"
+     },
+     {
+      "name": "Vroni Thalmann-Bieri",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10849"
+     }
+    ]
+   },
+   {
+    "organisation": "Politischer Beirat der SQS, Zollikofen",
+    "sector": null,
+    "parliamentarians": 3,
+    "paid_declarations": 3,
+    "parties": [
+     "FDP",
+     "GLP",
+     "SVP"
+    ],
+    "parties_represented": 3,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Hannes Germann",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "SH",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=825"
+     },
+     {
+      "name": "Jürg Grossen",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4083"
+     },
+     {
+      "name": "Petra Gössi",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "SZ",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4116"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de Réflexion Proviande, Proviande, Bern",
+    "sector": null,
+    "parliamentarians": 3,
+    "paid_declarations": 3,
+    "parties": [
+     "Mitte",
+     "SP",
+     "SVP"
+    ],
+    "parties_represented": 3,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Mike Egger",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4229"
+     },
+     {
+      "name": "Ursula Zybach",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Keine Angaben",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10822"
+     },
+     {
+      "name": "Nicolò Paganini",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4222"
+     }
+    ]
+   },
+   {
+    "organisation": "Schweizer Paraplegiker-Stiftung, Nottwil",
+    "sector": null,
+    "parliamentarians": 2,
+    "paid_declarations": 2,
+    "parties": [
+     "GPS",
+     "SP"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Barbara Gysi",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4121"
+     },
+     {
+      "name": "Sibel Arslan",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4184"
+     }
+    ]
+   },
+   {
+    "organisation": "Informationsgruppe Erfrischungsgetränke",
+    "sector": null,
+    "parliamentarians": 2,
+    "paid_declarations": 2,
+    "parties": [
+     "Mitte",
+     "SVP"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Bruno Walliser",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4177"
+     },
+     {
+      "name": "Lorenz Hess",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Präsident(in)",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4094"
+     }
+    ]
+   },
+   {
+    "organisation": "WOHNEN SCHWEIZ",
+    "sector": null,
+    "parliamentarians": 2,
+    "paid_declarations": 0,
+    "parties": [
+     "GLP",
+     "Mitte"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Matthias Samuel Jauslin",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "AG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4208"
+     },
+     {
+      "name": "Nicole Barandun",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10818"
+     }
+    ]
+   },
+   {
+    "organisation": "Sportmittelschule Engelberg",
+    "sector": "Bildung",
+    "parliamentarians": 2,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte",
+     "SVP"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Regina Durrer-Knobel",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "NW",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10815"
+     },
+     {
+      "name": "Monika Rüegger",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "OW",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4285"
+     }
+    ]
+   }
+  ],
+  "cross_party_bodies": 7,
+  "all_bodies": [
+   {
+    "organisation": "Groupe Mutuel, Groupe de réflexion santé",
+    "sector": null,
+    "parliamentarians": 3,
+    "paid_declarations": 3,
+    "parties": [
+     "GLP",
+     "Mitte",
+     "SVP"
+    ],
+    "parties_represented": 3,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Martin Bäumle",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=1138"
+     },
+     {
+      "name": "Leo Müller",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4097"
+     },
+     {
+      "name": "Vroni Thalmann-Bieri",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10849"
+     }
+    ]
+   },
+   {
+    "organisation": "Politischer Beirat der SQS, Zollikofen",
+    "sector": null,
+    "parliamentarians": 3,
+    "paid_declarations": 3,
+    "parties": [
+     "FDP",
+     "GLP",
+     "SVP"
+    ],
+    "parties_represented": 3,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Hannes Germann",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "SH",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=825"
+     },
+     {
+      "name": "Jürg Grossen",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4083"
+     },
+     {
+      "name": "Petra Gössi",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "SZ",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4116"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de Réflexion Proviande, Proviande, Bern",
+    "sector": null,
+    "parliamentarians": 3,
+    "paid_declarations": 3,
+    "parties": [
+     "Mitte",
+     "SP",
+     "SVP"
+    ],
+    "parties_represented": 3,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Mike Egger",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4229"
+     },
+     {
+      "name": "Ursula Zybach",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Keine Angaben",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10822"
+     },
+     {
+      "name": "Nicolò Paganini",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4222"
+     }
+    ]
+   },
+   {
+    "organisation": "Schweizer Paraplegiker-Stiftung, Nottwil",
+    "sector": null,
+    "parliamentarians": 2,
+    "paid_declarations": 2,
+    "parties": [
+     "GPS",
+     "SP"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Barbara Gysi",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4121"
+     },
+     {
+      "name": "Sibel Arslan",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4184"
+     }
+    ]
+   },
+   {
+    "organisation": "Informationsgruppe Erfrischungsgetränke",
+    "sector": null,
+    "parliamentarians": 2,
+    "paid_declarations": 2,
+    "parties": [
+     "Mitte",
+     "SVP"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Bruno Walliser",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4177"
+     },
+     {
+      "name": "Lorenz Hess",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Präsident(in)",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4094"
+     }
+    ]
+   },
+   {
+    "organisation": "WOHNEN SCHWEIZ",
+    "sector": null,
+    "parliamentarians": 2,
+    "paid_declarations": 0,
+    "parties": [
+     "GLP",
+     "Mitte"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Matthias Samuel Jauslin",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "AG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4208"
+     },
+     {
+      "name": "Nicole Barandun",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10818"
+     }
+    ]
+   },
+   {
+    "organisation": "Sportmittelschule Engelberg",
+    "sector": "Bildung",
+    "parliamentarians": 2,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte",
+     "SVP"
+    ],
+    "parties_represented": 2,
+    "cross_party": true,
+    "members": [
+     {
+      "name": "Regina Durrer-Knobel",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "NW",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10815"
+     },
+     {
+      "name": "Monika Rüegger",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "OW",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4285"
+     }
+    ]
+   },
+   {
+    "organisation": "SDCA (Swiss Data Center Association)",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Dominik Blunschy",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "SZ",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10816"
+     }
+    ]
+   },
+   {
+    "organisation": "die plattform",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Dominik Blunschy",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "SZ",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10816"
+     }
+    ]
+   },
+   {
+    "organisation": "Gewerbeverband Berner KMU",
+    "sector": "Wirtschaft",
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Katja Stettler-Riem",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10830"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe parlementaire hôtellerie et restauration / Gastrosuisse, Zurich",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Damien Cottier",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "NE",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4254"
+     }
+    ]
+   },
+   {
+    "organisation": "Kantonsschule Romanshorn",
+    "sector": "Bildung",
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Nina Schläfli",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "TG",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10826"
+     }
+    ]
+   },
+   {
+    "organisation": "HEV Region Winterthur",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Therese Schläpfer",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4234"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de réflexion Groupe Mutuel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Michael Graber",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "VS",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4319"
+     }
+    ]
+   },
+   {
+    "organisation": "Stiftung Berner Gesundheit, Bern",
+    "sector": "Gesundheit",
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Andrea de Meuron",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=17404"
+     }
+    ]
+   },
+   {
+    "organisation": "Liberty Vorsorge AG, Schwyz, inkl. Stiftungen (Mit. im Beirat und Präs. oder Mit. in den Stiftungsräten)",
+    "sector": "Soziale Sicherheit",
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Josef Dittli",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "UR",
+      "role": "Keine Angaben",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4151"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de réflexion (Groupe Mutuel)",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Jakob Stark",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "TG",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4241"
+     }
+    ]
+   },
+   {
+    "organisation": "Politischer Beirat der Schweizer Paraplegiker-Stiftung",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Josef Dittli",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "UR",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4151"
+     }
+    ]
+   },
+   {
+    "organisation": "LLS Lebensraum Lenzburg Seetal",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Maya Bally",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "AG",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=11508"
+     }
+    ]
+   },
+   {
+    "organisation": "Parlamentarische Gruppe Gastgewerbe",
+    "sector": "Wirtschaft",
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Franziska Roth",
+      "party": "SP",
+      "council": "Ständerat",
+      "canton": "SO",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4283"
+     }
+    ]
+   },
+   {
+    "organisation": "ASTAG politischer Beirat",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Brigitte Häberli-Koller",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "TG",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=1106"
+     }
+    ]
+   },
+   {
+    "organisation": "Gastro Suisse",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Thomas Aeschi",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "ZG",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4053"
+     }
+    ]
+   },
+   {
+    "organisation": "Comparis.ch (Politischer Beirat)",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Other"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Daniel Jositsch",
+      "party": "Other",
+      "council": "Ständerat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=3891"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de réflexion, politischer Think Tank Groupe mutuel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Brigitte Häberli-Koller",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "TG",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=1106"
+     }
+    ]
+   },
+   {
+    "organisation": "Wohnbaugenossenschaftsverband nordwest, Basel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Sarah Wyss",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4318"
+     }
+    ]
+   },
+   {
+    "organisation": "Schweizerische Vereinigung für Qualitäts- und Management Systeme (SQS),",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Sibel Arslan",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4184"
+     }
+    ]
+   },
+   {
+    "organisation": "Conseil consultatif de la HESM",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [],
+    "parties_represented": 0,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Jacques Bourgeois",
+      "party": null,
+      "council": null,
+      "canton": null,
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=3872"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de réflexion",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Marco Chiesa",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "TI",
+      "role": "Mitglied",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4159"
+     }
+    ]
+   },
+   {
+    "organisation": "EXPERTsuisse",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Paolo Pamini",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "TI",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10842"
+     }
+    ]
+   },
+   {
+    "organisation": "Parlamentarische Gruppe Gastgewerbe (GastroSuisse)",
+    "sector": "Wirtschaft",
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Petra Gössi",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "SZ",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4116"
+     }
+    ]
+   },
+   {
+    "organisation": "SVIT Schweiz",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Pirmin Schwander",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "SZ",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=1159"
+     }
+    ]
+   },
+   {
+    "organisation": "Hauseigentümerverband Zürich",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Nina Fehr Düsel",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10833"
+     }
+    ]
+   },
+   {
+    "organisation": "SVIT Politischer Beirat",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Alex Farinelli",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "TI",
+      "role": "Berater(in)",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4259"
+     }
+    ]
+   },
+   {
+    "organisation": "SDCA Swiss Datacenter Association",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Franz Grüter",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4162"
+     }
+    ]
+   },
+   {
+    "organisation": "SSREI Advisory Board",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Andrea Gmür-Schönenberger",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "LU",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4181"
+     }
+    ]
+   },
+   {
+    "organisation": "Dachverband Fachhochschule Schweiz",
+    "sector": "Bildung",
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Maya Graf",
+      "party": "GPS",
+      "council": "Ständerat",
+      "canton": "BL",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=806"
+     }
+    ]
+   },
+   {
+    "organisation": "Beirat Swissstaffing",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Christian Lohr",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "TG",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4118"
+     }
+    ]
+   },
+   {
+    "organisation": "Gastro Suisse, Zürich",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 1,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Philipp Matthias Bregy",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "VS",
+      "role": "Beirat",
+      "paid": true,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4230"
+     }
+    ]
+   },
+   {
+    "organisation": "Kuratorium Schweizerisches Tropen- und public health institut, Basel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Eva Herzog",
+      "party": "SP",
+      "council": "Ständerat",
+      "canton": "BS",
+      "role": "Präsident(in)",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4239"
+     }
+    ]
+   },
+   {
+    "organisation": "Spitex Schweiz",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Barbara Gysi",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4121"
+     }
+    ]
+   },
+   {
+    "organisation": "Swiss Cyber Experts",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Dominik Blunschy",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "SZ",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10816"
+     }
+    ]
+   },
+   {
+    "organisation": "Landwirtschaftlicher Verein Konolfingen",
+    "sector": "Landwirtschaft",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Katja Stettler-Riem",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10830"
+     }
+    ]
+   },
+   {
+    "organisation": "Wirtschaftsverband swisscleantech (Politischer Beirat)",
+    "sector": "Wirtschaft",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GLP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Martin Bäumle",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=1138"
+     }
+    ]
+   },
+   {
+    "organisation": "Advisory Board der ETH Zürich",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Hannes Germann",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "SH",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=825"
+     }
+    ]
+   },
+   {
+    "organisation": "Patronatskomitee für das Ostschweizer Kinderspital und den Neubau",
+    "sector": "Gesundheit",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Benedikt Würth",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "SG",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4237"
+     }
+    ]
+   },
+   {
+    "organisation": "Senioren Universität Schaffhausen",
+    "sector": "Bildung",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Hannes Germann",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "SH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=825"
+     }
+    ]
+   },
+   {
+    "organisation": "Präsidentin Patronatskomitee Stiftung Papillio",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Heidi Z'graggen",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "UR",
+      "role": "Präsident(in)",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4243"
+     }
+    ]
+   },
+   {
+    "organisation": "Petrus Real Estate AG, Goldach",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Michael Götte",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4335"
+     }
+    ]
+   },
+   {
+    "organisation": "Arbeitskreis Sicherheit und Wirtschaft",
+    "sector": "Wirtschaft",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Michael Götte",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Co-Präsident(in)",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4335"
+     }
+    ]
+   },
+   {
+    "organisation": "Spitex Schweiz, Politischer Beirat",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Other"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Manuela Weichelt",
+      "party": "Other",
+      "council": "Nationalrat",
+      "canton": "ZG",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4298"
+     }
+    ]
+   },
+   {
+    "organisation": "suissetec Gebäudetechnik-Verband, Zürich",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Peter Schilliger",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4124"
+     }
+    ]
+   },
+   {
+    "organisation": "Hospiz Zentralschweiz, Luzern",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Josef Dittli",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "UR",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4151"
+     }
+    ]
+   },
+   {
+    "organisation": "Unterstützungsverein der Archive der Aargauer Arbeiterbewegung",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Cédric Wermuth",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "AG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4057"
+     }
+    ]
+   },
+   {
+    "organisation": "Patronatskomitee Neubau Ostschweizer Kinderspital",
+    "sector": "Gesundheit",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Jakob Stark",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "TG",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4241"
+     }
+    ]
+   },
+   {
+    "organisation": "Charta der Lohngleichheit im öffentlichen Sektor, Bern",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Andrea de Meuron",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=17404"
+     }
+    ]
+   },
+   {
+    "organisation": "Schweizerische Vereinigung für Qualitäts- und Managementsysteme (SQS)",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [],
+    "parties_represented": 0,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Melanie Mettler",
+      "party": null,
+      "council": null,
+      "canton": null,
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4277"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de réflexion - Corporate Think Tank der Groupe Mutuel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Sarah Wyss",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Keine Angaben",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4318"
+     }
+    ]
+   },
+   {
+    "organisation": "Algorithm Watch",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Min Li Marti",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4197"
+     }
+    ]
+   },
+   {
+    "organisation": "Discuss it Ambassador",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GLP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Katja Christ",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4252"
+     }
+    ]
+   },
+   {
+    "organisation": "Schweizer Berghilfe, Adliswil (Berghilferat)",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Stefan Engler",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "GR",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4055"
+     }
+    ]
+   },
+   {
+    "organisation": "Suissedigital, Verband für Kommunikationsnetze, Bern (Parlamentarischer Beirat)",
+    "sector": "Kommunikation",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Thomas de Courten",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "BL",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4051"
+     }
+    ]
+   },
+   {
+    "organisation": "Förderverein für Kinder mit seltenen Krankheiten",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [],
+    "parties_represented": 0,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Yvonne Feri",
+      "party": null,
+      "council": null,
+      "canton": null,
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4069"
+     }
+    ]
+   },
+   {
+    "organisation": "Smart City Alliance",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GLP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Katja Christ",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4252"
+     }
+    ]
+   },
+   {
+    "organisation": "Suissedigital",
+    "sector": "Kommunikation",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GLP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Katja Christ",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4252"
+     }
+    ]
+   },
+   {
+    "organisation": "Swiss Medical Network Advisory Board",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Vincent Maitre",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "GE",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4275"
+     }
+    ]
+   },
+   {
+    "organisation": "Surprise, Basel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Sarah Wyss",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4318"
+     }
+    ]
+   },
+   {
+    "organisation": "éducation21, Berne",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Simone de Montmollin",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "GE",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4256"
+     }
+    ]
+   },
+   {
+    "organisation": "Dach \"Wihstleblower Instititut\"",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Sarah Wyss",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4318"
+     }
+    ]
+   },
+   {
+    "organisation": "Spitex Basel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Sarah Wyss",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "BS",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4318"
+     }
+    ]
+   },
+   {
+    "organisation": "PanEco",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Meret Schneider",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4289"
+     }
+    ]
+   },
+   {
+    "organisation": "Beirat des Instituts für Law and Economics an der Universität St.Gallen [ILE-HSG]",
+    "sector": "Bildung",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Martin Schmid",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "GR",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4078"
+     }
+    ]
+   },
+   {
+    "organisation": "Helvetas",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Franziska Roth",
+      "party": "SP",
+      "council": "Ständerat",
+      "canton": "SO",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4283"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe parlementaire hôtellerie et restauration GastroSuisse",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Sophie Michaud Gigon",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "VD",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4278"
+     }
+    ]
+   },
+   {
+    "organisation": "Klimaregion Glarnerland, Glarus",
+    "sector": "Umwelt",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Mathias Zopfi",
+      "party": "GPS",
+      "council": "Ständerat",
+      "canton": "GL",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4244"
+     }
+    ]
+   },
+   {
+    "organisation": "Kontakt- und Beratungsstelle für Sanspapiers Luzern",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "David Roth",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10821"
+     }
+    ]
+   },
+   {
+    "organisation": "Interessengemeinschaft Kultur Luzern",
+    "sector": "Kultur",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "David Roth",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "LU",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10821"
+     }
+    ]
+   },
+   {
+    "organisation": "Verband der Schweizerischen Studierendenschaften VSS",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Regina Durrer-Knobel",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "NW",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10815"
+     }
+    ]
+   },
+   {
+    "organisation": "Policy Advisory Board Locarno Film Festival",
+    "sector": "Kultur",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Jon Pult",
+      "party": "SP",
+      "council": "Nationalrat",
+      "canton": "GR",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4281"
+     }
+    ]
+   },
+   {
+    "organisation": "Medical Advisory Board Saipient",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Bettina Balmer",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10804"
+     }
+    ]
+   },
+   {
+    "organisation": "Pflegeteam 2000 Schaffhausen",
+    "sector": "Gesundheit",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Severin Brüngger",
+      "party": "FDP",
+      "council": "Ständerat",
+      "canton": "SH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=15601"
+     }
+    ]
+   },
+   {
+    "organisation": "All Can",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Bettina Balmer",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10804"
+     }
+    ]
+   },
+   {
+    "organisation": "Arbeitskreis Sicherheit und Wirtschaft, informelle Gruppe",
+    "sector": "Wirtschaft",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Werner Salzmann",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "BE",
+      "role": "Keine Angaben",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4172"
+     }
+    ]
+   },
+   {
+    "organisation": "Kantonsschule Frauenfeld",
+    "sector": "Bildung",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Kris Vietze",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "TG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10806"
+     }
+    ]
+   },
+   {
+    "organisation": "Förderverein Naturpark Gantrisch",
+    "sector": "Umwelt",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Hans Jörg Rüegsegger",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10852"
+     }
+    ]
+   },
+   {
+    "organisation": "PIUSICUR, Luzern",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Werner Salzmann",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4172"
+     }
+    ]
+   },
+   {
+    "organisation": "Kantonal Bernische Offiziersgesellschaft",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Werner Salzmann",
+      "party": "SVP",
+      "council": "Ständerat",
+      "canton": "BE",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4172"
+     }
+    ]
+   },
+   {
+    "organisation": "TTT Think Tank Thurgau",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Kris Vietze",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "TG",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10806"
+     }
+    ]
+   },
+   {
+    "organisation": "Groupe de réflexion Groupe mutuel",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Flavia Wasserfallen",
+      "party": "SP",
+      "council": "Ständerat",
+      "canton": "BE",
+      "role": "Mitglied",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4224"
+     }
+    ]
+   },
+   {
+    "organisation": "Wissenschaftlicher Beirat Universitätsklinik Balgrist",
+    "sector": "Bildung",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Bettina Balmer",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Experte/Expertin",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=10804"
+     }
+    ]
+   },
+   {
+    "organisation": "Stiftung Luzerner Theater, Luzern",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Andrea Gmür-Schönenberger",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "LU",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4181"
+     }
+    ]
+   },
+   {
+    "organisation": "éducation21, Bern",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Andrea Gmür-Schönenberger",
+      "party": "Mitte",
+      "council": "Ständerat",
+      "canton": "LU",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4181"
+     }
+    ]
+   },
+   {
+    "organisation": "Swiss Entrepreneurs Foundation, Bern",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Marcel Dobler",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "SG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4190"
+     }
+    ]
+   },
+   {
+    "organisation": "Standort Promotion Obwalden, Sarnen",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Monika Rüegger",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "OW",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4285"
+     }
+    ]
+   },
+   {
+    "organisation": "Verein Cannabis Research",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GLP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Corina Gredig",
+      "party": "GLP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4267"
+     }
+    ]
+   },
+   {
+    "organisation": "Staatslabor",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Gerhard Andrey",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "FR",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4245"
+     }
+    ]
+   },
+   {
+    "organisation": "BeLearn",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Gerhard Andrey",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "FR",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4245"
+     }
+    ]
+   },
+   {
+    "organisation": "Hochschule für Technik und Architektur Freiburg",
+    "sector": "Bildung",
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Gerhard Andrey",
+      "party": "GPS",
+      "council": "Nationalrat",
+      "canton": "FR",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4245"
+     }
+    ]
+   },
+   {
+    "organisation": "Stiftung Compasso",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "Mitte"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Christian Lohr",
+      "party": "Mitte",
+      "council": "Nationalrat",
+      "canton": "TG",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4118"
+     }
+    ]
+   },
+   {
+    "organisation": "asuw (Arbeitskreis Sicherheit und Wehrtechnik)",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "FDP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Maja Riniker",
+      "party": "FDP",
+      "council": "Nationalrat",
+      "canton": "AG",
+      "role": "Co-Präsident(in)",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4313"
+     }
+    ]
+   },
+   {
+    "organisation": "Kosmos space, Binningen",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "GPS"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Maya Graf",
+      "party": "GPS",
+      "council": "Ständerat",
+      "canton": "BL",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=806"
+     }
+    ]
+   },
+   {
+    "organisation": "Moringa Vertrieb GmbH, Unterägeri",
+    "sector": null,
+    "parliamentarians": 1,
+    "paid_declarations": 0,
+    "parties": [
+     "SVP"
+    ],
+    "parties_represented": 1,
+    "cross_party": false,
+    "members": [
+     {
+      "name": "Martin Haab",
+      "party": "SVP",
+      "council": "Nationalrat",
+      "canton": "ZH",
+      "role": "Beirat",
+      "paid": false,
+      "profile_url": "https://www.parlament.ch/de/biografie?CouncillorId=4236"
+     }
+    ]
+   }
+  ]
+ },
+ "caveats": [
+  "Every declaration here is lawful and was filed as the law requires. Sitting on an advisory body is not wrongdoing, and in a militia parliament an organisation seeking legislators' expertise is unremarkable. The finding is that nobody counts them.",
+  "The word list is a judgement. A body called something else — a \"Forum\", a \"Runder Tisch\", a \"Fachgremium\" — is missed, so the count is a floor. Every match is published so the reader can judge the rule.",
+  "The register does not record what an advisory seat involves: no time commitment, no fee, no minutes. A seat that means one dinner a year and a seat that means monthly influence over an association's legislative strategy look identical here.",
+  "The paid flag is the register's own. A member who is not paid may still be a member.",
+  "Transparency International Switzerland reported in 2019 that memberships in informal \"Arbeitskreisen\" and \"Informationsgruppen\" are NOT captured by the register. Some plainly are. What is not captured is anything the member did not file, and that is unmeasurable by construction.",
+  "Members are named because the register names them and the declaration is their own. No inference is added to it."
+ ],
+ "sources": {
+  "register": "https://ws.parlament.ch/odata.svc/PersonInterest"
+ }
+}

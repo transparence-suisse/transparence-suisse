@@ -1,0 +1,3975 @@
+[
+ {
+  "organization_id": "0169a819-ebbf-497e-88d5-b4fdfbcbc745",
+  "name": "ADEV Energiegenossenschaft",
+  "uid": "CHE-103.476.227",
+  "legal_form": "Genossenschaft",
+  "canton": "Liestal",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "9f0ef8fe-77c5-4caf-827d-65484204baa6",
+  "name": "ARA Talschaft Entlebuch",
+  "uid": "CHE-116.066.376",
+  "legal_form": "Staatlich",
+  "canton": "Doppleschwand",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "573ad867-cdb9-4876-88e5-e4a9c1f1d82b",
+  "name": "Affolter Transporte AG",
+  "uid": "CHE-107.216.694",
+  "legal_form": "AG",
+  "canton": "Gümligen",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "7cb9ed5a-cd85-4545-8e12-a30ad2578ec5",
+  "name": "Agglomération mobul",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "La Tour-de-Trême",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "bd31ac52-4c9d-4e98-895a-7fd2ee66d72e",
+  "name": "Agroscope",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "9fa76fea-ccab-44d3-8e0e-2d738da058fb",
+  "name": "Année Politique Suisse",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "4b73fb67-bf97-4441-8352-52cda9e28c4b",
+  "name": "Asga Pensionskasse Genossenschaft",
+  "uid": "CHE-105.782.652",
+  "legal_form": "Genossenschaft",
+  "canton": "St. Gallen",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "b5f091b5-bb5f-4502-88fb-99e8243b788d",
+  "name": "Association forestière de la Noble Contrée",
+  "uid": "CHE-262.865.984",
+  "legal_form": "Staatlich",
+  "canton": "Sierre",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "ffe5f310-df07-4bbc-8501-f470c896998a",
+  "name": "Ausgleichskasse des Kantons Bern; Caisse de compensation du canton de Berne",
+  "uid": "CHE-338.108.067",
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "b603bcf7-e068-4f1d-8f04-85ab882bb975",
+  "name": "Auto AG Holding",
+  "uid": "CHE-100.942.440",
+  "legal_form": "AG",
+  "canton": "Rothenburg",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "d8731936-49d6-40dd-8e64-8aaaca4dc2fe",
+  "name": "Autobus AG Liestal",
+  "uid": "CHE-102.638.220",
+  "legal_form": "AG",
+  "canton": "Liestal",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Kanton Basel-Landschaft grösster Aktionär mit rund 22 % (2017), keine Mehrheit belegt",
+  "source_url": null
+ },
+ {
+  "organization_id": "e60a50a8-06f5-4eb1-8e79-aba3216dab64",
+  "name": "Autobus AG Liestal Dienstleistungen",
+  "uid": "CHE-112.386.511",
+  "legal_form": "AG",
+  "canton": "Liestal",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Kanton Basel-Landschaft grösster Aktionär mit rund 22 % (2017), keine Mehrheit belegt",
+  "source_url": null
+ },
+ {
+  "organization_id": "e5a8d8d3-6aae-406f-893e-98c02006f383",
+  "name": "Autobus AG Liestal Öffentlicher Verkehr",
+  "uid": "CHE-112.386.534",
+  "legal_form": "AG",
+  "canton": "Liestal",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Kanton Basel-Landschaft grösster Aktionär mit rund 22 % (2017), keine Mehrheit belegt",
+  "source_url": null
+ },
+ {
+  "organization_id": "52ba447e-3ae2-4b30-8c0e-b47327e40952",
+  "name": "Axpo Holding AG",
+  "uid": "CHE-101.846.968",
+  "legal_form": "AG",
+  "canton": "Baden",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Axpo Holding AG",
+  "source_url": "https://www.axpo.com/group/en/about-us/axpo-group/owners.html"
+ },
+ {
+  "organization_id": "edd4fc08-3ab7-47b5-8c02-5634c48a068c",
+  "name": "Aéroport International de Genève; Genève Aéroport",
+  "uid": "CHE-108.913.293",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Cointrin",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Aéroport International de Genève",
+  "source_url": "https://silgeneve.ch/legis/data/rsg_h3_25.htm"
+ },
+ {
+  "organization_id": "6a7bde57-20e4-4744-89fe-fb25e7bd6c2c",
+  "name": "BEREUTER HOLDING AG",
+  "uid": "CHE-107.163.810",
+  "legal_form": "AG",
+  "canton": "Volketswil",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "8c9ebc54-d9cd-413d-8cde-2d9b8347c1e7",
+  "name": "BUS Ostschweiz AG",
+  "uid": "CHE-107.283.779",
+  "legal_form": "AG",
+  "canton": "Altstätten SG",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "3e4054d2-eac9-486e-86c5-b3f0045cd3d2",
+  "name": "Baloise Holding AG",
+  "uid": "CHE-102.743.957",
+  "legal_form": "AG",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "1495e127-3bc4-4efb-84d7-2f844885a318",
+  "name": "Baloise Versicherung AG",
+  "uid": "CHE-105.805.649",
+  "legal_form": "AG",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "bf444e69-a3c5-4a42-8019-8d172b8715ae",
+  "name": "Banca Raiffeisen Vedeggio Cassarate società cooperativa",
+  "uid": "CHE-105.738.059",
+  "legal_form": "Genossenschaft",
+  "canton": "Gravesano",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "7b46e4ce-7dad-4f4f-8c25-0f2c5fa43781",
+  "name": "Banca Raiffeisen del Malcantone società cooperativa",
+  "uid": "CHE-105.766.446",
+  "legal_form": "Genossenschaft",
+  "canton": "Caslano",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "cfa998eb-0153-4702-8e8c-ef1688436d50",
+  "name": "Bank BSU Genossenschaft",
+  "uid": "CHE-102.501.199",
+  "legal_form": "Genossenschaft",
+  "canton": "Uster",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "d9628af5-9781-43b2-8f4a-8954449bc474",
+  "name": "Bank Cler AG; Banque Cler SA; Banca Cler SA",
+  "uid": "CHE-101.390.939",
+  "legal_form": "AG",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "46c00ab6-30db-4349-82f3-c4a82bafc989",
+  "name": "Basler Kantonalbank",
+  "uid": "CHE-108.954.493",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Basler Kantonalbank",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf"
+ },
+ {
+  "organization_id": "b2e9f91d-4462-465e-8697-759aea0449a2",
+  "name": "Belalp Bahnen AG",
+  "uid": "CHE-106.996.339",
+  "legal_form": "AG",
+  "canton": "Blatten b. Naters",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "2509921f-a9a8-453e-8126-87181eb81e9d",
+  "name": "Bergbahnen Engelberg-Trübsee-Titlis AG, BET",
+  "uid": "CHE-103.148.243",
+  "legal_form": "AG",
+  "canton": "Engelberg",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "4c035a4a-b963-4289-801f-220a1c7e7333",
+  "name": "Bergbahnen Sörenberg AG",
+  "uid": "CHE-105.795.809",
+  "legal_form": "AG",
+  "canton": "Sörenberg",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "f513f953-0029-4a3f-8749-79018389266a",
+  "name": "Bergbahnen Wildhaus AG",
+  "uid": "CHE-107.290.118",
+  "legal_form": "AG",
+  "canton": "Wildhaus",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "edc6edc8-d2e4-4fce-8a46-ccb448ce4c3d",
+  "name": "Berner Fachhochschule; Haute école spécialisée bernoise",
+  "uid": "CHE-319.685.045",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Bern",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "8f686e2e-243d-48e2-8664-15b33ca55015",
+  "name": "Berufs- und Weiterbildungszentrum für  Gesundheits- und Sozialberufe St.Gallen",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "c3f7bad7-284d-4350-81c0-bb487a841167",
+  "name": "Berufsbildungszentrum BBZ Solothurn-Grenchen",
+  "uid": "CHE-113.582.463",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "e1488d6c-67ab-4286-8c96-034b23eea0a7",
+  "name": "Berufsbildungszentrum IDM",
+  "uid": "CHE-115.860.590",
+  "legal_form": "Staatlich",
+  "canton": "Thun",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "f8561f8c-78d1-48b9-8080-82c86a357880",
+  "name": "Berufsfachschule Gesundheit Baselland",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Liestal",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "a59e6059-41ad-4945-8e14-a342dd49f69a",
+  "name": "Berufsfachschule Nidwalden",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Stans",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "eef5797a-670f-4f26-8aa7-4f38498ced03",
+  "name": "Berufsschule Lenzburg",
+  "uid": "CHE-115.977.944",
+  "legal_form": "Staatlich",
+  "canton": "Lenzburg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "680fb7db-bdce-4f32-8dc4-9ba530ac3923",
+  "name": "Bieli Transport AG",
+  "uid": "CHE-105.899.449",
+  "legal_form": "AG",
+  "canton": "Laufen",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "48799c26-e991-4f71-8b49-cd2a90993f0f",
+  "name": "Bildungszentrum für Gesundheit und Soziales Weinfelden",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Weinfelden",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "d1e1643b-0e7e-4082-8484-9d936a1228a3",
+  "name": "Bioenergie Frauenfeld AG",
+  "uid": "CHE-186.239.624",
+  "legal_form": "AG",
+  "canton": "Frauenfeld",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "7ec85177-8ccf-4df0-87e2-d9302c8209e7",
+  "name": "Birchmeier Holding AG",
+  "uid": "CHE-103.541.385",
+  "legal_form": "AG",
+  "canton": "Döttingen",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "b4a3fb11-e41d-416c-84f9-6de4cf35aa5d",
+  "name": "Blütenwerke AG",
+  "uid": "CHE-439.050.784",
+  "legal_form": "AG",
+  "canton": "Weinfelden",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "4678e7f0-bae4-43b6-8632-adcec5a70121",
+  "name": "Brunni-Bahnen Engelberg AG",
+  "uid": "CHE-106.910.645",
+  "legal_form": "AG",
+  "canton": "Engelberg",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "5640c9ea-cb33-43e3-8096-178309479d42",
+  "name": "Bulliard Holding SA",
+  "uid": "CHE-192.836.550",
+  "legal_form": "AG",
+  "canton": "Granges-Paccot",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "67180f66-9d22-4f91-8919-8bf696bf871d",
+  "name": "Bundesamt für Energie (BFE)",
+  "uid": "CHE-157.957.462",
+  "legal_form": "Staatlich",
+  "canton": "Ittigen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "f8ceb48e-d9f8-48c7-89f3-72aa3641d7a7",
+  "name": "Bundesamt für Sport; Office fédéral du sport; Ufficio federale dello sport",
+  "uid": "CHE-320.640.339",
+  "legal_form": "Staatlich",
+  "canton": "Magglingen/Macolin",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "4ce9f5bd-24f7-4e38-86d6-672c437c4594",
+  "name": "Bureau d'agglomération AggloY",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Yverdon-les-Bains",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "235a187a-816c-4e25-80cf-59a04df40e8f",
+  "name": "Burgergemeinde Bern, Berner Generationshaus",
+  "uid": "CHE-267.106.897",
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "83617135-3aae-43db-83e0-5f8bab577e80",
+  "name": "Burgherr Holding AG",
+  "uid": "CHE-444.833.183",
+  "legal_form": "AG",
+  "canton": "Hintermoos",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "45ecaf00-bfc5-42d2-8e0c-02c47d5837a4",
+  "name": "Bürgergemeinderat der Stadt Basel",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "57199da0-40a1-465d-871a-4fd810693779",
+  "name": "CH-Schlachtviehversicherung Genossenschaft",
+  "uid": "CHE-101.660.346",
+  "legal_form": "Genossenschaft",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "55022822-430c-47e8-8fdf-a04f4c695970",
+  "name": "CSS Holding AG; CSS Holding SA; CSS Holding SA",
+  "uid": "CHE-111.661.465",
+  "legal_form": "AG",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "a7edd5bc-2024-4ed2-8b45-de98b1240f97",
+  "name": "CSS Kranken-Versicherung AG; CSS Assurance-maladie SA",
+  "uid": "CHE-110.130.047",
+  "legal_form": "AG",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "515cca6d-ea39-4e5c-8b9b-da3abee80719",
+  "name": "CSS Lebensversicherung AG; CSS Assurance-vie SA; CSS Assicurazione vita SA",
+  "uid": "CHE-313.003.096",
+  "legal_form": "AG",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "5262a666-0f14-4c1a-89e1-53ba82e1dab2",
+  "name": "CSS Versicherung AG; CSS Assurance SA; CSS Assicurazione SA",
+  "uid": "CHE-106.083.195",
+  "legal_form": "AG",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "d3c78e2f-eb37-44b4-8bc7-ec160a76745e",
+  "name": "Caisse d'Epargne Courtelary SA; Caisse d'Epargne CEC SA",
+  "uid": "CHE-105.943.429",
+  "legal_form": "AG",
+  "canton": "Courtelary",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "307085d1-7f1c-4485-8718-b1590b38ff64",
+  "name": "Caisse d'Epargne et de Crédit Mutuel de Chermignon société coopérative",
+  "uid": "CHE-107.002.259",
+  "legal_form": "Genossenschaft",
+  "canton": "Chermignon",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "61b11dc3-3101-4488-83ed-274618ac7789",
+  "name": "Caisse de Pensions de la République & Canton du Jura",
+  "uid": "CHE-378.059.989",
+  "legal_form": "Staatlich",
+  "canton": "Porrentruy",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "14b2c532-b9b3-4d46-813d-c8c5bddff080",
+  "name": "Calanda Holding AG",
+  "uid": "CHE-484.308.351",
+  "legal_form": "AG",
+  "canton": "Domat/Ems",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "4fffa76c-8beb-475c-8260-db83d67e77a4",
+  "name": "Cassa pensioni per il personale del Comune di Chiasso",
+  "uid": "CHE-274.011.925",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Chiasso",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "8d1a4d3e-14d3-4872-883d-5b581e329cdf",
+  "name": "Centravo Holding AG",
+  "uid": "CHE-105.977.492",
+  "legal_form": "AG",
+  "canton": "Lyss",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "3b359223-1004-4185-8b91-aba9250b3d54",
+  "name": "Città di Lugano; Ville de Lugano",
+  "uid": "CHE-115.146.699",
+  "legal_form": "Staatlich",
+  "canton": "Lugano",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "e87e29f1-df3c-43b5-8314-aa06033c904b",
+  "name": "Comité du Fonds d'équipement touristique du canton de Fribourg",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "debea342-b891-4968-86a9-e02328a4481b",
+  "name": "Commission cantonale des affaires culturelles du canton de Fribourg",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "aee06ac8-3d41-4a21-8274-439c13a0209d",
+  "name": "Commune d'Epalinges",
+  "uid": "CHE-114.878.110",
+  "legal_form": "Staatlich",
+  "canton": "Epalingues",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "291a7e04-4b65-4d14-86ed-fcbc019f9a52",
+  "name": "Commune d'Yverdon-les-Bains",
+  "uid": "CHE-115.481.933",
+  "legal_form": "Staatlich",
+  "canton": "Yverdon-les-Bains",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "33f348bd-63f5-4480-8239-6ac67087ca38",
+  "name": "Commune de Montricher",
+  "uid": "CHE-114.884.783",
+  "legal_form": "Staatlich",
+  "canton": "Montricher",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "29ae74b9-486c-411a-8565-5aaa82ba75fe",
+  "name": "Commune de Sainte-Croix",
+  "uid": "CHE-114.878.021",
+  "legal_form": "Staatlich",
+  "canton": "Ste-Croix",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "d1dba338-b7a7-4bef-89a1-3678004814b2",
+  "name": "Commune des Planchettes",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Les Planchettes",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "a6435cea-2b8f-48ca-84bb-5098a00ac009",
+  "name": "Comune di Comano; Gemeinde Comano",
+  "uid": "CHE-115.085.980",
+  "legal_form": "Staatlich",
+  "canton": "Comano",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "aeb676ac-cda1-4f2b-8aa3-df0dccbc0897",
+  "name": "Comune di Monteggio; Gemeinde Monteggio",
+  "uid": "CHE-114.925.933",
+  "legal_form": "Staatlich",
+  "canton": "Monteggio",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "9319fb72-10f9-42d8-81d7-d3cc21596572",
+  "name": "Daniel Knutti, Transporte",
+  "uid": "CHE-102.794.446",
+  "legal_form": "Einzelunternehmen",
+  "canton": "Därstetten",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "00714b27-78cc-44da-8b1d-e80ecfe6a0b1",
+  "name": "Diözese von Lausanne, Genf und Freiburg; Diocèse de Lausanne, Genève et Fribourg",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Fribourg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Kirchliche Körperschaft; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "fd837275-17fb-477a-8eab-e056ee60d45b",
+  "name": "Duttweiler Holding AG",
+  "uid": "CHE-224.395.204",
+  "legal_form": "AG",
+  "canton": "Liestal",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "0e55ccf3-cd28-46ef-8b4f-0c3a2cea0183",
+  "name": "EMS-CHEMIE HOLDING AG",
+  "uid": "CHE-101.285.490",
+  "legal_form": "AG",
+  "canton": "Domat/Ems",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "4fc31ef3-9845-4960-8e49-700d199cb85d",
+  "name": "ETH Zürich",
+  "uid": "CHE-445.547.834",
+  "legal_form": "Staatlich",
+  "canton": "Zürich",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "59f10281-747e-4895-8fa7-58153394c847",
+  "name": "Eftec Europe Holding AG",
+  "uid": "CHE-102.858.833",
+  "legal_form": "AG",
+  "canton": "Zug",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "2cafeb9b-0cb4-4fcd-83d0-7fd734de2fd7",
+  "name": "Eidgenössisches Nuklearsicherheitsinspektorat ENSI; Inspection fédérale de la sécurité nucléaire IFSN; Ispettorato federale della sicurezza nucleare IFSN",
+  "uid": "CHE-114.916.288",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Brugg AG",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Eidgenössisches Nuklearsicherheitsinspektorat ENSI",
+  "source_url": "https://www.efv.admin.ch/en/enterprises-institutions"
+ },
+ {
+  "organization_id": "17787098-257f-41ad-87fc-23e0f63c740e",
+  "name": "Einwohnergemeinde Spiez",
+  "uid": "CHE-115.527.937",
+  "legal_form": "Staatlich",
+  "canton": "Spiez",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "2ccb98bb-bcbc-4707-8ed3-ab05c8c248ea",
+  "name": "Elettricità Industriale S.A.; Electricité Industrielle SA",
+  "uid": "CHE-105.897.373",
+  "legal_form": "AG",
+  "canton": "Lostallo",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "cb7c9b27-aa13-4781-869e-027f235e7385",
+  "name": "Emesta Holding AG",
+  "uid": "CHE-102.598.514",
+  "legal_form": "AG",
+  "canton": "Wilen b. Wollerau",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "4d7b8220-cbdf-4782-8f0f-14028aa15596",
+  "name": "Energie 360 Grad AG",
+  "uid": "CHE-106.839.415",
+  "legal_form": "AG",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Energie 360 Grad AG",
+  "source_url": "https://www.Stadt-zuerich.ch/content/dam/stzh/fd/Deutsch/Finanzen/Weitere%20Dokumente/beteiligungsmanagement/Eigent%c3%bcmerstrategie_Energie_360_Grad_AG.pdf"
+ },
+ {
+  "organization_id": "13310eea-9b50-4c0f-8e9f-81447bacead4",
+  "name": "Energie Grosshöchstetten AG",
+  "uid": "CHE-136.210.765",
+  "legal_form": "AG",
+  "canton": "Grosshöchstetten",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: als 'gemeindeeigen' beschrieben (Presse), kein Eignerdokument gefunden",
+  "source_url": null
+ },
+ {
+  "organization_id": null,
+  "name": "Energie Thun AG",
+  "uid": null,
+  "legal_form": null,
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "orphan_name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (name-Abgleich)",
+  "registry_name": "Energie Thun AG",
+  "source_url": "https://www.bern-cci.ch/files/sektion-thun/medienmitteilungen/2024-06-10_MM_Verband_Wirtschaft_Thun_Oberland_Energiefooederfonds.pdf"
+ },
+ {
+  "organization_id": "2f8c6674-68d6-4993-86d2-b8478641699b",
+  "name": "Energie Wasser Bern",
+  "uid": "CHE-109.954.395",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Energie Wasser Bern",
+  "source_url": "https://www.bern.ch/themen/stadt-recht-und-politik/finanzen/public-corporate-governance-pcg/informationen-zu-beteiligungen/20240601-faktenblatt-1-energie-wasser-bern-ewb.pdf/at_download/file"
+ },
+ {
+  "organization_id": "8881689e-4de6-4fc6-85d3-c65a8557877a",
+  "name": "Energieagentur St.Gallen GmbH",
+  "uid": "CHE-341.713.814",
+  "legal_form": "GmbH",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "5653764d-c5f1-472c-8e25-d42ab79e7ade",
+  "name": "Engadiner Kraftwerke AG",
+  "uid": "CHE-105.768.959",
+  "legal_form": "AG",
+  "canton": "Zernez",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "c53c3994-1717-4483-8c89-8f2d77fd83d2",
+  "name": "Etablissement Cantonal d'Assurance du Canton de Vaud",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Lausanne",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (name-Abgleich)",
+  "registry_name": "Etablissement Cantonal d'Assurance du Canton de Vaud",
+  "source_url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/nouveau-statut-et-contrat-de-prestations-892745522"
+ },
+ {
+  "organization_id": "0b882181-573f-48d5-8307-10c13c0f057b",
+  "name": "Etablissement cantonal des assurances sociales du Canton du Jura",
+  "uid": "CHE-271.900.349",
+  "legal_form": "Staatlich",
+  "canton": "Saignelégier",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "6f295825-2949-4482-849d-8151cf400220",
+  "name": "Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA)",
+  "uid": "CHE-108.955.251",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Lausanne",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Etablissement Cantonal d'Assurance du Canton de Vaud",
+  "source_url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/nouveau-statut-et-contrat-de-prestations-892745522"
+ },
+ {
+  "organization_id": "3be753c7-905a-43c2-8c0f-62aa5b9b7797",
+  "name": "Evangelische Synode des Kantons Thurgau",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Eschlikon",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Kirchliche Körperschaft; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "5fc19c64-b5e2-4775-8923-b2b3d4529a14",
+  "name": "FLUX - Goldener Verkehrsknoten; FLUX - Pôle d'échanges d'or; FLUX - Snodo d'oro",
+  "uid": null,
+  "legal_form": "Stiftung",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "1f5fe1ac-0a29-4528-85fd-7e3ce43def53",
+  "name": "FONDATION COMMUNALE IMMOBILIERE DE LANCY; Fondation communale immobilière de Lancy",
+  "uid": "CHE-115.213.947",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Grand-Lancy",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "04aaf56a-c706-474d-8944-c673802cc281",
+  "name": "Fachhochschule Nordwestschweiz FHNW",
+  "uid": "CHE-116.216.865",
+  "legal_form": "Staatlich",
+  "canton": "Brugg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "9f4f18ba-f1e8-42d5-824c-34da93d6c4d9",
+  "name": "Fachhochschule Ostschweiz",
+  "uid": "CHE-148.451.287",
+  "legal_form": "Staatlich",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "0b460cc6-1b31-433a-8a5f-f3f4af8e7839",
+  "name": "Finanzdirektoren-Konferenz Ost",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Herisau",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "c4a8c876-e205-4bfd-8805-4677d1b802bb",
+  "name": "Fondation HBM Emile DUPONT",
+  "uid": "CHE-109.951.994",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Genève",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "50ea0781-279a-426f-8a68-6232f16d1548",
+  "name": "Fondazione di previdenza risparmio 3 della Banca dello Stato del Cantone Ticino",
+  "uid": "CHE-101.989.846",
+  "legal_form": "Stiftung",
+  "canton": "Bellinzona",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "f8fecda7-cbd2-403c-83b8-72ecd0e2ecdb",
+  "name": "Freizügigkeitsstiftung der WIR Bank",
+  "uid": "CHE-109.935.877",
+  "legal_form": "Stiftung",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "4f5a357f-f331-4e86-8e63-0b1a10d3f7a2",
+  "name": "Förderung der Schweizer Dienstleistungsbranche Holz im Kanton Waadt; Promotion de la filière suisse des services du bois dans le canton de Vaud",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Nyon",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "07fa55dd-3b34-4377-8ef4-05ef2aa3f37b",
+  "name": "Gebäudeversicherung des Kantons Graubünden",
+  "uid": "CHE-452.719.750",
+  "legal_form": "Staatlich",
+  "canton": "Chur",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Gebäudeversicherung des Kantons Graubünden",
+  "source_url": "https://gr.lexwork.naz.ch/de/dta/830.100.pdf"
+ },
+ {
+  "organization_id": "c877a51d-9c0f-495c-8aa0-b044bd39fb53",
+  "name": "Gemeinde Cortébert; Commune de Cortébert",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Cortébert",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "b07bd0ec-3fcc-4a0a-85aa-6c2d606f6d60",
+  "name": "Gemeinde Dübendorf",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Dübendorf",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "089edc66-4a1e-42f8-841a-b7e6ac6819b4",
+  "name": "Gemeinde Escholzmatt-Marbach",
+  "uid": "CHE-115.062.275",
+  "legal_form": "Staatlich",
+  "canton": "Escholzmatt",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "0232e0c3-7d7e-4ed2-88d8-9ff617550a0a",
+  "name": "Gemeinde Glattfelden",
+  "uid": "CHE-114.859.650",
+  "legal_form": "Staatlich",
+  "canton": "Glattfelden",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "c99390b0-bc77-4437-8f49-f26ea7d25411",
+  "name": "Gemeinde Hagenbuch",
+  "uid": "CHE-114.889.036",
+  "legal_form": "Staatlich",
+  "canton": "Hagenbuch",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "66481d9e-5fa1-4ddb-828a-ec017a61d349",
+  "name": "Gemeinde Herbetswil; Commune de Herbetswil",
+  "uid": "CHE-115.155.824",
+  "legal_form": "Staatlich",
+  "canton": "Herbetswil",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "c4767836-0e6d-4706-8ee2-89b64f2cf782",
+  "name": "Gemeinde Kriegstetten",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Kriegstetten",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "8c435f23-fa01-4750-826c-a2dcc87ec368",
+  "name": "Gemeinde Langnau im Emmental, Abwasserbeseitigung",
+  "uid": "CHE-113.535.860",
+  "legal_form": "Staatlich",
+  "canton": "Langnau im Emmental",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "83b9fdfd-9a0e-415b-8df7-9aafcc1b5ab4",
+  "name": "Gemeinde Otelfingen; Commune d'Otelfingen",
+  "uid": "CHE-114.875.330",
+  "legal_form": "Staatlich",
+  "canton": "Otelfingen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "492757f4-21ec-4806-890d-b104fc27aba7",
+  "name": "Gemeinde Rüti (ZH)",
+  "uid": "CHE-114.878.179",
+  "legal_form": "Staatlich",
+  "canton": "Rüti ZH",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "f2a7fb11-1644-49f5-8f85-cad6ecc228a9",
+  "name": "Gemeinde Stettlen",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Stettlen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "0778f4d6-6589-4a2b-8ec1-471d68e002a5",
+  "name": "Gemeinde Thalheim (AG)",
+  "uid": "CHE-131.532.500",
+  "legal_form": "Staatlich",
+  "canton": "Thalheim AG",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "79c67da1-1cfe-40b8-83de-88cf6659e466",
+  "name": "Gemeinde Tübach",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Tübach",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "8aa4937a-120e-493a-8bd5-201444816814",
+  "name": "Gemeinde Wetzikon",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Wetzikon",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "973b5844-d29e-4f08-8f00-8969b077911e",
+  "name": "Gemeinnützige Gesellschaft Bezirk Dielsdorf",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Bachs",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "92e88884-ec4f-4c47-8fe3-35ef8599a94e",
+  "name": "Genossenschaft Wärmeverbund Herbetswil",
+  "uid": "CHE-177.611.328",
+  "legal_form": "Genossenschaft",
+  "canton": "Herbetswil",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "f2d3d414-5d4b-40f2-84f3-a66f736e2ed7",
+  "name": "Gesundheitsdirektorenkonferenz der Ostschweizer Kantone und des FL",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Schaffhausen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "1ce5bdc7-0871-486d-827a-c90082496dfd",
+  "name": "Giezendanner Transport AG",
+  "uid": "CHE-107.111.339",
+  "legal_form": "AG",
+  "canton": "Rothrist",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "f7ad2888-7f26-4141-8612-e0a1c7c0acfd",
+  "name": "Grimselbahn AG",
+  "uid": "CHE-199.890.680",
+  "legal_form": "AG",
+  "canton": "Innertkirchen",
+  "mandates": 3,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "3a019eec-8b49-4cf2-8410-d73bce690295",
+  "name": "Groupe Mutuel Assurances GMA SA",
+  "uid": "CHE-100.739.755",
+  "legal_form": "AG",
+  "canton": "Martigny",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "a76180e6-f77b-4051-812d-9099f7cb6c50",
+  "name": "Groupe Mutuel Holding SA; Groupe Mutuel Holding AG",
+  "uid": "CHE-380.572.440",
+  "legal_form": "AG",
+  "canton": "Martigny",
+  "mandates": 7,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "d1faa032-5e65-4a6f-8b1b-b7729616529d",
+  "name": "Groupement forestier Broye-Jorat",
+  "uid": "CHE-489.071.854",
+  "legal_form": "Staatlich",
+  "canton": "Corcelles-le-Jorat",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "7dca3591-d05f-4245-8338-e35ab610ab7f",
+  "name": "Gruner Holding AG",
+  "uid": "CHE-105.934.399",
+  "legal_form": "AG",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "cb7848a5-22b3-4a7f-8f20-a0b5c2835f3b",
+  "name": "Gruyère Energie S.A.",
+  "uid": "CHE-104.815.533",
+  "legal_form": "AG",
+  "canton": "Bulle",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Stadt Bulle 'actionnaire principal' laut Kanton Freiburg, Prozentsatz nicht gefunden",
+  "source_url": null
+ },
+ {
+  "organization_id": "140b4d1a-1eef-49c2-8cbe-f8a87453120a",
+  "name": "HERZKRAFTWERK AG",
+  "uid": "CHE-114.272.700",
+  "legal_form": "AG",
+  "canton": "Winterthur",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "cdff3985-9819-46a7-88a0-f19c52003bdf",
+  "name": "HES-SO Fachhochschule Westschweiz; HES-SO Haute école spécialisée de Suisse occidentale",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Delémont",
+  "mandates": 3,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "7d6bf672-808a-492b-8c97-3a34c82772e5",
+  "name": "Hartmann Elektrik AG",
+  "uid": "CHE-194.076.784",
+  "legal_form": "AG",
+  "canton": "Mels",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "b5665092-57f8-4f34-88ac-3c4be37bb21a",
+  "name": "Helsana Versicherungen AG",
+  "uid": "CHE-102.695.608",
+  "legal_form": "AG",
+  "canton": "Dübendorf",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "85f7951f-a1d3-4fa6-89c0-434c247fe098",
+  "name": "Helvetische Bank AG",
+  "uid": "CHE-115.256.141",
+  "legal_form": "AG",
+  "canton": "Zürich",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "0f60b36c-1c32-4797-8d7f-92eea21c4ce1",
+  "name": "Historisches Museum Basel",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "1529e5a6-66c1-489f-852d-f8546d09fcd8",
+  "name": "Hochschule Luzern",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Lucerne University of Applied Sciences and Arts",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "f04adb3b-7351-4610-84fc-dbb1d1f5e647",
+  "name": "Hochschule für Gesundheit Waadt; Haute Ecole de Santé Vaud",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Lausanne",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "2a7541fe-b4c1-43b4-8055-80cc618b3e15",
+  "name": "Hochschule für Technik und Architektur Freiburg; Haute école d'ingénierie et d'architecture Fribourg",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Fribourg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "56d5a2d0-6273-4702-851e-05c35bd68e6f",
+  "name": "Hôpital du Valais; Hôpital du Valais",
+  "uid": "CHE-109.566.047",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Sion",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Hôpital du Valais",
+  "source_url": "https://api-justsearche.vs.ch/api/documents/e605ae76644510573e10f6af1c7af24a/file/"
+ },
+ {
+  "organization_id": "c7f04cfe-644c-4574-8709-1f8fd331b341",
+  "name": "IG öffentlicher Verkehr Stadt St.Gallen",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "0aa59556-d753-4a32-8c73-4cdcfa702b68",
+  "name": "IWB Industrielle Werke Basel",
+  "uid": "CHE-108.955.038",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "IWB Industrielle Werke Basel",
+  "source_url": "https://media.bs.ch/original_file/4a2245c56aa3f5b4558440ac5a7bc87ccdbfc911/beteiligungsbericht-2024.pdf"
+ },
+ {
+  "organization_id": "cc800467-afba-4a03-86b5-728ab512db15",
+  "name": "Institut für Rechtswissenschaft und Rechtspraxis der Universität St. Gallen",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "0e9568a6-072d-49bc-830f-f4c54a908acf",
+  "name": "Interparlamentarische Union IPU",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Genève",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "70f8a6b0-7983-4255-884f-2c9f5d6b591e",
+  "name": "Kanton Aargau; Canton d'Argovie",
+  "uid": "CHE-114.809.310",
+  "legal_form": "Staatlich",
+  "canton": "Aarau",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "5600d212-0782-4a32-838f-04a1bb2b9b50",
+  "name": "Kanton Appenzell Ausserrhoden; Canton d'Appenzell Rhodes-Extérieures",
+  "uid": "CHE-114.965.246",
+  "legal_form": "Staatlich",
+  "canton": "Herisau",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "bc9ac85c-2942-4b74-8871-e3df71ed38fd",
+  "name": "Kanton Basel-Landschaft; Canton de Bâle-Campagne",
+  "uid": "CHE-114.809.333",
+  "legal_form": "Staatlich",
+  "canton": "Liestal",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "e76c221e-0bfc-4577-890f-2782919b53fe",
+  "name": "Kanton Bern; Canton de Berne",
+  "uid": "CHE-114.809.379",
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 3,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "8f645756-fa18-46ee-823e-8ca619fda240",
+  "name": "Kanton Glarus; Canton Glaris",
+  "uid": "CHE-114.808.865",
+  "legal_form": "Staatlich",
+  "canton": "Glarus",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "bf6afc5a-fea8-4924-8141-0e1db543764b",
+  "name": "Kanton Luzern; Canton de Lucerne",
+  "uid": "CHE-114.965.111",
+  "legal_form": "Staatlich",
+  "canton": "Luzern",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "516e7ebb-0ec0-4473-8e9f-59f0c343bc36",
+  "name": "Kanton Neuenburg; République et Canton de Neuchâtel",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Neuchâtel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "a0cf190c-0c78-4d63-82a9-ff94a7419704",
+  "name": "Kanton St. Gallen; Canton de Saint-Gall",
+  "uid": "CHE-114.965.275",
+  "legal_form": "Staatlich",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "da6d16ea-3ef8-4dde-87e3-a8e7390f73d7",
+  "name": "Kanton Thurgau; Canton de Thurgovie; Cantone di Turgovia",
+  "uid": "CHE-114.809.244",
+  "legal_form": "Staatlich",
+  "canton": "Frauenfeld",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "1a64d1f4-ffe6-4210-8237-3494fafbd067",
+  "name": "Kanton Waadt; Etat de Vaud",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Lausanne",
+  "mandates": 3,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "ea31ff0c-2d61-41ff-8193-de805d6e6144",
+  "name": "Kanton Zürich; Canton de Zurich; Cantone di Zurigo",
+  "uid": "CHE-114.809.327",
+  "legal_form": "Staatlich",
+  "canton": "Zürich",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "e5ea6ed1-67e6-41fd-8b5c-5e46c538eaeb",
+  "name": "Kantonsschule Romanshorn",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Romanshorn",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "4a14a31b-b47d-439a-8d9a-1e62448d0e4b",
+  "name": "Keller-Frei Holding AG",
+  "uid": "CHE-459.393.402",
+  "legal_form": "AG",
+  "canton": "Wallisellen",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "d43c6938-d336-45a5-8346-3a288078e725",
+  "name": "Kindes- und Erwachsenenschutzbehörde der Bezirke Winterthur und Andelfingen",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Winterthur",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "e24e01c2-8c35-4000-8b6f-f66dd9e4c606",
+  "name": "Kommission für die Spendengelder \"Erdrutsch Brienz/Brinzauls\"; Commission pour les dons \"Glissement de terrain Brienz/Brinzauls\"; Commissione per le donazioni \"Frana Brienz/Brinzauls\"",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "20768d33-017a-4202-8509-0e8f42b9c9f9",
+  "name": "Konferenz Kantonaler Energiedirektoren; Conférence des directeurs cantonaux de l'énergie; Conferenza dei direttori cantonali dell'energia",
+  "uid": "CHE-169.354.922",
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "9c3e89e2-b734-4ba8-8fe5-ff9d336922b5",
+  "name": "Konferenz der kantonalen Finanzdirektorinnen und Finanzdirektoren; Conférence des directrices et directeurs cantonaux des finances",
+  "uid": "CHE-496.854.672",
+  "legal_form": "Staatlich",
+  "canton": "Bern 7",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "5c20a9cf-1f0b-4bd2-8ced-b7d2dd8b3533",
+  "name": "Korporation Mendle",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Appenzell",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "9b43df98-4db8-4b18-8e65-1a8fc82199f9",
+  "name": "Kraftwerke Gougra AG; Forces motrices de la Gougra SA",
+  "uid": "CHE-101.282.586",
+  "legal_form": "AG",
+  "canton": "Sierre",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Alpiq 54,0 % laut Alpiq-Bericht; Gemeinden und Kanton Wallis den Rest; Zuordnung der beiden Gougra-Gesellschaften nicht geklärt",
+  "source_url": null
+ },
+ {
+  "organization_id": "6136e56a-5f6f-447a-82f8-12900fd05bff",
+  "name": "Kreis Wasserbau AG",
+  "uid": "CHE-148.216.562",
+  "legal_form": "AG",
+  "canton": "Weinfelden",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "0ceb1c5f-866e-48c7-8f3f-4596288a6df3",
+  "name": "Kreis Wasserbau Immo AG",
+  "uid": "CHE-217.618.333",
+  "legal_form": "AG",
+  "canton": "Weinfelden",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "39951429-13aa-48fc-8953-34f6b8662f99",
+  "name": "Kreisschule Mutschellen",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "2f21768f-023d-487d-8c9b-2822fc886715",
+  "name": "LAC Lugano Arte e Cultura",
+  "uid": "CHE-429.759.384",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Lugano",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "c2c1ff11-34f1-44d3-8766-c7aa6a9b5d22",
+  "name": "LUKS Spitalbetriebe AG",
+  "uid": "CHE-386.374.602",
+  "legal_form": "AG",
+  "canton": "Luzern 16",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "LUKS Spitalbetriebe AG",
+  "source_url": "https://www.lu.ch/-/media/Kanton/Dokumente/FD/Beteiligungen/Faktenblaetter_2019/Luzerner_Kantonsspital.pdf"
+ },
+ {
+  "organization_id": "28b12367-1797-4215-8192-076978a66440",
+  "name": "La commune de Corcelles-le-Jorat",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Corcelles-le-Jorat",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "b85820bf-9362-4cc5-8087-1833299f81bb",
+  "name": "Landw. Bildungs- und Beratungszentrum Liebegg",
+  "uid": "CHE-114.871.993",
+  "legal_form": "Staatlich",
+  "canton": "Gränichen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "3472dc73-bf2d-409a-82cc-c5190f78f284",
+  "name": "Landwehr - Blasorchester Kanton und Stadt Freiburg; Landwehr - Musique officielle Etat et Ville de Fribourg",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Fribourg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "a6e944b9-8606-413d-884a-758ac8ad093a",
+  "name": "Lauchernalp Bergbahnen AG",
+  "uid": "CHE-108.083.295",
+  "legal_form": "AG",
+  "canton": "Wiler (Lötschen)",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "81bd1ebc-bd03-41c5-8f97-9801665dffd3",
+  "name": "Legtech Holding SA",
+  "uid": "CHE-260.333.015",
+  "legal_form": "AG",
+  "canton": "Monthey",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "c51a3d65-bbbb-42b7-8faf-e4f0743b6dee",
+  "name": "Les hôpitaux universitaires de Genève; Les hôpitaux universitaires de Genève",
+  "uid": "CHE-108.907.884",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Genève",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Hôpitaux universitaires de Genève",
+  "source_url": "https://silgeneve.ch/legis/data/rsg_k2_05.htm"
+ },
+ {
+  "organization_id": "4c732cd3-b0c3-41a7-8442-a73eb7d5813e",
+  "name": "Licht- und Wasserwerk Adelboden AG",
+  "uid": "CHE-108.094.726",
+  "legal_form": "AG",
+  "canton": "Adelboden",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "215c83f6-e918-4fbd-8a50-fb66eceb31b2",
+  "name": "Lugano Istituti Sociali",
+  "uid": "CHE-371.802.285",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Pregassona",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "e5921fcf-4632-4514-8fd7-b63d1a7d9c62",
+  "name": "MALU Holding AG",
+  "uid": "CHE-107.085.305",
+  "legal_form": "AG",
+  "canton": "Stettfurt",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "746d7674-c3f9-4961-8125-d2a7783145e8",
+  "name": "MAMIRA HOLDING AG",
+  "uid": "CHE-478.210.324",
+  "legal_form": "AG",
+  "canton": "Wilen b. Wollerau",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "145a9084-cc6c-4b7c-8505-a58d8580205c",
+  "name": "Ostschweizer Fachhochschule",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Rapperswil",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "49ba385f-623a-48a0-85b3-9fcf697ce082",
+  "name": "Paritätische Kommission der Krankenhausinstitute des EOC; Commission paritaire des instituts hospitaliers de l'EOC; Commissione paritetica degli Istituti Ospedalieri dell'EOC",
+  "uid": null,
+  "legal_form": "Ausserparlamentarische Kommission",
+  "canton": "Mendrisio",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "8f34a187-97a3-4f6d-89cb-f0f74f6f9d4d",
+  "name": "Paritätische Kommission der privaten Spitaleinrichtungen des Kantons Tessin; Commission paritaire des établissements hospitaliers privés du canton du Tessin; Commissione paritetica degli Istituti Ospedalieri Privati del Canton Ticino",
+  "uid": null,
+  "legal_form": "Ausserparlamentarische Kommission",
+  "canton": "Mendrisio",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "3041cb4c-e322-449f-886f-aa8119adaad5",
+  "name": "Pensionskasse der Stadt Dübendorf",
+  "uid": "CHE-244.011.263",
+  "legal_form": "Stiftung",
+  "canton": "Dübendorf",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "d62c8b64-829e-4adf-8136-41d203ebe446",
+  "name": "Pensionskasse des Schweizerischen Bauernverbandes",
+  "uid": "CHE-109.732.802",
+  "legal_form": "Stiftung",
+  "canton": "Brugg AG",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "a0a54223-c976-4e25-8f59-1fd196361253",
+  "name": "Personalfonds Post",
+  "uid": "CHE-104.325.045",
+  "legal_form": "Stiftung",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "ebd821fa-56be-470c-81c4-61e23d127028",
+  "name": "Pfarrei St. Margaretha",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Rickenbach",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Kirchliche Körperschaft; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "e9837dfb-797d-41da-8437-376a8bece9d2",
+  "name": "Planzer Holding AG",
+  "uid": "CHE-112.196.784",
+  "legal_form": "AG",
+  "canton": "Seewen SZ",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "b1a0292b-3d53-40a6-8ec6-81b279764d8e",
+  "name": "Prix Watt d'Or",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 3,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "545fdd75-8c14-4cfa-8f2b-99577087fb4a",
+  "name": "ProSpecieRara",
+  "uid": "CHE-106.836.061",
+  "legal_form": "Stiftung",
+  "canton": "Basel",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "344ce5bb-db58-4d0a-8ac8-4010e7167e91",
+  "name": "Pädagogische Hochschule Thurgau",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Kreuzlingen",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "d5457d04-03ad-4b9e-8b3d-0d7020df6324",
+  "name": "REJ Holding AG",
+  "uid": "CHE-475.409.183",
+  "legal_form": "AG",
+  "canton": "Appenzell",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: keine Quelle gefunden",
+  "source_url": null
+ },
+ {
+  "organization_id": "402d9376-4eda-49c5-8695-32c5858b7abf",
+  "name": "RTW - Recycling Transport AG",
+  "uid": "CHE-226.686.210",
+  "legal_form": "AG",
+  "canton": "Rothrist",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "8e13b671-aeaf-46e4-8551-c0f34108c7d8",
+  "name": "Raemy - Assurances Conseils SA",
+  "uid": "CHE-461.479.444",
+  "legal_form": "AG",
+  "canton": "Bulle",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "3134aace-ad45-4671-8632-89a56b775002",
+  "name": "Raiffeisenbank Basel Genossenschaft",
+  "uid": "CHE-384.763.602",
+  "legal_form": "Genossenschaft",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "a110fb71-af48-42f0-877f-9c577e8d987c",
+  "name": "Raiffeisenbank Liestal-Oberbaselbiet Genossenschaft",
+  "uid": "CHE-108.751.694",
+  "legal_form": "Genossenschaft",
+  "canton": "Liestal",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "ddcd4115-901e-4015-8975-76ee5ac869c8",
+  "name": "Raiffeisenbank Menzingen-Neuheim, Menzingen",
+  "uid": null,
+  "legal_form": "Genossenschaft",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "51e4a5f2-8d04-474e-8d09-745c63803ad6",
+  "name": "Raiffeisenbank Seeland Genossenschaft",
+  "uid": "CHE-105.845.465",
+  "legal_form": "Genossenschaft",
+  "canton": "Biel/Bienne",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "9fce16bb-a278-401b-8ed5-186de6f4d24d",
+  "name": "Regazzi Holding SA",
+  "uid": "CHE-101.227.110",
+  "legal_form": "AG",
+  "canton": "Gordola",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "5acd7447-11a9-47df-8445-c73161682fe5",
+  "name": "Regensdorf",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Regensdorf",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "9cfc75f4-f4d4-46a8-8722-f638a4e71b9c",
+  "name": "Region Luzern West",
+  "uid": "CHE-209.223.240",
+  "legal_form": "Staatlich",
+  "canton": "Wolhusen",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": null,
+  "name": "Regionale Verkehrskonferenz Oberland-West RVK",
+  "uid": null,
+  "legal_form": null,
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "orphan_name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "39f976ff-2d1f-4b71-8f1e-533b69972698",
+  "name": "Regionaler Führungsstab Toggenburg",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "f54be542-fb36-49a3-8c36-d8159cd49b4a",
+  "name": "Reichmuth & Co Holding AG",
+  "uid": "CHE-103.541.190",
+  "legal_form": "AG",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "7b5521cd-9926-4ad4-84a4-3a85bbdf0b68",
+  "name": "Restaurant Bahnhofplatz Landquart AG",
+  "uid": "CHE-115.607.482",
+  "legal_form": "AG",
+  "canton": "Landquart",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "3f3a4882-b58c-4b4b-88b7-76dc7d1373cf",
+  "name": "Retraites Populaires",
+  "uid": "CHE-108.954.441",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Lausanne",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Retraites Populaires",
+  "source_url": "https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/238_LRP_adoptee.pdf"
+ },
+ {
+  "organization_id": "868b565a-ea33-4a1d-8c8c-3f62c6c90226",
+  "name": "SCHWEIZERISCHE MOBILIAR Versicherungsgesellschaft, Generalagentur Appenzell, Thomas Rechsteiner",
+  "uid": "CHE-469.557.881",
+  "legal_form": "Einzelunternehmen",
+  "canton": "Appenzell",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "1a501aea-77c3-47b6-8250-6da6cacb2e79",
+  "name": "Schlichtungsbehörde nach Gleichstellungsgesetz",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "9c9f9409-8251-4ede-8a68-9654307e9a48",
+  "name": "Schule Gilgenberg",
+  "uid": "CHE-155.105.494",
+  "legal_form": "Staatlich",
+  "canton": "Nunningen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "fc6aa470-7ceb-4e9d-8d8e-9dc0755a8b68",
+  "name": "Schulhaus Burg",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Burg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "f295f38f-bf1c-4613-8336-33c1653a07dc",
+  "name": "Schweizer Armee; Armée suisse; Esercito svizzero",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "1303c885-603b-4290-8a12-d6c36d5550d0",
+  "name": "Schweizerische Energie-Stiftung; Fondation Suisse de l'Energie; Fondazione Svizzera dell'Energia",
+  "uid": "CHE-107.895.474",
+  "legal_form": "Stiftung",
+  "canton": "Zürich",
+  "mandates": 6,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "7d47c25c-abdc-4c20-87ad-e14054392eb5",
+  "name": "Schweizerische Gesellschaft für Gesetzgebung; Société suisse de législation",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "081b4d54-c0df-4d65-88ca-3535692c2e20",
+  "name": "Schweizerische Gesundheitsdirektorenkonferenz (GDK); Conférence suisse des directrices et directeurs cantonaux de la santé (CDS); Conferenza svizzera delle direttrici e dei direttori cantonali della sanità (CDS)",
+  "uid": "CHE-396.955.404",
+  "legal_form": "Staatlich",
+  "canton": "Bern 7",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "d87b109f-9194-4e90-85c5-5afc62626fb0",
+  "name": "Schweizerische Hagel-Versicherungs-Gesellschaft, Genossenschaft; Société suisse d'assurance contre la grêle, société coopérative; Società svizzera d'assicurazione contro la grandine, società cooperativa",
+  "uid": "CHE-105.951.133",
+  "legal_form": "Genossenschaft",
+  "canton": "Zürich",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "4e93274f-d3ee-4cc2-87d0-6378bb35b818",
+  "name": "Schweizerische Südostbahn AG",
+  "uid": "CHE-109.387.941",
+  "legal_form": "AG",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Schweizerische Südostbahn AG",
+  "source_url": "https://www.sob.ch/fileadmin/images/pdf/unternehmen/publikationen/Geschaeftsbericht_SOB_2025_Einzelseiten_Webversion.pdf"
+ },
+ {
+  "organization_id": "f754c4af-3f43-4b4b-83fb-0543db9fc449",
+  "name": "Schweizerischer Zivilschutzverband SZSV; Fédération suisse de la protection civile FSPC",
+  "uid": "CHE-161.421.621",
+  "legal_form": "Staatlich",
+  "canton": "Dulliken",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "85d0f88d-4a43-4a79-8718-8466e5d4dc9c",
+  "name": "Schweizerisches Tropen- und Public Health-Institut",
+  "uid": "CHE-108.955.386",
+  "legal_form": "Staatlich",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "c3c8a073-aa69-49e6-8613-ec13c5dc43dd",
+  "name": "Seilbahn Weissenstein AG",
+  "uid": "CHE-109.087.574",
+  "legal_form": "AG",
+  "canton": "Oberdorf SO",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "d41886dc-2417-4a11-83b5-cb3943da6964",
+  "name": "Sicherheitszweckverband Unteres Furttal",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "d4786fed-dc04-4f25-8639-3025f0bee922",
+  "name": "Siegfried Holding AG",
+  "uid": "CHE-102.443.567",
+  "legal_form": "AG",
+  "canton": "Zofingen",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "e1d028a8-7382-474e-8d8f-1c102aab5656",
+  "name": "Sigmacom Telecom SA",
+  "uid": "CHE-107.914.522",
+  "legal_form": "AG",
+  "canton": "Sion",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "fb918572-ae43-4166-8f17-3b3cef50da5a",
+  "name": "Société Coopérative Bois-énergie Jorat-Broye",
+  "uid": "CHE-285.385.092",
+  "legal_form": "Genossenschaft",
+  "canton": "Carrouge VD",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "c248938f-6385-4986-86f4-5f90b5fff905",
+  "name": "Société de Radiodiffusion et de Télévision du canton de Neuchâtel",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Neuchâtel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "804a6d1e-4ad8-45a2-8433-93171c2802fa",
+  "name": "Société des Forces Électriques de La Goule SA",
+  "uid": "CHE-105.935.186",
+  "legal_form": "AG",
+  "canton": "St-Imier",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "92c18b13-b3e0-4f83-8c0d-6c355454e1d0",
+  "name": "Solar Energie Effizienz AG, Luzern",
+  "uid": "CHE-354.609.333",
+  "legal_form": "AG",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "af916c6e-16cf-4540-86da-c5ceeb23f5df",
+  "name": "Sozialkonferenz Kanton Zürich",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bülach",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "2061f506-973b-4580-8eda-0c2e5d07db85",
+  "name": "Sozialversicherungsanstalt des Kantons St. Gallen",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "e2ab5da0-6e1a-4a32-869b-6eec7cf4630c",
+  "name": "Sozialversicherungsanstalt des Kantons Zürich SVA",
+  "uid": "CHE-115.115.753",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "f7bd0065-4ccb-450e-8cb6-1fa780b572f4",
+  "name": "Sparhafen Bank AG",
+  "uid": "CHE-111.736.399",
+  "legal_form": "AG",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "ee4e5db1-0118-4778-8bae-175bd7212016",
+  "name": "Spendenkommission \"Schlechtes Wetter in Mesolcina\"; Commission pour les dons \"Mauvais temps à Mesolcina\"; Commissione per le donazioni \"Maltempo in Mesolcina\"",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Chur",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "87f01c74-614c-4d6f-8f4f-2093b2652773",
+  "name": "Staatssekretariat für Wirtschaft; Secrétariat d'Etat à l'économie; Segreteria di Stato dell'economia",
+  "uid": "CHE-392.445.860",
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "b8a805fc-c12d-4eca-8666-7903b5b43782",
+  "name": "Stadt Aarau",
+  "uid": "CHE-115.067.769",
+  "legal_form": "Staatlich",
+  "canton": "Aarau",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "5a8def28-6846-4ced-8f87-77be7d5bd1eb",
+  "name": "Stadt Bern; Ville de Berne",
+  "uid": "CHE-115.140.892",
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "ac682b37-9545-4b9f-84c5-94ec50d4a3a1",
+  "name": "Stadt Bulle; Ville de Bulle",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bulle",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "dcb5bac9-1504-4021-8bf1-cca7ac9e2aa0",
+  "name": "Stadt Genf; Ville de Genève",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Genève 3",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "4fbf1a3d-8431-40cc-8955-5cc7605459ae",
+  "name": "Stadt Lenzburg",
+  "uid": "CHE-115.096.506",
+  "legal_form": "Staatlich",
+  "canton": "Lenzburg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "89953ed7-6afd-4503-86f2-147855ff74c5",
+  "name": "Stadt Solothurn",
+  "uid": "CHE-115.090.509",
+  "legal_form": "Staatlich",
+  "canton": "Solothurn",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "ce7dfaf2-541f-4649-899f-647bce37b362",
+  "name": "Stadt Weinfelden",
+  "uid": "CHE-115.084.443",
+  "legal_form": "Staatlich",
+  "canton": "Weinfelden",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "cced8861-1373-4aab-847e-c77119259b0f",
+  "name": "Stadt Wädenswil",
+  "uid": "CHE-114.880.549",
+  "legal_form": "Staatlich",
+  "canton": "Wädenswil",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "a3958fec-ad36-49be-806d-7c80cefb18ad",
+  "name": "Stadtgemeinde Brig-Glis",
+  "uid": "CHE-115.725.360",
+  "legal_form": "Staatlich",
+  "canton": "Brig",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "a2b63d7f-f7ba-47e8-8272-d5dfdb341812",
+  "name": "Stadtspital Zürich",
+  "uid": "CHE-485.983.905",
+  "legal_form": "Staatlich",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich",
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Stadtspital Zürich",
+  "source_url": "https://www.stadt-zuerich.ch/dam/web/de/politik-verwaltung/politik-recht/amtliche-sammlung/813/125/813.125%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Stadtspitals%20Z%C3%BCrich%202021_V3.pdf"
+ },
+ {
+  "organization_id": "a7fa98b9-8361-49fc-804b-f3472f3aba89",
+  "name": "Stiftung Kantonsspital Graubünden",
+  "uid": "CHE-112.957.968",
+  "legal_form": "Stiftung",
+  "canton": "Chur",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Stiftung, Trägerschaft des Kantons nicht belegt gefunden",
+  "source_url": null
+ },
+ {
+  "organization_id": "f25888e4-573b-4254-8fda-d42dab265d5a",
+  "name": "Stiftung Ombudsman der Privatversicherung und der SUVA",
+  "uid": "CHE-107.868.419",
+  "legal_form": "Stiftung",
+  "canton": "Zürich",
+  "mandates": 5,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "32a12e9c-3014-4a8b-8932-66d8d855a874",
+  "name": "Stiftung Ostschweizer Kinderspital",
+  "uid": "CHE-101.725.750",
+  "legal_form": "Stiftung",
+  "canton": "St. Gallen",
+  "mandates": 3,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "23a6044c-a783-4916-87f1-2a7560884eff",
+  "name": "Stiftung Verkehrshaus der Schweiz",
+  "uid": "CHE-111.697.919",
+  "legal_form": "Stiftung",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "17a54ffd-5418-4fc7-8803-e7e9f5cbf5b7",
+  "name": "Stiftung Wohnungen für kinderreiche Familien (SWkF)",
+  "uid": "CHE-104.051.333",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "c6a42760-ea83-42b2-8159-4b9e7958991e",
+  "name": "Stiftung zur Förderung besonderer gemeinschaftlicher Aufgaben der sozialen Krankenversicherung",
+  "uid": "CHE-100.658.252",
+  "legal_form": "Stiftung",
+  "canton": "Solothurn",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "b088a695-6537-41f0-8f83-537b49c61dda",
+  "name": "Strupler Holding AG",
+  "uid": "CHE-245.285.998",
+  "legal_form": "AG",
+  "canton": "Weinfelden",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "d9ffb72a-27d2-44dd-8a82-bda5bd4b849d",
+  "name": "Studienzentrum Gerzensee, Stiftung der Schweizerischen Nationalbank",
+  "uid": "CHE-106.229.056",
+  "legal_form": "Stiftung",
+  "canton": "Gerzensee",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "368a7836-049d-4a60-8681-ee1e80bffaea",
+  "name": "Swiss Center of Excellence on Net-Zero Emissions",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "b0aa02d4-f766-4e52-8e58-82a3973424ff",
+  "name": "Swiss Life Holding AG",
+  "uid": "CHE-109.910.989",
+  "legal_form": "AG",
+  "canton": "Zürich",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "eff09f18-ed41-493b-8ca9-4371f8afd2f7",
+  "name": "Swiss Medical Network Holding SA",
+  "uid": "CHE-201.746.735",
+  "legal_form": "AG",
+  "canton": "Fribourg",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "3e67ec30-df5f-452d-8909-19acdaa1a8f5",
+  "name": "Swissgas, Schweizerische Aktiengesellschaft für Erdgas; Swissgas, Société Anonyme Suisse pour le Gaz Naturel; Swissgas, Società Anonima Svizzera per il Gas Naturale",
+  "uid": "CHE-106.014.001",
+  "legal_form": "AG",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Aktionäre nicht gefunden (Beschaffer für regionale Gasverbünde)",
+  "source_url": null
+ },
+ {
+  "organization_id": "9798f704-2dd3-4ad7-8679-a87d483748e5",
+  "name": "Syndicat Améliorations Foncières de la Baroche",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Porrentruy",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "2107222c-b1c7-4d1f-8b68-742a6943dbd3",
+  "name": "TRAVYS - Transports Vallée-de-Joux - Yverdon-les-Bains - Sainte-Croix S.A.",
+  "uid": "CHE-109.263.121",
+  "legal_form": "AG",
+  "canton": "Yverdon-les-Bains",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "308d7bd3-9e04-446d-80a7-350790509bdd",
+  "name": "Terzo Vorsorgestiftung der WIR Bank",
+  "uid": "CHE-109.926.720",
+  "legal_form": "Stiftung",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "e7fbe522-82ee-496b-8682-293735afa1f2",
+  "name": "Transports Publics Neuchâtelois SA; Transports Publics Neuchâtelois SA (transN)",
+  "uid": "CHE-150.621.570",
+  "legal_form": "AG",
+  "canton": "La Chaux-de-Fonds",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Transports Publics Neuchâtelois SA",
+  "source_url": "https://www.ne.ch/medias/Documents/25/10/Rapport_AUDIT_FJA_PRYO_%20transN_Phase_2.pdf"
+ },
+ {
+  "organization_id": "2dd6dd2f-be0d-44cc-8c9d-08cc47ddd618",
+  "name": "Transports publics fribourgeois Holding (TPF) SA; Transports publics fribourgeois SA, TPF",
+  "uid": "CHE-105.901.632",
+  "legal_form": "AG",
+  "canton": "Givisiez",
+  "mandates": 2,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_soe",
+  "reason": "Aufgenommen in die Liste (uid-Abgleich)",
+  "registry_name": "Transports publics fribourgeois Holding (TPF) SA",
+  "source_url": "https://www.fr.ch/etat-et-droit/votations-elections-et-droits-politiques/votation-du-3-mars-2024-augmentation-de-la-participation-financiere-de-letat-de-fribourg-au-capital-actions-de-la-societe-transports-publics-fribourgeois-holding-tpf-sa"
+ },
+ {
+  "organization_id": "71174ed9-decd-4177-86f7-50d5d2ca1058",
+  "name": "Trimmiser Industrielle Betriebe (TIB)",
+  "uid": "CHE-114.774.976",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Trimmis",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich",
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Rechtsform laut Verzeichnis Genossenschaft; Eigentümer nicht gefunden",
+  "source_url": null
+ },
+ {
+  "organization_id": "66f4e599-befe-4386-8faf-c1adf46aeb1c",
+  "name": "Università della Svizzera italiana; Università della Svizzera Italiana",
+  "uid": "CHE-106.830.650",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Lugano",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "064d08ff-630f-452a-821f-1bc678542bfc",
+  "name": "Universität Bern",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "3e4f7267-305b-474e-814b-1f6c69b0d775",
+  "name": "Universität Freiburg; Université de Fribourg",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Fribourg",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "3d5b19df-968d-4f7a-8f21-a70b93b1e39d",
+  "name": "Universität Genf; Université de Genève",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Genf",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "3b2ca3ab-39d4-417a-853b-f0cd2a7a25c9",
+  "name": "Universität Luzern",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "3aa03f7a-a1af-4d50-8442-bab1757f455e",
+  "name": "Universität St. Gallen",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "St. Gallen",
+  "mandates": 3,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "ba2a9112-a6f2-4568-8f21-d5b8c8f346ca",
+  "name": "Universität Zürich",
+  "uid": "CHE-215.816.098",
+  "legal_form": "Staatlich",
+  "canton": "Zürich",
+  "mandates": 3,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "11a28c3d-1558-41c2-80eb-eba91d7755bc",
+  "name": "Universitäts-Kinderspital Zürich - Eleonorenstiftung",
+  "uid": "CHE-105.834.378",
+  "legal_form": "Stiftung",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "edfe8047-7f08-4d2a-8fb0-50694c292c12",
+  "name": "Universitätsrat Luzern",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "2b931df1-5883-4c36-8ce4-21670a16670c",
+  "name": "Université de Lausanne; Université de Lausanne",
+  "uid": "CHE-136.500.832",
+  "legal_form": "Staatlich",
+  "canton": "Lausanne",
+  "mandates": 2,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "5aef9e46-735c-439d-804b-d0dcf679da70",
+  "name": "Université de Neuchâtel; Université de Neuchâtel",
+  "uid": "CHE-115.251.043",
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Neuchâtel",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "ad334833-0acf-4fe3-8d38-21e49774fa37",
+  "name": "VB Versicherungen Bern AG",
+  "uid": "CHE-283.209.277",
+  "legal_form": "AG",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "2e9fc6b6-e4d8-45ed-8f23-b864d7611d44",
+  "name": "Verband Aargauischer Ortsbürgergemeinden",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Muri AG",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "16bcf8b3-b14c-408b-861e-4428e6ef7815",
+  "name": "Verband der Gemeindepräsidenten des Kantons Zürich",
+  "uid": "CHE-156.376.618",
+  "legal_form": "Staatlich",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "6c8700e8-5635-4f0b-8987-5ab14ac31f79",
+  "name": "Versicherungskasse SWISSLOS",
+  "uid": "CHE-103.988.220",
+  "legal_form": "Stiftung",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Vorsorge- oder Sozialversicherungseinrichtung; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "2bb9e155-de66-4c83-8a98-0be85dfcc045",
+  "name": "Visana Allgemeine Versicherungen AG",
+  "uid": "CHE-165.613.042",
+  "legal_form": "AG",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "72afc4ed-e9fe-4dbc-829b-54cd898ea38c",
+  "name": "Visana Versicherungen AG",
+  "uid": "CHE-107.990.061",
+  "legal_form": "AG",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "f7f85c10-8cf7-404d-8e97-a04c4a2418f2",
+  "name": "Wabet Holding AG",
+  "uid": "CHE-114.562.115",
+  "legal_form": "AG",
+  "canton": "Sachseln",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "0be6f537-20be-4898-8ab5-f95acabdcc35",
+  "name": "Wasserfallen Management GmbH",
+  "uid": "CHE-418.830.210",
+  "legal_form": "GmbH",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "b31de6f5-cd4b-4a58-8c66-5e208c8dd57c",
+  "name": "Wasserschloss Hagenwil AG",
+  "uid": "CHE-326.627.366",
+  "legal_form": "AG",
+  "canton": "Hagenwil b. Amriswil",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "62360b5c-7acd-4c20-8fb0-49c288d7ed8e",
+  "name": "Windenergie Stierenberg AG",
+  "uid": "CHE-245.845.058",
+  "legal_form": "AG",
+  "canton": "Rickenbach LU",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "bbc9d1aa-5ba7-44f9-84c9-9c3f78f06032",
+  "name": "Ypsomed Holding AG",
+  "uid": "CHE-110.368.235",
+  "legal_form": "AG",
+  "canton": "Burgdorf",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "373b21a4-a4ed-4ec6-82c7-1778ac280c81",
+  "name": "acrevis Bank AG",
+  "uid": "CHE-109.604.788",
+  "legal_form": "AG",
+  "canton": "St. Gallen",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "c277cf52-b424-491b-8b09-899aff598a4c",
+  "name": "ipso Bildung Holding AG",
+  "uid": "CHE-101.267.351",
+  "legal_form": "AG",
+  "canton": "Basel",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ },
+ {
+  "organization_id": "e19e4425-1fda-4406-84aa-27a217491b20",
+  "name": "naturenergie hochrhein AG",
+  "uid": null,
+  "legal_form": "AG",
+  "canton": "Laufenburg",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_not_soe",
+  "reason": "Mehrheit bei der EnBW Energie Baden-Württemberg AG (Deutschland), nicht bei Bund, Kanton oder Gemeinde",
+  "source_url": "https://www.enbw.com/presse/energiedienst-holding-ag-beteiligt-sich-an-der-geopower-basel-ag.html"
+ },
+ {
+  "organization_id": "23774bed-8364-42e9-85be-65133b249a6c",
+  "name": "naturenergie holding AG",
+  "uid": "CHE-105.949.219",
+  "legal_form": "AG",
+  "canton": "Laufenburg",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "confirmed_not_soe",
+  "reason": "Mehrheit bei der EnBW Energie Baden-Württemberg AG (Deutschland), nicht bei Bund, Kanton oder Gemeinde",
+  "source_url": "https://www.enbw.com/presse/energiedienst-holding-ag-beteiligt-sich-an-der-geopower-basel-ag.html"
+ },
+ {
+  "organization_id": "1e8e230c-4650-41b2-841d-c0a12ff07bde",
+  "name": "slk holding ag",
+  "uid": "CHE-184.118.843",
+  "legal_form": "AG",
+  "canton": "Luzern",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "5ccfb805-3017-46e9-8776-871374be6768",
+  "name": "visavis Versicherung Genossenschaft",
+  "uid": "CHE-107.825.858",
+  "legal_form": "Genossenschaft",
+  "canton": "Zürich",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: privatrechtliche Rechtsform oder Namensmuster ohne Hinweis auf Staatsbeteiligung",
+  "source_url": null
+ },
+ {
+  "organization_id": "1771adf3-9689-4d23-8a9c-f8d21472cd1d",
+  "name": "Ägerisee Schifffahrt AG",
+  "uid": "CHE-109.700.245",
+  "legal_form": "AG",
+  "canton": "Oberägeri",
+  "mandates": 1,
+  "reasons": [
+   "name_pattern"
+  ],
+  "status": "unresolved",
+  "reason": "Recherchiert, ohne Beleg: Gemeinden Ober- und Unterägeri als Aktionäre erwähnt, Anteile nicht gefunden",
+  "source_url": null
+ },
+ {
+  "organization_id": "507eb565-30b4-444d-89f1-0d1597604e47",
+  "name": "École Professionnelle Montreux",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": null,
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
+  "source_url": null
+ }
+]

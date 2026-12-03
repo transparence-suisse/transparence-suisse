@@ -1,0 +1,6602 @@
+{
+ "clusters": [
+  {
+   "anchor": null,
+   "id": "49bbae9c-2b0c-5794-9515-97077e7d8d52",
+   "labels": [
+    {
+     "label": "Philip Morris Switzerland Sarl",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "efk_political_finance"
+     ]
+    },
+    {
+     "label": "Philip Morris Switzerland Sàr",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance"
+     ]
+    },
+    {
+     "label": "Philip Morris Switzerland Sàrl",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "efk_political_finance"
+     ]
+    },
+    {
+     "label": "Philip Morris Switzerland Sàrl, Lausanne",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_respondent",
+    "efk_donor"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "887c5429-b777-5086-bc26-01b82f32dda9",
+   "labels": [
+    {
+     "label": "AquaPlus AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "AquaPlus AG Elber / Hürlimann / Niederberger",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "060ee4b0-4943-5693-883b-59e08f9abb05",
+   "labels": [
+    {
+     "label": "S.T.E.P. (Society of Trust and Estate Practitioners), Basel",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    },
+    {
+     "label": "Society of Trust and Estate Practitioners (STEP)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "3ac54863-8b55-5b97-ab6e-3dacfb0f4e36",
+   "labels": [
+    {
+     "label": "Fussballclub Luzern Verein",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Fussballclub Luzern, Luzern",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "d8a8d20b-070f-5adb-9083-173d968e7544",
+   "labels": [
+    {
+     "label": "Emil Egger AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Emil Egger Romandie SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "69cc91a5-859e-5594-896e-89e4236a7f45",
+   "labels": [
+    {
+     "label": "Büeler Fischli Bauingenieure AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Büeler Fischli Bauingenieure GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "e98573e5-09c7-56f9-b746-81e7ccbdb2f2",
+   "labels": [
+    {
+     "label": "Association des Amis du Carmel du Pâquier, Le Pâquier",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Freundeskreis Carmel du Pâquier; Association des Amis du Carmel du Pâquier",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "6990c49b-083d-5d96-ac81-71e14a66ff0c",
+   "labels": [
+    {
+     "label": "TCS Ambulance Rescue SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "TCS Swiss Ambulance Rescue SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "04d947b3-e5be-55ca-bde0-669d0b946660",
+   "labels": [
+    {
+     "label": "Leicom AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Leicom AG Leittechnik, Datenmanagement",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "84a7006b-16b2-5850-8142-9cdd02ca75f0",
+   "labels": [
+    {
+     "label": "Regensdorf",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "WBI AG Zweigniederlassung Regensdorf",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "ca549c13-e3b4-5709-bb14-89e1e4fc462a",
+   "labels": [
+    {
+     "label": "Swiss Olympic",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive",
+      "parl_access_register",
+      "parl_groups_register"
+     ]
+    },
+    {
+     "label": "Swiss Olympic, Ittigen",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "consultation_respondent",
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "efk_political_finance",
+    "fedlex",
+    "internet_archive",
+    "parl_access_register",
+    "parl_groups_register"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "ede301fe-6f44-533f-80ce-7cf35ec17888",
+   "labels": [
+    {
+     "label": "Aktiengesellschaft",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Aktiengesellschaft Cilander",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "102f4f32-b63c-5100-9c34-2d766d9d9904",
+   "labels": [
+    {
+     "label": "LITRA",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "LITRA - Association suisse en faveur des transports publics",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Litra",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "internet_archive",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "93cac1d6-5e90-5cfd-8580-42cc33321249",
+   "labels": [
+    {
+     "label": "Entwicklung Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Entwicklung Schweiz, Bern",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Entwicklung Schweiz; Développement Suisse",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "434611ca-066b-537a-bc41-302544a29419",
+   "labels": [
+    {
+     "label": "Furrerhugi.ag",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Partner furrerhugi.ag",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "internet_archive",
+      "parl_access_register"
+     ]
+    },
+    {
+     "label": "furrerhugi",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parl_groups_register"
+     ]
+    },
+    {
+     "label": "furrerhugi ag",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "internet_archive",
+      "parl_groups_register"
+     ]
+    },
+    {
+     "label": "furrerhugi.ag",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "internet_archive",
+      "parl_groups_register",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "internet_archive",
+    "parl_access_register",
+    "parl_groups_register",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "45751196-05d3-55f9-873a-d8f02798afe8",
+   "labels": [
+    {
+     "label": "Stiftung Vier-Quellen-Weg im Gotthardmassiv",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Stiftung Vier-Quellen-Weg im Gotthardmassiv, Seedorf",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "227345be-bdd8-5cf6-95d8-f863ade84c1b",
+   "labels": [
+    {
+     "label": "Post CH AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "fedlex",
+      "simap"
+     ]
+    },
+    {
+     "label": "Post CH AG Logistik Services  /  Fakturierung",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "eecd66ef-1b63-5b1c-a86f-69443edeb619",
+   "labels": [
+    {
+     "label": "ERR Raumplaner AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Schweizer Raumplaner-",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_respondent",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "1ef93efb-5dbf-5e09-a666-efb4345e654a",
+   "labels": [
+    {
+     "label": "WSP BG Ingenieure und Berater AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "WSP Ingenieure und Berater AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "WSP Suisse AG Ingenieure und Berater",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "93d53486-c759-5de6-9c22-d53939ca342d",
+   "labels": [
+    {
+     "label": "Blumenhaus Buchegg",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Verein Blumenhaus Buchegg",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "88675017-ae53-5e26-8ebf-af794dc625dc",
+   "labels": [
+    {
+     "label": "IG Öffentlicher Verkehr Wil",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "IG Öffentlicher Verkehr, Wil (SG)",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "IG öffentlicher Verkehr",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    },
+    {
+     "label": "Interessengemeinschaft öffentlicher Verkehr",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Interessengemeinschaft öffentlicher Verkehr Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "a5965988-4139-5a32-84b8-e8150b0ad2f9",
+   "labels": [
+    {
+     "label": "Ringier AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "efk_political_finance"
+     ]
+    },
+    {
+     "label": "Ringier AG; Ringier SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "d61b4372-7ac5-54f6-a81f-d1d4cd76a80c",
+   "labels": [
+    {
+     "label": "Syna",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Syna Zentralsekretariat",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b300b8fd-c28d-5111-9ee9-dce2a2b677d3",
+   "labels": [
+    {
+     "label": "Interaction/StopArmut, Genf",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "StopArmut",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_respondent",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "649180ad-39e3-58f6-9822-fa583947581b",
+   "labels": [
+    {
+     "label": "Gemeinde Pfäffikon ZH, Bau und Umwelt (F. Preisig AG Bauingenieure und Planer) (ZH)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Preisig AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "be37770e-395f-59f4-b675-6bd55e94f2f4",
+   "labels": [
+    {
+     "label": "ipso Bildung AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "ipso Bildung Holding AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "ipso Bildung Holding AG, Basel",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "e23f4cb8-7974-5c23-be01-04c6f1e6b7e4",
+   "labels": [
+    {
+     "label": "NTC Nationales Testinstitut für Cybersicherheit",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Nationales Testinstitut für Cybersicherheit NTC",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "7ef97cd3-a6ac-55d4-82ac-a707bf2f439b",
+   "labels": [
+    {
+     "label": "Ribbert AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Ribbert AG Grundbautechnik",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b8ae3320-a99c-5674-adbb-1d5aaf9ff5de",
+   "labels": [
+    {
+     "label": "Construction et Génie Civil S.A.",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "GÉNIE CIVIL CONSTRUCTION MODERNE",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Génie Civil et Construction S.A.",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "323cf39e-2362-5d9c-bd56-46f99997ce60",
+   "labels": [
+    {
+     "label": "EBL (Genossenschaft Elektra Baselland)",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "efk_political_finance",
+      "simap"
+     ]
+    },
+    {
+     "label": "EBL (Genossenschaft Elektra Baselland), Fernwärme und Strom (BL)",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "EBL Genossenschaft Elektra Baselland)",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "efk_donor",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "efk_political_finance",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "aa6b259d-1f6d-503c-9793-c6a59bafe717",
+   "labels": [
+    {
+     "label": "Schweizerische Sportmittelschule Engelberg AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Schweizerische Sportmittelschule Engelberg AG, Engelberg",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Sportmittelschule Engelberg",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "e8ff48c4-c9d0-5f48-a2aa-06a7d911cf18",
+   "labels": [
+    {
+     "label": "Liechti Graf Zumsteg Architekten AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Liechti Graf Zumsteg Architekten ETH SIA BSA AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "f266de30-8e76-54d9-aac8-104dbcb76047",
+   "labels": [
+    {
+     "label": "Ärzte und Ärztinnen für Umweltschutz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Ärztinnen und Ärzte für Umweltschutz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "parl_groups_register"
+     ]
+    },
+    {
+     "label": "Ärztinnen und Ärzte für Umweltschutz (AefU)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "parl_groups_register"
+     ]
+    },
+    {
+     "label": "Ärztinnen und Ärzte für Umweltschutz (aefu)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "parl_groups_register"
+     ]
+    },
+    {
+     "label": "Ärztinnen und Ärzte für Umweltschutz AefU",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Ärztinnen und Ärzte für Umweltschutz Aefu",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "parl_groups_register"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "3c150f28-dc99-537b-ba19-2b5fec9793a5",
+   "labels": [
+    {
+     "label": "InCine",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Vorstand InCine",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "a75ebccf-cf09-58a6-955f-42f5cdbefd2c",
+   "labels": [
+    {
+     "label": "SECURITAS AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Securitas",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Securitas AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Securitas AG Schweizerische Bewachungsgesellschaft; Securitas SA Société Suisse de Surveillance; Securitas SA Società svizzera di vigilanza",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Securitas SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c9f2dabd-cbc5-57eb-a834-c466d0fdad9e",
+   "labels": [
+    {
+     "label": "Société coopérative de l'abattoir régional d'Orbe",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Société coopérative de l'abattoir régional d'Orbe, Orbe",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "4cd1d321-ccca-527e-bb96-245779edf395",
+   "labels": [
+    {
+     "label": "Association suisse des caisses de compensation professionnelles",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Schweizerische Vereinigung der Verbandsausgleichskassen; Association suisse des caisses de compensation professionnelles",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_respondent",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "9c3aa5d1-1217-501e-b0bc-de4d69c45e75",
+   "labels": [
+    {
+     "label": "Scienceindustries",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive",
+      "lobbywatch",
+      "parl_groups_register"
+     ]
+    },
+    {
+     "label": "Scienceindustries Switzerland",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "scienceindustries",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive",
+      "lobbywatch",
+      "parl_groups_register",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "scienceindustries scienceindustries",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "consultation_respondent",
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "fedlex",
+    "internet_archive",
+    "lobbywatch",
+    "parl_groups_register",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "58fd5699-b5db-587d-a727-8d8ce2102193",
+   "labels": [
+    {
+     "label": "Sonnenhof AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Tierklinik Sonnenhof AG Klinik für Kleintiere",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "7b0a3f49-8abe-5fb2-8a8c-2b746863c2db",
+   "labels": [
+    {
+     "label": "Frieda - die feministische Friedensorganisation",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Frieda – die feministische Friedensorganisation",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Frieda – feministische Friedensorganisation",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    },
+    {
+     "label": "Friedensorganisation",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "consultation_respondent",
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c82481ca-c721-5e5f-9af5-5156f70d570f",
+   "labels": [
+    {
+     "label": "LL CH Lungenliga Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Lungenliga Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Lungenliga Schweiz (LL CH)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c988a28a-a3ad-56b5-a5d0-12afd7d9520e",
+   "labels": [
+    {
+     "label": "IG Ostumfahrung Suhr",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Interessengemeinschaft Ostumfahrung Suhr",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "59c6ed60-bb05-5e01-a777-f299341469c2",
+   "labels": [
+    {
+     "label": "ECOPLAN AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "ECOPLAN AG Forschung + Beratung in Wirtschaft",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "ECOPLAN AG Forschung und  Beratung",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Ecoplan",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Ecoplan AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Ecoplan AG Forschung und Beratung",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b9342840-c172-5254-a062-0b59c32b2b14",
+   "labels": [
+    {
+     "label": "polsan AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "polsan AG / Jungfreisinnige",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "internet_archive"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "internet_archive"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "921b6851-70e5-5eb2-97bf-010d59366273",
+   "labels": [
+    {
+     "label": "Home in Wiler AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Home in Wiler AG, Wiler",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "60ebeda5-fe1f-5bf5-ac81-9a50fb860d05",
+   "labels": [
+    {
+     "label": "Scania Schweiz AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Scania Schweiz AG Zentrale Verwaltung",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "2401b820-00c6-5f64-b7a2-e13273946fc1",
+   "labels": [
+    {
+     "label": "Pädagogische Hochschule PH Zürich",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Pädagogische Hochschule Zürich",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "2c81a8f3-4872-56c7-9d36-5432744a7bf4",
+   "labels": [
+    {
+     "label": "Induni & Cie SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Induni & Cie SA Petit-Lancy",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "79a617d9-223e-5200-9753-4eb472444861",
+   "labels": [
+    {
+     "label": "Hauptstadtregion",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Parlamentarische Gruppe Hauptstadtregion Schweiz; Région capitale suisse",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "77862ab2-05b8-56de-9164-5f24413310c5",
+   "labels": [
+    {
+     "label": "KMU Performer AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "KMU Performer AG, Schwerzenbach",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "ba48cfa3-9404-5131-9b21-96fc6ab1e26f",
+   "labels": [
+    {
+     "label": "Kanton Zürich Baudirektion AWEL, Abteilung Wasserbau",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Kanton Zürich, Baudirektion, AWEL, Abt. Wasserbau (ZH)",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Kanton Zürich, Baudirektion, AWEL, Abteilung Wasserbau (ZH)",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "9f4ec4ed-ba84-5fce-ae8b-9a5ec34143c1",
+   "labels": [
+    {
+     "label": "Personalverband des Bundes",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parl_access_register",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Personalverband des Bundes PVB",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "internet_archive",
+    "parl_access_register",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "aa3bc647-fc4b-5318-b0a8-1caf9a97900b",
+   "labels": [
+    {
+     "label": "Gersag Krantechnik AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Gersag Krantechnik GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "ffe04b95-12cd-5108-9566-c29b9ca10c3f",
+   "labels": [
+    {
+     "label": "Schweizerischer Städteverband",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "internet_archive",
+      "parl_access_register",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Schweizerischer Städteverband Monbijoustrasse 8",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "internet_archive",
+    "parl_access_register",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c460642a-03d1-5bb0-9721-0360250dae81",
+   "labels": [
+    {
+     "label": "Detecon (Schweiz) AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Detecon (Schweiz) AG Consulting",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "7ad281c2-da7e-5c83-8fc2-d0d8c64d00cf",
+   "labels": [
+    {
+     "label": "Schweizerischer Verband für Weiterbildung (SVEB)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Schweizerischer Verband für Weiterbildung SVEB",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "74a76e67-9772-5a43-9ee9-e65259dad90e",
+   "labels": [
+    {
+     "label": "Vereinigung Schweizer Kartoffelproduzenten",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance"
+     ]
+    },
+    {
+     "label": "Vereinigung Schweizerischer Kartoffelproduzenten",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "efk_donor"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c225ea52-0e26-5c9d-bdd4-dff270712ef1",
+   "labels": [
+    {
+     "label": "ABA Bautec AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "ABA Bautec AG Bauunternehmung",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "4359b854-8b83-5f70-99ae-368c758e472c",
+   "labels": [
+    {
+     "label": "Hunziker, Zarn & Partner AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Zarn & Partner AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "78eb9c4e-76a8-5fca-942c-d0725340393d",
+   "labels": [
+    {
+     "label": "PRO VELO Suisse",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Pro Velo Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Pro Velo Schweiz Suisse Svizzera",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "efk_donor",
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "efk_political_finance",
+    "fedlex",
+    "internet_archive",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c6d5c468-5384-587d-9fc4-a0bc9b5f0962",
+   "labels": [
+    {
+     "label": "Familie Haldimann Stiftung",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Haldimann Stiftung",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "0080cafc-6592-5aaa-a999-adbf0ae536a2",
+   "labels": [
+    {
+     "label": "MP Multipack AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "MP Multipack AG Papier- u. Plastikverpackungen",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "ad3f865e-a461-5dec-8d77-32356da2a1c1",
+   "labels": [
+    {
+     "label": "Bezirksturnverband Sissach",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Präsident Bezirksturnverband Sissach",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "5649f0d6-d50b-5582-8664-86b2ca2e0ddd",
+   "labels": [
+    {
+     "label": "Sicherheitsfonds BVG",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers",
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Sicherheitsfonds BVG Fonds de garantie LPP Fondo di",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Sicherheitsfonds BVG, Bern",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers",
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "consultation_respondent",
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c6c8b14b-43b6-50ba-ba68-ac766f25fa80",
+   "labels": [
+    {
+     "label": "Hospiz Zentralschweiz, Luzern",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Stiftung Hospiz Zentralschweiz",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Stiftung Hospiz Zentralschweiz, Luzern",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "86fee281-a96e-5d45-ae33-65883c03a854",
+   "labels": [
+    {
+     "label": "Schweizer Berufsverband der Pflegefachfrauen/männer SBK",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Schweizerischer Berufsverband Pflegefachfrauen und -männer",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parl_access_register"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "internet_archive",
+    "parl_access_register"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "51c42e15-6c9f-51fe-86d0-fb88e6f1e9c9",
+   "labels": [
+    {
+     "label": "Leu & Helfenstein AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Leu & Helfenstein AG Schiessanlagen u. Nutzfahrzeuge",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "a77dd716-f444-5431-90dd-08c8b1c41a5d",
+   "labels": [
+    {
+     "label": "Hirslanden AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Hirslanden AG, Corporate Office (ZH)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "e3fa4446-3883-55d1-8058-b38533b40e2d",
+   "labels": [
+    {
+     "label": "POWERLOOP Schweizer Fachverband",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "POWERLOOP Schweizerischer Fachverband, Zürich",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Powerloop",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Powerloop Schweizer Fachverband",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "consultation_respondent",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "35d63184-e819-5157-9908-0665f6e79695",
+   "labels": [
+    {
+     "label": "Soliday Stiftung Aargau",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Soliday Stiftung Aargau Suhr",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "312fd0a2-6968-5ca8-bd75-a08739fdd7d3",
+   "labels": [
+    {
+     "label": "Planungsdachverband Region Zürich und Umgebung",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "RZU / Planungsdachverband Region Zürich und Umgebung",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "1e1c0e91-8770-51db-bd53-cca9e9d63ebb",
+   "labels": [
+    {
+     "label": "Zindel + Co. AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Zindel + Co. AG Maienfeld",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "e8572765-0ba3-56db-9692-18a6b1c6818e",
+   "labels": [
+    {
+     "label": "BVB Basler Verkehrs-Betriebe",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Basler Verkehrs-Betriebe (BVB) (BS)",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee"
+   ],
+   "source_ids": [
+    "fedlex",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "8e4bf063-433d-5a4c-b1a7-82784818d015",
+   "labels": [
+    {
+     "label": "Association Suisse pour Systèmes de Qualité et de Management",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Association Suisse pour Systèmes de Qualité et de Management SQS",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "46ec3ff0-0daf-5fa6-8b12-c2a1a6f36712",
+   "labels": [
+    {
+     "label": "AEROSUISSE",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Aerosuisse",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Aerosuisse (Dachverband der schweizerischen",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Aerosuisse (Dachverband der schweizerischen Luftfahrt)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "e573f170-7a2c-5897-a246-4d4d07a00ab0",
+   "labels": [
+    {
+     "label": "Baugeologie und Geo-Bau-Labor AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "LABOR",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "parliament_odata",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "ed49548a-7825-5651-9d5d-d969035cfc8b",
+   "labels": [
+    {
+     "label": "Weita AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Weita AG Handelsgesellschaft",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "2197a9d8-4ac2-5554-b50c-d0105a02e99f",
+   "labels": [
+    {
+     "label": "Sunrise",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Sunrise GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "fedlex",
+      "simap"
+     ]
+    },
+    {
+     "label": "Sunrise UPC GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c0d89645-0770-5faa-a70e-bf1877f7ee68",
+   "labels": [
+    {
+     "label": "ALMAT AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Almat AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Almat AG Notlicht + Notstrom",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "f20817b8-d61f-5d13-a3ec-2d20d939ddcf",
+   "labels": [
+    {
+     "label": "OIKEN SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "OIKEN SA (VS)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Oiken SA (VS)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Sogaval SA, société gérée par OIKEN SA (VS)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "6dbf6cc1-d554-5c93-85c9-cc8d3e28d631",
+   "labels": [
+    {
+     "label": "Greenpeace",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive"
+     ]
+    },
+    {
+     "label": "Greenpeace Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Greenpeace Schweiz Hauptsitz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "consultation_respondent",
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "fedlex",
+    "internet_archive",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "6716102f-ca25-57e7-a70b-8d772eb4d9e9",
+   "labels": [
+    {
+     "label": "Netzwerk Kulturerbe Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Netzwerk Kulturerbe Schweiz; Réseau suisse pour le patrimoine culturel; Rete svizzera per il patrimonio culturale",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b0487102-36fb-50dd-8b82-cbd52c576037",
+   "labels": [
+    {
+     "label": "Fondation pour le Théâtre du Jura",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Théatre du Jura",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "91bbfef4-eee2-5499-b60e-eca537aab6a1",
+   "labels": [
+    {
+     "label": "Airproduct AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Airproduct AG, Oberwil-Lieli",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "28356af0-ea67-5390-8ecf-6139cba85332",
+   "labels": [
+    {
+     "label": "GastroSuisse",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive",
+      "lobbywatch",
+      "parl_access_register",
+      "parl_groups_register",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "GastroSuisse Blumenfeldstrasse 20",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "GastroSuisse, Zürich",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Gastrosuisse",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive",
+      "lobbywatch",
+      "parl_access_register",
+      "parl_groups_register",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "fedlex",
+    "internet_archive",
+    "lobbywatch",
+    "parl_access_register",
+    "parl_groups_register",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "3e73ca51-2228-576f-906e-74c44bb574d4",
+   "labels": [
+    {
+     "label": "Constructions Métalliques Schnetzler S.A",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Constructions Métalliques Schnetzler S.A.",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b888041b-360a-5502-9354-8cc6a68e4a49",
+   "labels": [
+    {
+     "label": "ProCinema",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "ProCinema, Schweizerischer Verband für Kino und Filmverleih",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": "zefix/UID=CHE-110.187.691",
+   "id": "c1b0db36-37ad-58f7-9c01-2e5789a81640",
+   "labels": [
+    {
+     "label": "Sterbekasse Verband Kantonspolizei Thurgau",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Verband Kantonspolizei Thurgau",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "4eb6cade-93ee-5f7d-993c-5ede6d12815f",
+   "labels": [
+    {
+     "label": "Genossenschaft Elektra",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "Genossenschaft Elektra Birseck (EBM), Münchenstein",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Verwaltungsrat, EBM (Genossenschaft Elektra Birseck), Münchenstein",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "cantonal_interest_registers",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "e1fe4e6f-93d0-5fd0-a828-535ce830c2bd",
+   "labels": [
+    {
+     "label": "Gemeinde Erlenbach mit Schule Erlenbach (Enerpeak AG, Geschäftsbereich Licht) (ZH)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "enerpeak ag",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "561a8f3f-74a6-541f-83a7-48040de1dbe5",
+   "labels": [
+    {
+     "label": "MATURI E SAMPIETRO SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Maturi e Sampietro SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Sampietro SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b32ec28b-2371-5566-8cf9-f79a257bfa38",
+   "labels": [
+    {
+     "label": "Jobtimal, Bern",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "jobtimal.ch",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "jobtimal.ch c/o Kompetenzzentrum Arbeit KA",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "8961f8b9-3691-5b6b-8869-0549f3659a76",
+   "labels": [
+    {
+     "label": "Schweizer Stiftung Pro Aero, Zürich",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Schweizer Stiftung Pro Aero; Fondation suisse PRO AERO; Fondazione svizzera PRO AERO",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "1dc7c818-5d79-5660-aaba-89619e9536ba",
+   "labels": [
+    {
+     "label": "Stiftung Winterhilfe Zug",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Winterhilfe Zug",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "a8411db6-887f-583e-b8e4-8ff239208016",
+   "labels": [
+    {
+     "label": "SVIT CH, Dachverband",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    },
+    {
+     "label": "SVIT Romandie",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex"
+     ]
+    },
+    {
+     "label": "SVIT Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "SVIT Schweiz, Zürich",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "efk_political_finance",
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b64075be-60c8-5131-bf39-2efe851c95fa",
+   "labels": [
+    {
+     "label": "COMPAGNIE DU CHEMIN DE FER MONTREUX OBERLAND BERNOIS SA (VD)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Compagnie du Chemin de fer Montreux Oberland bernois SA (Perennial SA) (VD)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Compagnie du Chemin de fer Montreux Oberland bernois SA (VD)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Compagnie du Chemin de fer Montreux Oberland bernois SA; Compagnie du Chemin de fer Montreux Oberland bernois SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "af343a24-6394-5583-935c-8386cbc3d451",
+   "labels": [
+    {
+     "label": "Lilith",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Lilith Zentrum für Frauen und Kinder",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "d922b8f1-1e9d-5e29-acb5-866cabc1a00e",
+   "labels": [
+    {
+     "label": "Médecins de famille Suisse – Association des médecins de",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Médecins de famille suisse",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "internet_archive"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "343fe41f-e1aa-57d2-bb5b-1b0270181c46",
+   "labels": [
+    {
+     "label": "ECAP - Etablissement Cantonal d'Assurance et de Prévention (Hymexia Sàrl) (NE)",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Etablissement Cantonal d'Assurance et de Prévention - ECAP (Hymexia Sàrl) (NE)",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Établissement cantonal d'assurance et de prévention (ecap),",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee"
+   ],
+   "source_ids": [
+    "fedlex",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "f34aae10-8db9-5378-bafe-ce2c843ecf0a",
+   "labels": [
+    {
+     "label": "Alpinfra, Bern",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "alpinfra, Hilfe für Berggemeinden; Aide aux communes de montagne",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "7cdbbd3d-e134-58ea-af32-b8b7c157e701",
+   "labels": [
+    {
+     "label": "Gemeinde Flims (SKK Landschaftsarchitekten AG) (GR)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Landschaftsarchitekten AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "SKK Landschaftsarchitekten AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "74c7be03-6dba-5345-9e15-051c2034ec7c",
+   "labels": [
+    {
+     "label": "ROSENTHALER + PARTNER AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "ROSENTHALER + PARTNER AG Management u. Informatik",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "ROSENTHALER + PARTNER AG Management und Informatik",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Rosenthaler + Partner AG Management und Informatik",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "43c8da89-65cd-50df-b943-ae56c14d72ff",
+   "labels": [
+    {
+     "label": "Genossenschaft Faire Milch Säuliamt",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Genossenschaft Faire Milch Säuliamt, Bonstetten",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "5a1f9734-f05e-525b-82ec-5523a8436ece",
+   "labels": [
+    {
+     "label": "SPITEX BASEL, Stiftung für Hilfe und Pflege zu Hause",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "cantonal_interest_registers",
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Spitex Basel",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Spitex Basel, Stiftung für Hilfe und Pflege zu Hause, Basel",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "cantonal_interest_registers",
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b665b1fb-da42-541f-acfd-674c7ad40963",
+   "labels": [
+    {
+     "label": "Alpuriget SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Alpuriget Sagl",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "157e4b7e-95de-5980-97f3-755b833412d9",
+   "labels": [
+    {
+     "label": "La Trasporti Pubblici Luganesi SA (TPL) (TI)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "TPL Trasporti Pubblici Luganesi SA (TPL)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee"
+   ],
+   "source_ids": [
+    "fedlex",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "ce6f5991-f921-5a5f-bea9-03c0c7892024",
+   "labels": [
+    {
+     "label": "Schweizerische Gesellschaft für Kinderchirurgie",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Schweizerische Gesellschaft für Kinderchirurgie; Sociéte Suisse de Chirurgie Pédiatrique; Società svizzera di chirurgia pediatrica",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "bd4d2dad-c808-5b54-a45a-2b0b3378700e",
+   "labels": [
+    {
+     "label": "Fondation Terre des hommes",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Terre des hommes  Fondation",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    },
+    {
+     "label": "terre des hommes Schweiz, Basel",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "cantonal_interest_registers",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "47ff35f2-ad26-54e4-85ac-2f4df959bf86",
+   "labels": [
+    {
+     "label": "GELIKO Schweizerische Gesundheitsligen-Konferenz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Geliko - Schweizerische Gesundheitsligen-Konferenz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Schweizerische Gesundheitsligen-Konferenz",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Schweizerische Gesundheitsligen-Konferenz (GELIKO)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Schweizerische Gesundheitsligen-Konferenz GELIKO",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "0a6edc39-7bea-5e59-9bdb-030c2f6f27ec",
+   "labels": [
+    {
+     "label": "Verein ecobau",
+     "legal_forms": [
+      "verein"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "ecobau",
+     "legal_forms": [],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "2f47137e-0a1e-588b-b8a6-2d2327e2bfff",
+   "labels": [
+    {
+     "label": "Lido F&B SA, Locarno",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Lido-F&B SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "675fe556-5f1f-576b-a760-4ebdac6e521e",
+   "labels": [
+    {
+     "label": "Aviationsuisse",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Aviationsuisse, Männedorf",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "fedlex",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "c8c02075-e272-5528-b556-c75dd40972d4",
+   "labels": [
+    {
+     "label": "FD - Stiftung Wohnungen für kinderreiche Familien (SWkF) (ZH)",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Stiftung Wohnungen für kinderreiche Familien (SWkF)",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "896279e0-089a-57eb-aab3-778ecf603636",
+   "labels": [
+    {
+     "label": "Commerce Suisse",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "itp commerce ag",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "b1fcd5a0-65e8-5a0d-85f6-671105aae9de",
+   "labels": [
+    {
+     "label": "Gruner AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Gruner Holding AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Gruner SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Gruner Schweiz AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "lobbywatch",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "4d090476-efb9-5b4a-86b9-8768ead69846",
+   "labels": [
+    {
+     "label": "Laurent Membrez S.A.",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Laurent Membrez SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Membrez Laurent SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "77b312c8-2f5b-51c5-a955-c5a342b6653c",
+   "labels": [
+    {
+     "label": "EMS-CHEMIE HOLDING AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "EMS-CHEMIE HOLDING AG, Domat/Ems",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "895d0310-aa6c-545f-a368-dc766fcb5740",
+   "labels": [
+    {
+     "label": "Bildungsorganisation savoirsuisse",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive"
+     ]
+    },
+    {
+     "label": "savoirsuisse",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "internet_archive",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "acdb2b88-fd30-5e0d-87d5-78b9bc5416ef",
+   "labels": [
+    {
+     "label": "Bürgergemeinderat Basel",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    },
+    {
+     "label": "Bürgergemeinderat Basel-Stadt",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    },
+    {
+     "label": "Bürgergemeinderat der Stadt Basel",
+     "legal_forms": [],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Büro Bürgergemeinderat Basel",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "cantonal_interest_registers",
+    "lobbywatch"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "d9dc5192-1457-51e7-ba9f-c148879516cf",
+   "labels": [
+    {
+     "label": "EFTEC AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "EFTEC AG, Romanshorn",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "fuzzy"
+  },
+  {
+   "anchor": null,
+   "id": "60d198be-b6e2-50c2-a537-4c3a66ee722f",
+   "labels": [
+    {
+     "label": "Ascom Solutions AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "045b9caf-c088-51f2-ac80-5f4215e0c3c9",
+   "labels": [
+    {
+     "label": "Transports Publics Neuchâtelois (NE)",
+     "legal_forms": [],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Transports Publics Neuchâtelois (transN)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Transports Publics Neuchâtelois SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Transports Publics Neuchâtelois SA (NE)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex",
+    "parliament_odata",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "fecc9e12-4f69-511d-9988-8244ec2e1948",
+   "labels": [
+    {
+     "label": "Allbau Kläsi GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "752764dc-9588-566d-98eb-a299a78d79b5",
+   "labels": [
+    {
+     "label": "von Büren Schreinerei AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "9e2359a0-1a68-545e-84e6-d58b0b73c68c",
+   "labels": [
+    {
+     "label": "CROSSINVEST SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Crossinvest SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "14d84957-2e4d-5b65-967d-80bdf7acb86d",
+   "labels": [
+    {
+     "label": "Präsident Junge Mitte Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parl_access_register"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "internet_archive",
+    "parl_access_register"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "75b05638-9655-59b3-bf10-15a1aa756300",
+   "labels": [
+    {
+     "label": "Kraftwerke Oberhasli AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Kraftwerke Oberhasli AG (BE)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "0cf47bc6-c069-5e91-acc6-9ede5b193f2e",
+   "labels": [
+    {
+     "label": "Ellenbroek Hugentobler AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "80a6aa52-6f56-5621-b1d7-b61cc6b762ed",
+   "labels": [
+    {
+     "label": "Sprecher Security GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "fedlex",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "b0da8671-da61-55c1-8981-d463b3993976",
+   "labels": [
+    {
+     "label": "National Protection Service 24 AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "b6150d4b-987c-5221-838f-a130530c81f6",
+   "labels": [
+    {
+     "label": "Brasser Kälte AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "bcb13e68-cf11-5899-81b4-68cf83283913",
+   "labels": [
+    {
+     "label": "Techdata AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Techdata AG (BE)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    },
+    {
+     "label": "Techdata SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Techdata SA (VD)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "255ac128-e60f-572e-a5e7-cec3ac0fdabf",
+   "labels": [
+    {
+     "label": "ZIEGLER AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Ziegler AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "b61a9d36-ebdb-5b3f-bd63-40941f517225",
+   "labels": [
+    {
+     "label": "Suter Entfeuchtungstechnik AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "9cacd872-783f-5d10-a406-a1073e34882a",
+   "labels": [
+    {
+     "label": "Comdat Datasystems AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "94bc17c1-5dc3-5d0c-8150-a65a93fd16d7",
+   "labels": [
+    {
+     "label": "Switzerland Cheese Marketing AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "fedlex",
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "f7176e37-59b6-5d68-9826-7d19f2ee0ce3",
+   "labels": [
+    {
+     "label": "Cuénod et Payot Chablais SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "bffa1f82-5e90-5f66-a14e-797de2d46426",
+   "labels": [
+    {
+     "label": "Baumgartner Kühlanlagen AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "65f4eff9-7fa2-515a-9504-b28349eb0702",
+   "labels": [
+    {
+     "label": "Gen Suisse - Schweizerische Stiftung für Gentechnik",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Gen Suisse, Schweizerische Stiftung für Gentechnik, Bern",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "c895cb92-f5d1-5759-b4ab-184b1522aca7",
+   "labels": [
+    {
+     "label": "hmb partners AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "03657944-6802-5092-9ee9-e69e6d9e7002",
+   "labels": [
+    {
+     "label": "bossinfo.ch AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "4cef2b5d-2bfb-509a-90f8-58af0c08c8e1",
+   "labels": [
+    {
+     "label": "ECOVALBOIS SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Ecovalbois SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "11669b3f-6cc5-5190-9e02-4ef78d2d37bb",
+   "labels": [
+    {
+     "label": "KMU- und Gewerbeverband Kanton Zürich",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "KMU-und Gewerbeverband Kanton Zürich",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "96c08451-485e-5928-9de9-e559c54160ed",
+   "labels": [
+    {
+     "label": "Chech AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Chech AG, Appenzell",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "348b3ac6-cfa0-58f3-92bf-d44bb97e2871",
+   "labels": [
+    {
+     "label": "Infralab SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "5c423d2a-b871-5bed-985d-88a5bf1a3e17",
+   "labels": [
+    {
+     "label": "EFTEC Europe Holding AG, Zug",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "Eftec Europe Holding AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "5227501d-a5c5-5d7c-83fb-bd2711129217",
+   "labels": [
+    {
+     "label": "Aids-Hilfe Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "cantonal_interest_registers",
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Aids-Hilfe Schweiz, Zürich",
+     "legal_forms": [],
+     "sources": [
+      "cantonal_interest_registers",
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_respondent",
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "cantonal_interest_registers",
+    "fedlex"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "bc8b0b20-57d8-5bb6-b93c-19730c0823e2",
+   "labels": [
+    {
+     "label": "Generalsekretär Groupe Mutuel",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parl_access_register"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "internet_archive",
+    "parl_access_register"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "f808f189-27a7-5b19-896d-23f1bf6b8b8c",
+   "labels": [
+    {
+     "label": "Grichting & Valterio Electro SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "0ebae1a1-8efc-5842-9da1-70cbd14cf4fd",
+   "labels": [
+    {
+     "label": "PROBUS BERATEN PROJEKTIEREN BAUEN GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "314544d0-3e52-569a-bfa4-e019d02ecc6f",
+   "labels": [
+    {
+     "label": "Marti Bauunternehmung AG Luzern",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "f416578a-6a88-5d08-94e6-c0eed243633b",
+   "labels": [
+    {
+     "label": "GVH Tramelan S.A.",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "GVH Tramelan SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "e7b18619-a281-551a-beea-6969c749a7d6",
+   "labels": [
+    {
+     "label": "Schweizerzeit-Stiftung",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "4aa49a7c-91dc-5535-afcd-ef573a4f732c",
+   "labels": [
+    {
+     "label": "Hydrojet AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "c7b75144-d33d-5ffd-a383-b4757f82face",
+   "labels": [
+    {
+     "label": "EnKom AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "fedlex",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee"
+   ],
+   "source_ids": [
+    "fedlex",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "b2621421-9def-562c-899b-454bd98bda56",
+   "labels": [
+    {
+     "label": "Müpa AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "5e5c1e4e-fcb0-5224-897b-5c83ae9419c7",
+   "labels": [
+    {
+     "label": "Marti AG Solothurn",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "839e7d26-826b-5c48-ace2-73356a3e761b",
+   "labels": [
+    {
+     "label": "Verkehrsbetriebe Luzern AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "fedlex"
+     ]
+    },
+    {
+     "label": "Verkehrsbetriebe Luzern AG (LU)",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee"
+   ],
+   "source_ids": [
+    "fedlex",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "70749423-4ded-593b-86c8-59825e153d06",
+   "labels": [
+    {
+     "label": "STUTZ AG Bauunternehmung",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Stutz AG Bauunternehmung",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "2cca4be3-4783-5581-920d-2b3acd5915c3",
+   "labels": [
+    {
+     "label": "Travaux spéciaux Biollay S.A.",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "Travaux spéciaux Biollay SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "2bac780f-6229-5921-9991-753f0fe4722b",
+   "labels": [
+    {
+     "label": "Koelliker Büroautomation AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "1d28dc14-3436-5c2d-8b22-929028ae6834",
+   "labels": [
+    {
+     "label": "Hockey Club Lugano SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Hockey Club Lugano SA, Lugano",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "5a1f3371-5d23-52ab-9ece-f47c41acd031",
+   "labels": [
+    {
+     "label": "Karl Geiges AG Tiefbauunternehmungen",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "396f8678-ed98-50c3-8310-6caa83bb7e7b",
+   "labels": [
+    {
+     "label": "Transgourmet Schweiz AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "9834b756-3aae-5f2c-9188-9c4423f7d242",
+   "labels": [
+    {
+     "label": "SW!SS REHA",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "efk_donor"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "fedlex"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "d7b19cdb-c700-5194-a739-b7d6b6e3e216",
+   "labels": [
+    {
+     "label": "RVK Rück AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "RVK Rück AG, Luzern",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "931a2769-ab51-5601-8dc7-7276f8d2be03",
+   "labels": [
+    {
+     "label": "B & L Valsangiacomo SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "eae15ec1-3df0-572a-a217-6f73712146a2",
+   "labels": [
+    {
+     "label": "Amberg Engineering AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "35cda318-e307-5baf-ac50-4497d2cbe8e5",
+   "labels": [
+    {
+     "label": "Bewegung Courage Civil",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "lobbywatch"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "9dba0e11-2d1d-541b-b10c-bf39657172e8",
+   "labels": [
+    {
+     "label": "Intep Integrale Planung GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "6dbb2711-33f0-5925-987e-0e5382bbb17f",
+   "labels": [
+    {
+     "label": "MIDUCA SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "parliament_odata",
+      "simap"
+     ]
+    },
+    {
+     "label": "Miduca AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "fedlex",
+      "lobbywatch",
+      "parliament_odata",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "d9d2e0b8-92e9-55c5-ae46-c269b40a746a",
+   "labels": [
+    {
+     "label": "Schweizer Heimatschutz",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive"
+     ]
+    },
+    {
+     "label": "Schweizer Heimatschutz (SHS)",
+     "legal_forms": [],
+     "sources": [
+      "efk_political_finance",
+      "fedlex",
+      "internet_archive"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "efk_donor",
+    "interest_register"
+   ],
+   "source_ids": [
+    "efk_political_finance",
+    "fedlex",
+    "internet_archive"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "91c56c2f-9a41-53ed-bab4-ae67ba5a3d75",
+   "labels": [
+    {
+     "label": "Gasser + Bertschy Elektro AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "06fb5c58-5d6c-50f5-9638-a0582b44d14d",
+   "labels": [
+    {
+     "label": "Druckerei Odermatt AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "e5607ad1-85ea-593f-8eb1-610a6ef028d7",
+   "labels": [
+    {
+     "label": "Kultur-Stiftung Basel H. Geiger",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Kultur-Stiftung Basel H. Geiger, Basel",
+     "legal_forms": [
+      "stiftung"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "114bce4a-b22b-51cf-97ba-8515e8bb9fe2",
+   "labels": [
+    {
+     "label": "ACE information technology AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "ACE information technology ag",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "bbbe8e44-56be-503a-919b-c7110d5da055",
+   "labels": [
+    {
+     "label": "IFEC Ingegneria SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    },
+    {
+     "label": "IFEC ingegneria SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "d2f29a10-f1bb-5558-ae4b-eeb5b86bc219",
+   "labels": [
+    {
+     "label": "Adecco Ressources Humaines SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "dcf45ee0-2a93-5191-876b-aa1501e101d2",
+   "labels": [
+    {
+     "label": "Genossenschaft Migros Ostschweiz",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "b8c1ac99-2f17-556c-89d4-216530058340",
+   "labels": [
+    {
+     "label": "SWISSLEX - Schweizerische Juristische Datenbank AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "840edd7d-3f02-543d-a587-f846dae706b8",
+   "labels": [
+    {
+     "label": "Leiter Politik EIT.swiss",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parl_access_register"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "internet_archive",
+    "parl_access_register"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "933a80e8-788c-5b2d-b066-5bbb4dd80769",
+   "labels": [
+    {
+     "label": "REJ Holding AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "e0f2b95e-b6b6-52bc-a48c-5c17f8366971",
+   "labels": [
+    {
+     "label": "HERZOG Bau und Holzbau AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "dfeb397d-babb-5fcc-a9fa-a0f2900392a0",
+   "labels": [
+    {
+     "label": "Schneider Stahlbau AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "f2feccb3-2fab-5fd4-bd82-49a84a44b777",
+   "labels": [
+    {
+     "label": "Société coopérative de la Fromagerie du Pied du Jura",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    },
+    {
+     "label": "société coopérative de la fromagerie du Pied du Jura",
+     "legal_forms": [
+      "genossenschaft"
+     ],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "15989e88-53ca-5a22-8adf-edd5e355afee",
+   "labels": [
+    {
+     "label": "Panorama Chälenmattli AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Panorama Chälenmattli AG, Stans",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "a4299308-dfe9-5ecf-b930-03cac19ab3f7",
+   "labels": [
+    {
+     "label": "Geobrugg AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "592b2f36-af3f-5447-a45a-05ffaf8d5d99",
+   "labels": [
+    {
+     "label": "Weissgrund Kommunikation AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "6c953ab1-cd7a-51c8-bd8f-0e8162c5bd06",
+   "labels": [
+    {
+     "label": "SECURIX AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "4d06b5ad-efb0-590f-8a4e-0d1e32f1df32",
+   "labels": [
+    {
+     "label": "Biofluels Schweiz",
+     "legal_forms": [],
+     "sources": [
+      "internet_archive",
+      "parl_access_register"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "internet_archive",
+    "parl_access_register"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "75b1139c-307c-5232-a8ab-5715ae480136",
+   "labels": [
+    {
+     "label": "ConCordis GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "ConCordis GmbH, Winterthur",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "53148511-484f-5105-977e-2cfb77b6b6b2",
+   "labels": [
+    {
+     "label": "Hof Weissbad AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "f3a28db4-0a79-563a-a449-49719bdf428e",
+   "labels": [
+    {
+     "label": "IG Energiegase",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch",
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "61a11ebd-db8a-5f2c-99f5-8324c088d2b3",
+   "labels": [
+    {
+     "label": "Cereghetti-edile SA",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "7e7bdc6e-4143-56fc-83e0-3a226114f732",
+   "labels": [
+    {
+     "label": "Akademie der Naturwissenschaften Schweiz SCNAT",
+     "legal_forms": [],
+     "sources": [
+      "bkb_procurement",
+      "fedlex"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "fedlex"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "6521f443-6f95-5c38-92a2-ce1bf9b3f330",
+   "labels": [
+    {
+     "label": "Contrec AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "91bd8238-0067-562a-8450-b8441e8d4097",
+   "labels": [
+    {
+     "label": "Vereinigung Schweizerischer Unternehmensjuristen",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Vereinigung Schweizerischer Unternehmensjuristen (VSUJ)",
+     "legal_forms": [],
+     "sources": [
+      "fedlex",
+      "lobbywatch"
+     ]
+    }
+   ],
+   "roles": [
+    "consultation_invitee",
+    "interest_register"
+   ],
+   "source_ids": [
+    "fedlex",
+    "lobbywatch"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "a7237c6e-fbb0-5371-a9d1-1319eda4f421",
+   "labels": [
+    {
+     "label": "Bedag Solutions AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "d28ba4c8-6b75-573d-930e-5ea9860bcbdb",
+   "labels": [
+    {
+     "label": "Optinovum GmbH",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "lobbywatch"
+     ]
+    },
+    {
+     "label": "Optinovum GmbH, Bern",
+     "legal_forms": [
+      "gmbh"
+     ],
+     "sources": [
+      "parliament_odata"
+     ]
+    }
+   ],
+   "roles": [
+    "interest_register"
+   ],
+   "source_ids": [
+    "lobbywatch",
+    "parliament_odata"
+   ],
+   "tier": "exact"
+  },
+  {
+   "anchor": null,
+   "id": "37688b9e-5a91-5b65-b84e-da1b6f4bf814",
+   "labels": [
+    {
+     "label": "Elektro Hunziker AG",
+     "legal_forms": [
+      "ag"
+     ],
+     "sources": [
+      "bkb_procurement",
+      "simap"
+     ]
+    }
+   ],
+   "roles": [
+    "procurement_supplier"
+   ],
+   "source_ids": [
+    "bkb_procurement",
+    "simap"
+   ],
+   "tier": "exact"
+  }
+ ],
+ "dropped_person_like": {
+  "exact": 21,
+  "fuzzy": 3
+ },
+ "pool_after_person_filter": {
+  "exact": 2365,
+  "fuzzy": 1236
+ },
+ "seed": 20261202,
+ "targets": {
+  "exact": 80,
+  "fuzzy": 120
+ }
+}

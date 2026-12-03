@@ -1,0 +1,70 @@
+{
+ "schema": "evidence-layer/doc-provenance@1",
+ "generated_at": "2026-09-11T12:05:28.621Z",
+ "question": "Do official consultation documents carry authorship metadata pointing outside the federal administration?",
+ "result": "NEGATIVE for this sample. 150 substantive documents inspected, 100 carried an Author field, every one of them a natural person, and none resolved to an outside organisation. Producing software is uniformly ordinary office tooling (Word, Acrobat PDFMaker, a PDF conversion service). The technique works — the metadata is present and readable — but in this sample there is no visible external drafting provenance. Worth re-running on ordinance annexes and technical appendices, where outside drafting is likelier than in explanatory reports.",
+ "method": "pdfinfo over substantive consultation documents (explanatory reports, drafts, Ergebnisberichte). Author/Company values are kept only where they do NOT match a federal body AND look like an organisation rather than a natural person.",
+ "privacy_rule": "Author fields naming a natural person are counted but never published: a civil servant's name in a file property is not a matter of public interest and republishing it would be a privacy harm for no benefit.",
+ "coverage": {
+  "documents_inspected": 200,
+  "failed": 0,
+  "personal_names_suppressed": 121,
+  "flagged_external_organisation": 0
+ },
+ "caveats": [
+  "PDF metadata records the software and account that produced the file, which is often a conversion or publishing step rather than the drafting author. An external name is a lead to check, never proof of who wrote the text.",
+  "Many federal documents carry no Author field at all; absence proves nothing.",
+  "Federal-body detection is a keyword list and may miss unusual office names, so some federal authors could appear as external."
+ ],
+ "producing_software": [
+  {
+   "creator": "Microsoft® Word für Microsoft 365",
+   "documents": 53
+  },
+  {
+   "creator": "Microsoft Office Word",
+   "documents": 37
+  },
+  {
+   "creator": "Acrobat PDFMaker 24 für Word",
+   "documents": 26
+  },
+  {
+   "creator": "Muhimbi PDF Converter Services - www.muhimbi.com",
+   "documents": 21
+  },
+  {
+   "creator": "PDF24 Creator",
+   "documents": 11
+  },
+  {
+   "creator": "Microsoft® Word pour Microsoft 365",
+   "documents": 9
+  },
+  {
+   "creator": "Acrobat PDFMaker 26 für Word",
+   "documents": 6
+  },
+  {
+   "creator": "Acrobat PDFMaker 24 pour Word",
+   "documents": 5
+  },
+  {
+   "creator": "Microsoft® Word 2016-2024 (16.0.19929)",
+   "documents": 4
+  },
+  {
+   "creator": "Acrobat PDFMaker 25 für Word",
+   "documents": 3
+  },
+  {
+   "creator": "Acrobat PDFMaker 26 pour Word",
+   "documents": 3
+  },
+  {
+   "creator": "Microsoft® Word 2016-2024 (16.0.19231)",
+   "documents": 3
+  }
+ ],
+ "flagged": []
+}

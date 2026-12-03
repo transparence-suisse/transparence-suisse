@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Concerns a person, or a security problem (private)
+    url: https://github.com/transparence-suisse/transparence-suisse/security/advisories/new
+    about: Anything about a natural person, and every security problem, goes here and not to a public issue.

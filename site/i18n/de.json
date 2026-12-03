@@ -1,0 +1,1206 @@
+{
+ "0021b429bc244386": {
+  "src": "Transferausgaben also contain shares of cantons in federal revenue, social-insurance contributions and contributions to own institutions; the proxy overstates subsidies by construction and is used for direction only.",
+  "de": "Die Transferausgaben enthalten auch Anteile der Kantone an Bundeseinnahmen, Sozialversicherungsbeiträge und Beiträge an eigene Institutionen; der Proxy überschätzt die Subventionen konstruktionsbedingt und wird nur für die Richtung verwendet."
+ },
+ "01982a84e4bcd012": {
+  "src": "Cross-source organisation links are a separate question (their precision has not been established) and are not part of this release.",
+  "de": "Quellenübergreifende Verknüpfungen von Organisationen sind eine eigene Frage (ihre Präzision ist nicht belegt) und nicht Teil dieser Veröffentlichung."
+ },
+ "02444d3e17f2fa95": {
+  "src": "a paid/unpaid flag on a declared mandate, and no amount",
+  "de": "ein Merkmal bezahlt/unbezahlt bei einem deklarierten Mandat, aber kein Betrag"
+ },
+ "0268dc8b1da4c000": {
+  "src": "Contracts with multi-year terms awarded once appear once; they do not count as repeats.",
+  "de": "Verträge mit mehrjähriger Laufzeit, die einmal vergeben wurden, erscheinen einmal; sie zählen nicht als Wiederholungen."
+ },
+ "02aa72dc11be3048": {
+  "src": "What: README lines that quote retracted sentences in order to refute them were marked with the rule opt-out marker, and the retired observatory workflow was removed. ",
+  "de": "Was: README-Zeilen, die zurückgezogene Sätze zitieren, um sie zu widerlegen, wurden mit der Opt-out-Markierung der Regel versehen, und der stillgelegte Observatory-Workflow wurde entfernt."
+ },
+ "04ae0de89f1a3842": {
+  "src": "Why: One fraction mixed cases for which re-finding could not be defined. The retraction ledger forbids the earlier wording.",
+  "de": "Warum: Ein einziger Bruch vermischte Fälle, für die Wiederfinden nicht definiert werden konnte. Das Rückzugsregister verbietet den früheren Wortlaut."
+ },
+ "04daf3e1d50c883c": {
+  "src": "Placebo values include round numbers (500k, 1M) which attract mass independent of procedure thresholds.",
+  "de": "Die Placebo-Werte enthalten runde Zahlen (500k, 1M), die unabhängig von Verfahrensschwellen Masse anziehen."
+ },
+ "066b6add789806a2": {
+  "src": "`data/measures/reform_attempts.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. No natural person named.",
+  "de": "`data/measures/reform_attempts.json`: Messumschlag (Schema measure/*@1): validiert, benennt die Behauptung, die er prüft, und enthält Vorbehalte sowie den Befehl zur Reproduktion. Keine natürliche Person wird genannt."
+ },
+ "0751172c77e1594d": {
+  "src": "Round-number budgets produce mass at and just under round thresholds without any procedural motive; placebo values partly control for this.",
+  "de": "Runde Budgets erzeugen Masse bei und knapp unter runden Schwellenwerten ohne jedes verfahrensbezogene Motiv; die Placebo-Werte kontrollieren dies teilweise."
+ },
+ "07575a374ac71547": {
+  "src": "Per notice (a lot counts as its own notice): share with procedure 'direct' by count and by CHF value (notices with a stated value only), per authority level and canton; share of direct awards whose free-text justification cites an article (the ground is not a structured field). Compared with the federal pooled share of direct awards (measurement of federal procurement). Cantons with fewer than 50 notices get no place in the quantile table. Deterministic.",
+  "de": "Je Meldung (ein Los zählt als eigene Meldung): Anteil mit dem Verfahren «direct» nach Anzahl und nach CHF-Wert (nur Meldungen mit angegebenem Wert), je Behördenebene und Kanton; Anteil der freihändigen Vergaben, deren Freitext-Begründung einen Artikel nennt (der Grund ist kein strukturiertes Feld). Verglichen mit dem gepoolten Anteil der freihändigen Vergaben des Bundes (Messung der Bundesvergaben). Kantone mit weniger als 50 Meldungen erhalten keinen Platz in der Quantiltabelle. Deterministisch."
+ },
+ "08392874f0b7d4a8": {
+  "src": "The archive and the platform count differently (archive: one record per notice, platform: one per lot) and the platform was rebuilt on 2024-07-01; shares are not joined across that break.",
+  "de": "Das Archiv und die Plattform zählen unterschiedlich (Archiv: ein Datensatz je Meldung, Plattform: einer je Los), und die Plattform wurde am 2024-07-01 neu gebaut; die Anteile werden über diesen Bruch nicht zusammengeführt."
+ },
+ "08bd7631a748d389": {
+  "src": "`data/measures/consultation_periods.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/consultation_periods.json`: Messdatei (Schema measure/*@1): validiert, nennt die Aussage, die sie prüft, und enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "08dba7d1ca2e3546": {
+  "src": "`COVERAGE.json`: Machine-readable counts per source, predicate, node type and cited document hash.",
+  "de": "`COVERAGE.json`: Maschinenlesbare Zählungen nach Quelle, Prädikat, Knotentyp und Hash des zitierten Dokuments."
+ },
+ "09a0f9fbed3b1ab3": {
+  "src": "Release is allowlist-only. Raw data and the local database never ship.",
+  "de": "Die Veröffentlichung erfolgt ausschliesslich über eine Allowlist. Rohdaten und die lokale Datenbank werden nie ausgeliefert."
+ },
+ "09a4a2f0ae3a2c51": {
+  "src": "Why: A person is named only on facts that two registers state outright, and a name match is not that.",
+  "de": "Warum: Eine Person wird nur auf Tatsachen hin genannt, die zwei Register ausdrücklich angeben, und eine Namensübereinstimmung ist keine solche."
+ },
+ "0a8962ad359c79d1": {
+  "src": "`procurement_direct_awards` (measure/procurement_direct_awards@1): sources bkb_procurement, fedlex; 1 claim(s) tested.",
+  "de": "`procurement_direct_awards` (measure/procurement_direct_awards@1): Quellen bkb_procurement, fedlex; 1 Behauptung(en) geprüft."
+ },
+ "0ad13e2ef01fb1fc": {
+  "src": "Retracted: 2026-09-09",
+  "de": "Zurückgezogen: 2026-09-09"
+ },
+ "0e7ca5bef1a2707b": {
+  "src": "By source file",
+  "de": "Nach Quelldatei"
+ },
+ "0ff16d3c6adbab40": {
+  "src": "The share is a count of a procedure type. Art. 21 BöB makes direct awards lawful for sole suppliers, follow-on contracts, urgency, no bids received and other grounds, and below the Anhang 4 values it is the normal procedure; the published list carries no exception ground. A high share therefore cannot be separated from lawful use, and units with many follow-on or single-source needs are expected to sit high. The base rate shows where a unit sits relative to peers, not whether any award was avoidable.",
+  "de": "Der Anteil ist eine Zählung eines Verfahrenstyps. Art. 21 BöB erlaubt freihändige Vergaben bei einzigen Anbietern, Folgeaufträgen, Dringlichkeit, ausgebliebenen Angeboten und anderen Gründen, und unter den Werten von Anhang 4 ist sie das normale Verfahren; die veröffentlichte Liste enthält keinen Ausnahmegrund. Ein hoher Anteil lässt sich daher nicht von rechtmässiger Anwendung trennen, und Stellen mit vielen Folgeaufträgen oder Einzelanbieter-Bedarfen dürften hoch liegen. Die Basisrate zeigt, wo eine Stelle im Vergleich zu anderen steht, nicht, ob eine Vergabe vermeidbar war."
+ },
+ "0ff7469b655278ab": {
+  "src": "Why it is false: Seven of the eleven were capability checks — the detector produced rows — or a sector-label match; two were marked found against case notes saying the case was outside the data. ",
+  "de": "Warum es falsch ist: Sieben der elf waren Funktionsprüfungen – der Detektor lieferte Zeilen – oder ein Treffer bei der Branchenbezeichnung; zwei wurden als gefunden markiert, obwohl die Fallnotizen besagten, der Fall liege ausserhalb der Daten."
+ },
+ "10cac68e0c5977c7": {
+  "src": "`data/measures/gap_mandate_income_bands.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_mandate_income_bands.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "10e9f1fa39aedf61": {
+  "src": "The list starts at CHF 50’000; windows below CHF 50’000 are not observable and counts in the windows around CHF 2 million and CHF 8.7 million are small, so intervals are wide.",
+  "de": "Die Liste beginnt bei CHF 50’000; Fenster unter CHF 50’000 sind nicht beobachtbar, und die Zahlen in den Fenstern um CHF 2 Millionen und CHF 8.7 Millionen sind klein, die Intervalle daher breit."
+ },
+ "1249be4762aab120": {
+  "src": "`kit/kantone.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/kantone.md`: Gemeinde-Kit: Vorlagen für Anfragen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für kommunale Vergaben (Beispiel mit erfundenen Daten)."
+ },
+ "1412581bef8ba50b": {
+  "src": "It checks the ledger against the harvested files, not the harvested files against the live registers; an error the harvest copied from a register is not detected here.",
+  "de": "Geprüft wird das Ledger gegen die erhobenen Dateien, nicht die erhobenen Dateien gegen die laufenden Register; ein Fehler, den die Erhebung aus einem Register übernommen hat, wird hier nicht erkannt."
+ },
+ "14e2259448aa7884": {
+  "src": "`data/harvest/cantonal_interests.json`: Cantonal parliamentarians' declared interests, from the cantons' open-data registers; cited by ledger observations.",
+  "de": "`data/harvest/cantonal_interests.json`: Deklarierte Interessenbindungen kantonaler Parlamentarierinnen und Parlamentarier, aus den Open-Data-Registern der Kantone; von Beobachtungen des Ledgers zitiert."
+ },
+ "150f502aead03f19": {
+  "src": "Retractions (from the retraction ledger)",
+  "de": "Rückzüge (aus dem Rückzugs-Ledger)"
+ },
+ "157e7ef7de8530a0": {
+  "src": "`data/measures/gap_member_shareholdings.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_member_shareholdings.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "15bc7bbbd865144c": {
+  "src": "`data/measures/gap_gifts_hospitality.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_gifts_hospitality.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "17192b4324406c3e": {
+  "src": "lobbywatch",
+  "de": "lobbywatch"
+ },
+ "173ab0f8158064c9": {
+  "src": "Observed unit-supplier pairs with direct awards in two or more years (1668) are 1.04x the all-federal shuffle mean (1604.8) and below the department-level shuffle mean (2157.2), which keeps each unit's direct-award count and the supplier popularity in its department. 3 of 200 all-federal and 200 of 200 department-level simulations reach or exceed the observed count. Repetition is what chance plus domain specialisation produce; it does not exceed that, so it cannot by itself show a relationship beyond ordinary continuity.",
+  "de": "Die beobachteten Paare aus Einheit und Lieferant mit freihändigen Vergaben in zwei oder mehr Jahren (1668) liegen beim 1,04-Fachen des Mittelwerts der bundesweiten Mischung (1604,8) und unter dem Mittelwert der Mischung auf Departementsebene (2157,2), die für jede Einheit die Zahl der freihändigen Vergaben und die Beliebtheit der Lieferanten im Departement beibehält. 3 von 200 bundesweiten und 200 von 200 Simulationen auf Departementsebene erreichen oder übertreffen die beobachtete Zahl. Die Wiederholung entspricht dem, was Zufall und fachliche Spezialisierung erzeugen; sie geht nicht darüber hinaus und kann daher für sich allein keine Beziehung belegen, die über gewöhnliche Kontinuität hinausgeht."
+ },
+ "18dcb56cbafa2159": {
+  "src": "Sources, licences and coverage",
+  "de": "Quellen, Lizenzen und Abdeckung"
+ },
+ "18f027747c025aff": {
+  "src": "Why it is false: Six prominent bodies ranking high is equally consistent with the ranking measuring organisational size; no size-matched controls were run, and the matching rule was revised four times with the result improving each time. ",
+  "de": "Warum es falsch ist: Dass sechs prominente Einrichtungen weit oben stehen, ist ebenso vereinbar damit, dass die Rangliste die Organisationsgrösse misst; es wurden keine grössengleichen Kontrollen durchgeführt, und die Zuordnungsregel wurde viermal überarbeitet, wobei sich das Ergebnis jedes Mal verbesserte."
+ },
+ "190ae51d574d7f01": {
+  "src": "The federal base is a different list (CHF 50’000 and above, central administration, 2021-2023).",
+  "de": "Die Bundesbasis ist eine andere Liste (ab CHF 50’000, zentrale Verwaltung, 2021-2023)."
+ },
+ "1c05302a2f38b5d4": {
+  "src": "Why it is false: The denominator holds two American cases and six Swiss cases naming no organisation, for which a name-based re-find is not defined. Reported per stratum instead. ",
+  "de": "Warum es falsch ist: Der Nenner enthält zwei amerikanische und sechs Schweizer Fälle ohne Organisationsnennung, für die ein namensbasiertes Wiederfinden nicht definiert ist. Stattdessen pro Stratum ausgewiesen."
+ },
+ "1c2068abd4e053a1": {
+  "src": "Relative 5% bins around threshold T (k=-6..5; k=-1 is [0.95T,T), k=0 is [T,1.05T)). Trend = log-linear OLS through log(count+0.5) in bins [-6, -5, -4, -3, -2, 1, 2, 3, 4, 5] (the two tested bins excluded), predicted into the two excluded bins. Effects = observed/expected - 1 per window and contrast = obs/exp below minus obs/exp above (mass shifted from above to below). Interval = percentile bootstrap, 500 resamples of contracts in the window, with a fixed random seed. Placebo = same statistic at non-threshold values.",
+  "de": "Relative 5%-Klassen um den Schwellenwert T (k=-6..5; k=-1 ist [0.95T,T), k=0 ist [T,1.05T)). Trend = log-linearer OLS durch log(count+0.5) in den Klassen [-6, -5, -4, -3, -2, 1, 2, 3, 4, 5] (die beiden getesteten Klassen ausgeschlossen), vorhergesagt in die beiden ausgeschlossenen Klassen. Effekte = beobachtet/erwartet - 1 je Fenster und Kontrast = beob./erw. darunter minus beob./erw. darüber (von oben nach unten verschobene Masse). Intervall = Perzentil-Bootstrap, 500 Ziehungen der Verträge im Fenster, mit festem Startwert der Zufallszahlen. Placebo = dieselbe Statistik bei Werten ohne Schwellenwert."
+ },
+ "1c4608349af07546": {
+  "src": "Sample: 300 observations drawn uniformly without replacement (fixed random seed, given in the command below) from 128’137 observations in the public ledger whose cited file has a checker. The draw sorts by observation id first, so it does not depend on file order.",
+  "de": "Stichprobe: 300 Beobachtungen, gleichverteilt ohne Zurücklegen gezogen (fester Zufallsstartwert, im Befehl unten angegeben) aus 128’137 Beobachtungen im öffentlichen Register, deren zitierte Datei eine Prüfroutine hat. Die Ziehung sortiert zuerst nach Beobachtungskennung und hängt daher nicht von der Reihenfolge in der Datei ab."
+ },
+ "1d7430f6bb3c7969": {
+  "src": "Why: Similarity scores on pairs of named persons amount to a ranking of persons, which the project does not publish.",
+  "de": "Warum: Ähnlichkeitswerte für Paare namentlich genannter Personen laufen auf eine Rangliste von Personen hinaus, die das Projekt nicht veröffentlicht."
+ },
+ "1ff01b98d7541012": {
+  "src": "What: README stated that 44.5% of consultation submissions are never mentioned outside the list of names. Replaced by 51.6% of respondents appearing only in a result report's list of names (48.4% discussed), on 1’595 comparable respondent slots, cantons excluded.",
+  "de": "Was: Das README hielt fest, dass 44.5% der Vernehmlassungsantworten ausserhalb der Namensliste nie erwähnt werden. Ersetzt durch 51.6% der Antwortenden, die nur in der Namensliste eines Ergebnisberichts erscheinen (48.4% werden behandelt), bei 1’595 vergleichbaren Antwortplätzen, ohne Kantone."
+ },
+ "208cbe23ce87aca2": {
+  "src": "Since 2009 federal subsidies rose by CHF 15 bn or 46 per cent, and their share of total federal spending rose from 56 to 59 per cent (2023: CHF 47.6 bn).",
+  "de": "Seit 2009 sind die Bundessubventionen um CHF 15 Mrd. oder 46 Prozent gestiegen, und ihr Anteil an den gesamten Bundesausgaben stieg von 56 auf 59 Prozent (2023: CHF 47.6 Mrd.)."
+ },
+ "20e69a66cdc4cb79": {
+  "src": "`subsidies_share_of_spending` (measure/subsidies_share_of_spending@1): sources efv_subsidies; 1 claim(s) tested.",
+  "de": "`subsidies_share_of_spending` (measure/subsidies_share_of_spending@1): Quellen efv_subsidies; 1 Behauptung(en) geprüft."
+ },
+ "22b8a9a082a51c5d": {
+  "src": "56 awarding units with >= 20 contracts (all contracts count, whether or not the supplier name is published)",
+  "de": "56 Vergabestellen mit mindestens 20 Verträgen (alle Verträge zählen, unabhängig davon, ob der Lieferantenname veröffentlicht ist)"
+ },
+ "23a43fd410ca4732": {
+  "src": "Federal contracts: suppliers carry no company identification number (UID), so supplier names are matched by their written form only. Where a supplier is a natural person or cannot be recognised as a legal entity, the contract carries no supplier name; the measurements give the number and share of such contracts.",
+  "de": "Bundesaufträge: Lieferanten tragen keine Unternehmens-Identifikationsnummer (UID); Lieferantennamen werden deshalb nur nach ihrer Schreibweise abgeglichen. Ist ein Lieferant eine natürliche Person oder lässt er sich nicht als juristische Person erkennen, trägt der Vertrag keinen Lieferantennamen; die Messungen nennen Zahl und Anteil solcher Verträge."
+ },
+ "254e8e22d5c863a8": {
+  "src": "Why: The project does not score or rank persons.",
+  "de": "Warum: Das Projekt bewertet und reiht keine Personen."
+ },
+ "25a63e52a98f6fda": {
+  "src": "outcome",
+  "de": "Ergebnis"
+ },
+ "25ae267a2bd1ecfc": {
+  "src": "A high direct-award share in cantonal and municipal procurement indicates that competition is being avoided.",
+  "de": "Ein hoher Anteil freihändiger Vergaben im kantonalen und kommunalen Beschaffungswesen zeigt an, dass der Wettbewerb vermieden wird."
+ },
+ "292ad3b95eef4b56": {
+  "src": "functions only. Art. 11 ParlG attaches to an office in a body, not to ownership",
+  "de": "nur Funktionen. Art. 11 ParlG knüpft an ein Amt in einem Organ an, nicht an Eigentum"
+ },
+ "29e0e3527418f490": {
+  "src": "`intercantonal_consultations` (measure/intercantonal_consultations@1): sources fedlex, intercantonal_conferences; 1 claim(s) tested.",
+  "de": "`intercantonal_consultations` (measure/intercantonal_consultations@1): Quellen fedlex, intercantonal_conferences; 1 Behauptung(en) geprüft."
+ },
+ "2acc7bf52bb36d6e": {
+  "src": "opendata.swiss: open use, attribution required",
+  "de": "opendata.swiss: offene Nutzung, Namensnennung erforderlich"
+ },
+ "2b2ea780af23b380": {
+  "src": "Why: The ratio is a per-sector median and was presented as one headline figure. The README now points to the pipeline page where it is reported per sector.",
+  "de": "Warum: Das Verhältnis ist ein Median pro Sektor und wurde als eine einzige Schlagzeilenzahl dargestellt. Das README verweist nun auf die Pipeline-Seite, wo es pro Sektor ausgewiesen wird."
+ },
+ "2d98fbf2ba2c5e06": {
+  "src": "The checkers read the harvested files directly and do not import the ingest adapters, so an ingest bug is not inherited.",
+  "de": "Die Prüfroutinen lesen die erhobenen Dateien direkt und importieren die Ingest-Adapter nicht, sodass ein Ingest-Fehler nicht übernommen wird."
+ },
+ "2f13f06d1f41f354": {
+  "src": "`LICENSE.md`: Licence of the bundle, required at the bundle root by the release gate.",
+  "de": "`LICENSE.md`: Lizenz des Pakets, von der Freigabeprüfung im Paket verlangt."
+ },
+ "2f86079d69e8f0ce": {
+  "src": "official publication (Art. 76b ff. BPR)",
+  "de": "amtliche Veröffentlichung (Art. 76b ff. BPR)"
+ },
+ "31d7270ac5fc85ca": {
+  "src": "Send the record (file and `source_record_id`, or the observation id from the ledger) and what the source says instead as an issue at https://github.com/transparence-suisse/transparence-suisse/issues. Confirmed errors are corrected in the next release and listed in `docs/CORRECTIONS.md` with the date and the reason. A person or organisation named in the data may ask for a record to be checked against its source at any time. Anything that concerns a natural person, and any security problem, goes to the private report form at https://github.com/transparence-suisse/transparence-suisse/security/advisories/new, not to a public issue.",
+  "de": "Senden Sie den Datensatz (Datei und `source_record_id` oder die Beobachtungs-ID aus dem Ledger) und die abweichende Angabe der Quelle als Issue an https://github.com/transparence-suisse/transparence-suisse/issues. Bestätigte Fehler werden in der nächsten Veröffentlichung korrigiert und mit Datum und Begründung in `docs/CORRECTIONS.md` aufgeführt. Eine in den Daten genannte Person oder Organisation kann jederzeit verlangen, dass ein Datensatz anhand seiner Quelle überprüft wird. Alles, was eine natürliche Person betrifft, und jedes Sicherheitsproblem gehört in das private Meldeformular unter https://github.com/transparence-suisse/transparence-suisse/security/advisories/new, nicht in ein öffentliches Issue."
+ },
+ "31f38e9936ecb44f": {
+  "src": "Suppliers not identifiable as legal persons are not named in the file and play no part here.",
+  "de": "Anbieter, die nicht als juristische Personen erkennbar sind, werden in der Datei nicht genannt und spielen hier keine Rolle."
+ },
+ "31fe562e0ecb5e8a": {
+  "src": "Why it is false: Extra-parliamentary commissions are a public register under Art. 57a–57f RVOG and Art. 8k RVOV, published at admin.ch with members and, since 2016, their interest ties. The claim holds only for informal ad-hoc groups that are not APK. ",
+  "de": "Warum es falsch ist: Ausserparlamentarische Kommissionen sind ein öffentliches Register nach Art. 57a–57f RVOG und Art. 8k RVOV, veröffentlicht auf admin.ch mit Mitgliedern und seit 2016 deren Interessenbindungen. Die Aussage gilt nur für informelle Ad-hoc-Gruppen, die keine APK sind."
+ },
+ "334ff2ab50a05e81": {
+  "src": "Why: The single fraction mixed cases it could not be defined for. The retraction ledger already forbids the earlier wording. ",
+  "de": "Warum: Der einzelne Bruch vermischte Fälle, für die er nicht definiert werden konnte. Das Rückzugs-Ledger verbietet die frühere Formulierung bereits. "
+ },
+ "33bfa864dd1e6615": {
+  "src": "official publication",
+  "de": "amtliche Veröffentlichung"
+ },
+ "344709feb0343f20": {
+  "src": "The share is read as a reference for what the published notices contain, not as a rate of avoidable awards: the notice does not say which threshold or exception applied.",
+  "de": "Der Anteil wird als Referenz dafür gelesen, was die veröffentlichten Meldungen enthalten, nicht als Rate vermeidbarer Vergaben: Die Meldung sagt nicht, welcher Schwellenwert oder welche Ausnahme galt."
+ },
+ "3585eeb238d309c1": {
+  "src": "Accuracy audit",
+  "de": "Genauigkeitsprüfung"
+ },
+ "35ccc3ed42367e97": {
+  "src": "Date: 2026-12-01",
+  "de": "Datum: 2026-12-01"
+ },
+ "35ebf31e959ec968": {
+  "src": "A member's capital holdings in a regulated company",
+  "de": "Kapitalbeteiligungen eines Mitglieds an einem regulierten Unternehmen"
+ },
+ "36862929621c0550": {
+  "src": "Contract value is as published (may be total value over several years or include options); category (supplies/services/construction) is not given, so the CHF 150k/300k line cannot be applied per contract with certainty.",
+  "de": "Der Vertragswert gilt wie veröffentlicht (kann der Gesamtwert über mehrere Jahre sein oder Optionen enthalten); die Kategorie (Lieferungen/Dienstleistungen/Bau) ist nicht angegeben, die Grenze von CHF 150k/300k lässt sich daher nicht sicher je Vertrag anwenden."
+ },
+ "373c78b54150df4e": {
+  "src": "source record not found",
+  "de": "Quelldatensatz nicht gefunden"
+ },
+ "378f0207dc7eb60b": {
+  "src": "The federal list publishes every contract above CHF 50’000 whatever the procedure; simap carries only notices that the cantonal law (IVöB) makes publishable. The two shares are read side by side as a reference, not as a like-for-like rate.",
+  "de": "Die Bundesliste veröffentlicht jeden Vertrag über CHF 50’000, unabhängig vom Verfahren; simap führt nur Meldungen, die das kantonale Recht (IVöB) veröffentlichungspflichtig macht. Die beiden Anteile werden nebeneinander als Referenz gelesen, nicht als gleichartige Rate."
+ },
+ "379e58447ca34a13": {
+  "src": "opendata.swiss / admin.ch: open use, attribution required",
+  "de": "opendata.swiss / admin.ch: offene Nutzung, Namensnennung erforderlich"
+ },
+ "38de091d9687bd53": {
+  "src": "Per-source predicates, node types and the cited files with their content hashes are in `COVERAGE.json`.",
+  "de": "Die Prädikate je Quelle, die Knotentypen und die zitierten Dateien mit ihren Inhalts-Hashes stehen in `COVERAGE.json`."
+ },
+ "3aa9d068f43d8346": {
+  "src": "Has the share of federal subsidies in federal spending risen since 2009, as the Federal Audit Office states, and how much of that can the federal open data confirm?",
+  "de": "Ist der Anteil der Bundessubventionen an den Bundesausgaben seit 2009 gestiegen, wie die Eidgenössische Finanzkontrolle festhält, und wie viel davon lässt sich mit den offenen Daten des Bundes bestätigen?"
+ },
+ "3b9c358f36f0a31b": {
+  "src": "file",
+  "de": "Datei"
+ },
+ "3c7578035649a2b1": {
+  "src": "Measurements",
+  "de": "Messungen"
+ },
+ "3cb4fedaca5901a4": {
+  "src": "Repeat direct awards to the same supplier reveal a privileged relationship.",
+  "de": "Wiederholte freihändige Vergaben an denselben Anbieter zeigen eine bevorzugte Beziehung."
+ },
+ "40cc79aac0a63e56": {
+  "src": "A retracted sentence is forbidden in published text; the publication rules fail the release if one reappears. The copy of this log in the release bundle quotes retracted sentences only to refute them; the web pages show a placeholder instead.",
+  "de": "Ein zurückgezogener Satz ist in veröffentlichten Texten verboten; die Veröffentlichungsregeln lassen das Release scheitern, wenn er wieder auftaucht. Die Fassung dieses Verzeichnisses im Release-Paket zitiert zurückgezogene Sätze nur, um sie zu widerlegen; die Webseiten zeigen stattdessen einen Platzhalter."
+ },
+ "414ad0a424916d3e": {
+  "src": "Source-level confidence priors follow the source tier; they are not a probability that a record is true.",
+  "de": "Die Vertrauens-Priors auf Quellenebene folgen der Quellenstufe; sie sind keine Wahrscheinlichkeit dafür, dass ein Datensatz zutrifft."
+ },
+ "41cf6794ba4200b8": {
+  "src": "source",
+  "de": "Quelle"
+ },
+ "41fdfaa66847253c": {
+  "src": "`data/harvest/_meta.json`: Harvest build metadata for the data directory.",
+  "de": "`data/harvest/_meta.json`: Build-Metadaten der Erhebung für das Datenverzeichnis."
+ },
+ "424fa78c7dc9300a": {
+  "src": "archived copies of official publications",
+  "de": "archivierte Kopien amtlicher Veröffentlichungen"
+ },
+ "42f5da1ff6c9084d": {
+  "src": "`data/measures/procurement_direct_awards.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/procurement_direct_awards.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "443b744e50f5454b": {
+  "src": "Corrections",
+  "de": "Korrekturen"
+ },
+ "44bd4523fbe5e789": {
+  "src": "Why: The project does not score or rank persons. A per-member alignment figure, an attendance figure and a longest-standing list are ranking handles on named people; the earlier decision to keep the alignment rate is reversed. The name-overlap pairing was an inference about named persons that no register states. A new publication rule now fails the release on such figures.",
+  "de": "Warum: Das Projekt bewertet und reiht keine Personen. Eine Übereinstimmungszahl je Mitglied, eine Teilnahmezahl und eine Liste der am längsten bestehenden Beziehungen sind Ansatzpunkte zum Reihen namentlich genannter Personen; der frühere Entscheid, die Übereinstimmungsquote zu behalten, ist rückgängig gemacht. Die Verbindung über überlappende Namen war ein Schluss über namentlich genannte Personen, den kein Register stützt. Eine neue Veröffentlichungsregel lässt das Release nun bei solchen Zahlen scheitern."
+ },
+ "44c1892fcf18c1ea": {
+  "src": "Who drafted a parliamentary intervention",
+  "de": "Wer eine parlamentarische Intervention verfasst hat"
+ },
+ "45f7d1c135ab2439": {
+  "src": "Earlier holders of building passes: the data holds person numbers but not the names of former members of parliament, so most historical pass observations cannot be tied to a person and stay without a key.",
+  "de": "Frühere Inhaberinnen und Inhaber von Gebäudeausweisen: Die Daten enthalten Personennummern, aber nicht die Namen früherer Ratsmitglieder; die meisten historischen Ausweisbeobachtungen lassen sich daher keiner Person zuordnen und bleiben ohne Schlüssel."
+ },
+ "46892cda9c89b636": {
+  "src": "The shuffle nulls ignore that real suppliers serve specific needs of a unit; the department null is closer to that but still coarse. Observed repetition above both nulls indicates continuity, which the data cannot attribute to a cause.",
+  "de": "Die Mischungs-Nullmodelle ignorieren, dass reale Anbieter bestimmte Bedürfnisse einer Stelle bedienen; das Departements-Nullmodell kommt dem näher, ist aber immer noch grob. Eine über beiden Nullmodellen liegende beobachtete Wiederholung weist auf Kontinuität hin, die sich aus den Daten keiner Ursache zuordnen lässt."
+ },
+ "46f8cc99527ae50b": {
+  "src": "What is in this bundle",
+  "de": "Was dieses Paket enthält"
+ },
+ "47a5bdf1fb6337c2": {
+  "src": "Concentration and repeat pairs are computed on named suppliers only. In 944 of 30’624 contracts (3.1 %, worth CHF 224’100’817, 0.8 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier. Small suppliers are therefore under-represented, and a unit whose large contracts are withheld looks less concentrated than it may be.",
+  "de": "Konzentration und wiederholte Paare werden nur über Lieferanten mit veröffentlichtem Namen berechnet. Bei 944 von 30’624 Verträgen (3,1 %, im Wert von CHF 224’100’817, 0,8 % des Werts) wird der Name des Lieferanten nicht veröffentlicht, weil der Lieferant eine natürliche Person ist oder nicht als juristische Person erkennbar ist. Diese Verträge zählen hier in jedem Anteil nach Verfahren und Wert mit, lassen sich aber keinem Lieferanten zuordnen. Kleine Lieferanten sind deshalb untervertreten, und eine Einheit, deren grosse Verträge zurückgehalten werden, wirkt weniger konzentriert, als sie sein könnte."
+ },
+ "4945a70fa7f9c13f": {
+  "src": "match",
+  "de": "Übereinstimmung"
+ },
+ "499dc1ce72f8f58a": {
+  "src": "`procurement_threshold_bunching` (measure/procurement_threshold_bunching@1): sources bkb_procurement, fedlex; 1 claim(s) tested.",
+  "de": "`procurement_threshold_bunching` (measure/procurement_threshold_bunching@1): Quellen bkb_procurement, fedlex; 1 Behauptung(en) geprüft."
+ },
+ "4b3faa91d28a86f1": {
+  "src": "In 944 of 30’624 contracts (3.1 %, worth CHF 224’100’817, 0.8 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier.",
+  "de": "Bei 944 von 30’624 Verträgen (3,1 %, im Wert von CHF 224’100’817, 0,8 % des Werts) wird der Name des Lieferanten nicht veröffentlicht, weil der Lieferant eine natürliche Person ist oder nicht als juristische Person erkennbar ist. Diese Verträge zählen hier in jedem Anteil nach Verfahren und Wert mit, lassen sich aber keinem Lieferanten zuordnen."
+ },
+ "4b6ccbf9444e4b58": {
+  "src": "Why: A procuring body is named, not located, and a personal work e-mail is a private person's contact detail. The publication rule on contact details now also scans compressed data files and the ledger snapshot and flags street addresses and postal boxes in authority labels.",
+  "de": "Warum: Eine Vergabestelle wird genannt, nicht lokalisiert, und eine persönliche Arbeits-E-Mail ist eine Kontaktangabe einer Privatperson. Die Veröffentlichungsregel zu Kontaktangaben prüft nun auch komprimierte Datendateien und den Ledger-Auszug und meldet Strassenadressen und Postfächer in den Behördenbezeichnungen."
+ },
+ "4b6f681af2187168": {
+  "src": "Why: The earlier figure used a different denominator than the measurement now published; the corrected sentence names its denominator.",
+  "de": "Warum: Die frühere Zahl verwendete einen anderen Nenner als die nun veröffentlichte Messung; der korrigierte Satz nennt seinen Nenner."
+ },
+ "4bb6b21a4bf7360c": {
+  "src": "`kit/vorlagen/beratungsvertraege.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/beratungsvertraege.md`: Gemeinde-Kit: Anfragevorlagen, kantonale Transparenzregeln mit amtlichen Quellen, kommunales Beschaffungsschema (das Beispiel verwendet erfundene Daten)."
+ },
+ "4e5134bca059b5d7": {
+  "src": "`data/measures/subsidies_share_of_spending.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. No natural person named.",
+  "de": "`data/measures/subsidies_share_of_spending.json`: Messumschlag (Schema measure/*@1): validiert, benennt die Behauptung, die er prüft, und enthält Vorbehalte sowie den Befehl zur Reproduktion. Keine natürliche Person wird genannt."
+ },
+ "4ead77ecb9970804": {
+  "src": "Registers are self-declared (parliamentary interests) or partial (procurement below thresholds, cantonal registers). A missing tie is not evidence that no tie exists.",
+  "de": "Die Register sind selbst deklariert (Interessenbindungen im Parlament) oder lückenhaft (Beschaffungen unterhalb der Schwellenwerte, kantonale Register). Eine fehlende Verbindung ist kein Beleg dafür, dass keine Verbindung besteht."
+ },
+ "4ef015364bfe1cc7": {
+  "src": "`data/harvest/consultations.json`: Fedlex consultation procedures; cited by ledger observations.",
+  "de": "`data/harvest/consultations.json`: Vernehmlassungsverfahren auf Fedlex; von Beobachtungen des Ledgers zitiert."
+ },
+ "509dd06edbb690f9": {
+  "src": "Archive details were read for a fixed 1-in-10 sample of all notices; count shares use every listed notice, value shares are estimates from the sample with the bootstrap interval given.",
+  "de": "Die Archivdetails wurden für eine feste 1-zu-10-Stichprobe aller Meldungen gelesen; Anteile nach Anzahl nutzen jede aufgeführte Meldung, Wertanteile sind Schätzungen aus der Stichprobe mit dem angegebenen Bootstrap-Intervall."
+ },
+ "52a0f9b65b278850": {
+  "src": "Method",
+  "de": "Methode"
+ },
+ "52cbf6ff1a9ab952": {
+  "src": "Send the record (file and `source_record_id`, or the observation id from the ledger) and what the source says instead to the maintainers' issue tracker (see the project README). Confirmed errors are corrected in the next release and listed in `docs/CORRECTIONS.md` with the date and the reason. A person or organisation named in the data may ask for a record to be checked against its source at any time.",
+  "de": "Senden Sie den Datensatz (Datei und `source_record_id` oder die Beobachtungs-ID aus dem Ledger) und die abweichende Angabe der Quelle an den Issue-Tracker der Betreuenden (siehe README des Projekts). Bestätigte Fehler werden in der nächsten Veröffentlichung korrigiert und mit Datum und Begründung in `docs/CORRECTIONS.md` aufgeführt. Eine in den Daten genannte Person oder Organisation kann jederzeit verlangen, dass ein Datensatz anhand seiner Quelle überprüft wird."
+ },
+ "540b21d3a9fb5538": {
+  "src": "The accounting model changed with the 2023 accounts. Series before and from 2023 are shown side by side, never joined.",
+  "de": "Das Rechnungsmodell wurde mit der Rechnung 2023 geändert. Die Reihen davor und ab 2023 werden nebeneinander gezeigt, nie zusammengefügt."
+ },
+ "542b2d614d24d4dc": {
+  "src": "What: The project README summarised the re-finding of documented Swiss cases as one fraction over all cases and made a broader claim about techniques no watchdog can see. It now states separately: re-finding by name is defined for the 7 Swiss cases that name an organisation, and 4 of those are re-found; the other 8 documented cases are reported on their own and not folded into one fraction.",
+  "de": "Was: Das README des Projekts fasste das Wiederfinden dokumentierter Schweizer Fälle als einen Bruch über alle Fälle zusammen und machte eine weitergehende Aussage über Techniken, die keine Beobachtungsstelle sehen kann. Es gibt nun getrennt an: Wiederfinden über den Namen ist für die 7 Schweizer Fälle definiert, die eine Organisation nennen, und 4 davon werden wiedergefunden; die übrigen 8 dokumentierten Fälle werden einzeln aufgeführt und nicht in einen Bruch zusammengefasst."
+ },
+ "54679642eaeaceff": {
+  "src": "Authorities are not classified by size or mandate; level comes from the simap institution tree.",
+  "de": "Die Behörden werden nicht nach Grösse oder Auftrag klassifiziert; die Ebene stammt aus dem Institutionenbaum von simap."
+ },
+ "54bfa4373eaf9569": {
+  "src": "unchecked",
+  "de": "ungeprüft"
+ },
+ "5561c4f1a5ee8bc7": {
+  "src": "The sample covers only files with a checker; the table above shows which.",
+  "de": "Die Stichprobe umfasst nur Dateien mit einer Prüfroutine; die obenstehende Tabelle zeigt, welche das sind."
+ },
+ "55c5c016c41a1e46": {
+  "src": "`kit/vorlagen/liens_interets_executif_fr.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/liens_interets_executif_fr.md`: Gemeinde-Kit: Gesuchsvorlagen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für Gemeindevergaben (das Beispiel verwendet erfundene Daten)."
+ },
+ "55f416d9c4d0058a": {
+  "src": "The earlier years show how the direct-award share of published notices behaved over time and across the IVöB 2019 dates, the only breaks the data can be read against. A share of a procedure type among published notices does not separate lawful use (below the thresholds, listed exceptions) from avoidable use, in any year; the longer series does not add the missing step, so the verdict stays open.",
+  "de": "Die früheren Jahre zeigen, wie sich der Anteil freihändiger Vergaben an den veröffentlichten Meldungen im Zeitverlauf und über die Daten der IVöB 2019 verhielt, die einzigen Brüche, an denen sich die Daten lesen lassen. Ein Anteil eines Verfahrenstyps an den veröffentlichten Meldungen trennt in keinem Jahr rechtmässige Anwendung (unter den Schwellenwerten, aufgeführte Ausnahmen) von vermeidbarer Anwendung; die längere Reihe liefert den fehlenden Schritt nicht, das Urteil bleibt daher offen."
+ },
+ "56268c99b10924b3": {
+  "src": "`docs/gaps/README.md`: Register-gaps layer: what Swiss registers do not record, with evidence taken from data files.",
+  "de": "`docs/gaps/README.md`: Schicht der Registerlücken: was Schweizer Register nicht erfassen, mit Belegen aus Datendateien."
+ },
+ "562974f66771202f": {
+  "src": "`data/harvest/committees.json`: Committee lookup table needed to read the committee memberships.",
+  "de": "`data/harvest/committees.json`: Nachschlagetabelle der Kommissionen, die zum Lesen der Kommissionsmitgliedschaften nötig ist."
+ },
+ "5911e49f2b162374": {
+  "src": "What: The consultation respondents file listed private individuals who answered federal consultations (58 distinct names). They are removed from the name lists and only counted; organisation counts and category totals are recomputed (distinct respondents fall from 1’405 to 1’347).",
+  "de": "Was: Die Datei der Vernehmlassungsteilnehmenden führte Privatpersonen auf, die an Vernehmlassungen des Bundes teilgenommen hatten (58 verschiedene Namen). Sie sind aus den Namenslisten entfernt und werden nur noch gezählt; die Zahlen der Organisationen und die Kategoriensummen sind neu berechnet (verschiedene Teilnehmende sinken von 1’405 auf 1’347)."
+ },
+ "5acbfff1b086e0f9": {
+  "src": "mismatch",
+  "de": "Abweichung"
+ },
+ "5ce23dced3b8e77b": {
+  "src": "What: A third privacy audit still found about 80 natural persons among some 1,700 reviewed supplier names of federal contracts: initials such as \"C.M.\", sole-trader wording in English and French, and contact persons written after a legal form. A supplier or authority name is now published only when it carries a clear marker of an organisation (a legal form, a public body, a consortium, an association, a foundation, a university, a hospital); every name without such a marker is withheld, however harmless it looks. Anything written after the last legal form of a name (a contact, a branch) is cut. Contracts with a withheld supplier rose from 944 (CHF 224.1 million) to 1,734 (CHF 492.1 million), 1.7 % of the CHF 29.2 billion in the file; 818 of those contracts (CHF 273.7 million) are newly withheld. About 80 clearly organisational names without a legal form (for example Energie Wasser Bern, Swiss TPH) were put on an explicit list and stay public. The cantonal and municipal award notices follow the same rule for suppliers, and authority labels that were persons or pairs of persons are withheld (49 of 22,221 notices, and 71 of 24,614 in the archive).",
+  "de": "Was: Eine dritte Datenschutzprüfung fand unter rund 1,700 geprüften Lieferantennamen von Bundesverträgen noch etwa 80 natürliche Personen: Initialen wie «C.M.», Formulierungen für Einzelunternehmen auf Englisch und Französisch und Kontaktpersonen, die nach einer Rechtsform stehen. Ein Lieferanten- oder Behördenname wird nun nur veröffentlicht, wenn er ein klares Merkmal einer Organisation trägt (eine Rechtsform, ein Gemeinwesen, ein Konsortium, ein Verein, eine Stiftung, eine Hochschule, ein Spital); jeder Name ohne ein solches Merkmal wird zurückgehalten, so harmlos er wirkt. Was nach der letzten Rechtsform eines Namens steht (ein Kontakt, eine Filiale), wird abgeschnitten. Die Verträge mit zurückgehaltenem Lieferanten stiegen von 944 (CHF 224.1 Millionen) auf 1,734 (CHF 492.1 Millionen), 1.7 % der CHF 29.2 Milliarden in der Datei; 818 dieser Verträge (CHF 273.7 Millionen) sind neu zurückgehalten. Rund 80 eindeutig organisatorische Namen ohne Rechtsform (zum Beispiel Energie Wasser Bern, Swiss TPH) stehen auf einer ausdrücklichen Liste und bleiben öffentlich. Die kantonalen und kommunalen Zuschlagsmeldungen folgen für Lieferanten derselben Regel, und Behördenbezeichnungen, die Personen oder Personenpaare waren, werden zurückgehalten (49 von 22,221 Meldungen und 71 von 24,614 im Archiv)."
+ },
+ "5e67749d52c3c36d": {
+  "src": "Why it is false: An outside-run secretariat is the normal case for parliamentary groups, not a feature of the slates. Among the 23 attributed slates, 19 had one, which is about what chance predicts from the share across all registered groups (19.4). The statement described the base rate, not a finding.",
+  "de": "Warum es falsch ist: Ein von einer externen Organisation geführtes Sekretariat ist bei parlamentarischen Gruppen der Normalfall, kein Merkmal der Listen. Von den 23 zugeordneten Listen hatten 19 eines, ungefähr so viele, wie der Zufall aus dem Anteil über alle eingetragenen Gruppen erwarten lässt (19,4). Die Aussage beschrieb die Basisrate, keinen Befund."
+ },
+ "5ecfa7800dfd5a0e": {
+  "src": "Observations dropped from the ledger export because they carried a fuzzy link marker: 0 observations, 0 entity observations.",
+  "de": "Aus dem Register-Export ausgeschlossene Beobachtungen, die eine Fuzzy-Verknüpfungsmarkierung trugen: 0 Beobachtungen, 0 Entitätsbeobachtungen."
+ },
+ "5f19c449f0582066": {
+  "src": "Archive notices (type Zuschlag, one record per notice) and platform notices (one record per lot) grouped by publication year and authority level; share of direct awards by count with Wilson 95% intervals (full listing). The value share is an estimate: details were read for a fixed 1-in-10 sample of all notices, so it is direct value over total value in that sample with a bootstrap 95% interval (fixed seed). IVöB 2019: share before and after the in-force date in the archive window for the cantons whose date was read from a source, difference with Newcombe 95% interval, beside the same split for all other cantons. Deterministic.",
+  "de": "Archivmeldungen (Typ Zuschlag, ein Datensatz je Meldung) und Plattformmeldungen (ein Datensatz je Los), gruppiert nach Veröffentlichungsjahr und Behördenebene; Anteil der freihändigen Vergaben nach Anzahl mit Wilson-95%-Intervallen (vollständige Auflistung). Der Wertanteil ist eine Schätzung: Die Details wurden für eine feste 1-zu-10-Stichprobe aller Meldungen gelesen, er ist also der freihändige Wert im Verhältnis zum Gesamtwert in dieser Stichprobe mit einem Bootstrap-95%-Intervall (fester Startwert). IVöB 2019: Anteil vor und nach dem Datum des Inkrafttretens im Archivfenster für die Kantone, deren Datum aus einer Quelle gelesen wurde, Differenz mit Newcombe-95%-Intervall, neben derselben Aufteilung für alle übrigen Kantone. Deterministisch."
+ },
+ "60d57243bb29ddf5": {
+  "src": "How large is the direct-award share among cantonal and municipal award notices on simap.ch, how does it compare with the federal contract list, and how many direct awards state a legal ground?",
+  "de": "Wie gross ist der Anteil freihändiger Vergaben bei den kantonalen und kommunalen Zuschlagsmeldungen auf simap.ch, wie verhält er sich zur Vertragsliste des Bundes, und wie viele freihändige Vergaben nennen einen Rechtsgrund?"
+ },
+ "6109613357d22b96": {
+  "src": "What: The federal procurement file named natural persons and sole traders as suppliers of federal contracts. A supplier name is now kept only when it names a legal person (a domestic or foreign legal form), a public body or armed force (including foreign governments), a consortium or joint venture, an association, foundation, aid organisation or university. Names without such a marker are withheld when they look like a natural person: a given name next to a surname or initial, a title or trade role, or a short personal name without a business word; a trade name that opens with a given name is withheld as well. When in doubt the name is withheld. Result: 944 of 30’624 contracts (728 distinct supplier names, CHF 224’100’817 of CHF 29’209’346’075) carry no supplier name, with postcode and place also dropped; the file records both counts. A first version of this filter (2 December) withheld 3’214 contracts worth CHF 12.46 bn, because it also caught consortia, foreign governments and foreign firms; it was replaced on 3 December.",
+  "de": "Was: Die Datei der Bundesbeschaffungen nannte natürliche Personen und Einzelunternehmen als Lieferanten von Bundesaufträgen. Ein Lieferantenname bleibt nun nur stehen, wenn er eine juristische Person (mit in- oder ausländischer Rechtsform), eine öffentliche Stelle oder Streitkraft (auch ausländische Regierungen), eine Arbeitsgemeinschaft oder ein Konsortium, einen Verein, eine Stiftung, ein Hilfswerk oder eine Hochschule bezeichnet. Namen ohne solches Merkmal werden zurückgehalten, wenn sie wie eine natürliche Person aussehen: ein Vorname neben einem Nachnamen oder Initial, ein Titel oder eine Berufsbezeichnung, oder ein kurzer Personenname ohne Geschäftswort; ebenso ein Firmenname, der mit einem Vornamen beginnt. Im Zweifel wird der Name zurückgehalten. Ergebnis: 944 von 30’624 Verträgen (728 verschiedene Lieferantennamen, CHF 224’100’817 von CHF 29’209’346’075) tragen keinen Lieferantennamen, Postleitzahl und Ort entfallen ebenfalls; die Datei hält beide Zahlen fest. Eine erste Fassung dieses Filters (2. Dezember) hielt 3’214 Verträge im Wert von CHF 12,46 Mrd. zurück, weil sie auch Konsortien, ausländische Regierungen und ausländische Firmen erfasste; sie wurde am 3. Dezember ersetzt."
+ },
+ "6175435cc2b14614": {
+  "src": "Checked: 300. Agreement: 300 of 300 (100.00%). Exact (Clopper-Pearson) 95% lower bound on the true agreement rate: **98.78%** (two-sided interval 98.78% to 100.00%). Strict bound counting unchecked observations as failures: 98.78%.",
+  "de": "Geprüft: 300. Übereinstimmung: 300 von 300 (100.00%). Exakte (Clopper-Pearson) untere 95%-Grenze der wahren Übereinstimmungsrate: **98.78%** (zweiseitiges Intervall 98.78% bis 100.00%). Strenge Grenze, bei der ungeprüfte Beobachtungen als Fehler zählen: 98.78%."
+ },
+ "62c2878fece05c41": {
+  "src": "opendata.swiss: open use",
+  "de": "opendata.swiss: offene Nutzung"
+ },
+ "63944b2d0c52dfcd": {
+  "src": "Publication duty depends on thresholds and cantonal law. Awards below the thresholds are not on simap; direct awards below them, the most common kind, are mostly absent. The share is therefore a share of published notices, not of all awards.",
+  "de": "Die Veröffentlichungspflicht hängt von den Schwellenwerten und vom kantonalen Recht ab. Vergaben unter den Schwellenwerten stehen nicht auf simap; freihändige Vergaben darunter, die häufigste Art, fehlen grösstenteils. Der Anteil ist daher ein Anteil der veröffentlichten Meldungen, nicht aller Vergaben."
+ },
+ "641ddffc00f205e7": {
+  "src": "`docs/gaps/README.md`: register gaps layer. `docs/CORRECTIONS.md`: public correction log.",
+  "de": "`docs/gaps/README.md`: Ebene der Registerlücken. `docs/CORRECTIONS.md`: öffentliches Korrekturprotokoll."
+ },
+ "674235c298e2c0a1": {
+  "src": "Values as published, VAT treatment differs, sampled notices without a value are left out of the value share.",
+  "de": "Die Werte gelten wie veröffentlicht, die Behandlung der Mehrwertsteuer unterscheidet sich, Stichprobenmeldungen ohne Wert bleiben im Wertanteil unberücksichtigt."
+ },
+ "67499a13d5bf7efa": {
+  "src": "Why it is false: Art. 9a V-PIB mandates a public register of parliamentary organs' foreign travel — destination, purpose, participants, annual cost. Gifts and hospitality remain unregistered; travel does not. ",
+  "de": "Warum es falsch ist: Art. 9a V-PIB schreibt ein öffentliches Register der Auslandreisen parlamentarischer Organe vor – Ziel, Zweck, Teilnehmende, jährliche Kosten. Geschenke und Einladungen bleiben unregistriert; Reisen nicht."
+ },
+ "6881046a96d7bfc3": {
+  "src": "How did the direct-award share among cantonal and municipal award notices move before the simap relaunch (archiv.simap.ch, 2021 to mid-2024) and after it, and did it change where the IVöB 2019 is dated to have entered into force?",
+  "de": "Wie hat sich der Anteil freihändiger Vergaben bei den kantonalen und kommunalen Zuschlagsmeldungen vor der Neulancierung von simap (archiv.simap.ch, 2021 bis Mitte 2024) und danach entwickelt, und hat er sich dort verändert, wo die IVöB 2019 laut Datierung in Kraft trat?"
+ },
+ "693a1145eeaa0a43": {
+  "src": "HHI of supplier shares of contract value per unit (suppliers matched on lower-cased name without legal-form tokens); top supplier's share of the unit's direct-award CHF (units with >= 10 direct awards); repeat pair = (unit, supplier) with direct awards in >= 2 distinct years. Null: 200 seeded shuffles (fixed random seed) keeping each unit's direct-award slots and years and redrawing the supplier of each slot from (a) all direct awards (supplier popularity) and (b) direct awards of the same department. Units with >= 20 contracts form the base-rate distribution.",
+  "de": "HHI der Lieferantenanteile am Vertragswert je Stelle (Lieferanten über den kleingeschriebenen Namen ohne Rechtsformzusätze abgeglichen); Anteil des wichtigsten Lieferanten am freihändig vergebenen Betrag der Stelle (Stellen mit >= 10 freihändigen Vergaben); wiederholtes Paar = (Stelle, Lieferant) mit freihändigen Vergaben in >= 2 verschiedenen Jahren. Nullmodell: 200 Zufallsmischungen mit festem Startwert, welche die freihändigen Plätze und Jahre jeder Stelle beibehalten und den Lieferanten jedes Platzes neu ziehen, (a) aus allen freihändigen Vergaben (Beliebtheit der Lieferanten) und (b) aus den freihändigen Vergaben desselben Departements. Stellen mit >= 20 Verträgen bilden die Verteilung der Basisrate."
+ },
+ "6b58669b92e125f5": {
+  "src": "`kit/schema/gemeinde_vergaben.beispiel.json`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/schema/gemeinde_vergaben.beispiel.json`: Gemeinde-Kit: Vorlagen für Anfragen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für kommunale Vergaben (Beispiel mit erfundenen Daten)."
+ },
+ "6b7dac00df72846e": {
+  "src": "Concentration and repeat pairs are computed on named suppliers only. In 1’734 of 30’624 contracts (5.7 %, worth CHF 492’060’162, 1.7 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier. Small suppliers are therefore under-represented, and a unit whose large contracts are withheld looks less concentrated than it may be.",
+  "de": "Konzentration und wiederholte Paare werden nur über Lieferanten mit veröffentlichtem Namen berechnet. Bei 1’734 von 30’624 Verträgen (5,7 %, im Wert von CHF 492’060’162, 1,7 % des Werts) wird der Name des Lieferanten nicht veröffentlicht, weil der Lieferant eine natürliche Person ist oder nicht als juristische Person erkennbar ist. Diese Verträge zählen hier in jedem Anteil nach Verfahren und Wert mit, lassen sich aber keinem Lieferanten zuordnen. Kleine Lieferanten sind deshalb untervertreten, und eine Einheit, deren grosse Verträge zurückgehalten werden, wirkt weniger konzentriert, als sie sein könnte."
+ },
+ "6c35493a2b937829": {
+  "src": "count",
+  "de": "Anzahl"
+ },
+ "6c62ecb74127b02a": {
+  "src": "`data/harvest/mandates.json`: Interest ties (Lobbywatch-primary); person-linked influence fields were removed; cited by ledger observations.",
+  "de": "`data/harvest/mandates.json`: Interessenbindungen (primär Lobbywatch); personenbezogene Einflussfelder wurden entfernt; von Beobachtungen des Ledgers zitiert."
+ },
+ "6c6bfbb4cae92236": {
+  "src": "Thresholds from BöB Anhang 4 (fedlex.admin.ch, versions in force 2021-01-01 and 2022-01-01, valid 2022/23; 2024-01-01 identical for these figures): Einladungsverfahren from CHF 150’000 (supplies, services) and CHF 300’000 (construction); open/selective from CHF 230’000 (supplies, services), CHF 2’000’000 (construction outside treaty area), CHF 8’700’000 (construction in treaty area). Higher supplies/services thresholds (CHF 640’000 and 700’000) for other contracting authorities are not tested; they were not applied because the unit type per contract is not in the data.",
+  "de": "Schwellenwerte aus BöB Anhang 4 (fedlex.admin.ch, Fassungen in Kraft 2021-01-01 und 2022-01-01, gültig 2022/23; 2024-01-01 für diese Zahlen identisch): Einladungsverfahren ab CHF 150’000 (Lieferungen, Dienstleistungen) und CHF 300’000 (Bau); offenes/selektives Verfahren ab CHF 230’000 (Lieferungen, Dienstleistungen), CHF 2’000’000 (Bau ausserhalb des Staatsvertragsbereichs), CHF 8’700’000 (Bau im Staatsvertragsbereich). Höhere Schwellenwerte für Lieferungen/Dienstleistungen (CHF 640’000 und 700’000) für andere Auftraggeberinnen werden nicht getestet; sie wurden nicht angewandt, weil der Stellentyp je Vertrag nicht in den Daten steht."
+ },
+ "6ceef56596512bd9": {
+  "src": "What is not in this bundle",
+  "de": "Was dieses Paket nicht enthält"
+ },
+ "6d61883e351ba803": {
+  "src": "`kit/vorlagen/terrains_et_zones_fr.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/terrains_et_zones_fr.md`: Gemeinde-Kit: Gesuchsvorlagen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für Gemeindevergaben (das Beispiel verwendet erfundene Daten)."
+ },
+ "6d689b409ddf2c7f": {
+  "src": "Published value may be total multi-year value or include options; estimated procurement value (the legal test) can differ from the awarded value.",
+  "de": "Der veröffentlichte Wert kann der mehrjährige Gesamtwert sein oder Optionen enthalten; der geschätzte Auftragswert (der rechtliche Test) kann vom vergebenen Wert abweichen."
+ },
+ "6d7214b9e6866fe2": {
+  "src": "What: The 195 building-pass holders registered as interest representatives are no longer named in the published pass data; the type of pass, the employer and the sponsoring member remain. The 84.2% secretariat base rate cited elsewhere in this log is 82.0% after the earlier correction (3 of 139 groups had a personal e-mail as host).",
+  "de": "Was: Die 195 Inhabenden von Gebäudeausweisen, die als Interessenvertretende eingetragen sind, werden in den veröffentlichten Ausweisdaten nicht mehr genannt; Ausweisart, Arbeitgeberin und das einführende Mitglied bleiben. Die an anderer Stelle in diesem Verzeichnis genannte Basisrate von 84.2% für Sekretariate beträgt nach der früheren Korrektur 82.0% (bei 3 von 139 Gruppen war eine persönliche E-Mail als Träger erfasst)."
+ },
+ "6d829b562214d7b4": {
+  "src": "Rebuild the denominators implied by the EFK's figures from the EFV total-spending series (task-area total, 1990-2030, one definition). Check the EFK's three numbers against each other. Compute a transfer proxy (Transferausgaben / spending) separately in the old (to 2022) and new (from 2023) accounting model, never spliced. Read the 2009-2022 change against all 13-year windows of the same series.",
+  "de": "Die aus den Zahlen der EFK abgeleiteten Nenner werden aus der Reihe der Gesamtausgaben der EFV (Aufgabengebiete insgesamt, 1990-2030, eine Definition) neu berechnet. Die drei Zahlen der EFK werden gegeneinander geprüft. Ein Transfer-Proxy (Transferausgaben / Ausgaben) wird im alten (bis 2022) und im neuen (ab 2023) Rechnungsmodell getrennt berechnet, nie zusammengefügt. Die Veränderung 2009-2022 wird mit allen 13-Jahres-Fenstern derselben Reihe verglichen."
+ },
+ "6d8e31429cde5b6a": {
+  "src": "Platform relaunched 2024-07-01; this measurement reads only the platform window. Earlier notices (archiv.simap.ch) are read in the separate time series of direct awards. The window is short and the last weeks are incomplete.",
+  "de": "Die Plattform wurde am 2024-07-01 neu lanciert; diese Messung liest nur das Fenster der Plattform. Frühere Meldungen (archiv.simap.ch) werden in der separaten Zeitreihe der freihändigen Vergaben gelesen. Das Fenster ist kurz, und die letzten Wochen sind unvollständig."
+ },
+ "6e7d50e84f4731ef": {
+  "src": "Result",
+  "de": "Ergebnis"
+ },
+ "6eabd8a3ad45c2b2": {
+  "src": "`kit/oeffentlichkeitsprinzip.json`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/oeffentlichkeitsprinzip.json`: Gemeinde-Kit: Vorlagen für Anfragen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für kommunale Vergaben (Beispiel mit erfundenen Daten)."
+ },
+ "70f9f1da36ef8bcf": {
+  "src": "`data/harvest/occupations.json`: Declared occupations of members (parlament.ch OData); cited by ledger observations.",
+  "de": "`data/harvest/occupations.json`: Deklarierte Berufe der Mitglieder (parlament.ch OData); von Beobachtungen des Ledgers zitiert."
+ },
+ "7164f288abb1c532": {
+  "src": "At none of the tested thresholds does the below-minus-above contrast (observed/expected just below minus observed/expected just above) exceed the placebo 95th percentile with a bootstrap interval above zero. A splitting or under-pricing pattern would shift mass from above to below the threshold; this list shows no such shift beyond what non-threshold values show. Absence in the density does not exclude individual cases of splitting. At CHF 150’000 both windows sit above the trend, a local peak on both sides of the line (consistent with round-value pricing), not a shift across it.",
+  "de": "Bei keinem der getesteten Schwellenwerte übersteigt der Kontrast darunter minus darüber (beobachtet/erwartet knapp darunter minus beobachtet/erwartet knapp darüber) das 95. Perzentil des Placebos bei einem Bootstrap-Intervall über null. Ein Muster der Aufteilung oder Unterbepreisung würde Masse von oberhalb nach unterhalb des Schwellenwerts verschieben; diese Liste zeigt keine solche Verschiebung über das hinaus, was Werte ohne Schwellenwert zeigen. Das Fehlen in der Dichte schliesst einzelne Fälle von Aufteilung nicht aus. Bei CHF 150’000 liegen beide Fenster über dem Trend, ein lokaler Gipfel auf beiden Seiten der Linie (vereinbar mit Preisen auf runden Werten), keine Verschiebung über sie hinweg."
+ },
+ "718d6cae51f4e406": {
+  "src": "The legal ground is read from free text by pattern (article citation in German, French or Italian): a justification that names a ground without an article, or in other words, counts as 'not stated', and so does an empty justification (counted separately). The share is a lower bound of stated grounds.",
+  "de": "Der Rechtsgrund wird anhand eines Musters aus dem Freitext gelesen (Artikelzitat auf Deutsch, Französisch oder Italienisch): Eine Begründung, die einen Grund ohne Artikel oder in anderen Worten nennt, gilt als «nicht angegeben», ebenso eine leere Begründung (separat gezählt). Der Anteil ist eine Untergrenze der angegebenen Gründe."
+ },
+ "71a97ecfd221a8d5": {
+  "src": "How concentrated are suppliers per awarding unit, how much direct-award value goes to a unit's top supplier, and how often does a unit award directly to the same supplier in two or more years, relative to chance?",
+  "de": "Wie konzentriert sind die Anbieter je Vergabestelle, wie viel vom Wert der freihändigen Vergaben geht an den wichtigsten Anbieter einer Stelle, und wie oft vergibt eine Stelle in zwei oder mehr Jahren freihändig an denselben Anbieter, verglichen mit dem Zufall?"
+ },
+ "723f5debc4125204": {
+  "src": "The EFK counts expenditure-side subsidies (Finanzhilfen and Abgeltungen under the SuG, 287 credits in 2023); tax breaks and guarantees are excluded. This file has no credit level, so that definition cannot be applied here.",
+  "de": "Die EFK zählt ausgabenseitige Subventionen (Finanzhilfen und Abgeltungen nach SuG, 287 Kredite im Jahr 2023); Steuererleichterungen und Bürgschaften sind ausgeschlossen. Diese Datei enthält keine Kreditebene, sodass diese Definition hier nicht angewendet werden kann."
+ },
+ "73f23699a7aad1d7": {
+  "src": "Value shares are dominated by a few large contracts; count and value shares are both given.",
+  "de": "Die Wertanteile werden von wenigen grossen Verträgen dominiert; Anteile nach Anzahl und nach Wert werden beide ausgewiesen."
+ },
+ "74295563a35e8367": {
+  "src": "`data/measures/gap_intercantonal_level.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_intercantonal_level.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "76c9ac9949d26349": {
+  "src": "`ACCURACY.md`: Seeded sample of ledger observations re-checked against the harvested record each cites, with a Clopper-Pearson bound.",
+  "de": "`ACCURACY.md`: Gezogene Stichprobe von Ledger-Beobachtungen, erneut mit dem jeweils zitierten erhobenen Datensatz abgeglichen, mit Clopper-Pearson-Schranke."
+ },
+ "76f1340996f69c33": {
+  "src": "`data/harvest/committee_memberships.json`: Committee memberships (record layer); cited by ledger observations.",
+  "de": "`data/harvest/committee_memberships.json`: Kommissionsmitgliedschaften (Datensatzschicht); von Beobachtungen des Ledgers zitiert."
+ },
+ "785186c4d588b56c": {
+  "src": "`data/measures/intercantonal_consultations.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Conferences and cantons only; no person named.",
+  "de": "`data/measures/intercantonal_consultations.json`: Messumschlag (Schema measure/*@1): validiert, benennt die Behauptung, die er prüft, und enthält Vorbehalte sowie den Befehl zur Reproduktion. Nur Konferenzen und Kantone; keine Person wird genannt."
+ },
+ "791420cf8b838bd1": {
+  "src": "`data/harvest/*.json`: record-layer data files from the harvest, one per allowlisted entry (reasons in the allowlist section below).",
+  "de": "`data/harvest/*.json`: Datendateien der Datensatzebene aus der Erhebung, eine pro Eintrag der Positivliste (Gründe im Abschnitt zur Positivliste weiter unten)."
+ },
+ "79557b167b3881ba": {
+  "src": "Units differ in mandate: defence procurement, real estate and IT units face structurally different markets; a peer comparison across all units is a coarse base rate.",
+  "de": "Die Stellen unterscheiden sich im Auftrag: Rüstungsbeschaffung, Immobilien und IT stehen strukturell verschiedenen Märkten gegenüber; ein Vergleich aller Stellen untereinander ist eine grobe Basisrate."
+ },
+ "7a392b90d980efa1": {
+  "src": "Why it is false: Electronic voting since March 2014; all votes published as name lists since 28 February 2022. Only a database is missing. The limitation is ours. ",
+  "de": "Warum es falsch ist: Elektronische Abstimmung seit März 2014; alle Abstimmungen sind seit 28. Februar 2022 als Namenslisten veröffentlicht. Es fehlt nur eine Datenbank. Die Einschränkung liegt bei uns."
+ },
+ "7acbf0eb01c4e611": {
+  "src": "Why: The project promises that natural persons and sole traders are never published. A test that guesses whether a name looks like a person lets some through; a rule that asks for a positive marker does not.",
+  "de": "Warum: Das Projekt verspricht, dass natürliche Personen und Einzelunternehmen nie veröffentlicht werden. Ein Test, der rät, ob ein Name wie eine Person aussieht, lässt einige durch; eine Regel, die ein positives Merkmal verlangt, nicht."
+ },
+ "7b31174839194cb7": {
+  "src": "the submitting member and any co-signatories — never the author",
+  "de": "die einreichende Person und allfällige Mitunterzeichnende, nie die Urheberschaft"
+ },
+ "7bacfa254708c35a": {
+  "src": "Ethics rules",
+  "de": "Ethikregeln"
+ },
+ "7bd31a025d29d8ec": {
+  "src": "Failures",
+  "de": "Fehler"
+ },
+ "7cb7db175a6969ff": {
+  "src": "`docs/CORRECTIONS.md`: Public correction log (retractions and corrections), required by the release gate.",
+  "de": "`docs/CORRECTIONS.md`: Öffentliches Korrekturprotokoll (Rückzüge und Korrekturen), vom Release-Gate verlangt."
+ },
+ "7cfeed69e99058e7": {
+  "src": "Central federal administration only; cantons, municipalities and publicly owned companies are outside the list. Contracts below CHF 50’000 are not published.",
+  "de": "Nur die zentrale Bundesverwaltung; Kantone, Gemeinden und öffentliche Unternehmen liegen ausserhalb der Liste. Verträge unter CHF 50’000 werden nicht veröffentlicht."
+ },
+ "8051b8207ddafa23": {
+  "src": "The share counts a procedure type among published notices. Direct awards are lawful on listed grounds (IVöB Art. 21) and below the thresholds, and the notice does not say which threshold applied, so a high share cannot be told apart from lawful use. The comparison with the federal list shows whether the cantonal and municipal level sits above or below it; it does not show that any award was avoidable. The audit finding concerns individual contracts, which a share does not reach.",
+  "de": "Der Anteil zählt einen Verfahrenstyp unter den veröffentlichten Meldungen. Freihändige Vergaben sind aus aufgeführten Gründen (IVöB Art. 21) und unter den Schwellenwerten rechtmässig, und die Meldung sagt nicht, welcher Schwellenwert galt; ein hoher Anteil lässt sich daher nicht von rechtmässiger Anwendung unterscheiden. Der Vergleich mit der Bundesliste zeigt, ob die kantonale und kommunale Ebene darüber oder darunter liegt; er zeigt nicht, dass eine Vergabe vermeidbar war. Der Prüfbefund betrifft einzelne Verträge, die ein Anteil nicht erreicht."
+ },
+ "815a97081b75c722": {
+  "src": "`data/measures/gap_intervention_drafting.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_intervention_drafting.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "8178ac72b28d77fc": {
+  "src": "licence",
+  "de": "Lizenz"
+ },
+ "822ef1a4b0675c40": {
+  "src": "What this does not show",
+  "de": "Was dies nicht zeigt"
+ },
+ "8388745aae6581c6": {
+  "src": "A project is listed by its newest publication; a project whose award was followed by a later publication (correction, abandonment) is not counted as an award.",
+  "de": "Ein Projekt wird nach seiner neuesten Veröffentlichung geführt; ein Projekt, auf dessen Zuschlag eine spätere Veröffentlichung (Berichtigung, Abbruch) folgte, wird nicht als Zuschlag gezählt."
+ },
+ "84a45014f38ac085": {
+  "src": "54 units with >= 20 contracts that carry a published supplier name; 56 units reach that number when contracts without a supplier name are counted too, which is the base of the direct-award measure",
+  "de": "54 Einheiten mit mindestens 20 Verträgen, bei denen ein Lieferantenname veröffentlicht ist; 56 Einheiten erreichen diese Zahl, wenn auch die Verträge ohne Lieferantennamen mitgezählt werden, was die Grundlage der Messung zu den freihändigen Vergaben ist"
+ },
+ "855df8b381d633ee": {
+  "src": "`data/measures/simap_direct_awards_timeseries.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Authorities and cantons only; no person named.",
+  "de": "`data/measures/simap_direct_awards_timeseries.json`: Messumschlag (Schema measure/*@1): validiert, benennt die Behauptung, die er prüft, und enthält Vorbehalte sowie den Befehl zur Reproduktion. Nur Behörden und Kantone; keine Person wird genannt."
+ },
+ "86372038a6dbacdb": {
+  "src": "`data/harvest/finance_disclosures.json`: EFK political-finance register; natural-person donors are already pseudonymised in the file; cited by ledger observations.",
+  "de": "`data/harvest/finance_disclosures.json`: Register der Politikfinanzierung der EFK; natürliche Personen als Spender sind in der Datei bereits pseudonymisiert; von Beobachtungen des Ledgers zitiert."
+ },
+ "86571fe636fd00f7": {
+  "src": "In 1’734 of 30’624 contracts (5.7 %, worth CHF 492’060’162, 1.7 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier.",
+  "de": "Bei 1’734 von 30’624 Verträgen (5,7 %, im Wert von CHF 492’060’162, 1,7 % des Werts) wird der Name des Lieferanten nicht veröffentlicht, weil der Lieferant eine natürliche Person ist oder nicht als juristische Person erkennbar ist. Diese Verträge zählen hier in jedem Anteil nach Verfahren und Wert mit, lassen sich aber keinem Lieferanten zuordnen."
+ },
+ "869ad98f16d7cb3f": {
+  "src": "Why it is false: A per-case field audit classified 6 of 11 unre-found cases as unwritten code over data already held. The shortfall is not attributable to the registers, and 'cannot' is a universal the evidence does not support. ",
+  "de": "Warum es falsch ist: Eine Feldprüfung pro Fall stufte 6 von 11 nicht wiedergefundenen Fällen als ungeschriebenen Code über bereits vorhandenen Daten ein. Die Lücke ist nicht den Registern zuzuschreiben, und «cannot» ist eine Allaussage, die die Belege nicht stützen."
+ },
+ "86a49279d7ce5449": {
+  "src": "`kit/vorlagen/interessenbindungen_exekutive.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/interessenbindungen_exekutive.md`: Gemeinde-Kit: Anfragevorlagen, kantonale Transparenzregeln mit amtlichen Quellen, kommunales Beschaffungsschema (das Beispiel verwendet erfundene Daten)."
+ },
+ "871159901ed2284d": {
+  "src": "Retracted: 2026-09-10",
+  "de": "Zurückgezogen: 2026-09-10"
+ },
+ "882a2824801fbb11": {
+  "src": "`reform_attempts` (measure/reform_attempts@1): sources curia_vista, parliament_odata, fedlex; 2 claim(s) tested.",
+  "de": "`reform_attempts` (measure/reform_attempts@1): Quellen curia_vista, parliament_odata, fedlex; 2 Behauptung(en) geprüft."
+ },
+ "88506ad0f6e3d96c": {
+  "src": "retrieved",
+  "de": "abgerufen"
+ },
+ "88f7c434745a7e01": {
+  "src": "Why: The number had drifted from the published data on parliamentary groups.",
+  "de": "Warum: Die Zahl wich von den veröffentlichten Daten zu den parlamentarischen Gruppen ab."
+ },
+ "8a12c5061073bcfc": {
+  "src": "`kit/README.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/README.md`: Gemeinde-Kit: Vorlagen für Anfragen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für kommunale Vergaben (Beispiel mit erfundenen Daten)."
+ },
+ "8a44533c4b7c95f0": {
+  "src": "Organisations across sources: the same organisation can be written differently in different registers. A precision audit of automatic matching across sources did not establish the accuracy required for publication, so no cross-source organisation links are published. Every organisation appears as each source states it.",
+  "de": "Organisationen über Quellen hinweg: Dieselbe Organisation kann in verschiedenen Registern unterschiedlich geschrieben sein. Eine Präzisionsprüfung des automatischen Abgleichs über Quellen hinweg hat die für eine Veröffentlichung nötige Genauigkeit nicht belegt; deshalb werden keine quellenübergreifenden Verknüpfungen von Organisationen veröffentlicht. Jede Organisation erscheint so, wie die jeweilige Quelle sie nennt."
+ },
+ "8a6ce2c1e1f8b6c2": {
+  "src": "Why: The project's rule on private individuals and the change to the building-pass register already withheld private holders in the current pass data; the derived files re-published them. The 3 e-mail \"hosts\" also counted as outside organisations, so the share of groups with an outside-run secretariat moves from 84.2% to 82.0% (139 groups) and the host count from 105 to 102.",
+  "de": "Warum: Die Regel des Projekts zu Privatpersonen und die Änderung am Ausweisregister hielten private Inhabende in den aktuellen Ausweisdaten bereits zurück; die abgeleiteten Dateien veröffentlichten sie erneut. Die 3 E-Mail-«Träger» zählten zudem als externe Organisationen, sodass der Anteil der Gruppen mit extern geführtem Sekretariat von 84.2% auf 82.0% (139 Gruppen) und die Zahl der Träger von 105 auf 102 sinkt."
+ },
+ "8ac0ff16a8222f4c": {
+  "src": "What: README headline that business handled this term goes to a committee a median 1.57 times denser in paid ties to its own subject than the chamber was removed.",
+  "de": "Was: Die Schlagzeile im README, dass die in dieser Legislatur behandelten Geschäfte der Wirtschaft an eine Kommission gehen, die im Median 1.57-mal dichter in bezahlten Bindungen zu ihrem eigenen Sachgebiet ist als der Rat, wurde entfernt."
+ },
+ "8b27842bfc40ea84": {
+  "src": "What: Removed the group-alignment rate, the number of votes behind it and the voting-attendance figure from the member file (200 of 254 members carried an alignment rate); removed the list of longest-standing pass relationships sorted by duration from the building-pass history (the full list of pairs is now ordered by employer and member, not by years); withdrew the access-history findings, which paired members with organisations by overlapping names, and deleted their producer.",
+  "de": "Was: Entfernt wurden die Quote der Übereinstimmung mit der Fraktion, die Zahl der Abstimmungen dahinter und die Angabe zur Abstimmungsteilnahme aus der Mitgliederdatei (200 von 254 Mitgliedern trugen eine Übereinstimmungsquote); entfernt wurde ausserdem die nach Dauer sortierte Liste der am längsten bestehenden Ausweisbeziehungen aus der Ausweis-Historie (die vollständige Liste der Paare ist nun nach Arbeitgeber und Mitglied geordnet, nicht nach Jahren); zurückgezogen wurden die Befunde zur Zutrittshistorie, die Mitglieder und Organisationen über überlappende Namen verbanden, und ihr Erzeuger wurde gelöscht."
+ },
+ "8e0549487ea897c8": {
+  "src": "aggregator",
+  "de": "Aggregator"
+ },
+ "8e9fce8f2dd1d908": {
+  "src": "fedlex",
+  "de": "fedlex"
+ },
+ "8ecd0541f6e5e16f": {
+  "src": "Observed unit-supplier pairs with direct awards in two or more years (1654) are 1.03x the all-federal shuffle mean (1606.1) and below the department-level shuffle mean (2065.9), which keeps each unit's direct-award count and the supplier popularity in its department. 8 of 200 all-federal and 200 of 200 department-level simulations reach or exceed the observed count. Repetition is what chance plus domain specialisation produce; it does not exceed that, so it cannot by itself show a relationship beyond ordinary continuity.",
+  "de": "Die beobachteten Paare aus Einheit und Lieferant mit freihändigen Vergaben in zwei oder mehr Jahren (1654) liegen beim 1,03-Fachen des Mittelwerts der bundesweiten Mischung (1606,1) und unter dem Mittelwert der Mischung auf Departementsebene (2065,9), die für jede Einheit die Zahl der freihändigen Vergaben und die Beliebtheit der Lieferanten im Departement beibehält. 8 von 200 bundesweiten und 200 von 200 Simulationen auf Departementsebene erreichen oder übertreffen die beobachtete Zahl. Die Wiederholung entspricht dem, was Zufall und fachliche Spezialisierung erzeugen; sie geht nicht darüber hinaus und kann daher für sich allein keine Beziehung belegen, die über gewöhnliche Kontinuität hinausgeht."
+ },
+ "8f6afddff8b7ba3c": {
+  "src": "GRECO has asked Switzerland since 2017 to add gifts and sponsored trips to the declaration forms; the 2022 addendum still rates the recommendation only partly implemented. Official foreign TRAVEL is registered — Art. 9a V-PIB — so travel is not part of this gap.",
+  "de": "Die GRECO fordert die Schweiz seit 2017 auf, Geschenke und gesponserte Reisen in die Offenlegungsformulare aufzunehmen; der Ergänzungsbericht von 2022 beurteilt die Empfehlung weiterhin nur als teilweise umgesetzt. Offizielle Auslandreisen sind registriert (Art. 9a V-PIB), Reisen sind daher nicht Teil dieser Lücke."
+ },
+ "907ba78b4545338d": {
+  "src": "not found",
+  "de": "nicht gefunden"
+ },
+ "91490978b1c6a201": {
+  "src": "Question: does what the ledger states about a record agree with the harvested source file record it cites?",
+  "de": "Frage: Stimmt das, was das Ledger zu einem Datensatz festhält, mit dem erhobenen Quelldatensatz überein, den es zitiert?"
+ },
+ "923c2f0696c628e9": {
+  "src": "`procurement_supplier_concentration` (measure/procurement_supplier_concentration@1): sources bkb_procurement, fedlex; 1 claim(s) tested.",
+  "de": "`procurement_supplier_concentration` (measure/procurement_supplier_concentration@1): Quellen bkb_procurement, fedlex; 1 Behauptung(en) geprüft."
+ },
+ "94c086e9727a8532": {
+  "src": "These entries come from the project's retraction ledger, which the publication rules check before every release.",
+  "de": "Diese Einträge stammen aus dem Rückzugsverzeichnis des Projekts, das die Veröffentlichungsregeln vor jedem Release prüfen."
+ },
+ "95f1e6f4c6cc02e4": {
+  "src": "Why: A private person as procuring party, or a contact person in the label, is neither a legal person nor a public body; the project publishes neither.",
+  "de": "Warum: Eine Privatperson als ausschreibende Stelle oder eine Kontaktperson in der Bezeichnung ist weder eine juristische Person noch eine öffentliche Stelle; das Projekt veröffentlicht keines von beidem."
+ },
+ "95f574f2e077e84b": {
+  "src": "What: Per-person influence fields were removed from the published data: the impact, impact rank and lobby influence figures on person-linked records, the influence score per person, and the party loyalty score.",
+  "de": "Was: Felder zum Einfluss einzelner Personen wurden aus den veröffentlichten Daten entfernt: die Zahlen zu Wirkung, Rang und Lobbyeinfluss bei personenbezogenen Datensätzen, der Einflusswert pro Person und der Wert zur Fraktionstreue."
+ },
+ "96a0ecbf71e5a8a0": {
+  "src": "Names of natural-person donors: only the pseudonym `individual:<12 hex>` the finance register publishes is kept (149 distinct pseudonymous donors, mentioned 467 times across the exported observations).",
+  "de": "Namen von Spenderinnen und Spendern, die natürliche Personen sind: Nur das Pseudonym `individual:<12 hex>`, das das Finanzierungsregister veröffentlicht, bleibt erhalten (149 verschiedene pseudonyme Spenderinnen und Spender, die in den exportierten Beobachtungen 467-mal vorkommen)."
+ },
+ "983f3e08ae84d631": {
+  "src": "A high direct-award share in a unit indicates that competition is being circumvented.",
+  "de": "Ein hoher Anteil freihändiger Vergaben in einer Stelle zeigt an, dass der Wettbewerb umgangen wird."
+ },
+ "9935ec0943b83bd3": {
+  "src": "IVöB 2019 dates are known only for the cantons listed in the results (article of 2022-04-19); the window starts 2021-01-01, so the period before is short for Aargau and no canton that entered earlier can be tested. Other changes (law, thresholds, publication habits) move at the same time, so a change in the share is not attributed to the agreement.",
+  "de": "Die Daten der IVöB 2019 sind nur für die in den Ergebnissen aufgeführten Kantone bekannt (Artikel vom 2022-04-19); das Fenster beginnt am 2021-01-01, die Zeit davor ist daher für Aargau kurz, und bei Kantonen, die früher beigetreten sind, lässt sich nichts testen. Andere Änderungen (Recht, Schwellenwerte, Veröffentlichungsgewohnheiten) verlaufen gleichzeitig, eine Änderung des Anteils wird daher nicht der Vereinbarung zugeschrieben."
+ },
+ "9b1b8496151ba9d8": {
+  "src": "Direct awards above the thresholds are published; open and selective awards are published with the tender. The mix of what is published differs by canton and over time (IVöB 2019 entered into force canton by canton).",
+  "de": "Freihändige Vergaben über den Schwellenwerten werden veröffentlicht; offene und selektive Vergaben werden mit der Ausschreibung veröffentlicht. Die Mischung des Veröffentlichten unterscheidet sich nach Kanton und im Zeitverlauf (die IVöB 2019 trat kantonsweise in Kraft)."
+ },
+ "9b868da2c67302fb": {
+  "src": "`kit/vorlagen/contrats_de_conseil_fr.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/contrats_de_conseil_fr.md`: Gemeinde-Kit: Gesuchsvorlagen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für Gemeindevergaben (das Beispiel verwendet erfundene Daten)."
+ },
+ "9b8e5b7ede5756e9": {
+  "src": "`data/measures/gap_register_versioning.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_register_versioning.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "9b92ed2ddfb3744e": {
+  "src": "Publication duty depends on thresholds and cantonal law; awards below them are mostly absent.",
+  "de": "Die Veröffentlichungspflicht hängt von den Schwellenwerten und vom kantonalen Recht ab; Vergaben darunter fehlen grösstenteils."
+ },
+ "9e4107403d20b9e8": {
+  "src": "`data/ledger_public.json.gz`: Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors reduced to the register pseudonym.",
+  "de": "`data/ledger_public.json.gz`: Öffentlicher Ledger-Export: Rohdaten entfernt, Herkunftsnachweise beibehalten, quellenübergreifende Organisationsverknüpfungen der Fuzzy-Stufe ausgeschlossen, natürliche Personen als Spender auf das Pseudonym des Registers reduziert."
+ },
+ "9e546b96cadb0a6c": {
+  "src": "Date: 2026-12-02",
+  "de": "Datum: 2026-12-02"
+ },
+ "9ea7006f0c9d3a39": {
+  "src": "The federal register is republished as a PDF that overwrites its predecessor, so the official record shows only the current state. This series is reconstructed from Internet Archive captures.",
+  "de": "Das Bundesregister wird als PDF neu veröffentlicht, das seinen Vorgänger überschreibt; die amtliche Aufzeichnung zeigt daher nur den aktuellen Stand. Diese Reihe wurde aus Aufnahmen des Internet Archive rekonstruiert."
+ },
+ "9edb757b2a4d6bfc": {
+  "src": "Values are as published, VAT treatment differs between notices, lot notices count per lot, and some notices carry no value.",
+  "de": "Die Werte gelten wie veröffentlicht, die Behandlung der Mehrwertsteuer unterscheidet sich zwischen den Meldungen, Losmeldungen zählen je Los, und einige Meldungen tragen keinen Wert."
+ },
+ "a15194d4a30b6aa7": {
+  "src": "`simap_direct_awards` (measure/simap_direct_awards@1): sources simap, bkb_procurement; 1 claim(s) tested.",
+  "de": "`simap_direct_awards` (measure/simap_direct_awards@1): Quellen simap, bkb_procurement; 1 Behauptung(en) geprüft."
+ },
+ "a1af29ff53be8259": {
+  "src": "cantonal OGD: open use, attribution required",
+  "de": "kantonale OGD: offene Nutzung, Namensnennung erforderlich"
+ },
+ "a1c62a2ee92fd393": {
+  "src": "Each sampled observation is re-read against the file named by `document.uri`, at the record named by `document.source_record_id`. Compared: the labels and attribute values the observation states, and the validity dates.",
+  "de": "Jede gezogene Beobachtung wird erneut mit der Datei verglichen, die `document.uri` nennt, und zwar am Datensatz, den `document.source_record_id` bezeichnet. Verglichen werden die Bezeichnungen und Attributwerte, welche die Beobachtung angibt, sowie die Gültigkeitsdaten."
+ },
+ "a22525b2cd275325": {
+  "src": "`kit/vorlagen/marches_publics_fr.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/marches_publics_fr.md`: Gemeinde-Kit: Anfragevorlagen, kantonale Transparenzregeln mit amtlichen Quellen, kommunales Beschaffungsschema (das Beispiel verwendet erfundene Daten)."
+ },
+ "a6511cf97fe6af8d": {
+  "src": "Corrections made in the merge (2026-12-01)",
+  "de": "Korrekturen im Rahmen der Zusammenführung (2026-12-01)"
+ },
+ "a7477e49f5c0aaf3": {
+  "src": "What: Kept supplier names in the federal procurement file sometimes named a natural person as a contact after the company (\"<company> c/o <person>\" or \"<company> - <person>\"). Names are now cut at such contact phrases, and a trailing segment that names a person is dropped. No kept supplier name contains a contact person any more.",
+  "de": "Was: Behaltene Lieferantennamen in der Datei der Bundesbeschaffungen nannten teils eine natürliche Person als Kontakt nach der Firma («<Firma> c/o <Person>» oder «<Firma> - <Person>»). Namen werden nun bei solchen Kontaktangaben abgeschnitten, und ein abschliessender Teil, der eine Person nennt, entfällt. Kein behaltener Lieferantenname enthält mehr eine Kontaktperson."
+ },
+ "a82923a82a07d5d1": {
+  "src": "1’378 contracts (unit NAF) carry no year in the source, so they cannot count towards repeats across years; repeats of that unit are understated.",
+  "de": "1’378 Verträge (Stelle NAF) tragen in der Quelle kein Jahr und können daher nicht zu Wiederholungen über Jahre zählen; die Wiederholungen dieser Stelle sind unterschätzt."
+ },
+ "a8ad23038e3a0024": {
+  "src": "What: Removed the list of the 15 members of parliament with the most parliamentary-group seats, sorted by count, from the group findings, and an empty list of the same kind from the disclosure findings, together with the code that produced them. The publication rule against per-person figures now also catches such lists and scores on pairs of named persons.",
+  "de": "Was: Die Liste der 15 Ratsmitglieder mit den meisten Sitzen in parlamentarischen Gruppen, nach Anzahl sortiert, wurde aus den Gruppenbefunden entfernt, ebenso eine leere Liste derselben Art aus den Offenlegungsbefunden, zusammen mit dem Code, der sie erzeugte. Die Veröffentlichungsregel gegen personenbezogene Kennzahlen erfasst nun auch solche Listen und Werte für Paare namentlich genannter Personen."
+ },
+ "a92e9ad6794ffdfe": {
+  "src": "General limits:",
+  "de": "Allgemeine Grenzen:"
+ },
+ "a9ed1013ed07fdc9": {
+  "src": "The cited file must still have the content hash recorded at ingest; otherwise the observation is `unchecked`.",
+  "de": "Die zitierte Datei muss noch den beim Ingest festgehaltenen Hashwert des Inhalts aufweisen; andernfalls gilt die Beobachtung als `unchecked`."
+ },
+ "aa84d1914fef9d79": {
+  "src": "These corrections were made while the two predecessor projects were merged into this one.",
+  "de": "Diese Korrekturen wurden vorgenommen, als die beiden Vorgängerprojekte zusammengeführt wurden."
+ },
+ "ac443041ece09038": {
+  "src": "No scoring or ranking of persons; persons are named only on facts two registers state outright.",
+  "de": "Keine Bewertung und kein Ranking von Personen; Personen werden nur auf Grundlage von Fakten genannt, die zwei Register ausdrücklich angeben."
+ },
+ "ac991dd3c2d928da": {
+  "src": "Accuracy",
+  "de": "Genauigkeit"
+ },
+ "ad5a480f64c7b5fe": {
+  "src": "Why: A list of named members sorted by a count is a ranking of persons, which the project does not publish.",
+  "de": "Warum: Eine nach einer Anzahl sortierte Liste namentlich genannter Ratsmitglieder ist eine Rangliste von Personen, die das Projekt nicht veröffentlicht."
+ },
+ "ae75c509debe27f9": {
+  "src": "`data/measures/gap_procurement_below_threshold_ocds.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_procurement_below_threshold_ocds.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "ae974f734b479c8b": {
+  "src": "What the file can check holds: the denominators implied by the EFK's figures reproduce within the rounding of a whole-per-cent share (yes), the EFK's three numbers are consistent with each other and with total spending growth of 39.17 per cent, and a transfer proxy rises within each accounting model. What the claim rests on, the subsidy numerator of 287 credits, is not in the file, so the 46 per cent and the 56 to 59 per cent cannot be rebuilt here. The proxy covers more than subsidies (social-insurance and canton transfers) and its 2009-2022 rise of 2.98 pp is the smallest of the 20 13-year windows in the same series (median 8.7 pp), so a rising share is the long-run pattern and the recent rise is not unusual. Direction consistent, size untested.",
+  "de": "Was die Datei prüfen kann, hält: Die aus den Zahlen der EFK abgeleiteten Nenner stimmen im Rahmen der Rundung eines ganzzahligen Prozentanteils überein (ja), die drei Zahlen der EFK sind untereinander und mit dem Wachstum der Gesamtausgaben von 39.17 Prozent konsistent, und ein Transfer-Proxy steigt innerhalb jedes Rechnungsmodells. Worauf die Aussage beruht, der Subventionszähler von 287 Krediten, ist nicht in der Datei enthalten, sodass die 46 Prozent und die 56 bis 59 Prozent hier nicht nachgerechnet werden können. Der Proxy umfasst mehr als Subventionen (Sozialversicherungs- und Kantonstransfers), und sein Anstieg 2009-2022 um 2.98 pp ist der kleinste der 20 13-Jahres-Fenster derselben Reihe (Median 8.7 pp); ein steigender Anteil ist also das langfristige Muster, und der jüngste Anstieg ist nicht ungewöhnlich. Richtung konsistent, Grösse ungeprüft."
+ },
+ "afb798a8137439b1": {
+  "src": "Allowlist (what may ship, and why)",
+  "de": "Allowlist (was ausgeliefert werden darf, und warum)"
+ },
+ "b3147ed6b374a40c": {
+  "src": "Why it is false: Ticino legislated in 1998, Geneva 1999, Neuchâtel 2014, Fribourg and Schwyz 2018, Schaffhausen 2020 — before the Confederation. ",
+  "de": "Warum es falsch ist: Das Tessin hat 1998 legiferiert, Genf 1999, Neuenburg 2014, Freiburg und Schwyz 2018, Schaffhausen 2020 – vor dem Bund."
+ },
+ "b339cee0ba1b123d": {
+  "src": "`kit/vorlagen/boden_und_zonen.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/boden_und_zonen.md`: Gemeinde-Kit: Anfragevorlagen, kantonale Transparenzregeln mit amtlichen Quellen, kommunales Beschaffungsschema (das Beispiel verwendet erfundene Daten)."
+ },
+ "b3f538f9f24c80bd": {
+  "src": "Why: They are named by one register only (the building-pass register under Art. 69 ParlG); a person is named only on facts that two registers state outright. The publication rule on private persons now has no exemption for them.",
+  "de": "Warum: Sie sind nur von einem Register genannt (dem Ausweisregister nach Art. 69 ParlG); eine Person wird nur bei Tatsachen genannt, die zwei Register ausdrücklich angeben. Die Veröffentlichungsregel zu Privatpersonen kennt für sie nun keine Ausnahme mehr."
+ },
+ "b70a356239b9fc7a": {
+  "src": "`soe_boards` (measure/soe_boards@1): sources soe_registry, lobbywatch, fedlex; 2 claim(s) tested.",
+  "de": "`soe_boards` (measure/soe_boards@1): Quellen soe_registry, lobbywatch, fedlex; 2 Behauptung(en) geprüft."
+ },
+ "b775bf4b7abd2522": {
+  "src": "22 cantons with >= 50 notices",
+  "de": "22 Kantone mit >= 50 Meldungen"
+ },
+ "b78bf6175d24d27a": {
+  "src": "The pre-draft is where Swiss lobbying is most effective and least visible. There is no register of who takes part, no rule on who is admitted, and — per Transparency International Switzerland — no overview anywhere in the federal administration of how many such groups exist. What does exist is the disclosure buried in the messages, and it can be read.",
+  "de": "Im Vorentwurf ist die Lobbyarbeit in der Schweiz am wirksamsten und am wenigsten sichtbar. Es gibt kein Register der Teilnehmenden, keine Regel, wer zugelassen wird, und laut Transparency International Schweiz auch nirgends in der Bundesverwaltung einen Überblick darüber, wie viele solche Gruppen bestehen. Vorhanden ist die in den Botschaften versteckte Offenlegung, und sie lässt sich lesen."
+ },
+ "b7cd5d447644ff69": {
+  "src": "`data/measures/*.json`: 21 measurement envelopes. Each states its question, method, coverage, base rate, the claim it tests, caveats and the command that reproduces it.",
+  "de": "`data/measures/*.json`: 21 Messdateien. Jede nennt ihre Frage, Methode, Abdeckung, Basisrate, die geprüfte Aussage, die Vorbehalte und den Befehl, der sie erzeugt."
+ },
+ "b84a1048bce2e82a": {
+  "src": "Contract category and treaty status are not in the data, so each threshold applies to an unknown subset of the contracts in its window.",
+  "de": "Vertragskategorie und Staatsvertragsstatus sind nicht in den Daten, daher gilt jeder Schwellenwert für eine unbekannte Teilmenge der Verträge in seinem Fenster."
+ },
+ "b917f27b2784973c": {
+  "src": "Gifts and hospitality accepted from third parties",
+  "de": "Von Dritten angenommene Geschenke und Einladungen"
+ },
+ "b9b8d579701af64f": {
+  "src": "Retracted sentences are forbidden; the retraction ledger is enforced before release.",
+  "de": "Zurückgezogene Sätze sind verboten; das Rückzugsregister wird vor der Veröffentlichung durchgesetzt."
+ },
+ "ba32e6087d3aca22": {
+  "src": "Split contracts would be published as separate rows with no link; the test sees only the value density.",
+  "de": "Aufgeteilte Verträge würden als getrennte Zeilen ohne Verknüpfung veröffentlicht; der Test sieht nur die Wertdichte."
+ },
+ "babc271ca03ba7a7": {
+  "src": "`data/measures/intercantonal_publication.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Conferences and cantons only; no person named.",
+  "de": "`data/measures/intercantonal_publication.json`: Messumschlag (Schema measure/*@1): validiert, benennt die Behauptung, die er prüft, und enthält Vorbehalte sowie den Befehl zur Reproduktion. Nur Konferenzen und Kantone; keine Person wird genannt."
+ },
+ "badc69df3437376d": {
+  "src": "Share of contracts with procedure 'Freihändiges Verfahren', by count and by CHF value, per unit and department; units with >= 20 contracts form the base-rate distribution (quantiles, IQR, percentile rank, Tukey fence). Deterministic, no randomness.",
+  "de": "Anteil der Verträge mit dem Verfahren «Freihändiges Verfahren», nach Anzahl und nach CHF-Wert, je Stelle und Departement; Stellen mit >= 20 Verträgen bilden die Verteilung der Basisrate (Quantile, IQR, Perzentilrang, Tukey-Grenze). Deterministisch, ohne Zufall."
+ },
+ "bb137bf3f2e57fec": {
+  "src": "`data/measures/gap_cooling_off.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_cooling_off.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "bb545cfef1383169": {
+  "src": "A canton's share is computed over its published notices only; small cantons have wide intervals.",
+  "de": "Der Anteil eines Kantons wird nur über seine veröffentlichten Meldungen berechnet; kleine Kantone haben breite Intervalle."
+ },
+ "bb64139b624ff9cc": {
+  "src": "Every claim this project has published and then retracted, and every correction made to the published data or prose, with the date and the reason. Corrections are never silent: a correction that changes a number or a sentence appears here. To report an error, see the Datasheet in each release bundle.",
+  "de": "Jede Aussage, die dieses Projekt veröffentlicht und danach zurückgezogen hat, und jede Korrektur an den veröffentlichten Daten oder Texten, mit Datum und Begründung. Korrekturen erfolgen nie stillschweigend: Eine Korrektur, die eine Zahl oder einen Satz ändert, erscheint hier. Um einen Fehler zu melden, siehe das Datenblatt in jedem Release-Bündel."
+ },
+ "bdb95ea5c4c44e4c": {
+  "src": "Art. 48 BöB / Art. 27 VöB: the central federal administration publishes every contract above CHF 50,000, once a year.",
+  "de": "Art. 48 BöB / Art. 27 VöB: Die zentrale Bundesverwaltung veröffentlicht jeden Vertrag über CHF 50,000 einmal jährlich."
+ },
+ "bfc5a6b45b6a1612": {
+  "src": "observations",
+  "de": "Beobachtungen"
+ },
+ "c1e1963eb499942b": {
+  "src": "`kit/vorlagen/vergaben.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vorlagen/vergaben.md`: Gemeinde-Kit: Anfragevorlagen, kantonale Transparenzregeln mit amtlichen Quellen, kommunales Beschaffungsschema (das Beispiel verwendet erfundene Daten)."
+ },
+ "c3d16056cc09d42a": {
+  "src": "`data/measures/procurement_supplier_concentration.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/procurement_supplier_concentration.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "c42702682dd5e729": {
+  "src": "No recipient is named: no official federal open dataset publishes subsidy recipients, so no overlap with the interest register can be measured. Payments to natural persons and sole proprietorships (farm direct payments) would be aggregate-only in any case.",
+  "de": "Es wird kein Empfänger genannt: Kein amtlicher offener Datensatz des Bundes veröffentlicht die Empfänger von Subventionen, sodass keine Überschneidung mit dem Interessenregister gemessen werden kann. Zahlungen an natürliche Personen und Einzelfirmen (Direktzahlungen an die Landwirtschaft) wären ohnehin nur aggregiert."
+ },
+ "c4a7cf229c7e7ec6": {
+  "src": "CC BY-SA 4.0 (current data only; historised data is copyright-protected, not licensed); attribution required, ShareAlike if Lobbywatch is the main source",
+  "de": "CC BY-SA 4.0 (nur aktuelle Daten; historisierte Daten sind urheberrechtlich geschützt, nicht lizenziert); Namensnennung erforderlich, ShareAlike, wenn Lobbywatch die Hauptquelle ist"
+ },
+ "c5d429f4c4396df5": {
+  "src": "What: In the simap notice files (platform and archive) the authority label sometimes carried an e-mail address (one named person's work address), a telephone number, a postal box or a street address. They are removed from 159 notices (151 and 8); only the body's name stays. Trailing blanks in 1,000 further labels were trimmed.",
+  "de": "Was: In den simap-Meldungsdateien (Plattform und Archiv) enthielt die Bezeichnung der Behörde teils eine E-Mail-Adresse (die Arbeitsadresse einer namentlich genannten Person), eine Telefonnummer, ein Postfach oder eine Strassenadresse. Sie sind aus 159 Meldungen entfernt (151 und 8); nur der Name der Stelle bleibt. In 1,000 weiteren Bezeichnungen wurden Leerzeichen am Ende entfernt."
+ },
+ "ca6826c04b8a1f65": {
+  "src": "Corrections after this release",
+  "de": "Korrekturen nach diesem Release"
+ },
+ "cb65d1e7e932f621": {
+  "src": "`data/harvest/person_party_history.json`: Parliamentary group history by person number; cited by ledger observations.",
+  "de": "`data/harvest/person_party_history.json`: Fraktionshistorie des Parlaments nach Personennummer; von Beobachtungen des Ledgers zitiert."
+ },
+ "cbe658e9f5f8878f": {
+  "src": "Runs offline. Reproduce: `python -m st_release.accuracy --ledger build/ledger.json --n 300 --seed 20261201`",
+  "de": "Läuft offline. Reproduktion: `python -m st_release.accuracy --ledger build/ledger.json --n 300 --seed 20261201`"
+ },
+ "cd73b280ff9b3f00": {
+  "src": "Known gaps and limits",
+  "de": "Bekannte Lücken und Grenzen"
+ },
+ "cea778346106094b": {
+  "src": "Why: The project does not score or rank individuals. The fields combined third-party ratings under our own weights, which is a score. The share of a member's votes cast with their group was first kept as a descriptive figure with its denominator; that decision was reversed later (see the corrections after this release). Lobbywatch's organisation-level rating may appear only on organisations, labelled as a third-party field.",
+  "de": "Warum: Das Projekt bewertet und reiht keine Einzelpersonen. Die Felder kombinierten Bewertungen Dritter mit unseren eigenen Gewichten, was einer Bewertung entspricht. Der Anteil der Abstimmungen eines Mitglieds, die mit seiner Fraktion abgegeben wurden, blieb zunächst als beschreibende Zahl mit ihrem Nenner erhalten; dieser Entscheid wurde später rückgängig gemacht (siehe die Korrekturen nach diesem Release). Das Rating von Lobbywatch auf Organisationsebene darf nur bei Organisationen erscheinen und ist als Feld Dritter zu kennzeichnen."
+ },
+ "cebf4f70ea63ac0b": {
+  "src": "Scores, ranks or ratings of natural persons. None exist in this data.",
+  "de": "Bewertungen, Ranglisten oder Ratings natürlicher Personen. Solche gibt es in diesen Daten nicht."
+ },
+ "d0328de21fcd11b5": {
+  "src": "None in this sample.",
+  "de": "Keine in dieser Stichprobe."
+ },
+ "d21b3ad02c7250b3": {
+  "src": "Only three years are observed (2021-2023); a long relationship that started earlier or continues later shows as at most three yearly observations.",
+  "de": "Es sind nur drei Jahre beobachtet (2021-2023); eine längere Beziehung, die früher begann oder später fortdauert, erscheint als höchstens drei Jahresbeobachtungen."
+ },
+ "d3c12a44bb6217ed": {
+  "src": "Is there more mass in contract values just below the legal procedure thresholds than a smooth trend predicts, compared with non-threshold values?",
+  "de": "Gibt es mehr Masse bei Vertragswerten knapp unter den Schwellenwerten der Verfahren, als ein glatter Trend vorhersagt, verglichen mit Werten ohne Schwellenwert?"
+ },
+ "d449bf1aa73646c9": {
+  "src": "Contracts are split or priced to stay just under procedure thresholds.",
+  "de": "Verträge werden aufgeteilt oder so bepreist, dass sie knapp unter den Verfahrensschwellen bleiben."
+ },
+ "d5b2afdaf37a7035": {
+  "src": "Datasheet: Swiss transparency release v2026-12-03",
+  "de": "Datenblatt: Release Transparence Suisse v2026-12-03"
+ },
+ "d6eb1ea0ca8bf430": {
+  "src": "What: In the simap notice files (platform and archive), some procuring-party labels were only a natural person (a private individual tendering a contract, given as a name or as initials) or ended with a contact person. Such labels are now withheld (30 notices on the platform file, 62 in the archive), and contact-person endings are cut from 22 further labels.",
+  "de": "Was: In den simap-Meldungsdateien (Plattform und Archiv) bestanden manche Bezeichnungen der Beschaffungsstelle nur aus einer natürlichen Person (eine Privatperson, die einen Auftrag ausschreibt, mit Namen oder Initialen) oder endeten mit einer Kontaktperson. Solche Bezeichnungen werden nun zurückgehalten (30 Meldungen in der Plattformdatei, 62 im Archiv), und bei 22 weiteren Bezeichnungen wird die Kontaktperson am Ende abgeschnitten."
+ },
+ "d8210001f257ff37": {
+  "src": "`data/measures/procurement_threshold_bunching.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/procurement_threshold_bunching.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "d82b2f5a8b5eaa5c": {
+  "src": "`COVERAGE.json` (machine-readable counts), `ACCURACY.md` (sampled accuracy audit), `MANIFEST.json` (sha256 of every file).",
+  "de": "`COVERAGE.json` (maschinenlesbare Zählungen), `ACCURACY.md` (stichprobenbasierte Genauigkeitsprüfung), `MANIFEST.json` (sha256 jeder Datei)."
+ },
+ "d900f9d43ff7efba": {
+  "src": "What: Published data named private individuals. The building-pass history listed 613 distinct pass holders (963 holder entries across 757 pairs of sponsoring member and employer that appear in at least three captured versions of the register, plus 91 in a top-40 excerpt). The access-history findings repeated 47 of them (30 pairs), the group findings 25, the procurement findings 12, and the watch digest carried 79 pass-holder rows. The register of parliamentary groups gave the name of the secretariat contact for 139 groups and an e-mail address for 137, and in 3 groups a personal e-mail address had been recorded as the hosting organisation. Holder and contact names and the personal part of e-mail addresses are removed; only counts of holders, the sponsoring member, the employer or hosting organisation and the e-mail domain remain.",
+  "de": "Was: Veröffentlichte Daten nannten Privatpersonen. Die Ausweis-Historie führte 613 verschiedene Inhaberinnen und Inhaber von Gebäudeausweisen auf (963 Inhabereinträge zu 757 Paaren aus einführendem Mitglied und Arbeitgeber, die in mindestens drei erfassten Fassungen des Registers vorkommen, dazu 91 in einem Top-40-Ausschnitt). Die Befunde zur Zutrittshistorie wiederholten 47 davon (30 Paare), die Gruppenbefunde 25, die Vergabebefunde 12, und die Beobachtungsübersicht enthielt 79 Zeilen mit Ausweisinhabenden. Das Register der parlamentarischen Gruppen nannte den Namen der Kontaktperson des Sekretariats für 139 Gruppen und eine E-Mail-Adresse für 137, und bei 3 Gruppen war eine persönliche E-Mail-Adresse als Trägerorganisation erfasst worden. Namen von Inhabenden und Kontakten sowie der persönliche Teil der E-Mail-Adressen sind entfernt; nur Zählungen der Inhabenden, das einführende Mitglied, die Arbeitgeberin oder Trägerorganisation und die E-Mail-Domain bleiben."
+ },
+ "d9e84a3bc9e5284a": {
+  "src": "Natural-person donors appear only under the register's own pseudonym.",
+  "de": "Natürliche Personen als Spender erscheinen nur unter dem eigenen Pseudonym des Registers."
+ },
+ "da7163dc9de680aa": {
+  "src": "Every published number comes from a data file in this bundle.",
+  "de": "Jede veröffentlichte Zahl stammt aus einer Datei in diesem Bundle."
+ },
+ "dae0a9890f658d02": {
+  "src": "Direct award below CHF 150k (supplies/services) or CHF 300k (construction) is the standard procedure, not an exception (BöB Anhang 4). Only direct awards above those values need an Art. 21 ground; the count of direct awards from CHF 300’000 is the conservative count.",
+  "de": "Die freihändige Vergabe unter CHF 150k (Lieferungen/Dienstleistungen) bzw. CHF 300k (Bau) ist das Standardverfahren, keine Ausnahme (BöB Anhang 4). Nur freihändige Vergaben über diesen Werten benötigen einen Grund nach Art. 21; die Zahl der freihändigen Vergaben ab CHF 300’000 ist die vorsichtige Zählung."
+ },
+ "dbddcb833cd3cd27": {
+  "src": "HHI depends on how many contracts a unit has; units with few contracts have a high HHI by arithmetic. Only units with >= 20 contracts are ranked; the effective number of suppliers (1 divided by the HHI) is given.",
+  "de": "Der HHI hängt von der Zahl der Verträge einer Stelle ab; Stellen mit wenigen Verträgen haben rechnerisch einen hohen HHI. Nur Stellen mit >= 20 Verträgen werden gereiht; ausgewiesen wird die effektive Zahl der Lieferanten (1 geteilt durch den HHI)."
+ },
+ "dc7ab3dfc4de6d7f": {
+  "src": "`data/measures/soe_boards.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Aggregates only; no organisation or person named.",
+  "de": "`data/measures/soe_boards.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion. Nur Aggregate; weder Organisation noch Person werden genannt."
+ },
+ "de63bd653fc7b4dd": {
+  "src": "`kit/vergleichswerte.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/vergleichswerte.md`: Gemeinde-Kit: Vorlagen für Anfragen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für kommunale Vergaben (Beispiel mit erfundenen Daten)."
+ },
+ "de6abdabb65d2d28": {
+  "src": "`DATASHEET.md`: What is in the bundle, sources and licences, coverage, known gaps, ethics rules, how to report an error.",
+  "de": "`DATASHEET.md`: Was das Bundle enthält, Quellen und Lizenzen, Abdeckung, bekannte Lücken, Ethikregeln, wie ein Fehler gemeldet wird."
+ },
+ "dfafb2986f99bd5c": {
+  "src": "Why: Private individuals are not organisations, and no register states more about them than that they submitted an answer.",
+  "de": "Warum: Privatpersonen sind keine Organisationen, und kein Register hält über sie mehr fest, als dass sie eine Stellungnahme eingereicht haben."
+ },
+ "dfc8231946f0448b": {
+  "src": "`kit/schema/gemeinde_vergaben.schema.json`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
+  "de": "`kit/schema/gemeinde_vergaben.schema.json`: Gemeinde-Kit: Vorlagen für Anfragen, kantonale Transparenzregeln mit amtlichen Quellen, Schema für kommunale Vergaben (Beispiel mit erfundenen Daten)."
+ },
+ "e04dc14ac0f778d0": {
+  "src": "A seeded sample of 300 public-ledger observations was re-checked against the harvested record each cites: 300 of 300 agree; exact 95% lower bound 98.78%. Method, strata and failures: `ACCURACY.md`.",
+  "de": "Eine gezogene Stichprobe von 300 Beobachtungen des öffentlichen Ledgers wurde mit dem jeweils zitierten erhobenen Datensatz erneut abgeglichen: 300 von 300 stimmen überein; exakte untere 95%-Schranke 98.78%. Methode, Schichten und Fehler: `ACCURACY.md`."
+ },
+ "e07fe5f7799fcebf": {
+  "src": "`data/measures/simap_direct_awards.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Authorities and cantons only; no person named.",
+  "de": "`data/measures/simap_direct_awards.json`: Messumschlag (Schema measure/*@1): validiert, benennt die Behauptung, die er prüft, und enthält Vorbehalte sowie den Befehl zur Reproduktion. Nur Behörden und Kantone; keine Person wird genannt."
+ },
+ "e1a38e996373f635": {
+  "src": "Art. 21 BöB grounds (sole supplier, follow-on contracts, urgency) make repeat direct awards to one supplier lawful and expected; the data carry no exception ground.",
+  "de": "Gründe nach Art. 21 BöB (einziger Anbieter, Folgeaufträge, Dringlichkeit) machen wiederholte freihändige Vergaben an einen Anbieter rechtmässig und erwartbar; die Daten enthalten keinen Ausnahmegrund."
+ },
+ "e2000f7eeeff46e0": {
+  "src": "entity obs.",
+  "de": "Entitätsbeob."
+ },
+ "e29ccc00b2e54f1d": {
+  "src": "tier",
+  "de": "Stufe"
+ },
+ "e34ecbf0034009b2": {
+  "src": "`data/ledger_public.json.gz`: the observation ledger, public export. 182’665 observations and 89’952 entity observations. Each observation keeps its provenance (source id, document URI, content hash, retrieval time, source record id) and drops the raw source payload.",
+  "de": "`data/ledger_public.json.gz`: das Beobachtungsregister, öffentlicher Export. 182’665 Beobachtungen und 89’952 Entitätsbeobachtungen. Jede Beobachtung behält ihre Herkunft (Quellenkennung, Dokument-URI, Inhalts-Hash, Abrufzeit, Kennung des Quelldatensatzes) und lässt die rohen Quelldaten weg."
+ },
+ "e3a28e22d6fafc6b": {
+  "src": "Why it is false: The chamber ratifies the parliamentary group. Retracted after practitioner review. ",
+  "de": "Warum es falsch ist: Der Rat ratifiziert die Fraktion. Nach Prüfung durch Fachpersonen zurückgezogen."
+ },
+ "e4cc888e5f60d5b3": {
+  "src": "What: The data of the earlier SwissLobby application still held named scores of persons: 60 pairs of members with their voting agreement, 200 pairs with their number of jointly signed items, and authored and co-signed counts for each of 239 members. These are removed, together with the views that ranked persons: the list of members holding the most mandates, the most active members per sector, the closest voting pairs, the most similar members, the named interlock pairs on the front page, the persons with the highest network position and the page on co-signing. Voting agreement is now given per pair of parties, and legislative activity as totals per topic and type. The publication rules now also scan this data and flag pairs of named persons carrying a number.",
+  "de": "Was: Die Daten der früheren SwissLobby-Anwendung enthielten noch namentliche Werte zu Personen: 60 Mitgliederpaare mit ihrer Stimmübereinstimmung, 200 Paare mit der Zahl gemeinsam unterzeichneter Vorstösse und Zahlen eingereichter und mitunterzeichneter Vorstösse für jedes von 239 Mitgliedern. Sie sind entfernt, zusammen mit den Ansichten, die Personen reihten: die Liste der Mitglieder mit den meisten Mandaten, die aktivsten Mitglieder je Sektor, die am häufigsten gleich stimmenden Paare, die ähnlichsten Mitglieder, die namentlichen Verflechtungspaare auf der Startseite, die Personen mit der höchsten Netzwerkposition und die Seite zur Mitunterzeichnung. Die Stimmübereinstimmung wird nun je Parteienpaar angegeben, die Gesetzgebungstätigkeit als Summen je Thema und Art. Die Veröffentlichungsregeln prüfen nun auch diese Daten und melden Paare namentlich genannter Personen, die eine Zahl tragen."
+ },
+ "e611cd98fbf0b410": {
+  "src": "The 2021 list falls under the 2020/21 values, identical here; thresholds are CHF values excluding VAT in law, while the published value's VAT treatment is not stated.",
+  "de": "Die Liste 2021 fällt unter die Werte 2020/21, hier identisch; die Schwellenwerte sind im Gesetz CHF-Werte ohne Mehrwertsteuer, während die Behandlung der Mehrwertsteuer beim veröffentlichten Wert nicht angegeben ist."
+ },
+ "e6fe688c89801ba7": {
+  "src": "Nothing outside the allowlist ships. Raw caches, the local database (`db/`), credentials and the full unredacted ledger are never part of a release.",
+  "de": "Nichts ausserhalb der Positivliste wird ausgeliefert. Rohdaten-Caches, die lokale Datenbank (`db/`), Zugangsdaten und das vollständige, nicht geschwärzte Register sind nie Teil eines Release."
+ },
+ "e76b1353565d2147": {
+  "src": "Why: The publication rules scan README prose against the retraction ledger; a quoted refutation must be marked, otherwise it reads as a reintroduction. ",
+  "de": "Warum: Die Veröffentlichungsregeln prüfen den README-Text gegen das Rückzugs-Ledger; eine zitierte Widerlegung muss markiert sein, sonst liest sie sich wie eine Wiedereinführung."
+ },
+ "e82a3a3a34d27015": {
+  "src": "`data/measures/gap_legislative_footprint.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_legislative_footprint.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "e82e9413c7e5841b": {
+  "src": "A record states what a register says; it does not state wrongdoing. Measurements describe structure and name the claim they test (rule 5).",
+  "de": "Ein Datensatz gibt wieder, was ein Register angibt; er behauptet kein Fehlverhalten. Messungen beschreiben Strukturen und nennen die Behauptung, die sie prüfen (Regel 5)."
+ },
+ "e887e95a94021536": {
+  "src": "What: The supplier findings named members of parliament next to suppliers (for example as holders of a paid mandate or sponsors of a building pass). The link between a supplier and a register organisation is made by comparing names; no identifier that both registers state is involved. The members are no longer named; only the number of paid mandates and building passes per organisation is shown.",
+  "de": "Was: Die Lieferantenbefunde nannten Parlamentsmitglieder neben Lieferanten (zum Beispiel als Inhaber eines bezahlten Mandats oder als Paten eines Zutrittsausweises). Die Verbindung zwischen einem Lieferanten und einer Registerorganisation entsteht durch Namensvergleich; keine Kennung, die beide Register angeben, ist beteiligt. Die Mitglieder werden nicht mehr genannt; gezeigt wird nur die Zahl der bezahlten Mandate und Zutrittsausweise je Organisation."
+ },
+ "e8a9ea9a0ed12934": {
+  "src": "`data/harvest/person_committee_history.json`: Parliamentary committee history by person number (parlament.ch OData); cited by ledger observations.",
+  "de": "`data/harvest/person_committee_history.json`: Kommissionshistorie des Parlaments nach Personennummer (parlament.ch OData); von Beobachtungen des Ledgers zitiert."
+ },
+ "e93e6b5168d22b27": {
+  "src": "How large is the direct-award (freihändig) share per awarding unit and department, and where does each unit sit in the federal distribution?",
+  "de": "Wie gross ist der Anteil der freihändigen Vergaben je Auftraggeberin (Vergabestelle) und Departement, und wo steht jede Stelle in der Verteilung des Bundes?"
+ },
+ "e9ee87b07369e0ec": {
+  "src": "simap.ch API terms: free read access without account, reuse allowed, data unaltered, with the notice that this is not an official publication",
+  "de": "Bedingungen der simap.ch-API: kostenloser Lesezugriff ohne Konto, Weiterverwendung erlaubt, Daten unverändert, mit dem Hinweis, dass es sich nicht um eine amtliche Veröffentlichung handelt"
+ },
+ "eb84961d3c0fcece": {
+  "src": "`data/harvest/historic_consultations.json`: Federal Archives consultation metadata, historic series; cited by ledger observations.",
+  "de": "`data/harvest/historic_consultations.json`: Metadaten des Bundesarchivs zu Vernehmlassungen, historische Reihe; von Beobachtungen des Ledgers zitiert."
+ },
+ "ebd4e50e8cc8d9fc": {
+  "src": "Why: The project promises that sole-trader suppliers are never published. Withheld rows are never merged into one supplier.",
+  "de": "Warum: Das Projekt verspricht, dass Einzelunternehmen als Lieferanten nie veröffentlicht werden. Zurückgehaltene Zeilen werden nie zu einem einzigen Lieferanten zusammengefasst."
+ },
+ "ec39f9e790fb9930": {
+  "src": "All values are nominal CHF; shares are ratios and need no deflator. Years after the last accounts year in the file are budget or plan figures and are excluded.",
+  "de": "Alle Werte sind nominale CHF; Anteile sind Verhältnisse und brauchen keinen Deflator. Jahre nach dem letzten Rechnungsjahr in der Datei sind Budget- oder Planwerte und werden ausgeschlossen."
+ },
+ "ecc527b88ddd02d3": {
+  "src": "Archive records carry the canton and level of the search filter that listed them (authority tree of the old platform), not a field of the notice.",
+  "de": "Archivdatensätze tragen den Kanton und die Ebene des Suchfilters, der sie aufgeführt hat (Behördenbaum der alten Plattform), kein Feld der Meldung."
+ },
+ "ee62c39aedd62c90": {
+  "src": "Art. 21 BöB exception ground (sole supplier, follow-on, urgency, exchange of existing goods, etc.) is not in the data, so lawful and avoidable direct awards are indistinguishable here.",
+  "de": "Der Ausnahmegrund nach Art. 21 BöB (einziger Anbieter, Folgeauftrag, Dringlichkeit, Austausch bestehender Güter usw.) ist nicht in den Daten enthalten, rechtmässige und vermeidbare freihändige Vergaben sind hier daher nicht unterscheidbar."
+ },
+ "ee6e03c75d281d7e": {
+  "src": "What: README said 132 parliamentary groups; the data holds 139 (132 subject groups and 7 bilateral groups). Corrected to state both.",
+  "de": "Was: Das README nannte 132 parlamentarische Gruppen; die Daten enthalten 139 (132 Sachgruppen und 7 bilaterale Gruppen). Korrigiert, sodass beide Zahlen genannt werden."
+ },
+ "eeab7c26815053ce": {
+  "src": "Every base rate names the claim it refutes.",
+  "de": "Jede Basisrate nennt die Behauptung, die sie widerlegt."
+ },
+ "eef12399ac02930a": {
+  "src": "Why: A person named only as a company's contact is a private person, and no register states anything about them that the project could publish.",
+  "de": "Warum: Eine Person, die nur als Kontakt einer Firma genannt ist, ist eine Privatperson, und kein Register hält über sie etwas fest, das das Projekt veröffentlichen könnte."
+ },
+ "f117a5b888fd2d23": {
+  "src": "The register does not record what an advisory seat involves: no time commitment, no fee, no minutes. A seat that means one dinner a year and a seat that means monthly influence over an association's legislative strategy look identical here.",
+  "de": "Das Register erfasst nicht, was ein Beiratssitz beinhaltet: keinen Zeitaufwand, keine Entschädigung, keine Protokolle. Ein Sitz, der ein Abendessen pro Jahr bedeutet, und ein Sitz, der monatlichen Einfluss auf die Gesetzgebungsstrategie eines Verbands bedeutet, sehen hier gleich aus."
+ },
+ "f2009f566cff9a6c": {
+  "src": "Leads and retired layers (exploratory and withdrawn analysis layers; none is published).",
+  "de": "Hinweise und stillgelegte Ebenen (explorative und zurückgezogene Analyseebenen; keine wird veröffentlicht)."
+ },
+ "f3691b4214bd9c17": {
+  "src": "Supplier matching is by normalised name only (no company register ids); spelling variants split a supplier, so repeats and concentration are understated.",
+  "de": "Der Abgleich der Anbieter erfolgt nur über den normalisierten Namen (keine Unternehmensregister-Nummern); Schreibvarianten teilen einen Anbieter auf, Wiederholungen und Konzentration sind daher unterschätzt."
+ },
+ "f3e496a8be31f428": {
+  "src": "A clean sample cannot rule out errors below the stated bound, and says nothing about records missing from the ledger.",
+  "de": "Eine fehlerfreie Stichprobe kann Fehler unterhalb der genannten Grenze nicht ausschliessen und sagt nichts über Datensätze aus, die im Ledger fehlen."
+ },
+ "f3e5c395c67686cb": {
+  "src": "`data/measures/gap_group_secretariat_funding.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/gap_group_secretariat_funding.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "f448c283f57930f5": {
+  "src": "Date: 2026-12-03",
+  "de": "Datum: 2026-12-03"
+ },
+ "f5401509c29b952a": {
+  "src": "`simap_direct_awards_timeseries` (measure/simap_direct_awards_timeseries@1): sources simap, bkb_procurement; 1 claim(s) tested.",
+  "de": "`simap_direct_awards_timeseries` (measure/simap_direct_awards_timeseries@1): Quellen simap, bkb_procurement; 1 Behauptung(en) geprüft."
+ },
+ "f62cd502e8fe261f": {
+  "src": "`intercantonal_publication` (measure/intercantonal_publication@1): sources fedlex, intercantonal_conferences; 1 claim(s) tested.",
+  "de": "`intercantonal_publication` (measure/intercantonal_publication@1): Quellen fedlex, intercantonal_conferences; 1 Behauptung(en) geprüft."
+ },
+ "f6620a3b4c2d0a4b": {
+  "src": "simap",
+  "de": "simap"
+ },
+ "f79f3fc3b2c61000": {
+  "src": "cantonal and municipal award notices on simap, archive window",
+  "de": "kantonale und kommunale Zuschlagsmeldungen auf simap, Archivfenster"
+ },
+ "f81ab6d3c723bf56": {
+  "src": "Reporting an error",
+  "de": "Einen Fehler melden"
+ },
+ "f92760b88dcea013": {
+  "src": "`data/harvest/politicians.json`: Current members of parliament: official name, party, council, canton; lookup for person-linked observations.",
+  "de": "`data/harvest/politicians.json`: Aktuelle Parlamentsmitglieder: amtlicher Name, Partei, Rat, Kanton; Nachschlagetabelle für personenbezogene Beobachtungen."
+ },
+ "f9ac5609e7c558a0": {
+  "src": "What: The text-reuse file is withdrawn from the published data. It listed 753 cross-party pairs and 514 same-member pairs of named members of parliament with a similarity score for their interventions. No version without names is published; no measurement or page of this site used the file.",
+  "de": "Was: Die Datei zur Textwiederverwendung ist aus den veröffentlichten Daten zurückgezogen. Sie enthielt 753 parteiübergreifende Paare und 514 Paare desselben Ratsmitglieds, jeweils namentlich genannte Ratsmitglieder mit einem Ähnlichkeitswert ihrer Vorstösse. Eine Fassung ohne Namen wird nicht veröffentlicht; keine Messung und keine Seite dieser Website verwendete die Datei."
+ },
+ "fa21fd7a1b329c0b": {
+  "src": "Sample: 300 observations drawn uniformly without replacement (fixed random seed, given in the command below) from 128’927 observations in the public ledger whose cited file has a checker. The draw sorts by observation id first, so it does not depend on file order.",
+  "de": "Stichprobe: 300 Beobachtungen, gleichverteilt ohne Zurücklegen gezogen (fester Zufallsstartwert, im Befehl unten angegeben) aus 128’927 Beobachtungen im öffentlichen Register, deren zitierte Datei eine Prüfroutine hat. Die Ziehung sortiert zuerst nach Beobachtungskennung und hängt daher nicht von der Reihenfolge in der Datei ab."
+ },
+ "fa3140bd792133f4": {
+  "src": "`data/harvest/person_interest.json`: Art. 11 ParlG declared interests (parlament.ch OData); self-declared, absence is not evidence; cited by ledger observations.",
+  "de": "`data/harvest/person_interest.json`: Nach Art. 11 ParlG deklarierte Interessenbindungen (parlament.ch OData); selbst deklariert, Abwesenheit ist kein Beleg; von Beobachtungen des Ledgers zitiert."
+ },
+ "fa848db00b00243a": {
+  "src": "`data/harvest/procurement.json`: Federal procurement awards (BKB); source of the procurement ledger observations and measurements; supplier names are organisations.",
+  "de": "`data/harvest/procurement.json`: Beschaffungszuschläge des Bundes (BKB); Quelle der Beobachtungen und Messungen des Beschaffungs-Ledgers; Lieferantennamen sind Organisationen."
+ },
+ "fb5dfb3f92dbe12e": {
+  "src": "`data/ledger_public.json.gz`: the observation ledger, public export. 183’534 observations and 91’414 entity observations. Each observation keeps its provenance (source id, document URI, content hash, retrieval time, source record id) and drops the raw source payload.",
+  "de": "`data/ledger_public.json.gz`: das Beobachtungsregister, öffentlicher Export. 183’534 Beobachtungen und 91’414 Entitätsbeobachtungen. Jede Beobachtung behält ihre Herkunft (Quellenkennung, Dokument-URI, Inhalts-Hash, Abrufzeit, Kennung des Quelldatensatzes) und lässt die rohen Quelldaten weg."
+ },
+ "fea4832a1db6345e": {
+  "src": "Cross-source organisation links that are only approximate matches (none are published; see known limits).",
+  "de": "Quellenübergreifende Organisationsverknüpfungen, die nur ungefähre Übereinstimmungen sind (keine wird veröffentlicht; siehe bekannte Grenzen)."
+ },
+ "ffa0922f2c6ec149": {
+  "src": "Retracted: 2026-09-11",
+  "de": "Zurückgezogen: 2026-09-11"
+ }
+}

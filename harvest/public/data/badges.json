@@ -1,0 +1,3734 @@
+{
+ "schema": "evidence-layer/badges@1",
+ "chamber": "National Council",
+ "register_date": "01.09.2026",
+ "fetched_at": "2026-09-10T01:18:40.972Z",
+ "legal_basis": "Art. 69 Abs. 2 ParlG — each member may have passes issued for two people; holders and their functions must be entered in a publicly inspectable register.",
+ "source": "https://www.parlament.ch/centers/documents/de/zutrittsberechtigte-nr.pdf",
+ "counts": {
+  "members_listed": 200,
+  "badges": 334,
+  "interest_representatives": 195
+ },
+ "members": [
+  {
+   "member": "Addor Jean-Luc",
+   "faction": "V",
+   "canton": "VS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Fédération Suisse des Fonctionnaires de Police FSFP",
+     "type": "interest_representative",
+     "employer": "Fédération Suisse des Fonctionnaires de Police FSFP",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Aellen Cyril",
+   "faction": "RL",
+   "canton": "GE",
+   "badges": []
+  },
+  {
+   "member": "Aeschi Thomas",
+   "faction": "V",
+   "canton": "ZG",
+   "badges": []
+  },
+  {
+   "member": "Alijaj Islam",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Verantwortliche Interne Kommunikation und Public Affairs / Mediensprecherin",
+     "type": "interest_representative",
+     "employer": "Verantwortliche Interne Kommunikation und Public Affairs / Mediensprecherin",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Sprachassistenz",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Sprachassistenz",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Politische Beraterin",
+     "type": "interest_representative",
+     "employer": "Politische Beraterin",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Amaudruz Céline",
+   "faction": "V",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Amoos Emmanuel",
+   "faction": "S",
+   "canton": "VS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Forum de la Session des jeunes",
+     "type": "interest_representative",
+     "employer": "Forum de la Session des jeunes",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Andrey Gerhard",
+   "faction": "G",
+   "canton": "FR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Koordinator NGO-Plattform Menschenrechte Schweiz",
+     "type": "interest_representative",
+     "employer": "Koordinator NGO-Plattform Menschenrechte Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Conseil Suisse des Activités de Jeunesse (CSAJ)",
+     "type": "interest_representative",
+     "employer": "Conseil Suisse des Activités de Jeunesse (CSAJ)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Arslan Sibel",
+   "faction": "G",
+   "canton": "BS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerische Flüchtlingshilfe SFH",
+     "type": "interest_representative",
+     "employer": "Schweizerische Flüchtlingshilfe SFH",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Badertscher Christine",
+   "faction": "G",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Geschäftsführer Swissolar",
+     "type": "interest_representative",
+     "employer": "Geschäftsführer Swissolar",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: AEE Suisse",
+     "type": "interest_representative",
+     "employer": "AEE Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Badran Jacqueline",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: WWF",
+     "type": "interest_representative",
+     "employer": "WWF",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Bally Maya",
+   "faction": "M-E",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Geschäftsleiter Stiftung GRA",
+     "type": "interest_representative",
+     "employer": "Geschäftsleiter Stiftung GRA",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: GECOBI der Schweizerischen Vereinigung für gemeinsame Elternschaft",
+     "type": "interest_representative",
+     "employer": "GECOBI der Schweizerischen Vereinigung für gemeinsame Elternschaft",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Balmer Bettina",
+   "faction": "RL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Partner furrerhugi.ag",
+     "type": "interest_representative",
+     "employer": "Partner furrerhugi.ag",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Barandun Nicole",
+   "faction": "M-E",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Präsidium Mitte Frauen Schweiz",
+     "type": "interest_representative",
+     "employer": "Präsidium Mitte Frauen Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Konsumentenforum",
+     "type": "interest_representative",
+     "employer": "Konsumentenforum",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Baumann Kilian",
+   "faction": "G",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Kleinbauern-Vereinigung VKMB",
+     "type": "interest_representative",
+     "employer": "Kleinbauern-Vereinigung VKMB",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Bäumle Martin",
+   "faction": "GL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Generalsekretär Groupe Mutuel",
+     "type": "interest_representative",
+     "employer": "Generalsekretär Groupe Mutuel",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Mr. Campaigning",
+     "type": "interest_representative",
+     "employer": "Mr. Campaigning",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Bendahan Samuel",
+   "faction": "S",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Canton de Vaud (Office des affaires extérieures)",
+     "type": "interest_representative",
+     "employer": "Canton de Vaud (Office des affaires extérieures)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Schweizerischer Gewerkschaftsbund (SGB)",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gewerkschaftsbund (SGB)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Berli Rudi",
+   "faction": "G",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Alliance Sud",
+     "type": "interest_representative",
+     "employer": "Alliance Sud",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Bertschy Kathrin",
+   "faction": "GL",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Leiterin Public Affairs, Mitglied der GL, economiesuisse",
+     "type": "interest_representative",
+     "employer": "Leiterin Public Affairs, Mitglied der GL, economiesuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Heilsarmee",
+     "type": "interest_representative",
+     "employer": "Heilsarmee",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Bischof Edgar",
+   "faction": "V",
+   "canton": "AR",
+   "badges": []
+  },
+  {
+   "member": "Bläsi Thomas",
+   "faction": "V",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Association des Banquiers Privés Suisses",
+     "type": "interest_representative",
+     "employer": "Association des Banquiers Privés Suisses",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: PharmaSuisse",
+     "type": "interest_representative",
+     "employer": "PharmaSuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Blunschy Dominik",
+   "faction": "M-E",
+   "canton": "SZ",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Bregy Philipp Matthias",
+   "faction": "M-E",
+   "canton": "VS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Brenzikofer Florence",
+   "faction": "G",
+   "canton": "BL",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Pro Natura",
+     "type": "interest_representative",
+     "employer": "Pro Natura",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Lehrerinnen und Lehrer Schweiz LCH",
+     "type": "interest_representative",
+     "employer": "Lehrerinnen und Lehrer Schweiz LCH",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Brizzi Simona",
+   "faction": "S",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Procap Schweiz",
+     "type": "interest_representative",
+     "employer": "Procap Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Büchel Roland Rino",
+   "faction": "V",
+   "canton": "SG",
+   "badges": []
+  },
+  {
+   "member": "Buffat Michaël",
+   "faction": "V",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: UDC Vaud",
+     "type": "interest_representative",
+     "employer": "UDC Vaud",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Bühler Manfred",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Bullakaj Arbër",
+   "faction": "S",
+   "canton": "SG",
+   "badges": []
+  },
+  {
+   "member": "Bulliard-Marbach Christine",
+   "faction": "M-E",
+   "canton": "FR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Burgherr Thomas",
+   "faction": "V",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Bürgi Roman",
+   "faction": "V",
+   "canton": "SZ",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Bürgin Yvonne",
+   "faction": "M-E",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Präsident Junge Mitte Schweiz",
+     "type": "interest_representative",
+     "employer": "Präsident Junge Mitte Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Calame Didier",
+   "faction": "V",
+   "canton": "NE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Candan Hasan",
+   "faction": "S",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerische Energie- Stiftung SES",
+     "type": "interest_representative",
+     "employer": "Schweizerische Energie- Stiftung SES",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Pro Natura",
+     "type": "interest_representative",
+     "employer": "Pro Natura",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Candinas Martin",
+   "faction": "M-E",
+   "canton": "GR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Geschäftsführer LITRA",
+     "type": "interest_representative",
+     "employer": "Geschäftsführer LITRA",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Chappuis Isabelle",
+   "faction": "M-E",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Chollet Clarence",
+   "faction": "G",
+   "canton": "NE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Christ Katja",
+   "faction": "GL",
+   "canton": "BS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Clivaz Christophe",
+   "faction": "G",
+   "canton": "VS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Initiative des Alpes",
+     "type": "interest_representative",
+     "employer": "Initiative des Alpes",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Président SER",
+     "type": "interest_representative",
+     "employer": "Président SER",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Cottier Damien",
+   "faction": "RL",
+   "canton": "NE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: economiesuisse",
+     "type": "interest_representative",
+     "employer": "economiesuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Crottaz Brigitte",
+   "faction": "S",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Dandrès Christian",
+   "faction": "S",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: ASLOCA",
+     "type": "interest_representative",
+     "employer": "ASLOCA",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Secrétaire générale SSP-VPOD",
+     "type": "interest_representative",
+     "employer": "Secrétaire générale SSP-VPOD",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "de Courten Thomas",
+   "faction": "V",
+   "canton": "BL",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Intergenerika",
+     "type": "interest_representative",
+     "employer": "Intergenerika",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "de Meuron Andrea",
+   "faction": "G",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Verband öffentlicher Verkehr VöV",
+     "type": "interest_representative",
+     "employer": "Verband öffentlicher Verkehr VöV",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "de Montmollin Simone",
+   "faction": "RL",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: swisscleantech",
+     "type": "interest_representative",
+     "employer": "swisscleantech",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Directrice de la Fédération suisse des vignerons",
+     "type": "interest_representative",
+     "employer": "Directrice de la Fédération suisse des vignerons",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "de Quattro Jacqueline",
+   "faction": "RL",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "De Ventura Linda",
+   "faction": "S",
+   "canton": "SH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: UNICEF Schweiz und Liechtenstein",
+     "type": "interest_representative",
+     "employer": "UNICEF Schweiz und Liechtenstein",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: FSP, Föderation der Schweizer Psycholog:innen",
+     "type": "interest_representative",
+     "employer": "FSP, Föderation der Schweizer Psycholog:innen",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Dettling Marcel",
+   "faction": "V",
+   "canton": "SZ",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Dobler Loïc",
+   "faction": "S",
+   "canton": "JU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Responsable de la politique de formation, Travail.Suisse",
+     "type": "interest_representative",
+     "employer": "Responsable de la politique de formation, Travail.Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Dobler Marcel",
+   "faction": "RL",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Head of Public Affairs, comparis.ch",
+     "type": "interest_representative",
+     "employer": "Head of Public Affairs, comparis.ch",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Docourt Martine",
+   "faction": "S",
+   "canton": "NE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Schweizerischer Gewerkschaftsbund SGB",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gewerkschaftsbund SGB",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Dünki-Bättig Michèle",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": []
+  },
+  {
+   "member": "Durrer-Knobel Regina",
+   "faction": "M-E",
+   "canton": "NW",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Gehörlosenbund. Public Affairs",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gehörlosenbund. Public Affairs",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Egger Mike",
+   "faction": "V",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Farinelli Alex",
+   "faction": "RL",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Repubblica e Cantone Ticino",
+     "type": "interest_representative",
+     "employer": "Repubblica e Cantone Ticino",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Consigliere di Stato Cantone Ticino",
+     "type": "interest_representative",
+     "employer": "Consigliere di Stato Cantone Ticino",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Fehlmann Rielle Laurence",
+   "faction": "S",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Collaborateur de l'AT (Association suisse pour la prévention du tabagisme)",
+     "type": "interest_representative",
+     "employer": "Collaborateur de l'AT (Association suisse pour la prévention du tabagisme)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: ellips public affairs & consulting",
+     "type": "interest_representative",
+     "employer": "ellips public affairs & consulting",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Fehr Düsel Nina",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": []
+  },
+  {
+   "member": "Feller Olivier",
+   "faction": "RL",
+   "canton": "VD",
+   "badges": []
+  },
+  {
+   "member": "Fischer Benjamin",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": []
+  },
+  {
+   "member": "Fonio Giorgio",
+   "faction": "M-E",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Travail.Suisse",
+     "type": "interest_representative",
+     "employer": "Travail.Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Freymond Sylvain",
+   "faction": "V",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Funiciello Tamara",
+   "faction": "S",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Kinderschutz Schweiz",
+     "type": "interest_representative",
+     "employer": "Kinderschutz Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Fachstelle Migration Refbejuso",
+     "type": "interest_representative",
+     "employer": "Fachstelle Migration Refbejuso",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Gafner Andreas",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Gaillard Benoît",
+   "faction": "S",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Zentralsekretär Gewerkschaftsbund / Secrétaire central à l'Union syndical suisse",
+     "type": "interest_representative",
+     "employer": "Zentralsekretär Gewerkschaftsbund / Secrétaire central à l'Union syndical suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Gantenbein Laura",
+   "faction": "G",
+   "canton": "SO",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Responsable pôle formation – Coordinateur fordd Thématiques cannabis, psychédéliques et substances illégales chez GREA",
+     "type": "interest_representative",
+     "employer": "Responsable pôle formation – Coordinateur fordd Thématiques cannabis, psychédéliques et substances illégales chez GREA",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Leiterin Politik & Medien, Stiftung Pro Juventute",
+     "type": "interest_representative",
+     "employer": "Leiterin Politik & Medien, Stiftung Pro Juventute",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Gartmann Walter",
+   "faction": "V",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Giacometti Anna",
+   "faction": "RL",
+   "canton": "GR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Gehörlosenbund SGB-FSS",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gehörlosenbund SGB-FSS",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Vieli Consulting GmbH",
+     "type": "interest_representative",
+     "employer": "Vieli Consulting GmbH",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Gianini Simone",
+   "faction": "RL",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: PLR Ticino",
+     "type": "interest_representative",
+     "employer": "PLR Ticino",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Giezendanner Benjamin",
+   "faction": "V",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Vfas",
+     "type": "interest_representative",
+     "employer": "Vfas",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Direktor Auto Schweiz",
+     "type": "interest_representative",
+     "employer": "Direktor Auto Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Glarner Andreas",
+   "faction": "V",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Glur Christian",
+   "faction": "V",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizer Bauernband",
+     "type": "interest_representative",
+     "employer": "Schweizer Bauernband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Gobet Nadine",
+   "faction": "RL",
+   "canton": "FR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: FER",
+     "type": "interest_representative",
+     "employer": "FER",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Golay Roger",
+   "faction": "V",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Suissenégoce",
+     "type": "interest_representative",
+     "employer": "Suissenégoce",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Götte Michael",
+   "faction": "V",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Graber Michael",
+   "faction": "V",
+   "canton": "VS",
+   "badges": []
+  },
+  {
+   "member": "Gredig Corina",
+   "faction": "GL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Grossen Jürg",
+   "faction": "GL",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Verband Schweizerischer Elektrizitätsunternehmen (VSE)",
+     "type": "interest_representative",
+     "employer": "Verband Schweizerischer Elektrizitätsunternehmen (VSE)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Leiter Politik EIT.swiss",
+     "type": "interest_representative",
+     "employer": "Leiter Politik EIT.swiss",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Grüter Franz",
+   "faction": "V",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Gugger Niklaus-Samuel",
+   "faction": "M-E",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: BirdLife Schweiz",
+     "type": "interest_representative",
+     "employer": "BirdLife Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Guggisberg Lars",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Gutjahr Diana",
+   "faction": "V",
+   "canton": "TG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Gewerbeverband sgv",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gewerbeverband sgv",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Gysi Barbara",
+   "faction": "S",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Personalverband des Bundes",
+     "type": "interest_representative",
+     "employer": "Personalverband des Bundes",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Berufsverband Pflegefachfrauen und -männer",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Berufsverband Pflegefachfrauen und -männer",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Gysin Greta",
+   "faction": "G",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Travail.Suisse",
+     "type": "interest_representative",
+     "employer": "Travail.Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: transfair, associazione del personale",
+     "type": "interest_representative",
+     "employer": "transfair, associazione del personale",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Haab Martin",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Hässig Patrick",
+   "faction": "GL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner SBK – ASI",
+     "type": "interest_representative",
+     "employer": "Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner SBK – ASI",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Heimgartner Stefanie",
+   "faction": "V",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Swiss Oldtimers",
+     "type": "interest_representative",
+     "employer": "Swiss Oldtimers",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Hess Erich",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Hess Lorenz",
+   "faction": "M-E",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Les Tailleurs Communication",
+     "type": "interest_representative",
+     "employer": "Les Tailleurs Communication",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizer Bäcker-Confiseure",
+     "type": "interest_representative",
+     "employer": "Schweizer Bäcker-Confiseure",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Huber Alois",
+   "faction": "V",
+   "canton": "AG",
+   "badges": []
+  },
+  {
+   "member": "Hübscher Martin",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Hug Roman",
+   "faction": "V",
+   "canton": "GR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Hurter Thomas",
+   "faction": "V",
+   "canton": "SH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Aerosuisse und centrepatronal",
+     "type": "interest_representative",
+     "employer": "Aerosuisse und centrepatronal",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Imark Christian",
+   "faction": "V",
+   "canton": "SO",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: GastroSuisse",
+     "type": "interest_representative",
+     "employer": "GastroSuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Jaccoud Jessica",
+   "faction": "S",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Kampagnenleiterin SP Frauen",
+     "type": "interest_representative",
+     "employer": "Kampagnenleiterin SP Frauen",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Jauslin Matthias Samuel",
+   "faction": "GL",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Jost Marc",
+   "faction": "M-E",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Kälin Irène",
+   "faction": "G",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerische Energiestiftung",
+     "type": "interest_representative",
+     "employer": "Schweizerische Energiestiftung",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Gewerkschaftsbund",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gewerkschaftsbund",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Kamerzin Sidney",
+   "faction": "M-E",
+   "canton": "VS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Kaufmann Pius",
+   "faction": "M-E",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Geschäftsführerin Swiss Top Sports",
+     "type": "interest_representative",
+     "employer": "Geschäftsführerin Swiss Top Sports",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Dynamic Group AG",
+     "type": "interest_representative",
+     "employer": "Dynamic Group AG",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Klopfenstein Broggini Delphine",
+   "faction": "G",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Apisuisse, Dachverband der Schweizer",
+     "type": "interest_representative",
+     "employer": "Apisuisse, Dachverband der Schweizer",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: POLITIKWERKSTATT, Erlachstrasse 23, 3012",
+     "type": "interest_representative",
+     "employer": "POLITIKWERKSTATT, Erlachstrasse 23, 3012",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Knutti Thomas",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Kolly Nicolas",
+   "faction": "V",
+   "canton": "FR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: IG Bauern Unternehmen",
+     "type": "interest_representative",
+     "employer": "IG Bauern Unternehmen",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Kutter Philipp",
+   "faction": "M-E",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Pro Familia Schweiz",
+     "type": "interest_representative",
+     "employer": "Pro Familia Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Leiterin Public & International Affairs Die Schweizerische Post AG",
+     "type": "interest_representative",
+     "employer": "Leiterin Public & International Affairs Die Schweizerische Post AG",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Locher Miriam",
+   "faction": "S",
+   "canton": "BL",
+   "badges": []
+  },
+  {
+   "member": "Lohr Christian",
+   "faction": "M-E",
+   "canton": "TG",
+   "badges": []
+  },
+  {
+   "member": "Mahaim Raphaël",
+   "faction": "G",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Schweizerischer Israelitischer Gemeindebund SIG",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Israelitischer Gemeindebund SIG",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Maitre Vincent",
+   "faction": "M-E",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Marchesi Piero",
+   "faction": "V",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Liberty Global/SUN",
+     "type": "interest_representative",
+     "employer": "Liberty Global/SUN",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Società svizzera degli ufficiali dell'esercito (SSU)",
+     "type": "interest_representative",
+     "employer": "Società svizzera degli ufficiali dell'esercito (SSU)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Marti Min Li",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Neue europäische Bewegung Schweiz NEBS",
+     "type": "interest_representative",
+     "employer": "Neue europäische Bewegung Schweiz NEBS",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Familienzeit-Initiative",
+     "type": "interest_representative",
+     "employer": "Familienzeit-Initiative",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Marti Samira",
+   "faction": "S",
+   "canton": "BL",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Caritas",
+     "type": "interest_representative",
+     "employer": "Caritas",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Organisation Suisse d'aide aux réfugiés OSAR",
+     "type": "interest_representative",
+     "employer": "Organisation Suisse d'aide aux réfugiés OSAR",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Martullo-Blocher Magdalena",
+   "faction": "V",
+   "canton": "GR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Masshardt Nadine",
+   "faction": "S",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerische Energie- Stiftung",
+     "type": "interest_representative",
+     "employer": "Schweizerische Energie- Stiftung",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Konsumentenschutz",
+     "type": "interest_representative",
+     "employer": "Konsumentenschutz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Matter Thomas",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Meier Andreas",
+   "faction": "M-E",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Cemsuisse",
+     "type": "interest_representative",
+     "employer": "Cemsuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Axpo Holding AG",
+     "type": "interest_representative",
+     "employer": "Axpo Holding AG",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Meyer Mattea",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Alliance Sud",
+     "type": "interest_representative",
+     "employer": "Alliance Sud",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Gewerkschaftsbund",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gewerkschaftsbund",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Michaud Gigon Sophie",
+   "faction": "G",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Michel Simon",
+   "faction": "RL",
+   "canton": "SO",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Mitglied der Geschäftsleitung economiesuisse, Leiter Energie, Infrastruktur und Umwelt",
+     "type": "interest_representative",
+     "employer": "Mitglied der Geschäftsleitung economiesuisse, Leiter Energie, Infrastruktur und Umwelt",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Molina Fabian",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Neue Europäische Bewegung Schweiz (NEBS)",
+     "type": "interest_representative",
+     "employer": "Neue Europäische Bewegung Schweiz (NEBS)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Alliance Sud",
+     "type": "interest_representative",
+     "employer": "Alliance Sud",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Müller Leo",
+   "faction": "M-E",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: MC&P",
+     "type": "interest_representative",
+     "employer": "MC&P",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Müller-Altermatt Stefan",
+   "faction": "M-E",
+   "canton": "SO",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Migros Genossenschaftsbund",
+     "type": "interest_representative",
+     "employer": "Migros Genossenschaftsbund",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Geschäftsführer Schweizer Musikrat",
+     "type": "interest_representative",
+     "employer": "Geschäftsführer Schweizer Musikrat",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Nantermod Philippe",
+   "faction": "RL",
+   "canton": "VS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: strasseschweiz / routesuisse",
+     "type": "interest_representative",
+     "employer": "strasseschweiz / routesuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Centre patronal",
+     "type": "interest_representative",
+     "employer": "Centre patronal",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Nause Reto",
+   "faction": "M-E",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: hotelleriesuisse",
+     "type": "interest_representative",
+     "employer": "hotelleriesuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: CEMSUISSE",
+     "type": "interest_representative",
+     "employer": "CEMSUISSE",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Nicolet Jacques",
+   "faction": "V",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: ASSAF / SALS",
+     "type": "interest_representative",
+     "employer": "ASSAF / SALS",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Paganini Nicolò",
+   "faction": "M-E",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizer Brauerei-Verband",
+     "type": "interest_representative",
+     "employer": "Schweizer Brauerei-Verband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Direktor Schweizer Tourismus-Verband",
+     "type": "interest_representative",
+     "employer": "Direktor Schweizer Tourismus-Verband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Page Pierre-André",
+   "faction": "V",
+   "canton": "FR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Pahud Yvan",
+   "faction": "V",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Biofluels Schweiz",
+     "type": "interest_representative",
+     "employer": "Biofluels Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Fédération vaudoise des entrepreneurs",
+     "type": "interest_representative",
+     "employer": "Fédération vaudoise des entrepreneurs",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Pamini Paolo",
+   "faction": "V",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: EXPERTsuisse, Direktor",
+     "type": "interest_representative",
+     "employer": "EXPERTsuisse, Direktor",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: furrerhugi.ag Svizzera italiana",
+     "type": "interest_representative",
+     "employer": "furrerhugi.ag Svizzera italiana",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Pfister Gerhard",
+   "faction": "M-E",
+   "canton": "ZG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Piller Carrard Valérie",
+   "faction": "S",
+   "canton": "FR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Unia",
+     "type": "interest_representative",
+     "employer": "Unia",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Croix-Rouge Suisse",
+     "type": "interest_representative",
+     "employer": "Croix-Rouge Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Porchet Léonore",
+   "faction": "G",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Santé Sexuelle Suisse",
+     "type": "interest_representative",
+     "employer": "Santé Sexuelle Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Travail.Suisse",
+     "type": "interest_representative",
+     "employer": "Travail.Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Portmann Barbara",
+   "faction": "GL",
+   "canton": "AG",
+   "badges": []
+  },
+  {
+   "member": "Portmann Hans-Peter",
+   "faction": "RL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: KPMG",
+     "type": "interest_representative",
+     "employer": "KPMG",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: economiesuisse",
+     "type": "interest_representative",
+     "employer": "economiesuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Prelicz-Huber Katharina",
+   "faction": "G",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: SGB Zentralsekretärin Gleichstellung",
+     "type": "interest_representative",
+     "employer": "SGB Zentralsekretärin Gleichstellung",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Pult Jon",
+   "faction": "S",
+   "canton": "GR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Caritas Schweiz",
+     "type": "interest_representative",
+     "employer": "Caritas Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Leiter Politik Alpen-Initiative",
+     "type": "interest_representative",
+     "employer": "Leiter Politik Alpen-Initiative",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Quadri Lorenzo",
+   "faction": "V",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Swiss Communication Agency Sagl",
+     "type": "interest_representative",
+     "employer": "Swiss Communication Agency Sagl",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Rechsteiner Thomas",
+   "faction": "M-E",
+   "canton": "AI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Reimann Lukas",
+   "faction": "V",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Piratenpartei",
+     "type": "interest_representative",
+     "employer": "Piratenpartei",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Revaz Estelle",
+   "faction": "S",
+   "canton": "GE",
+   "badges": []
+  },
+  {
+   "member": "Riner Christoph",
+   "faction": "V",
+   "canton": "AG",
+   "badges": []
+  },
+  {
+   "member": "Riniker Maja",
+   "faction": "RL",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Ritter Markus",
+   "faction": "M-E",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizer Bauernverband",
+     "type": "interest_representative",
+     "employer": "Schweizer Bauernverband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Roduit Benjamin",
+   "faction": "M-E",
+   "canton": "VS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Swiss Small Hydro",
+     "type": "interest_representative",
+     "employer": "Swiss Small Hydro",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Leiter Politic Affairs VSE/AES",
+     "type": "interest_representative",
+     "employer": "Leiter Politic Affairs VSE/AES",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Rosenwasser Anna",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: LOS - Lesbenorganisation Schweiz",
+     "type": "interest_representative",
+     "employer": "LOS - Lesbenorganisation Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Roth David",
+   "faction": "S",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Gewerkschaftsbund SGB",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Gewerkschaftsbund SGB",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Roth Pasquier Marie-France",
+   "faction": "M-E",
+   "canton": "FR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Die Mitte Frauen Schwiez",
+     "type": "interest_representative",
+     "employer": "Die Mitte Frauen Schwiez",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Ruch Daniel",
+   "faction": "RL",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Conseiller du CIO",
+     "type": "interest_representative",
+     "employer": "Conseiller du CIO",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Rüegger Monika",
+   "faction": "V",
+   "canton": "OW",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: SVP Obwalden | Schw. Bauernverband",
+     "type": "interest_representative",
+     "employer": "SVP Obwalden | Schw. Bauernverband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Energie & Umwelt",
+     "type": "interest_representative",
+     "employer": "Energie & Umwelt",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Rüegsegger Hans Jörg",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Faire Märkte Schweiz",
+     "type": "interest_representative",
+     "employer": "Faire Märkte Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Rumy Farah",
+   "faction": "S",
+   "canton": "SO",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: AEE Suisse; CRK",
+     "type": "interest_representative",
+     "employer": "AEE Suisse; CRK",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Physioswiss",
+     "type": "interest_representative",
+     "employer": "Physioswiss",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Rutz Gregor",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": []
+  },
+  {
+   "member": "Ryser Franziska",
+   "faction": "G",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: TGNS",
+     "type": "interest_representative",
+     "employer": "TGNS",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: politimpuls GmbH, Bern",
+     "type": "interest_representative",
+     "employer": "politimpuls GmbH, Bern",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Sauter Regine",
+   "faction": "RL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Swissmem",
+     "type": "interest_representative",
+     "employer": "Swissmem",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Präsident Schweizerischer Arbeitgeberverband",
+     "type": "interest_representative",
+     "employer": "Präsident Schweizerischer Arbeitgeberverband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schaffner Barbara",
+   "faction": "GL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Geschäftsführer Biomasse Suisse",
+     "type": "interest_representative",
+     "employer": "Geschäftsführer Biomasse Suisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Schilliger Peter",
+   "faction": "RL",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: TCS Touring Club Schweiz",
+     "type": "interest_representative",
+     "employer": "TCS Touring Club Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Zentralschweizer Baumeisterverbände",
+     "type": "interest_representative",
+     "employer": "Zentralschweizer Baumeisterverbände",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schläfli Nina",
+   "faction": "S",
+   "canton": "TG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Koalition für Konzernverantwortung",
+     "type": "interest_representative",
+     "employer": "Koalition für Konzernverantwortung",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Suisseculture",
+     "type": "interest_representative",
+     "employer": "Suisseculture",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schläpfer Therese",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Founder & Managing Partner",
+     "type": "interest_representative",
+     "employer": "Founder & Managing Partner",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Schlatter Marionna",
+   "faction": "G",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: CIVIVA",
+     "type": "interest_representative",
+     "employer": "CIVIVA",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: WWF Schweiz",
+     "type": "interest_representative",
+     "employer": "WWF Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schmaltz Anna-Béatrice",
+   "faction": "G",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schweizerischer Städteverband",
+     "type": "interest_representative",
+     "employer": "Schweizerischer Städteverband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: WWF",
+     "type": "interest_representative",
+     "employer": "WWF",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schmezer Ueli",
+   "faction": "S",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Schmid Pascal",
+   "faction": "V",
+   "canton": "TG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Schneeberger Daniela",
+   "faction": "RL",
+   "canton": "BL",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Geschäftsführer Swiss Retail Federation",
+     "type": "interest_representative",
+     "employer": "Geschäftsführer Swiss Retail Federation",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Swiss Medtech",
+     "type": "interest_representative",
+     "employer": "Swiss Medtech",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schneider Meret",
+   "faction": "G",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Politischer Berater",
+     "type": "interest_representative",
+     "employer": "Politischer Berater",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Koalition Konzernverantwortung",
+     "type": "interest_representative",
+     "employer": "Koalition Konzernverantwortung",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schneider-Schneiter Elisabeth",
+   "faction": "M-E",
+   "canton": "BL",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Handelskammer beider Basel",
+     "type": "interest_representative",
+     "employer": "Handelskammer beider Basel",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Arbeitgeberverband",
+     "type": "interest_representative",
+     "employer": "Arbeitgeberverband",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Schnyder Markus",
+   "faction": "V",
+   "canton": "GL",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Jagd Schweiz",
+     "type": "interest_representative",
+     "employer": "Jagd Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Seiler Graf Priska",
+   "faction": "S",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: ewz",
+     "type": "interest_representative",
+     "employer": "ewz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: GS Verband Schweizerischer Polizei-Beamter",
+     "type": "interest_representative",
+     "employer": "GS Verband Schweizerischer Polizei-Beamter",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Silberschmidt Andri",
+   "faction": "RL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Sollberger Sandra",
+   "faction": "V",
+   "canton": "BL",
+   "badges": []
+  },
+  {
+   "member": "Sormanni Daniel",
+   "faction": "V",
+   "canton": "GE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Stadler Simon",
+   "faction": "M-E",
+   "canton": "UR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Stämpfli Fabienne",
+   "faction": "GL",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Bertakomm",
+     "type": "interest_representative",
+     "employer": "Bertakomm",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: WWF Schweiz",
+     "type": "interest_representative",
+     "employer": "WWF Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Steinemann Barbara",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": []
+  },
+  {
+   "member": "Stettler Thomas",
+   "faction": "V",
+   "canton": "JU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: députée UDC au Parlement Jurassien",
+     "type": "interest_representative",
+     "employer": "députée UDC au Parlement Jurassien",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Stettler-Riem Katja",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Storni Bruno",
+   "faction": "S",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Repubblica e Cantone Ticino (collaboratrice scientifica)",
+     "type": "interest_representative",
+     "employer": "Repubblica e Cantone Ticino (collaboratrice scientifica)",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Strupler Manuel",
+   "faction": "V",
+   "canton": "TG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Suter Gabriela",
+   "faction": "S",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: stv. Geschäftsführer Swissolar",
+     "type": "interest_representative",
+     "employer": "stv. Geschäftsführer Swissolar",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Thalmann-Bieri Vroni",
+   "faction": "V",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Theiler Heinz",
+   "faction": "RL",
+   "canton": "SZ",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Schwyzer Mundartverein",
+     "type": "interest_representative",
+     "employer": "Schwyzer Mundartverein",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Töngi Michael",
+   "faction": "G",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: VCS Schweiz",
+     "type": "interest_representative",
+     "employer": "VCS Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Pro Natura",
+     "type": "interest_representative",
+     "employer": "Pro Natura",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Tschopp Jean",
+   "faction": "S",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Agile. Organisations de personnes avec handicap",
+     "type": "interest_representative",
+     "employer": "Agile. Organisations de personnes avec handicap",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Forum de la Session des jeunes",
+     "type": "interest_representative",
+     "employer": "Forum de la Session des jeunes",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Tuena Mauro",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Tuosto Brenda",
+   "faction": "S",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Collaborateur/trice personnel/le:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Umbricht Pieren Nadja",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: JardinSuisse",
+     "type": "interest_representative",
+     "employer": "JardinSuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Vietze Kris",
+   "faction": "RL",
+   "canton": "TG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Vincenz-Stauffacher Susanne",
+   "faction": "RL",
+   "canton": "SG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "von Falkenstein Patricia",
+   "faction": "RL",
+   "canton": "BS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Vontobel Erich",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: PG Schweiz-Israel",
+     "type": "interest_representative",
+     "employer": "PG Schweiz-Israel",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Aufrecht Zürich",
+     "type": "interest_representative",
+     "employer": "Aufrecht Zürich",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Walliser Bruno",
+   "faction": "V",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Farner Consulting AG",
+     "type": "interest_representative",
+     "employer": "Farner Consulting AG",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: VFAS - Verband freier Autohandel",
+     "type": "interest_representative",
+     "employer": "VFAS - Verband freier Autohandel",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Walti Beat",
+   "faction": "RL",
+   "canton": "ZH",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: economiesuisse",
+     "type": "interest_representative",
+     "employer": "economiesuisse",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Mutter & Partner Consulting AG",
+     "type": "interest_representative",
+     "employer": "Mutter & Partner Consulting AG",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Wandfluh Ernst",
+   "faction": "V",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Wasserfallen Christian",
+   "faction": "RL",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Weber Céline",
+   "faction": "GL",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Raiffeisen",
+     "type": "interest_representative",
+     "employer": "Raiffeisen",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Axpo",
+     "type": "interest_representative",
+     "employer": "Axpo",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Wehrli Laurent",
+   "faction": "RL",
+   "canton": "VD",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Weichelt Manuela",
+   "faction": "G",
+   "canton": "ZG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Co-Präsidentin AVIVO Schweiz",
+     "type": "interest_representative",
+     "employer": "Co-Präsidentin AVIVO Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Wermuth Cédric",
+   "faction": "S",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Aids-Hilfe Schweiz / Aide Suisse contre le Sida / Aiuto Aids",
+     "type": "interest_representative",
+     "employer": "Aids-Hilfe Schweiz / Aide Suisse contre le Sida / Aiuto Aids",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: NGO Brava",
+     "type": "interest_representative",
+     "employer": "NGO Brava",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Wismer-Felder Priska",
+   "faction": "M-E",
+   "canton": "LU",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Die Junge Mitte Kanton Luzern",
+     "type": "interest_representative",
+     "employer": "Die Junge Mitte Kanton Luzern",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Wyss Sarah",
+   "faction": "S",
+   "canton": "BS",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: BCW",
+     "type": "interest_representative",
+     "employer": "BCW",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Association suisse des infirmières et des infirmiers SBK - ASI",
+     "type": "interest_representative",
+     "employer": "Association suisse des infirmières et des infirmiers SBK - ASI",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Wyssmann Rémy",
+   "faction": "V",
+   "canton": "SO",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
+   "member": "Zryd Andrea",
+   "faction": "S",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Fischzentrum Schweiz",
+     "type": "interest_representative",
+     "employer": "Fischzentrum Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Swiss Olympic",
+     "type": "interest_representative",
+     "employer": "Swiss Olympic",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  },
+  {
+   "member": "Zybach Ursula",
+   "faction": "S",
+   "canton": "BE",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Spitex Schweiz",
+     "type": "interest_representative",
+     "employer": "Spitex Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Casafair Schweiz",
+     "type": "interest_representative",
+     "employer": "Casafair Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
+  }
+ ]
+}

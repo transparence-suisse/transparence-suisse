@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <id>tag:swiss-transparency,2026:feed:interests</id>
+  <title>Swiss Transparency: Interessenbindungen</title>
+  <subtitle>Änderungen in öffentlichen Registern. Keine Bewertung; eine Änderung ist kein Befund.</subtitle>
+  <updated>1970-01-01T00:00:00Z</updated>
+  <link rel="self" href="interests.xml"/>
+
+</feed>

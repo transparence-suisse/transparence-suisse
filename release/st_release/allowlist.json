@@ -1,0 +1,396 @@
+{
+ "version": 1,
+ "policy": "allowlist-only; a path not listed here never ships; the hard denylist in st_release/publish.py wins over this file",
+ "entries": [
+  {
+   "source": "build/measures/gap_cooling_off.json",
+   "dest": "data/measures/gap_cooling_off.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_gifts_hospitality.json",
+   "dest": "data/measures/gap_gifts_hospitality.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_group_secretariat_funding.json",
+   "dest": "data/measures/gap_group_secretariat_funding.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_intercantonal_level.json",
+   "dest": "data/measures/gap_intercantonal_level.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_intervention_drafting.json",
+   "dest": "data/measures/gap_intervention_drafting.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_legislative_footprint.json",
+   "dest": "data/measures/gap_legislative_footprint.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_mandate_income_bands.json",
+   "dest": "data/measures/gap_mandate_income_bands.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_member_shareholdings.json",
+   "dest": "data/measures/gap_member_shareholdings.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_procurement_below_threshold_ocds.json",
+   "dest": "data/measures/gap_procurement_below_threshold_ocds.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/gap_register_versioning.json",
+   "dest": "data/measures/gap_register_versioning.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/procurement_direct_awards.json",
+   "dest": "data/measures/procurement_direct_awards.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/procurement_supplier_concentration.json",
+   "dest": "data/measures/procurement_supplier_concentration.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/procurement_threshold_bunching.json",
+   "dest": "data/measures/procurement_threshold_bunching.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "docs/gaps/README.md",
+   "dest": "docs/gaps/README.md",
+   "origin": "repo",
+   "reason": "Register-gaps layer: what Swiss registers do not record, with evidence taken from data files."
+  },
+  {
+   "source": "LICENSE.md",
+   "dest": "LICENSE.md",
+   "origin": "repo",
+   "reason": "Licence of the bundle, required at the bundle root by the release gate."
+  },
+  {
+   "source": "docs/CORRECTIONS.md",
+   "dest": "docs/CORRECTIONS.md",
+   "origin": "repo",
+   "reason": "Public correction log (retractions and corrections), required by the release gate."
+  },
+  {
+   "source": "harvest/public/data/procurement.json",
+   "dest": "data/harvest/procurement.json",
+   "origin": "repo",
+   "reason": "Federal procurement awards (BKB); source of the procurement ledger observations and measurements; supplier names are organisations."
+  },
+  {
+   "source": "harvest/public/data/cantonal_interests.json",
+   "dest": "data/harvest/cantonal_interests.json",
+   "origin": "repo",
+   "reason": "Cantonal parliamentarians' declared interests, from the cantons' open-data registers; cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/finance_disclosures.json",
+   "dest": "data/harvest/finance_disclosures.json",
+   "origin": "repo",
+   "reason": "EFK political-finance register; natural-person donors are already pseudonymised in the file; cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/consultations.json",
+   "dest": "data/harvest/consultations.json",
+   "origin": "repo",
+   "reason": "Fedlex consultation procedures; cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/historic_consultations.json",
+   "dest": "data/harvest/historic_consultations.json",
+   "origin": "repo",
+   "reason": "Federal Archives consultation metadata, historic series; cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/committee_memberships.json",
+   "dest": "data/harvest/committee_memberships.json",
+   "origin": "repo",
+   "reason": "Committee memberships (record layer); cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/committees.json",
+   "dest": "data/harvest/committees.json",
+   "origin": "repo",
+   "reason": "Committee lookup table needed to read the committee memberships."
+  },
+  {
+   "source": "harvest/public/data/person_committee_history.json",
+   "dest": "data/harvest/person_committee_history.json",
+   "origin": "repo",
+   "reason": "Parliamentary committee history by person number (parlament.ch OData); cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/person_party_history.json",
+   "dest": "data/harvest/person_party_history.json",
+   "origin": "repo",
+   "reason": "Parliamentary group history by person number; cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/person_interest.json",
+   "dest": "data/harvest/person_interest.json",
+   "origin": "repo",
+   "reason": "Art. 11 ParlG declared interests (parlament.ch OData); self-declared, absence is not evidence; cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/mandates.json",
+   "dest": "data/harvest/mandates.json",
+   "origin": "repo",
+   "reason": "Interest ties (Lobbywatch-primary); person-linked influence fields were removed; cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/politicians.json",
+   "dest": "data/harvest/politicians.json",
+   "origin": "repo",
+   "reason": "Current members of parliament: official name, party, council, canton; lookup for person-linked observations."
+  },
+  {
+   "source": "harvest/public/data/occupations.json",
+   "dest": "data/harvest/occupations.json",
+   "origin": "repo",
+   "reason": "Declared occupations of members (parlament.ch OData); cited by ledger observations."
+  },
+  {
+   "source": "harvest/public/data/_meta.json",
+   "dest": "data/harvest/_meta.json",
+   "origin": "repo",
+   "reason": "Harvest build metadata for the data directory."
+  },
+  {
+   "dest": "data/ledger_public.json.gz",
+   "origin": "generated",
+   "generator": "ledger_public",
+   "reason": "Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors reduced to the register pseudonym."
+  },
+  {
+   "dest": "COVERAGE.json",
+   "origin": "generated",
+   "generator": "coverage",
+   "reason": "Machine-readable counts per source, predicate, node type and cited document hash."
+  },
+  {
+   "dest": "DATASHEET.md",
+   "origin": "generated",
+   "generator": "datasheet",
+   "reason": "What is in the bundle, sources and licences, coverage, known gaps, ethics rules, how to report an error."
+  },
+  {
+   "dest": "ACCURACY.md",
+   "origin": "generated",
+   "generator": "accuracy",
+   "reason": "Seeded sample of ledger observations re-checked against the harvested record each cites, with a Clopper-Pearson bound."
+  },
+  {
+   "source": "build/measures/soe_boards.json",
+   "dest": "data/measures/soe_boards.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Aggregates only; no organisation or person named."
+  },
+  {
+   "source": "kit/README.md",
+   "dest": "kit/README.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/kantone.md",
+   "dest": "kit/kantone.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/oeffentlichkeitsprinzip.json",
+   "dest": "kit/oeffentlichkeitsprinzip.json",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/schema/gemeinde_vergaben.beispiel.json",
+   "dest": "kit/schema/gemeinde_vergaben.beispiel.json",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/schema/gemeinde_vergaben.schema.json",
+   "dest": "kit/schema/gemeinde_vergaben.schema.json",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vergleichswerte.md",
+   "dest": "kit/vergleichswerte.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/beratungsvertraege.md",
+   "dest": "kit/vorlagen/beratungsvertraege.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/boden_und_zonen.md",
+   "dest": "kit/vorlagen/boden_und_zonen.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/interessenbindungen_exekutive.md",
+   "dest": "kit/vorlagen/interessenbindungen_exekutive.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/contrats_de_conseil_fr.md",
+   "dest": "kit/vorlagen/contrats_de_conseil_fr.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/liens_interets_executif_fr.md",
+   "dest": "kit/vorlagen/liens_interets_executif_fr.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/terrains_et_zones_fr.md",
+   "dest": "kit/vorlagen/terrains_et_zones_fr.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/marches_publics_fr.md",
+   "dest": "kit/vorlagen/marches_publics_fr.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "kit/vorlagen/vergaben.md",
+   "dest": "kit/vorlagen/vergaben.md",
+   "origin": "repo",
+   "reason": "Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data)."
+  },
+  {
+   "source": "build/measures/reform_attempts.json",
+   "dest": "data/measures/reform_attempts.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. No natural person named."
+  },
+  {
+   "source": "build/measures/subsidies_share_of_spending.json",
+   "dest": "data/measures/subsidies_share_of_spending.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. No natural person named."
+  },
+  {
+   "source": "build/measures/intercantonal_publication.json",
+   "dest": "data/measures/intercantonal_publication.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Conferences and cantons only; no person named."
+  },
+  {
+   "source": "build/measures/intercantonal_consultations.json",
+   "dest": "data/measures/intercantonal_consultations.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Conferences and cantons only; no person named."
+  },
+  {
+   "source": "build/measures/simap_direct_awards.json",
+   "dest": "data/measures/simap_direct_awards.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Authorities and cantons only; no person named."
+  },
+  {
+   "source": "build/measures/simap_direct_awards_timeseries.json",
+   "dest": "data/measures/simap_direct_awards_timeseries.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Authorities and cantons only; no person named."
+  },
+  {
+   "source": "build/measures/consultation_periods.json",
+   "dest": "data/measures/consultation_periods.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  }
+ ],
+ "excluded_with_reason": [
+  {
+   "source": "harvest/public/data/badges.json",
+   "reason": "Names badge holders, who are private individuals and not office holders (adapters/base.py rule). The ledger keeps only the sponsoring member and the organisation."
+  },
+  {
+   "source": "harvest/public/data/badge_history.json",
+   "reason": "Same: lists badge-holder names per relationship."
+  },
+  {
+   "source": "harvest/public/data/parl_groups.json",
+   "reason": "Carries secretariat contact persons with e-mail addresses (private individuals). The ledger keeps group, members and the hosting organisation only."
+  },
+  {
+   "source": "harvest/public/data/participation.json",
+   "reason": "Flagged reproducible_from_published_data=false in datapackage.json (parsed from PDFs). Ledger observations from it still cite it by URI and content hash."
+  },
+  {
+   "source": "harvest/public/data/respondents.json",
+   "reason": "Same: not reproducible from published data."
+  },
+  {
+   "source": "harvest/public/data/former_members.json",
+   "reason": "Same: not reproducible from published data; names of former members."
+  },
+  {
+   "source": "harvest/public/data/doc_provenance.json",
+   "reason": "Same: not reproducible from published data."
+  },
+  {
+   "source": "harvest/public/data/vote_records*.csv.gz, parliamentary_votes_all.csv.gz, vote_records.json",
+   "reason": "Per-member roll-call tables (about 90 MB), not cited by the ledger or any measurement in this release. Held back until a descriptive-statistics page is reviewed under ADR-0016."
+  },
+  {
+   "source": "harvest/public/data/consultation_documents.json, preconsultations.json, consultation_structure.json",
+   "reason": "Large document indexes not cited by the ledger or any measurement in this release."
+  },
+  {
+   "source": "harvest/public/data/interlocks.json, access_map.json, longitudinal.json, advisory_bodies.json, business_outcomes.json, parliamentary_votes.json, organizations.json",
+   "reason": "Record layer, but derived joins or rolling snapshots that no ledger observation or measurement cites; not yet reviewed for release."
+  },
+  {
+   "source": "harvest/public/data/ (every file in layer lead or retired)",
+   "reason": "Leads and retired files never ship (rules/st_rules/layers.json)."
+  },
+  {
+   "source": "build/ledger.json",
+   "reason": "Unredacted ledger with raw payloads: hard-denied. Only the public export ships."
+  },
+  {
+   "source": "harvest/db, build/cache, .env, any raw cache",
+   "reason": "Hard denylist (CLAUDE.md rule 4)."
+  }
+ ]
+}

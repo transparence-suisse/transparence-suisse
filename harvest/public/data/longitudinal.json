@@ -1,0 +1,792 @@
+{
+ "schema": "evidence-layer/longitudinal@1",
+ "generated_at": "2026-09-11T12:02:49.011Z",
+ "reproducibility": "Reproducible from the published data package alone: vote_records_p47..51.csv.gz + vote_records_full.csv.gz + parliamentary_votes_all.csv.gz + person_party_history.json + findings.json (bloc membership). Seed 20260601.",
+ "coverage": {
+  "47": {
+   "votes": 1450,
+   "from": "2003-12-01",
+   "to": "2007-10-05"
+  },
+  "48": {
+   "votes": 4025,
+   "from": "2007-12-03",
+   "to": "2011-09-30"
+  },
+  "49": {
+   "votes": 4543,
+   "from": "2011-12-05",
+   "to": "2015-09-25"
+  },
+  "50": {
+   "votes": 4470,
+   "from": "2015-11-30",
+   "to": "2019-09-27"
+  },
+  "51": {
+   "votes": 5814,
+   "from": "2019-12-02",
+   "to": "2023-09-29"
+  },
+  "52": {
+   "votes": 3873,
+   "from": "2023-12-04",
+   "to": "2026-06-19"
+  }
+ },
+ "caveats": [
+  "Term 47 coverage is partial (electronic roll-call publication begins late in the term); election-year comparisons exclude terms with under two calendar years of data.",
+  "Faction labels are era-correct via MemberParlGroupHistory (BDP split 2008, GLP emergence, Mitte merger 2021 are handled).",
+  "Sector labels come from the reviewed keyword classifier; 9,634 faction-vote observations classified, 11,566 votes left unclassified and excluded from sector analyses.",
+  "Interest ties are a present-day snapshot (Lobbywatch). Bloc replication asks whether TODAY's tied members already voted together in earlier terms — it cannot say ties existed back then.",
+  "Bloc replication uses faction-expected agreement as the baseline (exact per-row null draws are not retained for past terms); read excess > 0 across independent terms as replication evidence, not a p-value."
+ ],
+ "sources": {
+  "votes": "https://www.parlament.ch/de/ratsbetrieb/abstimmungen",
+  "factions": "https://ws.parlament.ch/odata.svc/MemberParlGroupHistory",
+  "ties": "https://lobbywatch.ch",
+  "literature": [
+   "Traber/Hug/Sciarini, Party Unity in the Swiss Parliament: The Electoral Connection (J. Legislative Studies 2014)",
+   "Schwarz, Fraktionsgeschlossenheit im schweizerischen Nationalrat 1996–2005"
+  ]
+ },
+ "analyses": {
+  "cohesion": {
+   "47": {
+    "G": {
+     "votes": 1287,
+     "rice": 0.98,
+     "rice_election_years": 0.9841,
+     "rice_other_years": 0.9774
+    },
+    "V": {
+     "votes": 1339,
+     "rice": 0.8553,
+     "rice_election_years": 0.8561,
+     "rice_other_years": 0.8549
+    },
+    "S": {
+     "votes": 1433,
+     "rice": 0.9594,
+     "rice_election_years": 0.9642,
+     "rice_other_years": 0.9567
+    },
+    "RL": {
+     "votes": 1343,
+     "rice": 0.8693,
+     "rice_election_years": 0.8886,
+     "rice_other_years": 0.8575
+    },
+    "M-E": {
+     "votes": 1418,
+     "rice": 0.8399,
+     "rice_election_years": 0.8239,
+     "rice_other_years": 0.8489
+    }
+   },
+   "48": {
+    "V": {
+     "votes": 3994,
+     "rice": 0.9191,
+     "rice_election_years": 0.9237,
+     "rice_other_years": 0.917
+    },
+    "RL": {
+     "votes": 3986,
+     "rice": 0.884,
+     "rice_election_years": 0.8834,
+     "rice_other_years": 0.8843
+    },
+    "S": {
+     "votes": 3978,
+     "rice": 0.9601,
+     "rice_election_years": 0.9616,
+     "rice_other_years": 0.9594
+    },
+    "M-E": {
+     "votes": 4000,
+     "rice": 0.7862,
+     "rice_election_years": 0.7805,
+     "rice_other_years": 0.7887
+    },
+    "G": {
+     "votes": 3942,
+     "rice": 0.951,
+     "rice_election_years": 0.9516,
+     "rice_other_years": 0.9508
+    }
+   },
+   "49": {
+    "RL": {
+     "votes": 4532,
+     "rice": 0.8725,
+     "rice_election_years": 0.8827,
+     "rice_other_years": 0.8686
+    },
+    "M-E": {
+     "votes": 4532,
+     "rice": 0.8075,
+     "rice_election_years": 0.834,
+     "rice_other_years": 0.7975
+    },
+    "GL": {
+     "votes": 4470,
+     "rice": 0.984,
+     "rice_election_years": 0.9801,
+     "rice_other_years": 0.9855
+    },
+    "V": {
+     "votes": 4532,
+     "rice": 0.9139,
+     "rice_election_years": 0.9046,
+     "rice_other_years": 0.9174
+    },
+    "G": {
+     "votes": 4452,
+     "rice": 0.9561,
+     "rice_election_years": 0.966,
+     "rice_other_years": 0.9523
+    },
+    "BD": {
+     "votes": 2987,
+     "rice": 0.9036,
+     "rice_election_years": 0.9299,
+     "rice_other_years": 0.8946
+    },
+    "S": {
+     "votes": 4510,
+     "rice": 0.9608,
+     "rice_election_years": 0.9486,
+     "rice_other_years": 0.9655
+    }
+   },
+   "50": {
+    "V": {
+     "votes": 4466,
+     "rice": 0.9313,
+     "rice_election_years": 0.9351,
+     "rice_other_years": 0.9301
+    },
+    "RL": {
+     "votes": 4464,
+     "rice": 0.8759,
+     "rice_election_years": 0.8849,
+     "rice_other_years": 0.8731
+    },
+    "G": {
+     "votes": 4372,
+     "rice": 0.9798,
+     "rice_election_years": 0.9852,
+     "rice_other_years": 0.978
+    },
+    "S": {
+     "votes": 4436,
+     "rice": 0.9778,
+     "rice_election_years": 0.9789,
+     "rice_other_years": 0.9775
+    },
+    "M-E": {
+     "votes": 4459,
+     "rice": 0.8843,
+     "rice_election_years": 0.8843,
+     "rice_other_years": 0.8844
+    },
+    "GL": {
+     "votes": 196,
+     "rice": 0.9821,
+     "rice_election_years": 0.9821,
+     "rice_other_years": null
+    }
+   },
+   "51": {
+    "RL": {
+     "votes": 5807,
+     "rice": 0.9057,
+     "rice_election_years": 0.913,
+     "rice_other_years": 0.9033
+    },
+    "V": {
+     "votes": 5811,
+     "rice": 0.9393,
+     "rice_election_years": 0.9455,
+     "rice_other_years": 0.9372
+    },
+    "M-E": {
+     "votes": 5807,
+     "rice": 0.8623,
+     "rice_election_years": 0.858,
+     "rice_other_years": 0.8638
+    },
+    "G": {
+     "votes": 5756,
+     "rice": 0.9844,
+     "rice_election_years": 0.9816,
+     "rice_other_years": 0.9853
+    },
+    "S": {
+     "votes": 5787,
+     "rice": 0.9797,
+     "rice_election_years": 0.978,
+     "rice_other_years": 0.9802
+    },
+    "GL": {
+     "votes": 5781,
+     "rice": 0.9749,
+     "rice_election_years": 0.9747,
+     "rice_other_years": 0.975
+    }
+   },
+   "52": {
+    "RL": {
+     "votes": 898,
+     "rice": 0.9204,
+     "rice_election_years": 0.8957,
+     "rice_other_years": 0.9342
+    },
+    "V": {
+     "votes": 898,
+     "rice": 0.9523,
+     "rice_election_years": 0.9468,
+     "rice_other_years": 0.9553
+    },
+    "M-E": {
+     "votes": 897,
+     "rice": 0.8953,
+     "rice_election_years": 0.8947,
+     "rice_other_years": 0.8957
+    },
+    "GL": {
+     "votes": 444,
+     "rice": 0.9803,
+     "rice_election_years": 0.9793,
+     "rice_other_years": 0.9808
+    },
+    "G": {
+     "votes": 888,
+     "rice": 0.9887,
+     "rice_election_years": 0.9761,
+     "rice_other_years": 0.9958
+    },
+    "S": {
+     "votes": 892,
+     "rice": 0.9875,
+     "rice_election_years": 0.9852,
+     "rice_other_years": 0.9888
+    }
+   }
+  },
+  "sector_splits": [
+   {
+    "sector": "Landwirtschaft",
+    "votes": 436,
+    "mean_faction_rice": 0.8831,
+    "split_score": 0.1169
+   },
+   {
+    "sector": "Umwelt",
+    "votes": 517,
+    "mean_faction_rice": 0.8887,
+    "split_score": 0.1113
+   },
+   {
+    "sector": "Kultur",
+    "votes": 338,
+    "mean_faction_rice": 0.9023,
+    "split_score": 0.0977
+   },
+   {
+    "sector": "Verkehr",
+    "votes": 971,
+    "mean_faction_rice": 0.9067,
+    "split_score": 0.0933
+   },
+   {
+    "sector": "Energie",
+    "votes": 991,
+    "mean_faction_rice": 0.9247,
+    "split_score": 0.0753
+   },
+   {
+    "sector": "Bildung",
+    "votes": 984,
+    "mean_faction_rice": 0.9249,
+    "split_score": 0.0751
+   },
+   {
+    "sector": "Kommunikation",
+    "votes": 373,
+    "mean_faction_rice": 0.9314,
+    "split_score": 0.0686
+   },
+   {
+    "sector": "Gesundheit",
+    "votes": 777,
+    "mean_faction_rice": 0.9318,
+    "split_score": 0.0682
+   },
+   {
+    "sector": "Wirtschaft",
+    "votes": 1711,
+    "mean_faction_rice": 0.9367,
+    "split_score": 0.0633
+   },
+   {
+    "sector": "Sicherheit",
+    "votes": 1243,
+    "mean_faction_rice": 0.9379,
+    "split_score": 0.0621
+   },
+   {
+    "sector": "Soziale Sicherheit",
+    "votes": 575,
+    "mean_faction_rice": 0.9484,
+    "split_score": 0.0516
+   },
+   {
+    "sector": "Aussenpolitik",
+    "votes": 650,
+    "mean_faction_rice": 0.956,
+    "split_score": 0.044
+   }
+  ],
+  "bloc_replication": {},
+  "pivotal_votes": {},
+  "participation": {
+   "47": {
+    "members": 213,
+    "lowest": [
+     {
+      "pid": "e9244a26-6e8f-4c88-8941-6dc2686ee5d0",
+      "pn": 108,
+      "faction": "RL",
+      "cast": 129,
+      "held": 972,
+      "participation": 0.1327
+     },
+     {
+      "pid": "e8c806c2-992b-4b0b-8459-91462e6914be",
+      "pn": 97,
+      "faction": "S",
+      "cast": 159,
+      "held": 1135,
+      "participation": 0.1401
+     },
+     {
+      "pid": "ff59c029-5fa6-40d8-8fe9-7af57c992311",
+      "pn": 309,
+      "faction": "S",
+      "cast": 195,
+      "held": 1149,
+      "participation": 0.1697
+     },
+     {
+      "pid": "cefbfb41-7b25-461d-8d27-2dd3da09260f",
+      "pn": 105,
+      "faction": "S",
+      "cast": 188,
+      "held": 972,
+      "participation": 0.1934
+     },
+     {
+      "pid": "dd436f19-7130-435e-8aa8-d4de204bec6f",
+      "pn": 91,
+      "faction": "V",
+      "cast": 291,
+      "held": 1349,
+      "participation": 0.2157
+     }
+    ],
+    "median": 0.7979
+   },
+   "48": {
+    "members": 220,
+    "lowest": [
+     {
+      "pid": "3f9f402d-9d81-4f71-8519-57546176000a",
+      "pn": 100,
+      "faction": "RL",
+      "cast": 1784,
+      "held": 4025,
+      "participation": 0.4432
+     },
+     {
+      "pid": "78d40d13-2bfa-4494-803e-4ddaf32a76f1",
+      "pn": 4046,
+      "faction": "V",
+      "cast": 378,
+      "held": 774,
+      "participation": 0.4884
+     },
+     {
+      "pid": "1860aab6-b77a-4304-86b9-2067f8fe8c38",
+      "pn": 508,
+      "faction": "RL",
+      "cast": 1330,
+      "held": 2484,
+      "participation": 0.5354
+     },
+     {
+      "pid": "e8c806c2-992b-4b0b-8459-91462e6914be",
+      "pn": 97,
+      "faction": "S",
+      "cast": 2201,
+      "held": 4025,
+      "participation": 0.5468
+     },
+     {
+      "pid": "ce40f5f1-cd83-42e7-83b9-08d20ce21b2e",
+      "pn": 511,
+      "faction": "M-E",
+      "cast": 2318,
+      "held": 4025,
+      "participation": 0.5759
+     }
+    ],
+    "median": 0.8867
+   },
+   "49": {
+    "members": 226,
+    "lowest": [
+     {
+      "pid": "61c7f63e-626b-408d-87f8-c437c25a0413",
+      "pn": 513,
+      "faction": "V",
+      "cast": 814,
+      "held": 1450,
+      "participation": 0.5614
+     },
+     {
+      "pid": "e8c806c2-992b-4b0b-8459-91462e6914be",
+      "pn": 97,
+      "faction": "S",
+      "cast": 2780,
+      "held": 4543,
+      "participation": 0.6119
+     },
+     {
+      "pid": "baa0b528-2226-48af-82c3-ef88985c1ca1",
+      "pn": 21,
+      "faction": "V",
+      "cast": 1787,
+      "held": 2786,
+      "participation": 0.6414
+     },
+     {
+      "pid": "73221dc6-ed0a-412f-8ee7-e2dd28bd4974",
+      "pn": 1118,
+      "faction": "RL",
+      "cast": 488,
+      "held": 748,
+      "participation": 0.6524
+     },
+     {
+      "pid": "77b89717-2503-4e4c-800b-05811c438744",
+      "pn": 4147,
+      "faction": "RL",
+      "cast": 722,
+      "held": 1077,
+      "participation": 0.6704
+     }
+    ],
+    "median": 0.9282
+   },
+   "50": {
+    "members": 225,
+    "lowest": [
+     {
+      "pid": "a971551f-c3bb-4754-816b-3fd7e6d85db9",
+      "pn": 514,
+      "faction": "V",
+      "cast": 2480,
+      "held": 3954,
+      "participation": 0.6272
+     },
+     {
+      "pid": "b676aebe-6674-4705-8b72-71181c22d7ac",
+      "pn": 1124,
+      "faction": "M-E",
+      "cast": 3179,
+      "held": 4470,
+      "participation": 0.7112
+     },
+     {
+      "pid": "2d79b9dc-76c6-4a7d-80ac-5e50b96d69bc",
+      "pn": 3830,
+      "faction": "S",
+      "cast": 3233,
+      "held": 4457,
+      "participation": 0.7254
+     },
+     {
+      "pid": "f0b09a26-30cf-4a53-8a65-a5937c0c65c9",
+      "pn": 1139,
+      "faction": "RL",
+      "cast": 3262,
+      "held": 4389,
+      "participation": 0.7432
+     },
+     {
+      "pid": "37cb87e6-868c-41d7-8b34-38c50fba85b2",
+      "pn": 4166,
+      "faction": "V",
+      "cast": 3412,
+      "held": 4470,
+      "participation": 0.7633
+     }
+    ],
+    "median": 0.9575
+   },
+   "51": {
+    "members": 217,
+    "lowest": [
+     {
+      "pid": "67d1942c-646d-4416-8bda-4c7ea20894a5",
+      "pn": 1346,
+      "faction": "RL",
+      "cast": 2092,
+      "held": 3894,
+      "participation": 0.5372
+     },
+     {
+      "pid": "630ec49f-a26b-46dc-8ea3-98954c096944",
+      "pn": 3867,
+      "faction": "V",
+      "cast": 3979,
+      "held": 5814,
+      "participation": 0.6844
+     },
+     {
+      "pid": "07363eae-5c5c-4d52-8584-3ab580e79660",
+      "pn": 4225,
+      "faction": "M-E",
+      "cast": 3901,
+      "held": 5681,
+      "participation": 0.6867
+     },
+     {
+      "pid": "5f10ac94-3585-44a3-81e8-c0b9987be67b",
+      "pn": 4264,
+      "faction": "V",
+      "cast": 141,
+      "held": 199,
+      "participation": 0.7085
+     },
+     {
+      "pid": "19c8db89-2bf6-4895-85cc-939df77e4bd8",
+      "pn": 4063,
+      "faction": "M-E",
+      "cast": 4121,
+      "held": 5814,
+      "participation": 0.7088
+     }
+    ],
+    "median": 0.9696
+   },
+   "52": {
+    "members": 199,
+    "lowest": [
+     {
+      "pid": "15d802db-a7aa-42fd-841d-5377ec6bc0a9",
+      "pn": 4198,
+      "faction": "S",
+      "cast": 419,
+      "held": 1039,
+      "participation": 0.4033
+     },
+     {
+      "pid": "5975c5cc-5926-4404-857d-b058218cb259",
+      "pn": 10825,
+      "faction": "S",
+      "cast": 446,
+      "held": 1039,
+      "participation": 0.4293
+     },
+     {
+      "pid": "487091ec-0d30-4613-879e-48c582af6e48",
+      "pn": 17404,
+      "faction": null,
+      "cast": 218,
+      "held": 377,
+      "participation": 0.5782
+     },
+     {
+      "pid": "c78274bc-48bd-4558-8122-463176935062",
+      "pn": 4142,
+      "faction": "RL",
+      "cast": 610,
+      "held": 1039,
+      "participation": 0.5871
+     },
+     {
+      "pid": "e0431dea-b08d-4cb4-8069-dfcbcebead3e",
+      "pn": 17101,
+      "faction": null,
+      "cast": 230,
+      "held": 377,
+      "participation": 0.6101
+     }
+    ],
+    "median": 0.8489
+   }
+  },
+  "coalition": {
+   "47": {
+    "pairs": {
+     "G|V": 0.3612,
+     "G|S": 0.9337,
+     "G|RL": 0.5158,
+     "G|M-E": 0.6236,
+     "S|V": 0.3909,
+     "RL|V": 0.7645,
+     "M-E|V": 0.6773,
+     "RL|S": 0.5769,
+     "M-E|S": 0.681,
+     "M-E|RL": 0.8716
+    },
+    "winning_side_share": {
+     "G": 0.6516,
+     "V": 0.6847,
+     "S": 0.7249,
+     "RL": 0.867,
+     "M-E": 0.9282
+    }
+   },
+   "48": {
+    "pairs": {
+     "RL|V": 0.6608,
+     "S|V": 0.226,
+     "M-E|V": 0.5705,
+     "G|V": 0.2302,
+     "RL|S": 0.4776,
+     "M-E|RL": 0.8225,
+     "G|RL": 0.4496,
+     "M-E|S": 0.5786,
+     "G|S": 0.9189,
+     "G|M-E": 0.549
+    },
+    "winning_side_share": {
+     "V": 0.6472,
+     "RL": 0.8744,
+     "S": 0.5763,
+     "M-E": 0.8913,
+     "G": 0.5457
+    }
+   },
+   "49": {
+    "pairs": {
+     "M-E|RL": 0.7745,
+     "GL|RL": 0.7039,
+     "RL|V": 0.6529,
+     "G|RL": 0.4701,
+     "BD|RL": 0.7869,
+     "RL|S": 0.4727,
+     "GL|M-E": 0.7462,
+     "M-E|V": 0.5506,
+     "G|M-E": 0.5763,
+     "BD|M-E": 0.8642,
+     "M-E|S": 0.5794,
+     "GL|V": 0.4229,
+     "G|GL": 0.6987,
+     "BD|GL": 0.7464,
+     "GL|S": 0.7063,
+     "G|V": 0.2173,
+     "BD|V": 0.5745,
+     "S|V": 0.204,
+     "BD|G": 0.5658,
+     "G|S": 0.9351,
+     "BD|S": 0.564
+    },
+    "winning_side_share": {
+     "RL": 0.8333,
+     "M-E": 0.8973,
+     "GL": 0.7813,
+     "V": 0.5975,
+     "G": 0.5954,
+     "BD": 0.8739,
+     "S": 0.5999
+    }
+   },
+   "50": {
+    "pairs": {
+     "RL|V": 0.6431,
+     "G|V": 0.1891,
+     "S|V": 0.1762,
+     "M-E|V": 0.5497,
+     "G|RL": 0.449,
+     "RL|S": 0.4626,
+     "M-E|RL": 0.7633,
+     "G|S": 0.9543,
+     "G|M-E": 0.5582,
+     "M-E|S": 0.5679,
+     "GL|V": 0.359,
+     "GL|S": 0.7565,
+     "GL|M-E": 0.7026,
+     "G|GL": 0.7421,
+     "GL|RL": 0.6974
+    },
+    "winning_side_share": {
+     "V": 0.65,
+     "RL": 0.8761,
+     "G": 0.5189,
+     "S": 0.5261,
+     "M-E": 0.8594,
+     "GL": 0.6718
+    }
+   },
+   "51": {
+    "pairs": {
+     "RL|V": 0.6199,
+     "M-E|RL": 0.7921,
+     "G|RL": 0.4634,
+     "RL|S": 0.4791,
+     "GL|RL": 0.6693,
+     "M-E|V": 0.5639,
+     "G|V": 0.1753,
+     "S|V": 0.1817,
+     "GL|V": 0.348,
+     "G|M-E": 0.5447,
+     "M-E|S": 0.5595,
+     "GL|M-E": 0.7102,
+     "G|S": 0.9538,
+     "G|GL": 0.7489,
+     "GL|S": 0.7643
+    },
+    "winning_side_share": {
+     "RL": 0.8234,
+     "V": 0.5408,
+     "M-E": 0.8953,
+     "G": 0.6261,
+     "S": 0.64,
+     "GL": 0.7717
+    }
+   },
+   "52": {
+    "pairs": {
+     "RL|V": 0.6778,
+     "M-E|RL": 0.75,
+     "GL|RL": 0.6163,
+     "G|RL": 0.3977,
+     "M-E|V": 0.5673,
+     "GL|V": 0.3176,
+     "G|V": 0.1164,
+     "GL|M-E": 0.7014,
+     "G|M-E": 0.4989,
+     "G|GL": 0.7472,
+     "RL|S": 0.4052,
+     "S|V": 0.1167,
+     "M-E|S": 0.5056,
+     "GL|S": 0.7443,
+     "G|S": 0.958
+    },
+    "winning_side_share": {
+     "RL": 0.6247,
+     "V": 0.51,
+     "M-E": 0.6141,
+     "GL": 0.5631,
+     "G": 0.5305,
+     "S": 0.5247
+    }
+   }
+  }
+ }
+}

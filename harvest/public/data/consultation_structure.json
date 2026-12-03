@@ -1,0 +1,158 @@
+{
+ "schema": "evidence-layer/consultation-structure@1",
+ "generated_at": "2026-09-11T12:02:41.621Z",
+ "question": "How open is the phase in which Swiss policy is actually decided?",
+ "reproducibility": "Recomputable from public/data/consultations.json, harvested from the Fedlex SPARQL endpoint by scripts/fetch_consultations.mjs. No sampling, no seed, no model in the loop.",
+ "legal_frame": "VlG Art. 7: consultation periods are normally at least three months; shortening is permitted where a matter is urgent, and periods spanning holidays must be extended appropriately.",
+ "coverage": {
+  "consultations_total": 2567,
+  "with_dated_window": 2508,
+  "linked_to_a_resulting_act": 1472,
+  "span": [
+   "1992-01-17",
+   "2026-09-02"
+  ]
+ },
+ "findings": {
+  "median_window_days": 97,
+  "below_statutory_minimum": {
+   "n": 811,
+   "pct": 32.3
+  },
+  "under_60_days": {
+   "n": 417,
+   "pct": 16.6
+  },
+  "under_30_days": {
+   "n": 124,
+   "pct": 4.9
+  },
+  "below_minimum_after_holiday_adjustment": {
+   "n": 1813,
+   "pct": 72.3
+  },
+  "trend_by_era": [
+   {
+    "era": "2000–2004",
+    "consultations": 173,
+    "median_days": 96,
+    "below_statutory_minimum_pct": 31.8
+   },
+   {
+    "era": "2005–2009",
+    "consultations": 461,
+    "median_days": 84,
+    "below_statutory_minimum_pct": 55.3
+   },
+   {
+    "era": "2010–2014",
+    "consultations": 546,
+    "median_days": 89,
+    "below_statutory_minimum_pct": 50.2
+   },
+   {
+    "era": "2015–2019",
+    "consultations": 460,
+    "median_days": 101,
+    "below_statutory_minimum_pct": 18.5
+   },
+   {
+    "era": "2020–2026",
+    "consultations": 651,
+    "median_days": 106,
+    "below_statutory_minimum_pct": 6.9
+   },
+   {
+    "era": "pre-2000",
+    "consultations": 217,
+    "median_days": 93,
+    "below_statutory_minimum_pct": 44.7
+   }
+  ],
+  "by_institution": [
+   {
+    "institution": "Einheit der zentralen oder dezentralen Bundesverwaltung",
+    "consultations": 305,
+    "median_days": 56,
+    "below_statutory_minimum_pct": 85.9
+   },
+   {
+    "institution": "Departement oder Bundeskanzlei",
+    "consultations": 519,
+    "median_days": 84,
+    "below_statutory_minimum_pct": 56.6
+   },
+   {
+    "institution": "Bundesversammlung",
+    "consultations": 82,
+    "median_days": 97,
+    "below_statutory_minimum_pct": 22
+   },
+   {
+    "institution": "Bundesrat",
+    "consultations": 1496,
+    "median_days": 104,
+    "below_statutory_minimum_pct": 14.9
+   },
+   {
+    "institution": "Parlamentarische Kommissionen",
+    "consultations": 101,
+    "median_days": 105,
+    "below_statutory_minimum_pct": 4
+   }
+  ],
+  "ordinance_vs_statute": [
+   {
+    "kind": "other",
+    "consultations": 1173,
+    "median_days": 98,
+    "below_statutory_minimum_pct": 29.8,
+    "below_after_holiday_adjustment_pct": 71.2
+   },
+   {
+    "kind": "ordinance",
+    "consultations": 818,
+    "median_days": 91,
+    "below_statutory_minimum_pct": 46.1,
+    "below_after_holiday_adjustment_pct": 79.7
+   },
+   {
+    "kind": "statute",
+    "consultations": 517,
+    "median_days": 103,
+    "below_statutory_minimum_pct": 16.4,
+    "below_after_holiday_adjustment_pct": 63.1
+   }
+  ],
+  "ordinance_vs_statute_since_2015": [
+   {
+    "kind": "other",
+    "consultations": 494,
+    "median_days": 106,
+    "below_statutory_minimum_pct": 10.3
+   },
+   {
+    "kind": "ordinance",
+    "consultations": 392,
+    "median_days": 104,
+    "below_statutory_minimum_pct": 16.1
+   },
+   {
+    "kind": "statute",
+    "consultations": 225,
+    "median_days": 105,
+    "below_statutory_minimum_pct": 7.1
+   }
+  ]
+ },
+ "caveats": [
+  "Shortened windows are lawful where a matter is urgent (VlG Art. 7 Abs. 3); this measures how often it happens, NOT whether any individual case was justified.",
+  "Dates come from the sub-task window recorded in Fedlex; formal extensions may not always be reflected.",
+  "Some records may be Anhörungen rather than Vernehmlassungen proper, which are not bound by the same minimum.",
+  "The holiday adjustment is our own construction (July/August plus 20 Dec-6 Jan) and approximates, but is not, the statutory extension rule.",
+  "Institution attribution uses the body recorded as in charge of the sub-task; large aggregates such as \"Bundesrat\" cover many originating offices.",
+  "Ordinance/statute classification is keyword-based on the consultation title (\"Verordnung\" vs \"Bundesgesetz\"); titles covering a package of both fall into whichever keyword appears, and roughly a third of titles match neither and are reported as \"other\".",
+  "A shorter ordinance window is not by itself improper — many ordinance revisions are narrow and technical. What the comparison shows is that the stage deciding what a statute means in practice is consistently the harder one to take part in."
+ ],
+ "source": "https://fedlex.data.admin.ch/sparqlendpoint"
+}
