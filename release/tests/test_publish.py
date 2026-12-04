@@ -2,6 +2,7 @@ import copy
 import gzip
 import json
 import zipfile
+from pathlib import Path
 
 import pytest
 from st_release import publish as pub
@@ -321,3 +322,26 @@ def test_retraction_hits_respect_marker():
     assert not pub.retraction_hits("It lists everybody. <!-- st-rules: quotes-retraction -->", ret)
     assert not pub.retraction_hits("<!-- st-rules: quotes-retraction -->\nit LISTS EVERYBODY", ret)
     assert pub.retraction_hits("ok\nIt lists everybody.", ret)
+
+
+def test_shipped_documents_cite_only_files_that_ship():
+    """A document in the bundle may point readers only to data they can get: harvest files of the record layer
+    and measurement files that are in the bundle (the kit once cited two lead files nobody could open)."""
+    import re
+    entries = pub.load_allowlist()
+    layers, _ = pub.load_layers(pub.REPO)
+    measures = {Path(e["dest"]).name for e in entries if e.get("dest", "").startswith("data/measures/")}
+    docs = [e["source"] for e in entries if e.get("origin") == "repo" and e["source"].endswith(".md")]
+    assert docs
+    bad = []
+    for d in docs:
+        text = (pub.REPO / d).read_text(encoding="utf-8")
+        # the correction log's "Where:" lines record which files a correction changed, retired ones included
+        cited = [] if d == "docs/CORRECTIONS.md" else re.findall(r"harvest/public/data/([\w.-]+\.json(?:\.gz)?)", text)
+        for f in cited:
+            if layers.get(f) != "record":
+                bad.append(f"{d}: harvest file {f} is layer {layers.get(f)!r}, not published")
+        for f in re.findall(r"Messdatei `([\w.-]+\.json)`", text):
+            if f not in measures:
+                bad.append(f"{d}: measurement file {f} is not in the bundle")
+    assert not bad, "\n".join(bad)

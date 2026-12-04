@@ -123,9 +123,9 @@
   "src": "2. Beratungsaufträge",
   "fr": "2. Mandats de conseil"
  },
- "0a4658c9a612a66a": {
-  "src": "[Beauftragte für Information und Datenschutz des Kantons Solothurn](https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/)",
-  "fr": "[Préposée à l’information et à la protection des données du canton de Soleure](https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/)"
+ "851cdd14c82f6d38": {
+  "src": "[Beauftragte für Information und Datenschutz des Kantons Solothurn](https://so.ch/verwaltung/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/)",
+  "fr": "[Préposée à l’information et à la protection des données du canton de Soleure](https://so.ch/verwaltung/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/)"
  },
  "0a5e334dcab13525": {
   "src": "Date: 2026-12-04",
@@ -1551,9 +1551,9 @@
   "src": "Die Namensabgleiche der Lieferanten sind Konstellationen, keine Belege für Einfluss.",
   "fr": "Les rapprochements de noms de fournisseurs sont des constellations, non des preuves d’influence."
  },
- "764a158641bd33cc": {
-  "src": "[Datenschutzbeauftragter des Kantons Appenzell Innerrhoden](https://www.ai.ch/verwaltung/justiz-polizei-und-militaerdepartement/datenschutzbeauftragter)",
-  "fr": "[Préposé à la protection des données du canton d’Appenzell Rhodes-Intérieures](https://www.ai.ch/verwaltung/justiz-polizei-und-militaerdepartement/datenschutzbeauftragter)"
+ "51cbef708852adec": {
+  "src": "[Datenschutzbeauftragter des Kantons Appenzell Innerrhoden](https://www.ai.ch/organisation/justiz-polizei-und-militaerdepartement/datenschutzbeauftragter)",
+  "fr": "[Préposé à la protection des données du canton d’Appenzell Rhodes-Intérieures](https://www.ai.ch/organisation/justiz-polizei-und-militaerdepartement/datenschutzbeauftragter)"
  },
  "7674038468e40da4": {
   "src": "**Keine Anschuldigung.** Eine Liste freihändiger Vergaben, ein Mandat oder ein Beratungsvertrag ist kein Beleg für Fehlverhalten. Rechtmässig vergebene Aufträge und angegebene Mandate sind der Normalfall. Formulieren Sie Gesuche, Notizen und Beiträge als Fragen an Dokumente («Welche Rechtsgrundlage nennt die Begründung?»), nicht als Vermutungen über Motive.",
@@ -3119,9 +3119,9 @@
   "src": "Datensatz [procurement_findings.json](https://github.com/transparence-suisse/transparence-suisse/blob/main/harvest/public/data/procurement_findings.json), `coverage.consultancy_contracts`",
   "fr": "Jeu de données [procurement_findings.json](https://github.com/transparence-suisse/transparence-suisse/blob/main/harvest/public/data/procurement_findings.json), `coverage.consultancy_contracts`"
  },
- "edd69741623238bc": {
-  "src": "[Kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation (ÖDSMB)](https://www.fr.ch/de/sk/oedsb)",
-  "fr": "[Autorité cantonale de la transparence, de la protection des données et de la médiation (ATPrDM)](https://www.fr.ch/de/sk/oedsb)"
+ "aa6e65745ad895bb": {
+  "src": "[Kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation (ÖDSMB)](https://www.fr.ch/de/oedsmb)",
+  "fr": "[Autorité cantonale de la transparence, de la protection des données et de la médiation (ATPrDM)](https://www.fr.ch/de/oedsmb)"
  },
  "ee62c39aedd62c90": {
   "src": "Art. 21 BöB exception ground (sole supplier, follow-on, urgency, exchange of existing goods, etc.) is not in the data, so lawful and avoidable direct awards are indistinguishable here.",
@@ -3358,5 +3358,113 @@
  "e566e8f5a37f272c": {
   "src": "`data/harvest/schemas.json`: Table schemas (Frictionless) of the harvest files in this bundle: field names, types, required fields and keys. The release gate checks every shipped harvest file against them.",
   "fr": "`data/harvest/schemas.json`: schémas de table (Frictionless) des fichiers de données de cette publication : noms des champs, types, champs obligatoires et clés. Le contrôle de publication vérifie chaque fichier livré selon ces schémas."
+ },
+ "117dc5cb72d2720f": {
+  "src": "`data/measures/*.json`: 23 measurement envelopes. Each states its question, method, coverage, base rate, the claim it tests, caveats and the command that reproduces it.",
+  "fr": "`data/measures/*.json` : 23 fichiers de mesure. Chacun indique sa question, sa méthode, sa couverture, son taux de référence, l’affirmation qu’il teste, ses réserves et la commande qui le reproduit."
+ },
+ "38c079c4fce010ce": {
+  "src": "`data/measures/kit_consultancy_contracts.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "fr": "`data/measures/kit_consultancy_contracts.json`: enveloppe de mesure (schéma measure/*@1): validée, nomme l’affirmation qu’elle teste, porte des réserves et la commande de reproduction."
+ },
+ "028edfaf2389eaf5": {
+  "src": "`data/measures/kit_declarations_per_member.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "fr": "`data/measures/kit_declarations_per_member.json`: enveloppe de mesure (schéma measure/*@1): validée, nomme l’affirmation qu’elle teste, porte des réserves et la commande de reproduction."
+ },
+ "c66e284c60025bc2": {
+  "src": "Messdatei `procurement_direct_awards.json`, `results.federal_pooled.share_count` (0,5698)",
+  "fr": "Fichier de mesure `procurement_direct_awards.json`, `results.federal_pooled.share_count` (0,5698)"
+ },
+ "4ba37740afc9e4ed": {
+  "src": "Messdatei `procurement_direct_awards.json`, `results.federal_pooled.share_value` (0,1958)",
+  "fr": "Fichier de mesure `procurement_direct_awards.json`, `results.federal_pooled.share_value` (0,1958)"
+ },
+ "5ba4e89b40afd5c4": {
+  "src": "Messdatei `procurement_direct_awards.json`, `results.federal_pooled.contracts`",
+  "fr": "Fichier de mesure `procurement_direct_awards.json`, `results.federal_pooled.contracts`"
+ },
+ "8a824db56f8b1637": {
+  "src": "Messdatei `procurement_direct_awards.json`, `coverage.years`",
+  "fr": "Fichier de mesure `procurement_direct_awards.json`, `coverage.years`"
+ },
+ "5e2eea75d24ebfc9": {
+  "src": "Berechnen Sie für die Gemeinde beide Anteile mit derselben Definition wie die Bundesdaten: freihändige Vergaben geteilt durch alle Vergaben, einmal nach Anzahl, einmal nach Wert. Vergleichen Sie Anzahl mit Anzahl und Wert mit Wert, nie gemischt. Die Bundeswerte zeigen, warum: 57 % der Vergaben nach Anzahl, aber 19,6 % nach Wert; die Anzahl überzeichnet das frei vergebene Geld.",
+  "fr": "Calculez pour la commune les deux parts avec la même définition que les données fédérales: adjudications de gré à gré divisées par toutes les adjudications, une fois en nombre, une fois en valeur. Comparez nombre avec nombre et valeur avec valeur, jamais mélangés. Les valeurs fédérales montrent pourquoi: 57 % des adjudications en nombre, mais 19,6 % en valeur; le nombre exagère l’argent adjugé librement."
+ },
+ "57787804a25ff49e": {
+  "src": "Die Bundeszahlen betreffen nur die zentrale Bundesverwaltung, nur Verträge über der Veröffentlichungsschwelle und nur drei Jahre. Die Messdatei hält fest, dass Kantone, Gemeinden und öffentliche Unternehmen nicht erfasst sind (`procurement_direct_awards.json`, `caveats[3]`).",
+  "fr": "Les chiffres de la Confédération ne concernent que l’administration fédérale centrale, que les contrats au-dessus du seuil de publication et que trois années. Le fichier de mesure indique que les cantons, les communes et les entreprises publiques ne sont pas recensés (`procurement_direct_awards.json`, `caveats[3]`)."
+ },
+ "483386a99f43be06": {
+  "src": "Die Messdatei sagt selbst (`caveats[0]`): Der Ausnahmegrund steht nicht in den Daten, rechtmässige und vermeidbare freihändige Vergaben lassen sich darin nicht unterscheiden. Das Verfahren erklärt nicht, wie ein Lieferant gewählt wurde. Rechtmässig freihändig heisst nicht verdächtig, und eine offene Ausschreibung schliesst Probleme nicht aus.",
+  "fr": "Le fichier de mesure le dit lui-même (`caveats[0]`): le motif d’exception ne figure pas dans les données, si bien qu’on n’y distingue pas les adjudications de gré à gré licites de celles qui auraient pu être évitées. La procédure n’explique pas comment un fournisseur a été choisi. Un gré à gré licite ne veut pas dire suspect, et un appel d’offres ouvert n’exclut pas des problèmes."
+ },
+ "967320490a6a95dc": {
+  "src": "**Der Schluss, den die Zahl bricht:** «Jeder Beratungsauftrag einer Behörde ist erklärungsbedürftig oder ein Zeichen von Verschwendung.» Die Messung «Beratungsaufträge» (Messdatei `kit_consultancy_contracts.json` im Release, Abschnitt «Geprüfte Aussage») prüft den Kern davon, dass eine Behörde schon auffällt, weil sie Beratungsaufträge vergibt; ihr Ergebnis ist «nicht gestützt». Beratungsaufträge sind in der Bundesverwaltung die Regel, nicht die Ausnahme.",
+  "fr": "**La conclusion que le chiffre réfute:** «Tout mandat de conseil d’une autorité exige une explication ou est un signe de gaspillage.» La mesure «Mandats de conseil» (fichier de mesure `kit_consultancy_contracts.json` dans la publication, section «Affirmation testée») teste le cœur de cette affirmation: qu’une autorité se distingue déjà parce qu’elle attribue des mandats de conseil; son résultat est «non étayée». Dans l’administration fédérale, les mandats de conseil sont la règle, non l’exception."
+ },
+ "db66e0e5250a5561": {
+  "src": "Messdatei `kit_consultancy_contracts.json`, `results.consultancy_contracts`",
+  "fr": "Fichier de mesure `kit_consultancy_contracts.json`, `results.consultancy_contracts`"
+ },
+ "d222950cc69efa67": {
+  "src": "Messdatei `kit_consultancy_contracts.json`, `results.consultancy_chf`",
+  "fr": "Fichier de mesure `kit_consultancy_contracts.json`, `results.consultancy_chf`"
+ },
+ "3e308bf00ab6cad2": {
+  "src": "Vergabestellen mit mindestens einem Beratungsvertrag",
+  "fr": "Services adjudicateurs ayant au moins un contrat de conseil"
+ },
+ "56d85f140a141bf7": {
+  "src": "59 von 64",
+  "fr": "59 sur 64"
+ },
+ "b887c378d988d3ee": {
+  "src": "Messdatei `kit_consultancy_contracts.json`, `results.units_with_consultancy` und `results.units`",
+  "fr": "Fichier de mesure `kit_consultancy_contracts.json`, `results.units_with_consultancy` et `results.units`"
+ },
+ "16358c35f1a257f2": {
+  "src": "Grenze: Die Kategorie «Beratung» wird aus der Bezeichnung des Beschaffungsobjekts gelesen und ist grob; sie fasst laut Messdatei Strategieberatung mit IT-Unterstützung und Übersetzung zusammen (`caveats[0]`). Für eine Gemeinde gibt es keine Entsprechung. Vergleichbar wäre allenfalls nur: «Wie viele Beratungsaufträge im selben Zeitraum, nach einer klar definierten Liste von Aufträgen?», und das ohne Bundeswert als Schwelle.",
+  "fr": "Limite: la catégorie «conseil» est lue à partir de la désignation de l’objet du marché et reste grossière; selon le fichier de mesure, elle regroupe le conseil stratégique, l’appui informatique et la traduction (`caveats[0]`). Il n’existe pas d’équivalent pour une commune. Seule serait éventuellement comparable la question: «Combien de mandats de conseil dans la même période, selon une liste clairement définie de mandats?», et ce sans valeur fédérale comme seuil."
+ },
+ "49a2cdea07b1744c": {
+  "src": "**Der Schluss, den die Zahl bricht:** «Wer mehrere angegebene Mandate hat, ist deshalb auffällig.» Diese Behauptung prüft die Messung «Interessenbindungen je Ratsmitglied» (Messdatei `kit_declarations_per_member.json` im Release, Abschnitt «Geprüfte Aussage»); ihr Ergebnis ist «nicht gestützt». Die Messung zählt nur Ratsmitglieder mit mindestens einer Angabe und nennt keine Person.",
+  "fr": "**La conclusion que le chiffre réfute:** «Qui a plusieurs mandats déclarés se distingue de ce fait.» Cette affirmation est testée par la mesure «Liens d’intérêts par membre du conseil» (fichier de mesure `kit_declarations_per_member.json` dans la publication, section «Affirmation testée»); son résultat est «non étayée». La mesure ne compte que les membres ayant au moins une déclaration et ne nomme personne."
+ },
+ "06464b2ee25186fb": {
+  "src": "Messdatei `kit_declarations_per_member.json`, `results.federal.declarations_per_member`",
+  "fr": "Fichier de mesure `kit_declarations_per_member.json`, `results.federal.declarations_per_member`"
+ },
+ "44922f32bb441e1d": {
+  "src": "Median je Ratsmitglied, Bundesparlament",
+  "fr": "Médiane par membre du conseil, Parlement fédéral"
+ },
+ "a14482b4eeda914c": {
+  "src": "Messdatei `kit_declarations_per_member.json`, `results.federal.median_per_member`",
+  "fr": "Fichier de mesure `kit_declarations_per_member.json`, `results.federal.median_per_member`"
+ },
+ "e34272dfbd9a411c": {
+  "src": "Anteil der Ratsmitglieder mit mindestens zwei Angaben, Bundesparlament",
+  "fr": "Part des membres du conseil ayant au moins deux déclarations, Parlement fédéral"
+ },
+ "477ad67adff9d09d": {
+  "src": "Messdatei `kit_declarations_per_member.json`, `results.federal.share_of_members_with_at_least_2` (0,947)",
+  "fr": "Fichier de mesure `kit_declarations_per_member.json`, `results.federal.share_of_members_with_at_least_2` (0,947)"
+ },
+ "1673e56bba9b46d2": {
+  "src": "Messdatei `kit_declarations_per_member.json`, `results.per_canton.BL.declarations_per_member`",
+  "fr": "Fichier de mesure `kit_declarations_per_member.json`, `results.per_canton.BL.declarations_per_member`"
+ },
+ "c04e39c7c1abc7dd": {
+  "src": "Messdatei `kit_declarations_per_member.json`, `results.per_canton.BE.declarations_per_member`",
+  "fr": "Fichier de mesure `kit_declarations_per_member.json`, `results.per_canton.BE.declarations_per_member`"
+ },
+ "833838e56efa5a76": {
+  "src": "Messdatei `kit_declarations_per_member.json`, `results.per_canton.BS.declarations_per_member`",
+  "fr": "Fichier de mesure `kit_declarations_per_member.json`, `results.per_canton.BS.declarations_per_member`"
+ },
+ "f41085be7c62f924": {
+  "src": "Grenzen (aus der Messdatei, `caveats[1]` und `caveats[2]`): Es sind drei Kantone, die ein maschinenlesbares Register veröffentlichen, vermutlich die transparenteren. Die drei Register fragen Unterschiedliches (Kategorie und Funktion, Art und Daten, Art und Rolle); die Zahlen sind deshalb zwischen den Kantonen nicht vergleichbar und nur lose mit dem Bund. Es sind Parlamente, keine Gemeindeexekutiven, und die Zahlen sagen nichts über Entschädigungen. Sie dürfen daher **nicht** als Schwelle für ein Gemeinderatsmitglied dienen. Sie zeigen nur, dass mehrere angegebene Bindungen in Parlamenten üblich sind und dass die Frage nicht «wie viele», sondern «welche Bindung trifft auf welchen Beschluss» heissen muss (Ausstandsregeln, Vorlage `kit/vorlagen/interessenbindungen_exekutive.md`).",
+  "fr": "Limites (tirées du fichier de mesure, `caveats[1]` et `caveats[2]`): ce sont trois cantons qui publient un registre lisible par machine, vraisemblablement les plus transparents. Les trois registres demandent des choses différentes (catégorie et fonction, nature et dates, nature et rôle); les chiffres ne sont donc pas comparables entre cantons et ne le sont que lâchement avec la Confédération. Ce sont des parlements et non des exécutifs communaux, et les chiffres ne disent rien des indemnités. Ils ne doivent donc **pas** servir de seuil pour un membre d’un exécutif communal. Ils montrent seulement que plusieurs liens déclarés sont usuels dans les parlements et que la question doit être non pas «combien» mais «quel lien touche quelle décision» (règles de récusation, modèle `kit/vorlagen/interessenbindungen_exekutive.md`)."
  }
 }

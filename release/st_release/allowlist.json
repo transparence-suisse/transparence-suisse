@@ -343,6 +343,18 @@
    "dest": "data/measures/consultation_periods.json",
    "origin": "build",
    "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/kit_consultancy_contracts.json",
+   "dest": "data/measures/kit_consultancy_contracts.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
+  },
+  {
+   "source": "build/measures/kit_declarations_per_member.json",
+   "dest": "data/measures/kit_declarations_per_member.json",
+   "origin": "build",
+   "reason": "Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command."
   }
  ],
  "excluded_with_reason": [

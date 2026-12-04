@@ -90,7 +90,7 @@
       },
       "beauftragte": {
         "wert": "Datenschutzbeauftragter des Kantons Appenzell Innerrhoden",
-        "url": "https://www.ai.ch/verwaltung/justiz-polizei-und-militaerdepartement/datenschutzbeauftragter",
+        "url": "https://www.ai.ch/organisation/justiz-polizei-und-militaerdepartement/datenschutzbeauftragter",
         "rolle": "Einigungsverfahren bei verweigertem Zugang, Antrag innert 30 Tagen (Gesetzestext); die Amtsseite erwähnt dies nicht",
         "status": "geprueft",
         "quelle": "https://ai.clex.ch/app/de/texts_of_law/172.800"
@@ -322,7 +322,7 @@
       },
       "beauftragte": {
         "wert": "Kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation (ÖDSMB)",
-        "url": "https://www.fr.ch/de/sk/oedsb",
+        "url": "https://www.fr.ch/de/oedsmb",
         "rolle": "Schlichtung; Schlichtungsantrag innert 30 Tagen nach der Stellungnahme des öffentlichen Organs, danach schriftliche Empfehlung (Gesetzestext)",
         "status": "geprueft",
         "quelle": "https://bdlf.fr.ch/app/de/texts_of_law/17.5"
@@ -531,7 +531,7 @@
         "systematische_nummer": "RSN 150.30",
         "beschlossen": "2012-05-09",
         "in_kraft": "2022-10-01",
-        "text_url": "http://rsn.ne.ch/DATA/program/books/rsne/htm/150.30.htm",
+        "text_url": "https://rsn.ne.ch/DATA/program/books/rsne/htm/150.30.htm",
         "weitere_quelle": "https://www.ppdt-june.ch/Scripts/Index.aspx?id=17557"
       },
       "gilt_fuer_gemeinden": {
@@ -834,10 +834,10 @@
       },
       "beauftragte": {
         "wert": "Beauftragte für Information und Datenschutz des Kantons Solothurn",
-        "url": "https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/",
+        "url": "https://so.ch/verwaltung/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/",
         "rolle": "Schlichtungsverfahren im Bereich Öffentlichkeitsprinzip, danach schriftliche Empfehlung (§ 36)",
         "status": "geprueft",
-        "quelle": "https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/"
+        "quelle": "https://so.ch/verwaltung/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/"
       },
       "rechtsweg": {
         "wert": "Schriftlicher Schlichtungsantrag bei der Beauftragten; danach Verfügung",

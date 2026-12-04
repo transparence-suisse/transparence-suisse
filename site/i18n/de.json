@@ -1218,5 +1218,17 @@
  "e566e8f5a37f272c": {
   "src": "`data/harvest/schemas.json`: Table schemas (Frictionless) of the harvest files in this bundle: field names, types, required fields and keys. The release gate checks every shipped harvest file against them.",
   "de": "`data/harvest/schemas.json`: Tabellenschemas (Frictionless) der Datendateien in diesem Paket: Feldnamen, Typen, Pflichtfelder und Schlüssel. Die Freigabeprüfung kontrolliert jede ausgelieferte Datendatei anhand dieser Schemas."
+ },
+ "117dc5cb72d2720f": {
+  "src": "`data/measures/*.json`: 23 measurement envelopes. Each states its question, method, coverage, base rate, the claim it tests, caveats and the command that reproduces it.",
+  "de": "`data/measures/*.json`: 23 Messdateien. Jede nennt ihre Frage, Methode, Abdeckung, Basisrate, die geprüfte Aussage, die Vorbehalte und den Befehl, der sie erzeugt."
+ },
+ "38c079c4fce010ce": {
+  "src": "`data/measures/kit_consultancy_contracts.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/kit_consultancy_contracts.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "028edfaf2389eaf5": {
+  "src": "`data/measures/kit_declarations_per_member.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
+  "de": "`data/measures/kit_declarations_per_member.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
  }
 }
