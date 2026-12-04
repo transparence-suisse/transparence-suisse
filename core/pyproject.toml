@@ -68,3 +68,7 @@ explicit_package_bases = true
 asyncio_mode = "auto"
 testpaths = ["packages", "services", "apps"]
 addopts = "-ra --strict-markers"
+
+[tool.uv]
+# Supply-chain cooldown: resolve only releases at least seven days old (matches the Dependabot cooldown).
+exclude-newer = "7 days"

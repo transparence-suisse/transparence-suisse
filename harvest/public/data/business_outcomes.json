@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/business-outcomes@1",
- "generated_at": "2026-09-11T12:02:38.964Z",
+ "generated_at": "2026-12-04T00:26:01.399Z",
  "question": "How does parliamentary business actually end — and how much of it dies quietly rather than in a recorded decision?",
  "result": "NEGATIVE — the question cannot be answered from this field. BusinessStatus is effectively CONSTANT: across ~67,000 businesses only two codes occur and both are labelled \"Erledigt\" (completed), covering 62,960 of them. Whether a motion was adopted, rejected, withdrawn or written off is simply not carried there; it lives in free-text fields such as Proceedings, or in the resolution records. The instrument-type counts below are sound and useful as reference (15,855 interpellations, 11,838 motions, 5,496 postulates, 2,861 parliamentary initiatives), but the mortality profile this script was written to produce is not obtainable this way. Recorded so the attempt is not repeated.",
  "method": "Counts obtained by probing each (BusinessType, BusinessStatus) cell with $inlinecount. The Business entity rejects deep $skip paging, so the corpus is never downloaded.",
@@ -19,7 +19,7 @@
   {
    "code": 229,
    "text": "Erledigt",
-   "businesses": 62960
+   "businesses": 64309
   },
   {
    "code": 27,
@@ -29,34 +29,34 @@
  ],
  "type_vocabulary": [
   {
-   "code": 8,
-   "name": "Interpellation",
-   "businesses": 17258
-  },
-  {
    "code": 14,
    "name": "Fragestunde. Frage",
-   "businesses": 17078
+   "businesses": 17651
+  },
+  {
+   "code": 8,
+   "name": "Interpellation",
+   "businesses": 17595
   },
   {
    "code": 5,
    "name": "Motion",
-   "businesses": 13513
+   "businesses": 13793
   },
   {
    "code": 6,
    "name": "Postulat",
-   "businesses": 6269
+   "businesses": 6340
   },
   {
    "code": 4,
    "name": "Parlamentarische Initiative",
-   "businesses": 3075
+   "businesses": 3096
   },
   {
    "code": 1,
    "name": "Geschäft des Bundesrates",
-   "businesses": 2762
+   "businesses": 2781
   },
   {
    "code": 12,
@@ -64,24 +64,24 @@
    "businesses": 1254
   },
   {
-   "code": 10,
-   "name": "Petition",
-   "businesses": 1166
-  },
-  {
    "code": 2,
    "name": "Geschäft des Parlaments",
-   "businesses": 905
+   "businesses": 1229
+  },
+  {
+   "code": 10,
+   "name": "Petition",
+   "businesses": 1212
   },
   {
    "code": 3,
    "name": "Standesinitiative",
-   "businesses": 698
+   "businesses": 700
   },
   {
    "code": 9,
    "name": "Dringliche Interpellation",
-   "businesses": 453
+   "businesses": 459
   },
   {
    "code": 13,
@@ -91,50 +91,50 @@
   {
    "code": 7,
    "name": "Empfehlung",
-   "businesses": 139
+   "businesses": 140
   }
  ],
  "outcomes_by_instrument": [
   {
    "type": "Interpellation",
-   "total": 15855,
+   "total": 16032,
    "outcomes": [
     {
      "status": "Erledigt",
-     "businesses": 15855,
+     "businesses": 16032,
      "share_pct": 100
     }
    ]
   },
   {
    "type": "Motion",
-   "total": 11838,
+   "total": 12043,
    "outcomes": [
     {
      "status": "Erledigt",
-     "businesses": 11838,
+     "businesses": 12043,
      "share_pct": 100
     }
    ]
   },
   {
    "type": "Postulat",
-   "total": 5496,
+   "total": 5624,
    "outcomes": [
     {
      "status": "Erledigt",
-     "businesses": 5496,
+     "businesses": 5624,
      "share_pct": 100
     }
    ]
   },
   {
    "type": "Parlamentarische Initiative",
-   "total": 2861,
+   "total": 2887,
    "outcomes": [
     {
      "status": "Erledigt",
-     "businesses": 2861,
+     "businesses": 2887,
      "share_pct": 100
     }
    ]
@@ -152,22 +152,22 @@
   },
   {
    "type": "Standesinitiative",
-   "total": 632,
+   "total": 636,
    "outcomes": [
     {
      "status": "Erledigt",
-     "businesses": 632,
+     "businesses": 636,
      "share_pct": 100
     }
    ]
   },
   {
    "type": "Dringliche Interpellation",
-   "total": 453,
+   "total": 459,
    "outcomes": [
     {
      "status": "Erledigt",
-     "businesses": 453,
+     "businesses": 459,
      "share_pct": 100
     }
    ]

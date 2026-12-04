@@ -4,6 +4,8 @@
 import { readFileSync, writeFileSync, statSync, readdirSync, existsSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import { layerOf, RETIREMENTS } from './lib/layers.mjs';
+const OVR = JSON.parse(readFileSync('scripts/data/sector_overrides.json', 'utf8'));
+const MODEL_LABELS = Object.keys(OVR.sectors).length, MODEL_BY = OVR._meta?.classified_by ?? 'unknown', MODEL_DATE = OVR._meta?.date ?? 'unknown';
 
 const OUT = 'public/data';
 const rows = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')).length ?? null; } catch { return null; } };
@@ -38,14 +40,30 @@ const pkg = {
   contributors: [{ title: 'Swiss lobbying evidence observatory (derived dataset; see change notice)', role: 'author' }],
   // CC-BY-SA change notice:
   notes: 'CHANGES to source data: records are joined across sources via deterministic IDs and Wikidata QIDs; '
-    + 'bill→sector labels added by a reviewed classifier; derived statistics (cohesion, bloc index, permutation '
+    + `bill→sector labels from a keyword classifier; ${MODEL_LABELS} bill titles it cannot place were labelled by a language model (${MODEL_BY}, ${MODEL_DATE}; scripts/data/sector_overrides.json) and are used as recorded, without a person reviewing each label; derived statistics (cohesion, bloc index, permutation `
     + 'p-values) computed by the retired findings producer (withdrawn, not published); is_paid is a proxy for Lobbywatch hauptberuflich. '
     + 'Popolo alignment: politicians ≈ Person (id, name, party→Membership), mandates ≈ Membership '
     + '(person_id, organization, role), organizations ≈ Organization.',
   resources: [
     { path: 'politicians.json', format: 'json', rowCount: rows('politicians.json'), description: 'Current MPs. Popolo Person-like; carries wikidata_qid + lobbywatch_id (the join spine).' },
-    { path: 'mandates.json', format: 'json', rowCount: rows('mandates.json'), description: 'Interest ties (Lobbywatch-primary, register fallback). Popolo Membership-like; each row carries source + source_document URL.' },
-    { path: 'organizations.json', format: 'json', rowCount: rows('organizations.json'), description: 'Organizations behind the ties (Lobbywatch). Popolo Organization-like; uid = CHE/UID where known (Zefix join key).' },
+    { path: 'mandates.json', format: 'json', rowCount: rows('mandates.json'), description: 'Interest ties (Lobbywatch-primary, register fallback). Popolo Membership-like; each row carries source + source_document URL. The classification fields describe the ORGANISATION as Lobbywatch classifies it, not the member: they are no statement about what the member does or intends.',
+      schema: { fields: [
+        { name: 'politician_id', description: 'Member (join key to politicians.json).' },
+        { name: 'organization_name', description: 'Organisation as named by the source.' },
+        { name: 'role_title', description: 'Function in the organisation, as stated by the source.' },
+        { name: 'industry_sector', description: "Lobbywatch's policy branch of the organisation (register fallback: the register's organisation type)." },
+        { name: 'sector_color', description: "Lobbywatch's display colour for that branch." },
+        { name: 'interest_group', description: "Lobbywatch's interest group of the organisation." },
+        { name: 'target_committee', description: "The committee Lobbywatch assigns to that interest group. It says which committee handles the group's subject, not that the member or the organisation addressed it." },
+        { name: 'is_paid', description: 'true where Lobbywatch marks the tie as main occupation (hauptberuflich); null means not stated, not unpaid. For the statutory paid flag use person_interest.json.' },
+        { name: 'org_type', description: "Lobbywatch's organisation type." },
+      ] } },
+    { path: 'organizations.json', format: 'json', rowCount: rows('organizations.json'), description: 'Organizations behind the ties (Lobbywatch). Popolo Organization-like; uid = CHE/UID where known (Zefix join key).',
+      schema: { fields: [
+        { name: 'political_relevance', description: 'Number of current members with a tie to the organisation in mandates.json. A count, not an assessment.' },
+        { name: 'lobbywatch_lobbyeinfluss', description: "Lobbywatch's own rating of the organisation's lobbying influence; third-party, not this project's assessment." },
+        { name: 'description, founded_year, revenue_range', description: 'Not filled (always null); kept for schema compatibility.' },
+      ] } },
     { path: 'political_parties.json', format: 'json', rowCount: rows('political_parties.json'), description: 'Reference table of federal parties (code, full name, seat counts).' },
     { path: 'sectors.json', format: 'json', rowCount: rows('sectors.json'), description: 'Reference table of the fourteen policy sectors the classifier uses, with organisation and member counts.' },
     { path: 'interest_groups.json', format: 'json', rowCount: rows('interest_groups.json'), description: 'Reference table linking interest domains to the committee that regulates them.' },
@@ -62,7 +80,7 @@ const pkg = {
     { path: 'party_finance.json', format: 'json', rowCount: rows('party_finance.json'), description: 'EFK party income disclosures.' },
     { path: 'parliamentary_votes_all.csv.gz', format: 'csv', compression: 'gz', bytes: kb('parliamentary_votes_all.csv.gz') * 1024, description: 'Vote metadata for ALL loaded terms (titles, dates, tallies) — drives sector classification of historical bills.' },
     { path: 'person_party_history.json', format: 'json', rowCount: rows('person_party_history.json'), description: 'Faction membership stints per person (parlament.ch MemberParlGroupHistory) — era-correct party labels for historical analyses.' },
-    { path: 'longitudinal.json', format: 'json', rowCount: 1, description: 'Longitudinal analyses over six terms: faction cohesion (Rice), election-year effects, sector split scores, tied-bloc replication (confirmatory + exploratory), pivotal votes, participation, coalition geometry. Reproducible from this data package; seed 20260601.' },
+    { path: 'longitudinal.json', format: 'json', rowCount: 1, description: 'Longitudinal analyses over six terms: faction cohesion (Rice), election-year effects, sector split scores, the distribution of participation (no individual members), coalition geometry. Reproducible from this data package; deterministic.' },
     { path: 'person_committee_history.json', format: 'json', rowCount: rows('person_committee_history.json'), description: 'Committee membership stints per person since 1995 (parlament.ch MemberCommitteeHistory).' },
     // --- influence pathways (the work that replaced vote-based detection) ---
     { path: 'consultations.json', format: 'json', rowCount: rows('consultations.json'), description: 'Every federal consultation since 1992 harvested from Fedlex: dates, responsible institution, status, and links to the legal acts it fed into.' },

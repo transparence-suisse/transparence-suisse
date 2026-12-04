@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/alerts@1",
- "generated_at": "2026-12-02T00:00:00Z",
+ "generated_at": "2026-12-04T00:00:00Z",
  "derived_from": "key snapshots of mandates, person_interest, parl_groups, consultations, procurement",
  "what_this_is": "Typed change events from the public registers, organisation side only. Not a finding, score or ranking.",
  "caveat": "Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.",

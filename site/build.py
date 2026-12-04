@@ -28,6 +28,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 sys.path.insert(0, str(HERE))
 import labels  # noqa: E402
+import legal  # noqa: E402
 import mdlite  # noqa: E402
 import polish  # noqa: E402
 
@@ -664,8 +665,11 @@ OMITTED = {"de": "[zurückgezogene Aussage; Wortlaut wird nicht wiederholt]",
 
 
 class Site:
-    def __init__(self, b: Bundle, i18n: I18n | None = None, i18n_de: I18n | None = None):
+    def __init__(self, b: Bundle, i18n: I18n | None = None, i18n_de: I18n | None = None,
+                 legal_cfg: dict[str, str] | None = None):
         self.b = b
+        # the legal page exists only once site/legal.json names the responsible party and a contact
+        self.legal = legal_cfg if legal_cfg is not None else legal.load()
         self.i18n = i18n or I18n(fr_forbid=b.forbidden_fr)
         self.i18n_de = i18n_de or I18n(lang="de")
         self.pages: list[Page] = []
@@ -723,6 +727,8 @@ class Site:
             for key, tgt, lbl in navs)
         m = self.b.manifest
         dev = f"<br>{e(t['foot_dev'])}" if m.get("allow_dirty") or m.get("dirty") else ""
+        legal_link = (f'\n<p><a href="{e(self.href(p.path, p.lang, legal.PATH))}">{e(legal.TITLE[p.lang])}</a></p>'
+                      if self.legal else "")
         return polish.polish_html(f"""<!doctype html>
 <html lang="{p.lang}">
 <head>
@@ -747,7 +753,7 @@ class Site:
 {polish.drop_empty_headings(localize_html(p.body))}
 </div></main>
 <footer class="site"><div class="wrap">
-<p>{e(t['foot_no_tracking'])}</p>
+<p>{e(t['foot_no_tracking'])}</p>{legal_link}
 <p>{e(t['foot_version'])}: <code>{e(m['version'])}</code>, <code>{e(m['git_commit'][:7])}</code>, {e(m['generated_at'][:10])}{dev}</p>
 </div></footer>
 </body>
@@ -862,6 +868,9 @@ class Site:
             self.data_page(lang)
             self.method_page(lang)
             self.kit_page(lang)
+            if self.legal:
+                self.add(legal.PATH, lang, legal.TITLE[lang], legal.body(lang, self.legal, REPO_URL),
+                         "legal", legal.LEDE[lang])
 
     def figure_data(self, name: str, rid: str):
         env = self.b.measures.get(name)
@@ -1354,10 +1363,11 @@ def make_bundle(root: Path, version: str, build_dir: Path | None, release: bool 
 LAST_COVERAGE: tuple[int, int, list[str]] = (0, 0, [])
 
 
-def build(bundle_dir: Path, out: Path, include_zip: bool = True) -> list[Path]:
+def build(bundle_dir: Path, out: Path, include_zip: bool = True,
+          legal_cfg: dict[str, str] | None = None) -> list[Path]:
     import hashlib
     b = Bundle(bundle_dir)
-    site = Site(b)
+    site = Site(b, legal_cfg=legal_cfg)
     global LAST_COVERAGE
     zp = bundle_dir.parent / f'{b.manifest["version"]}.zip'
     if include_zip and zp.is_file():

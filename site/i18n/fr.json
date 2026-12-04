@@ -127,6 +127,10 @@
   "src": "[Beauftragte für Information und Datenschutz des Kantons Solothurn](https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/)",
   "fr": "[Préposée à l’information et à la protection des données du canton de Soleure](https://so.ch/staatskanzlei/datenschutz-oeffentlichkeitsprinzip/die-beauftragte/)"
  },
+ "0a5e334dcab13525": {
+  "src": "Date: 2026-12-04",
+  "fr": "Date: 2026-12-04"
+ },
  "0a8962ad359c79d1": {
   "src": "`procurement_direct_awards` (measure/procurement_direct_awards@1): sources bkb_procurement, fedlex; 1 claim(s) tested.",
   "fr": "`procurement_direct_awards` (measure/procurement_direct_awards@1): sources bkb_procurement, fedlex; 1 affirmation(s) testée(s)."
@@ -1018,6 +1022,10 @@
  "4bb6b21a4bf7360c": {
   "src": "`kit/vorlagen/beratungsvertraege.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
   "fr": "`kit/vorlagen/beratungsvertraege.md`: kit communal: modèles de demandes, règles cantonales de transparence avec sources officielles, schéma des marchés communaux (l’exemple utilise des données fictives)."
+ },
+ "4bc45cc1f7df0ae8": {
+  "src": "What: The longitudinal analysis file listed, for each legislative term, the five members with the lowest share of recorded votes, by person number. That is a ranking of persons. The lists are removed; the file now gives only the distribution of participation per term (number of members, 10th percentile, quartiles, median). Two empty sections that rested on the withdrawn tie-vote bloc analysis (bloc replication, pivotal votes) are removed as well, and the file no longer reads the retired findings file, so it is reproducible from published data again. The publication rules now treat such lists as a violation.",
+  "fr": "Quoi : le fichier des analyses longitudinales indiquait, pour chaque législature, les cinq membres ayant la plus faible part de votes enregistrés, avec leur numéro de personne. C’est un classement de personnes. Ces listes sont supprimées ; le fichier ne donne plus que la distribution de la participation par législature (nombre de membres, 10e centile, quartiles, médiane). Deux sections vides qui reposaient sur l’analyse retirée des blocs de vote (réplication des blocs, votes décisifs) sont également supprimées, et le fichier ne lit plus le fichier de constats retiré ; il peut ainsi de nouveau être recalculé à partir des données publiées. Les règles de publication traitent désormais de telles listes comme une violation."
  },
  "4c10b7452d7bca50": {
   "src": "Lobbying und Transparenz im Bundeshaus",
@@ -2962,6 +2970,10 @@
  "e3d68eaa35970386": {
   "src": "Transparenz auch bei Lobby-Reisen",
   "fr": "La transparence aussi pour les voyages organisés par des lobbys"
+ },
+ "e3ee67bd2bc617f1": {
+  "src": "Why: The project does not score or rank persons. A low participation share also has reasons no register records (illness, parental leave, council presidency).",
+  "fr": "Pourquoi : le projet n’évalue ni ne classe des personnes. Une faible part de participation a en outre des raisons qu’aucun registre ne consigne (maladie, congé parental, présidence du conseil)."
  },
  "e3f78ec21172b041": {
   "src": "Für Vernehmlassungen, die zwischen dem 1. September 2005 und dem 31. März 2016 eröffnet wurden, liegt die Frist bei 51,8 % von 1’107 unter drei Monaten; das trägt die Aussage nicht. Für Eröffnungen seit dem 1. April 2016 sind es 11,6 % von 971; Ausnahme ist das nicht, aber seltener. Die Daten enthalten den Grund einer Verkürzung nicht (Dringlichkeit ist zulässig), also lässt sich keine einzelne Verkürzung als unzulässig beurteilen.",

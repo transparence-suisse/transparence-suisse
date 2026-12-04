@@ -81,3 +81,14 @@ The public repository (github.com/transparence-suisse/transparence-suisse) has i
 current HEAD with `release/publish_public.sh <public-clone> "message"`: it copies the tree only, scans it
 with gitleaks and pushes to main, where CI runs and the Pages workflow rebuilds the site. Lead files,
 raw caches and the unredacted ledger are not tracked, so they cannot be copied.
+
+## Monthly data refresh
+
+`release/refresh.sh` fetches every source again (`--no-fetch` re-derives from the data on disk), then runs, in
+order and stopping at the first failure: the data-loss guard (`python -m st_release.refresh_guard`: a vanished
+resource, a row count down by more than 5 % or a single-document file down by more than 20 % stops the run),
+the lead snapshot and measures, the publication rules, all test suites, a commit of the data folders only,
+and the release bundle and site with their tests. It never publishes: read the notes the guard printed, add
+translations for new strings if the site tests ask for them (`site/i18n/extract.py`), then publish with
+`release/publish_public.sh`. A stopped run leaves the working tree changed and nothing committed; undo it with
+`git checkout -- harvest/public measures/st_measures/data`.

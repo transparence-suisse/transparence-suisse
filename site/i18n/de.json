@@ -59,6 +59,10 @@
   "src": "Why: A person is named only on facts that two registers state outright, and a name match is not that.",
   "de": "Warum: Eine Person wird nur auf Tatsachen hin genannt, die zwei Register ausdrücklich angeben, und eine Namensübereinstimmung ist keine solche."
  },
+ "0a5e334dcab13525": {
+  "src": "Date: 2026-12-04",
+  "de": "Datum: 2026-12-04"
+ },
  "0a8962ad359c79d1": {
   "src": "`procurement_direct_awards` (measure/procurement_direct_awards@1): sources bkb_procurement, fedlex; 1 claim(s) tested.",
   "de": "`procurement_direct_awards` (measure/procurement_direct_awards@1): Quellen bkb_procurement, fedlex; 1 Behauptung(en) geprüft."
@@ -354,6 +358,10 @@
  "4bb6b21a4bf7360c": {
   "src": "`kit/vorlagen/beratungsvertraege.md`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
   "de": "`kit/vorlagen/beratungsvertraege.md`: Gemeinde-Kit: Anfragevorlagen, kantonale Transparenzregeln mit amtlichen Quellen, kommunales Beschaffungsschema (das Beispiel verwendet erfundene Daten)."
+ },
+ "4bc45cc1f7df0ae8": {
+  "src": "What: The longitudinal analysis file listed, for each legislative term, the five members with the lowest share of recorded votes, by person number. That is a ranking of persons. The lists are removed; the file now gives only the distribution of participation per term (number of members, 10th percentile, quartiles, median). Two empty sections that rested on the withdrawn tie-vote bloc analysis (bloc replication, pivotal votes) are removed as well, and the file no longer reads the retired findings file, so it is reproducible from published data again. The publication rules now treat such lists as a violation.",
+  "de": "Was: Die Datei der Längsschnittanalysen nannte für jede Legislaturperiode die fünf Mitglieder mit dem tiefsten Anteil erfasster Abstimmungen, mit Personennummer. Das ist eine Rangliste von Personen. Die Listen sind entfernt; die Datei gibt nur noch die Verteilung der Teilnahme je Periode an (Zahl der Mitglieder, 10. Perzentil, Quartile, Median). Zwei leere Abschnitte, die auf der zurückgezogenen Analyse der Abstimmungsblöcke beruhten (Replikation der Blöcke, ausschlaggebende Abstimmungen), sind ebenfalls entfernt, und die Datei liest die stillgelegte Befund-Datei nicht mehr; sie lässt sich damit wieder aus den veröffentlichten Daten nachrechnen. Die Veröffentlichungsregeln werten solche Listen nun als Verstoss."
  },
  "4e5134bca059b5d7": {
   "src": "`data/measures/subsidies_share_of_spending.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. No natural person named.",
@@ -1054,6 +1062,10 @@
  "e3a28e22d6fafc6b": {
   "src": "Why it is false: The chamber ratifies the parliamentary group. Retracted after practitioner review. ",
   "de": "Warum es falsch ist: Der Rat ratifiziert die Fraktion. Nach Prüfung durch Fachpersonen zurückgezogen."
+ },
+ "e3ee67bd2bc617f1": {
+  "src": "Why: The project does not score or rank persons. A low participation share also has reasons no register records (illness, parental leave, council presidency).",
+  "de": "Warum: Das Projekt bewertet und reiht keine Personen. Ein tiefer Teilnahmeanteil hat zudem Gründe, die kein Register festhält (Krankheit, Elternurlaub, Ratspräsidium)."
  },
  "e4cc888e5f60d5b3": {
   "src": "What: The data of the earlier SwissLobby application still held named scores of persons: 60 pairs of members with their voting agreement, 200 pairs with their number of jointly signed items, and authored and co-signed counts for each of 239 members. These are removed, together with the views that ranked persons: the list of members holding the most mandates, the most active members per sector, the closest voting pairs, the most similar members, the named interlock pairs on the front page, the persons with the highest network position and the page on co-signing. Voting agreement is now given per pair of parties, and legislative activity as totals per topic and type. The publication rules now also scan this data and flag pairs of named persons carrying a number.",

@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/respondents@1",
- "generated_at": "2026-09-11T12:00:56.328Z",
+ "generated_at": "2026-12-04T00:25:05.459Z",
  "question": "Which organisations actually submit positions in federal consultations, and how often?",
  "why_it_matters": "An invitation is a legal entitlement; a submission is an act of influence. This is the first table of the question nobody can currently answer — what a given association has asked the state for, and how consistently.",
  "reproducibility": "Recomputable from public/data/consultation_documents.json; each row links the Ergebnisbericht it was read from.",

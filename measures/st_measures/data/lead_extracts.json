@@ -1,17 +1,17 @@
 {
   "schema": "lead_extracts@1",
-  "generated_at": "2026-12-03T08:18:43Z",
+  "generated_at": "2026-12-04T00:28:47Z",
   "note": "Scalars the register gaps cite from local-only lead files; no names. Refresh with python -m st_measures.lead_extracts.",
   "files": {
     "cantonal_findings.json": {
-      "sha256": "8e663428bcc601beacbbc17ede3afa6f1bcb65951f90d7662ea568b75c733249",
+      "sha256": "204564423a09f62428c5e1359ce210260743433dd4583fb44cb4714be38db289",
       "values": {
         "coverage.cantons_publishing_a_machine_readable_register": 3,
         "coverage.of_cantons": 26
       }
     },
     "group_findings.json": {
-      "sha256": "0f2c691454eeba06f56fcbab91b04fa9fa941d8135da239bdd9b8957e8a237d7",
+      "sha256": "00d28e072a9d38bbdf57383903bf3d2642bc1a81e1bbda27e0e14bedcd4b94be",
       "values": {
         "census.subject_groups": 132,
         "census.groups_with_an_identified_host": 112,
@@ -21,7 +21,7 @@
       }
     },
     "leads.json": {
-      "sha256": "997a2ab2fbd02a4c05b5ed89bc3e3cd0182e040d06062c84f475711538400f62",
+      "sha256": "6161fa3664ff9bf3e89586ac1ca7f175303db1d8faca85e2a875763c4d8c6258",
       "values": {
         "three_things_no_swiss_federal_register_records[0].fact": "Who drafted a parliamentary intervention",
         "three_things_no_swiss_federal_register_records[0].registers_record": "the submitting member and any co-signatories — never the author",
@@ -33,7 +33,7 @@
       }
     },
     "occupation_findings.json": {
-      "sha256": "2567c8011a84623230a6f73aa10ff0757098ae6c6cc84b71b1dc89cbcd6e5d3c",
+      "sha256": "2f0886f88434ccd2db9b7f1ca281b7840f4a562689ad8c81fb067acd73284c3d",
       "values": {
         "findings.employer_invisible_in_the_interest_register.share_invisible": 0.669,
         "census.rows_carrying_an_end_date": 3,
@@ -42,7 +42,7 @@
       }
     },
     "pre_draft.json": {
-      "sha256": "4779a87a27eb7dc8098c2064e477a9b79dde04341b57b62b36bc2f264c08b50a",
+      "sha256": "4ab1dd78f692e64030877c0163c64d712c090a3c48f506fb4c1adc2ae32e1970",
       "values": {
         "coverage.share": 0.077,
         "coverage.messages_disclosing_external_participation": 23,
@@ -51,7 +51,7 @@
       }
     },
     "refutations.json": {
-      "sha256": "5a638b42d25176968f23e8da744cc2e4ba6a8b21d652e09d832101ecb6a82afd",
+      "sha256": "049e99efd160738dd11dd947fb2497d66d36928790e9477afccca507092ede7a",
       "values": {
         "refutations[0].base_rate": 0.82,
         "refutations[1].base_rate": 0.817,

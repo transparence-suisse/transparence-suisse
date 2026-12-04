@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/advisory-bodies@1",
- "generated_at": "2026-09-11T12:01:07.736Z",
+ "generated_at": "2026-12-04T00:25:16.659Z",
  "question": "How many organisations maintain a standing advisory body with sitting parliamentarians on it, and how many pay for the seat?",
  "why_it_matters": "A seat on an advisory board is not a directorship. There is no company to run and often no defined work; what the organisation acquires is a standing relationship with legislators in its own policy area, and what the member acquires may be a fee. The register records these declarations in free text with no category of their own, which is why they have never been counted.",
  "method": "Every declaration in the official register of interests whose organisation name or role matches /(politische[rn]? beirat|parlamentarische[rn]? beirat|\\bbeirat\\b|beirats|groupe de r[ée]flexion|arbeitskreis|informationsgruppe|gespr[äa]chskreis|patronatskomitee|comit[ée] de patronage|advisory board|conseil consultatif|kuratorium|denkfabrik|think ?tank)/i. Broad by design, and every match is published so the reader can see what was counted.",

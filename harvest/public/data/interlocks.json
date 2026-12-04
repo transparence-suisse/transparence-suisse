@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/interlocks@2",
- "generated_at": "2026-09-11T12:03:27.984Z",
+ "generated_at": "2026-12-04T00:26:48.994Z",
  "question": "Do Swiss interest organisations form separate islands, or one connected structure?",
  "method": "Two organisations are linked when the same parliamentarian declares both in the official register of interests. Components and articulation points are computed on that projection, twice: over all declarations, and over paid declarations only. Organisation-level throughout: no person is scored or ranked.",
  "coverage": {

@@ -8,7 +8,7 @@ rule is the structural version - it looks at records, not field spellings.
 
 A *person record* is a JSON object that has either
   * a person-identifier key: person_number / PersonNumber / person_id / politician_id /
-    mp_id / member_id / councillor_id, or
+    mp_id / member_id / councillor_id / pid / pn, or
   * a first_name/last_name pair, or
   * a `name`-like key together with a person-context key (party, faction, council,
     biography/profile URL, birth date, gender).
@@ -43,6 +43,8 @@ RANK_TOKENS = {
 PERSON_ID_KEYS = {
     "personnumber", "person_number", "person_id", "personid", "politician_id", "politicianid",
     "mp_id", "mpid", "member_id", "memberid", "councillor_id", "councillorid",
+    # short forms used by the vote-matrix scripts (longitudinal.json carried "pid"/"pn" rows)
+    "pid", "pn",
 }
 NAME_KEYS = {"name", "full_name", "fullname", "person_name", "politician_name", "mp_name"}
 PERSON_CONTEXT_KEYS = {

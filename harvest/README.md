@@ -44,21 +44,15 @@ the vote archive is retained as infrastructure rather than as the finding. That 
 | **Cantonal** | The three cantons that publish a machine-readable register of members' interests | 3,338 declarations |
 | **1960–1991** | Consultations from the Federal Archives, extending the series by three decades | 569 consultations |
 
-Some of what that produced. These figures come from lead files (system two), which stay on the machine
-that produced them and are not in this repository; the figures a reader can reproduce from published data
-are on the site and in the release bundle.
+Two of the results, each with the published file it comes from (the full set, with base rates and
+caveats, is on the site and in the release bundle):
 
-- **51.6%** of respondents to consultations appear only in a result report's
-  list of names and are never discussed in its body (1,595
-  comparable respondent slots, cantons excluded).
-- **67%** of sitting members who declare an employer have that employer appear
-  nowhere in their own register of interests. It is declared — in the other
-  register, the one nobody reads.
-- **13 of 132** subject groups are run from a commercial company rather
-  than a membership body; two public-affairs firms account for nine of them.
-- Restricted to *paid* mandates, only **14.8%** of interest organisations sit in
-  one connected component. The Swiss interest network is held together by
-  charities and sports foundations, not by an interlocking directorate.
+- **66.9%** of declared employer rows of sitting members do not appear in the same member's register
+  of interests. It is declared, but in the other register
+  (measure `gap_register_versioning` in the release bundle).
+- Restricted to *paid* mandates, only **14.8%** of interest organisations sit in one connected
+  component. The Swiss interest network is held together by charities and sports foundations, not by
+  an interlocking directorate (`public/data/interlocks.json`, `share_in_largest_component`).
 
 ## What a claim has to survive
 

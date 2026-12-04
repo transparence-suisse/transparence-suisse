@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/access-map@1",
- "generated_at": "2026-12-01T16:08:14.097Z",
+ "generated_at": "2026-12-04T00:25:16.621Z",
  "question": "Switzerland has no lobbyist register. It has five separate entitlements in five separate registers. How many does one organisation hold at once?",
  "channels": {
   "pay": "A paid mandate held by a sitting parliamentarian (official register of interests).",
@@ -1169,7 +1169,7 @@
      "Stämpfli Fabienne"
     ],
     "groups_convened": [],
-    "consultation_standing": "34 consultations",
+    "consultation_standing": "35 consultations",
     "disclosed_contributions": [
      "CHF 1’116’759"
     ],
@@ -2567,7 +2567,7 @@
      "Stämpfli Fabienne"
     ],
     "groups_convened": [],
-    "consultation_standing": "34 consultations",
+    "consultation_standing": "35 consultations",
     "disclosed_contributions": [
      "CHF 1’116’759"
     ],

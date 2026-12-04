@@ -214,6 +214,8 @@ def test_every_number_traces_to_the_bundle(built):
     commit = json.loads((BUNDLE / "MANIFEST.json").read_text(encoding="utf-8")).get("git_commit", "")
     bad: list[str] = []
     for p in pages(built):
+        if p.name == "rechtliches.html":
+            continue  # legal notice: statute articles and a postal address, no published figures
         # git commit hashes (build provenance) are identifiers, not published numbers
         text = re.sub(r"\b(?=[0-9a-f]*[a-f])[0-9a-f]{7,40}\b", "", _visible_text(p))
         if commit:  # the short hash can be all digits
@@ -353,3 +355,21 @@ def test_build_stops_on_retracted_sentence(tmp_path):
     out = tmp_path / "site"
     sb.build(fake, out, include_zip=False)  # filtered line: must not raise, must not appear
     assert "no canton disclosed" not in (out / "daten.html").read_text(encoding="utf-8").lower()
+
+
+# ----------------------------------------------------------------------------- no secrets in the output
+SECRET_PATTERNS = re.compile(
+    r"AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-ant-[A-Za-z0-9_-]{20,}"
+    r"|sk-(?:proj-)?[A-Za-z0-9]{32,}|AIza[0-9A-Za-z_-]{35}|xox[abposr]-[A-Za-z0-9-]{10,}"
+    r"|-----BEGIN [A-Z ]*PRIVATE KEY-----|eyJhbGciOi[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}"
+)
+
+
+def test_built_site_carries_no_secret_shaped_strings(built):
+    hits = []
+    for p in sorted(built.rglob("*")):
+        if p.is_file() and p.suffix in (".html", ".css", ".json", ".txt", ".xml"):
+            for m in SECRET_PATTERNS.finditer(p.read_text(encoding="utf-8", errors="replace")):
+                hits.append(f"{p.relative_to(built)}: {m.group(0)[:12]}…")
+    assert not hits, "secret-shaped strings in the site:\n" + "\n".join(hits)
+    assert SECRET_PATTERNS.search("x ghp_" + "a" * 36 + " y")  # sanity: the pattern matches

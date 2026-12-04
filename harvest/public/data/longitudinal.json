@@ -1,7 +1,7 @@
 {
  "schema": "evidence-layer/longitudinal@1",
- "generated_at": "2026-09-11T12:02:49.011Z",
- "reproducibility": "Reproducible from the published data package alone: vote_records_p47..51.csv.gz + vote_records_full.csv.gz + parliamentary_votes_all.csv.gz + person_party_history.json + findings.json (bloc membership). Seed 20260601.",
+ "generated_at": "2026-12-04T00:33:01.790Z",
+ "reproducibility": "Reproducible from the published data package alone: vote_records_p47..51.csv.gz + vote_records_full.csv.gz + parliamentary_votes_all.csv.gz + person_party_history.json. Deterministic; no random draws.",
  "coverage": {
   "47": {
    "votes": 1450,
@@ -37,14 +37,12 @@
  "caveats": [
   "Term 47 coverage is partial (electronic roll-call publication begins late in the term); election-year comparisons exclude terms with under two calendar years of data.",
   "Faction labels are era-correct via MemberParlGroupHistory (BDP split 2008, GLP emergence, Mitte merger 2021 are handled).",
-  "Sector labels come from the reviewed keyword classifier; 9,634 faction-vote observations classified, 11,566 votes left unclassified and excluded from sector analyses.",
-  "Interest ties are a present-day snapshot (Lobbywatch). Bloc replication asks whether TODAY's tied members already voted together in earlier terms — it cannot say ties existed back then.",
-  "Bloc replication uses faction-expected agreement as the baseline (exact per-row null draws are not retained for past terms); read excess > 0 across independent terms as replication evidence, not a p-value."
+  "Sector labels come from the keyword classifier over the bill title (scripts/lib/metrics.mjs; no model-assigned labels in this file); 9,634 faction-vote observations classified, 11,566 votes left unclassified and excluded from sector analyses.",
+  "Participation counts recorded votes between a member's first and last recorded vote of the term; absence for official reasons (illness, parental leave, council presidency) is not recorded and is not distinguished. Only the distribution is published, never individual members."
  ],
  "sources": {
   "votes": "https://www.parlament.ch/de/ratsbetrieb/abstimmungen",
   "factions": "https://ws.parlament.ch/odata.svc/MemberParlGroupHistory",
-  "ties": "https://lobbywatch.ch",
   "literature": [
    "Traber/Hug/Sciarini, Party Unity in the Swiss Parliament: The Electoral Connection (J. Legislative Studies 2014)",
    "Schwarz, Fraktionsgeschlossenheit im schweizerischen Nationalrat 1996–2005"
@@ -349,284 +347,48 @@
     "split_score": 0.044
    }
   ],
-  "bloc_replication": {},
-  "pivotal_votes": {},
   "participation": {
    "47": {
     "members": 213,
-    "lowest": [
-     {
-      "pid": "e9244a26-6e8f-4c88-8941-6dc2686ee5d0",
-      "pn": 108,
-      "faction": "RL",
-      "cast": 129,
-      "held": 972,
-      "participation": 0.1327
-     },
-     {
-      "pid": "e8c806c2-992b-4b0b-8459-91462e6914be",
-      "pn": 97,
-      "faction": "S",
-      "cast": 159,
-      "held": 1135,
-      "participation": 0.1401
-     },
-     {
-      "pid": "ff59c029-5fa6-40d8-8fe9-7af57c992311",
-      "pn": 309,
-      "faction": "S",
-      "cast": 195,
-      "held": 1149,
-      "participation": 0.1697
-     },
-     {
-      "pid": "cefbfb41-7b25-461d-8d27-2dd3da09260f",
-      "pn": 105,
-      "faction": "S",
-      "cast": 188,
-      "held": 972,
-      "participation": 0.1934
-     },
-     {
-      "pid": "dd436f19-7130-435e-8aa8-d4de204bec6f",
-      "pn": 91,
-      "faction": "V",
-      "cast": 291,
-      "held": 1349,
-      "participation": 0.2157
-     }
-    ],
-    "median": 0.7979
+    "p10": 0.4434,
+    "quartile_1": 0.6172,
+    "median": 0.7979,
+    "quartile_3": 0.8671
    },
    "48": {
     "members": 220,
-    "lowest": [
-     {
-      "pid": "3f9f402d-9d81-4f71-8519-57546176000a",
-      "pn": 100,
-      "faction": "RL",
-      "cast": 1784,
-      "held": 4025,
-      "participation": 0.4432
-     },
-     {
-      "pid": "78d40d13-2bfa-4494-803e-4ddaf32a76f1",
-      "pn": 4046,
-      "faction": "V",
-      "cast": 378,
-      "held": 774,
-      "participation": 0.4884
-     },
-     {
-      "pid": "1860aab6-b77a-4304-86b9-2067f8fe8c38",
-      "pn": 508,
-      "faction": "RL",
-      "cast": 1330,
-      "held": 2484,
-      "participation": 0.5354
-     },
-     {
-      "pid": "e8c806c2-992b-4b0b-8459-91462e6914be",
-      "pn": 97,
-      "faction": "S",
-      "cast": 2201,
-      "held": 4025,
-      "participation": 0.5468
-     },
-     {
-      "pid": "ce40f5f1-cd83-42e7-83b9-08d20ce21b2e",
-      "pn": 511,
-      "faction": "M-E",
-      "cast": 2318,
-      "held": 4025,
-      "participation": 0.5759
-     }
-    ],
-    "median": 0.8867
+    "p10": 0.7386,
+    "quartile_1": 0.8179,
+    "median": 0.8867,
+    "quartile_3": 0.9349
    },
    "49": {
     "members": 226,
-    "lowest": [
-     {
-      "pid": "61c7f63e-626b-408d-87f8-c437c25a0413",
-      "pn": 513,
-      "faction": "V",
-      "cast": 814,
-      "held": 1450,
-      "participation": 0.5614
-     },
-     {
-      "pid": "e8c806c2-992b-4b0b-8459-91462e6914be",
-      "pn": 97,
-      "faction": "S",
-      "cast": 2780,
-      "held": 4543,
-      "participation": 0.6119
-     },
-     {
-      "pid": "baa0b528-2226-48af-82c3-ef88985c1ca1",
-      "pn": 21,
-      "faction": "V",
-      "cast": 1787,
-      "held": 2786,
-      "participation": 0.6414
-     },
-     {
-      "pid": "73221dc6-ed0a-412f-8ee7-e2dd28bd4974",
-      "pn": 1118,
-      "faction": "RL",
-      "cast": 488,
-      "held": 748,
-      "participation": 0.6524
-     },
-     {
-      "pid": "77b89717-2503-4e4c-800b-05811c438744",
-      "pn": 4147,
-      "faction": "RL",
-      "cast": 722,
-      "held": 1077,
-      "participation": 0.6704
-     }
-    ],
-    "median": 0.9282
+    "p10": 0.8109,
+    "quartile_1": 0.8741,
+    "median": 0.9282,
+    "quartile_3": 0.963
    },
    "50": {
     "members": 225,
-    "lowest": [
-     {
-      "pid": "a971551f-c3bb-4754-816b-3fd7e6d85db9",
-      "pn": 514,
-      "faction": "V",
-      "cast": 2480,
-      "held": 3954,
-      "participation": 0.6272
-     },
-     {
-      "pid": "b676aebe-6674-4705-8b72-71181c22d7ac",
-      "pn": 1124,
-      "faction": "M-E",
-      "cast": 3179,
-      "held": 4470,
-      "participation": 0.7112
-     },
-     {
-      "pid": "2d79b9dc-76c6-4a7d-80ac-5e50b96d69bc",
-      "pn": 3830,
-      "faction": "S",
-      "cast": 3233,
-      "held": 4457,
-      "participation": 0.7254
-     },
-     {
-      "pid": "f0b09a26-30cf-4a53-8a65-a5937c0c65c9",
-      "pn": 1139,
-      "faction": "RL",
-      "cast": 3262,
-      "held": 4389,
-      "participation": 0.7432
-     },
-     {
-      "pid": "37cb87e6-868c-41d7-8b34-38c50fba85b2",
-      "pn": 4166,
-      "faction": "V",
-      "cast": 3412,
-      "held": 4470,
-      "participation": 0.7633
-     }
-    ],
-    "median": 0.9575
+    "p10": 0.8745,
+    "quartile_1": 0.9204,
+    "median": 0.9575,
+    "quartile_3": 0.9785
    },
    "51": {
     "members": 217,
-    "lowest": [
-     {
-      "pid": "67d1942c-646d-4416-8bda-4c7ea20894a5",
-      "pn": 1346,
-      "faction": "RL",
-      "cast": 2092,
-      "held": 3894,
-      "participation": 0.5372
-     },
-     {
-      "pid": "630ec49f-a26b-46dc-8ea3-98954c096944",
-      "pn": 3867,
-      "faction": "V",
-      "cast": 3979,
-      "held": 5814,
-      "participation": 0.6844
-     },
-     {
-      "pid": "07363eae-5c5c-4d52-8584-3ab580e79660",
-      "pn": 4225,
-      "faction": "M-E",
-      "cast": 3901,
-      "held": 5681,
-      "participation": 0.6867
-     },
-     {
-      "pid": "5f10ac94-3585-44a3-81e8-c0b9987be67b",
-      "pn": 4264,
-      "faction": "V",
-      "cast": 141,
-      "held": 199,
-      "participation": 0.7085
-     },
-     {
-      "pid": "19c8db89-2bf6-4895-85cc-939df77e4bd8",
-      "pn": 4063,
-      "faction": "M-E",
-      "cast": 4121,
-      "held": 5814,
-      "participation": 0.7088
-     }
-    ],
-    "median": 0.9696
+    "p10": 0.8689,
+    "quartile_1": 0.9362,
+    "median": 0.9696,
+    "quartile_3": 0.98
    },
    "52": {
     "members": 199,
-    "lowest": [
-     {
-      "pid": "15d802db-a7aa-42fd-841d-5377ec6bc0a9",
-      "pn": 4198,
-      "faction": "S",
-      "cast": 419,
-      "held": 1039,
-      "participation": 0.4033
-     },
-     {
-      "pid": "5975c5cc-5926-4404-857d-b058218cb259",
-      "pn": 10825,
-      "faction": "S",
-      "cast": 446,
-      "held": 1039,
-      "participation": 0.4293
-     },
-     {
-      "pid": "487091ec-0d30-4613-879e-48c582af6e48",
-      "pn": 17404,
-      "faction": null,
-      "cast": 218,
-      "held": 377,
-      "participation": 0.5782
-     },
-     {
-      "pid": "c78274bc-48bd-4558-8122-463176935062",
-      "pn": 4142,
-      "faction": "RL",
-      "cast": 610,
-      "held": 1039,
-      "participation": 0.5871
-     },
-     {
-      "pid": "e0431dea-b08d-4cb4-8069-dfcbcebead3e",
-      "pn": 17101,
-      "faction": null,
-      "cast": 230,
-      "held": 377,
-      "participation": 0.6101
-     }
-    ],
-    "median": 0.8489
+    "p10": 0.7401,
+    "quartile_1": 0.8248,
+    "median": 0.8489,
+    "quartile_3": 0.8585
    }
   },
   "coalition": {

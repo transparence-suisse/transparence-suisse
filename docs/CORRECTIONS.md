@@ -207,3 +207,10 @@ These corrections were made while the two predecessor projects were merged into 
 - What: The data of the earlier SwissLobby application still held named scores of persons: 60 pairs of members with their voting agreement, 200 pairs with their number of jointly signed items, and authored and co-signed counts for each of 239 members. These are removed, together with the views that ranked persons: the list of members holding the most mandates, the most active members per sector, the closest voting pairs, the most similar members, the named interlock pairs on the front page, the persons with the highest network position and the page on co-signing. Voting agreement is now given per pair of parties, and legislative activity as totals per topic and type. The publication rules now also scan this data and flag pairs of named persons carrying a number.
 - Why: The project does not score or rank persons.
 - Where: the earlier application's data, programme and web pages.
+
+### longitudinal-participation-lists-removed
+
+- Date: 2026-12-04
+- What: The longitudinal analysis file listed, for each legislative term, the five members with the lowest share of recorded votes, by person number. That is a ranking of persons. The lists are removed; the file now gives only the distribution of participation per term (number of members, 10th percentile, quartiles, median). Two empty sections that rested on the withdrawn tie-vote bloc analysis (bloc replication, pivotal votes) are removed as well, and the file no longer reads the retired findings file, so it is reproducible from published data again. The publication rules now treat such lists as a violation.
+- Why: The project does not score or rank persons. A low participation share also has reasons no register records (illness, parental leave, council presidency).
+- Where: harvest/public/data/longitudinal.json, harvest/scripts/build_longitudinal.mjs; rules/st_rules/person_metrics.py, person_ranking.py.

@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/doc-provenance@1",
- "generated_at": "2026-09-11T12:05:28.621Z",
+ "generated_at": "2026-12-04T00:28:45.648Z",
  "question": "Do official consultation documents carry authorship metadata pointing outside the federal administration?",
  "result": "NEGATIVE for this sample. 150 substantive documents inspected, 100 carried an Author field, every one of them a natural person, and none resolved to an outside organisation. Producing software is uniformly ordinary office tooling (Word, Acrobat PDFMaker, a PDF conversion service). The technique works — the metadata is present and readable — but in this sample there is no visible external drafting provenance. Worth re-running on ordinance annexes and technical appendices, where outside drafting is likelier than in explanatory reports.",
  "method": "pdfinfo over substantive consultation documents (explanatory reports, drafts, Ergebnisberichte). Author/Company values are kept only where they do NOT match a federal body AND look like an organisation rather than a natural person.",

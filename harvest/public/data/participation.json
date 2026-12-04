@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/participation@1",
- "generated_at": "2026-09-11T12:00:46.882Z",
+ "generated_at": "2026-12-04T00:24:55.985Z",
  "question": "Who does the state invite into the phase where policy is actually settled, and in which statutory capacity?",
  "legal_frame": "VlG Art. 4 Abs. 3 fixes the addressee categories. Categories 1-4 are largely determined by law; category 5 (\"weitere interessierte Kreise\") is the department's discretionary choice.",
  "reproducibility": "Recomputable from public/data/consultation_documents.json — each row links the exact Adressatenliste PDF it was read from.",

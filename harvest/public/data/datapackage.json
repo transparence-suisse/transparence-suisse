@@ -33,7 +33,7 @@
       "role": "author"
     }
   ],
-  "notes": "CHANGES to source data: records are joined across sources via deterministic IDs and Wikidata QIDs; bill→sector labels added by a reviewed classifier; derived statistics (cohesion, bloc index, permutation p-values) computed by the retired findings producer (withdrawn, not published); is_paid is a proxy for Lobbywatch hauptberuflich. Popolo alignment: politicians ≈ Person (id, name, party→Membership), mandates ≈ Membership (person_id, organization, role), organizations ≈ Organization.",
+  "notes": "CHANGES to source data: records are joined across sources via deterministic IDs and Wikidata QIDs; bill→sector labels from a keyword classifier; 247 bill titles it cannot place were labelled by a language model (claude-opus-4-8 (in-session review), 2026-06-12; scripts/data/sector_overrides.json) and are used as recorded, without a person reviewing each label; derived statistics (cohesion, bloc index, permutation p-values) computed by the retired findings producer (withdrawn, not published); is_paid is a proxy for Lobbywatch hauptberuflich. Popolo alignment: politicians ≈ Person (id, name, party→Membership), mandates ≈ Membership (person_id, organization, role), organizations ≈ Organization.",
   "resources": [
     {
       "path": "politicians.json",
@@ -48,7 +48,47 @@
       "path": "mandates.json",
       "format": "json",
       "rowCount": 7578,
-      "description": "Interest ties (Lobbywatch-primary, register fallback). Popolo Membership-like; each row carries source + source_document URL.",
+      "description": "Interest ties (Lobbywatch-primary, register fallback). Popolo Membership-like; each row carries source + source_document URL. The classification fields describe the ORGANISATION as Lobbywatch classifies it, not the member: they are no statement about what the member does or intends.",
+      "schema": {
+        "fields": [
+          {
+            "name": "politician_id",
+            "description": "Member (join key to politicians.json)."
+          },
+          {
+            "name": "organization_name",
+            "description": "Organisation as named by the source."
+          },
+          {
+            "name": "role_title",
+            "description": "Function in the organisation, as stated by the source."
+          },
+          {
+            "name": "industry_sector",
+            "description": "Lobbywatch's policy branch of the organisation (register fallback: the register's organisation type)."
+          },
+          {
+            "name": "sector_color",
+            "description": "Lobbywatch's display colour for that branch."
+          },
+          {
+            "name": "interest_group",
+            "description": "Lobbywatch's interest group of the organisation."
+          },
+          {
+            "name": "target_committee",
+            "description": "The committee Lobbywatch assigns to that interest group. It says which committee handles the group's subject, not that the member or the organisation addressed it."
+          },
+          {
+            "name": "is_paid",
+            "description": "true where Lobbywatch marks the tie as main occupation (hauptberuflich); null means not stated, not unpaid. For the statutory paid flag use person_interest.json."
+          },
+          {
+            "name": "org_type",
+            "description": "Lobbywatch's organisation type."
+          }
+        ]
+      },
       "layer": "record",
       "produced_by": null,
       "reproducible_from_published_data": true
@@ -58,6 +98,22 @@
       "format": "json",
       "rowCount": 2668,
       "description": "Organizations behind the ties (Lobbywatch). Popolo Organization-like; uid = CHE/UID where known (Zefix join key).",
+      "schema": {
+        "fields": [
+          {
+            "name": "political_relevance",
+            "description": "Number of current members with a tie to the organisation in mandates.json. A count, not an assessment."
+          },
+          {
+            "name": "lobbywatch_lobbyeinfluss",
+            "description": "Lobbywatch's own rating of the organisation's lobbying influence; third-party, not this project's assessment."
+          },
+          {
+            "name": "description, founded_year, revenue_range",
+            "description": "Not filled (always null); kept for schema compatibility."
+          }
+        ]
+      },
       "layer": "record",
       "produced_by": null,
       "reproducible_from_published_data": true
@@ -190,7 +246,7 @@
       "path": "longitudinal.json",
       "format": "json",
       "rowCount": 1,
-      "description": "Longitudinal analyses over six terms: faction cohesion (Rice), election-year effects, sector split scores, tied-bloc replication (confirmatory + exploratory), pivotal votes, participation, coalition geometry. Reproducible from this data package; seed 20260601.",
+      "description": "Longitudinal analyses over six terms: faction cohesion (Rice), election-year effects, sector split scores, the distribution of participation (no individual members), coalition geometry. Reproducible from this data package; deterministic.",
       "layer": "record",
       "produced_by": "scripts/build_longitudinal.mjs",
       "reproducible_from_published_data": true

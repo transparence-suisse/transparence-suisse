@@ -92,3 +92,19 @@ def test_check_scans_core_data(tmp_path):
 
 def test_real_data_is_clean(real_root):
     assert pm.check(real_root) == []
+
+
+def test_extreme_list_of_person_rows_is_a_ranked_list():
+    """longitudinal.json once listed the five members with the lowest participation per term."""
+    from st_rules.person_metrics import find_hits
+    doc = {"participation": {"47": {"members": 213, "median": 0.79, "lowest": [
+        {"pid": "e924", "pn": 108, "faction": "RL", "cast": 129, "held": 972, "participation": 0.13}]}}}
+    kinds = {k for k, _ in find_hits(doc)}
+    assert "ranked list" in kinds and "person record" in kinds
+    # the distribution alone is fine
+    assert not find_hits({"participation": {"47": {"members": 213, "p10": 0.7, "median": 0.79}}})
+
+
+def test_lowest_list_of_organisations_is_not_flagged():
+    from st_rules.person_metrics import find_hits
+    assert not find_hits({"lowest": [{"name": "Verband X", "canton": "BE", "share": 0.1}]})

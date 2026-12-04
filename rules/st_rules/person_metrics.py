@@ -6,7 +6,7 @@ aggregates that still hand a reader a league table of named members - voting ali
 the group, attendance, loyalty, "longest standing" lists.
 
 A key is forbidden on a person record when it matches
-    (alignment|attendance|loyalty|score|rank|longest_standing)
+    (alignment|attendance|participation|absence|loyalty|score|rank|longest_standing)
 (case-insensitive, substring of the key). A person record is one that `person_ranking`
 recognises (person identifier, first/last name, name + person context) or a sponsoring
 member row (`member` together with `faction` or `party`). The key is flagged even when its
@@ -38,7 +38,10 @@ from st_rules.person_ranking import person_id_keys
 
 RULE = "no-person-metrics"
 
-FORBIDDEN = re.compile(r"alignment|attendance|loyalty|score|rank|longest_standing", re.I)
+FORBIDDEN = re.compile(r"alignment|attendance|participation|absence|loyalty|score|rank|longest_standing", re.I)
+# A list named for an extreme (lowest, top, narrowest ...) that holds person records ranks them,
+# whatever the field inside is called (longitudinal.json once carried participation "lowest" lists).
+_EXTREME = re.compile(r"^(?:lowest|highest|top|bottom|most|least|narrowest|widest|best|worst|first|last)(?:_|$)", re.I)
 _LONGEST = re.compile(r"^longest_standing", re.I)
 # A list keyed like a leaderboard of persons (WP31: members_in_the_most_groups), wherever it is.
 _LEADERBOARD = re.compile(
@@ -101,6 +104,8 @@ def find_hits(doc, extended: bool = False) -> "OrderedDict[tuple[str, str], int]
                 if extended and isinstance(v, dict) and _person_table(v):
                     add("person table", k)
                 if _LONGEST.match(k) or _LEADERBOARD.search(k):
+                    add("ranked list", k)
+                elif _EXTREME.match(k) and isinstance(v, list) and any(isinstance(x, dict) and _is_person(x) for x in v):
                     add("ranked list", k)
                 elif _PAIR_SCORE.search(k) and sum(1 for kk in o if _PAIR_PERSON.match(kk)) >= 2:
                     add("person pair", k)
