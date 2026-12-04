@@ -117,3 +117,28 @@ def test_withheld_supplier_contract_label_matches(tmp_path):
     good = acc.evaluate(acc.chk_procurement(obs("supplier withheld / Beratung / 2023 / x"), acc.Ctx(tmp_path)))
     bad = acc.evaluate(acc.chk_procurement(obs(" / Beratung / 2023 / x"), acc.Ctx(tmp_path)))
     assert good.status == "match" and bad.status == "mismatch"
+
+
+def test_sample_does_not_depend_on_ids_or_retrieval_times(tmp_path):
+    """Two builds of the same ledger assign new random ids and retrieval times; the sample must not change."""
+    repo = make_repo(tmp_path)
+    obs = [finance_obs(i % 3, repo["sha"], id=f"o-{i:04d}") for i in range(3)]
+    for i, o in enumerate(obs):
+        o["document"]["source_record_id"] = f"donation/{i}"
+    extra = [json.loads(json.dumps(o)) for o in obs] * 1
+    for j, o in enumerate(extra):
+        o["document"]["source_record_id"] = f"donation/x{j}"
+    build1 = obs + extra
+    build2 = [json.loads(json.dumps(o)) for o in build1]
+    for k, o in enumerate(build2):
+        o["id"] = f"zz-{len(build2) - k:04d}"
+        o["document"]["retrieved_at"] = "2030-01-01T00:00:00Z"
+    key = lambda o: o["document"]["source_record_id"]  # noqa: E731
+    assert [key(o) for o in acc.draw_sample(build1, 4, seed=3)] == [key(o) for o in acc.draw_sample(build2, 4, seed=3)]
+
+
+def test_iso_date_keeps_only_calendar_dates():
+    assert acc.iso_date("2024-02-29") == "2024-02-29"
+    assert acc.iso_date("2024-02-29T10:00:00") == "2024-02-29"
+    for v in ("190-01-01", "203-06-20", "2025-02-29", "", None, 20240101):
+        assert acc.iso_date(v) is None

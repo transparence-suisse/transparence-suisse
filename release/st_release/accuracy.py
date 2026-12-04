@@ -31,6 +31,7 @@ import sys
 from collections import Counter
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -189,6 +190,17 @@ def _val(obs: dict, key: str) -> Any:
     return (obs.get("validity") or {}).get(key)
 
 
+def iso_date(v: Any) -> str | None:
+    """A register date as the ledger can hold it: an ISO calendar date, else nothing. The adapters leave a date
+    they cannot read empty (two Basel-Landschaft entries carry a three-digit year, e.g. 190-01-01)."""
+    if not isinstance(v, str) or not v:
+        return None
+    try:
+        return date.fromisoformat(v[:10]).isoformat()
+    except ValueError:
+        return None
+
+
 def _to_int(v: Any) -> Any:
     try:
         return int(v)
@@ -261,8 +273,8 @@ def chk_cantonal(obs: dict, ctx: Ctx) -> list[list[Check]] | None:
             eq("interest", o["label"], r["interest"]),
             eq("role", _oattr(obs, "role"), r.get("role")),
             eq("category", _oattr(obs, "category"), r.get("category")),
-            eq("valid_from", _val(obs, "valid_from"), r.get("start")),
-            eq("valid_to", _val(obs, "valid_to"), r.get("end")),
+            eq("valid_from", _val(obs, "valid_from"), iso_date(r.get("start"))),
+            eq("valid_to", _val(obs, "valid_to"), iso_date(r.get("end"))),
         ])
     return cands
 
@@ -617,10 +629,28 @@ def _has_checker(o: dict) -> bool:
     return Path((o.get("document") or {}).get("uri") or "").name in CHECKERS
 
 
+# Fields that differ between two builds of the same ledger: observation ids are random (uuid4) and the
+# retrieval time is the build time. They must not decide which observations are sampled.
+RUN_FIELDS = {"id", "retrieved_at"}
+
+
+def _content(o: Any) -> Any:
+    if isinstance(o, dict):
+        return {k: _content(v) for k, v in o.items() if k not in RUN_FIELDS}
+    if isinstance(o, list):
+        return [_content(v) for v in o]
+    return o
+
+
+def stable_key(o: dict) -> str:
+    """The observation without its run-dependent fields, as canonical JSON."""
+    return json.dumps(_content(o), sort_keys=True, ensure_ascii=False)
+
+
 def draw_sample(observations: list[dict], n: int, seed: int) -> list[dict]:
-    """Uniform sample without replacement. Deterministic: same ledger content + seed -> same sample,
-    independent of the order observations appear in the file."""
-    pool = sorted((o for o in observations if o.get("id") and _has_checker(o)), key=lambda o: o["id"])
+    """Uniform sample without replacement. Deterministic: the same harvest data and seed give the same sample,
+    whatever ids and retrieval times a ledger build assigned and in whatever order the observations appear."""
+    pool = sorted((o for o in observations if o.get("id") and _has_checker(o)), key=lambda o: (stable_key(o), o["id"]))  # the id only breaks ties of identical content
     return random.Random(f"accuracy:{seed}").sample(pool, min(n, len(pool)))
 
 
