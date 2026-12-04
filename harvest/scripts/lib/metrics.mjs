@@ -38,6 +38,23 @@ export function classifyBillCached(title, overrides) {
   return classifyBill(title);
 }
 
+// Paid register ties per member, grouped by policy sector: personNumber -> Map(sector -> [row]).
+// Unpaid ties and interests no sector matches are left out. Shared by the rapporteur and disclosure
+// producers so both measures classify ties the same way.
+export function paidTiesBySector(register, overrides) {
+  const out = new Map();
+  for (const r of register) {
+    if (!r.paid) continue;
+    const sec = classifyBillCached(r.interest, overrides);
+    if (!sec) continue;
+    if (!out.has(r.person_number)) out.set(r.person_number, new Map());
+    const m = out.get(r.person_number);
+    if (!m.has(sec)) m.set(sec, []);
+    m.get(sec).push(r);
+  }
+  return out;
+}
+
 // Party label → enum code. Matches distinctive name keywords, NOT the 2-letter
 // code as a substring ("sp" would wrongly match inside "VolkSPartei").
 export const PARTY_KEYWORDS = [

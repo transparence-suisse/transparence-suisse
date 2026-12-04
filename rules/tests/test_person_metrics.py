@@ -108,3 +108,45 @@ def test_extreme_list_of_person_rows_is_a_ranked_list():
 def test_lowest_list_of_organisations_is_not_flagged():
     from st_rules.person_metrics import find_hits
     assert not find_hits({"lowest": [{"name": "Verband X", "canton": "BE", "share": 0.1}]})
+
+
+# Edges of the detectors (added after a mutation-testing pass showed them untested).
+
+def test_pair_needs_two_names_and_a_real_number():
+    ext = lambda d: dict(pm.find_hits(d, extended=True))  # noqa: E731
+    assert not ext([{"a_name": "Max Muster", "agreement": 0.9}])            # one name only
+    assert not ext([{"a_name": "Max Muster", "b_name": "Erika Beispiel", "same_party": True}])  # bool is no number
+
+
+def test_person_table_size_and_shape():
+    ext = lambda d: dict(pm.find_hits(d, extended=True))  # noqa: E731
+    four = {str(1000 + i): {"authored": i} for i in range(4)}
+    five = {str(1000 + i): {"authored": i} for i in range(5)}
+    assert not ext({"members": four})
+    assert ext({"members": five}) == {("person table", "members"): 1}
+    sectors = {s: {"bills": 3} for s in ["finance", "health", "transport", "media", "energy", "law"]}
+    assert not ext({"sectors": sectors})                                      # not keyed by person numbers
+    half = {**{str(1000 + i): {"authored": i} for i in range(3)}, **{str(2000 + i): i for i in range(3)}}
+    assert ext({"members": half}) == {("person table", "members"): 1}         # half the rows are enough
+    few = {**{str(1000 + i): {"authored": i} for i in range(2)}, **{str(2000 + i): i for i in range(4)}}
+    assert not ext({"members": few})
+    words = {str(1000 + i): {"name": "x"} for i in range(6)}
+    assert not ext({"members": words})                                        # rows without numbers
+
+
+def test_member_needs_a_party_to_be_a_person():
+    assert not hits({"rows": [{"member": "Gruppe X", "score": 1}]})
+    assert not hits({"rows": [{"party": "P", "cohesion_score": 0.9}]})
+
+
+def test_hits_are_counted_per_key():
+    rows = [{"person_number": i, "loyalty": 1} for i in range(3)]
+    assert hits({"rows": rows}) == {("person record", "loyalty"): 3}
+
+
+def test_person_tables_are_only_checked_in_core_data(tmp_path):
+    table = {"members": {str(1000 + i): {"authored": i} for i in range(6)}}
+    write_json(tmp_path / "harvest" / "public" / "data" / "t.json", table)
+    assert pm.check(tmp_path) == []
+    write_json(tmp_path / "core" / "data" / "t.json", table)
+    assert [v.file for v in pm.check(tmp_path)] == ["core/data/t.json"]

@@ -1,0 +1,15 @@
+# Changes to these paths are sent to the maintainers for review. They decide what runs in CI, what gets
+# published and which publication rules apply, so they are reviewed by a person and never merged on an
+# agent's summary alone.
+/.github/                         @transparence-suisse/maintainers
+/release/                         @transparence-suisse/maintainers
+/rules/                           @transparence-suisse/maintainers
+/site/legal.py                    @transparence-suisse/maintainers
+/core/pyproject.toml              @transparence-suisse/maintainers
+/core/uv.lock                     @transparence-suisse/maintainers
+/harvest/package.json             @transparence-suisse/maintainers
+/harvest/package-lock.json        @transparence-suisse/maintainers
+/harvest/.npmrc                   @transparence-suisse/maintainers
+/CLAUDE.md                        @transparence-suisse/maintainers
+/SECURITY.md                      @transparence-suisse/maintainers
+/.gitleaks.toml                   @transparence-suisse/maintainers

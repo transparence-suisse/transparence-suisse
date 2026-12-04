@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { classifyBill, classifyBillCached, matchParty, cohesion, committeeDomain, partyMajority, findingStrength, hypergeomTail } from './metrics.mjs';
+import { classifyBill, classifyBillCached, paidTiesBySector, matchParty, cohesion, committeeDomain, partyMajority, findingStrength, hypergeomTail } from './metrics.mjs';
 
 describe('hypergeomTail', () => {
   it('matches a hand-computed exact value', () => {
@@ -100,5 +100,29 @@ describe('partyMajority', () => {
     expect(partyMajority(7, 3)).toBe('YES');
     expect(partyMajority(2, 9)).toBe('NO');
     expect(partyMajority(5, 5)).toBe('YES');
+  });
+});
+
+describe('paidTiesBySector', () => {
+  const overrides = { 'Krankenkasse X': 'health', 'Verein Y': 'agriculture' };
+  it('groups paid ties by member and sector, skipping unpaid and unclassified ones', () => {
+    const reg = [
+      { person_number: 1, interest: 'Krankenkasse X', paid: true },
+      { person_number: 1, interest: 'Verein Y', paid: false },
+      { person_number: 2, interest: 'Verein Y', paid: true },
+      { person_number: 2, interest: 'zzzz qqqq', paid: true },
+    ];
+    const out = paidTiesBySector(reg, overrides);
+    expect([...out.keys()]).toEqual([1, 2]);
+    expect([...out.get(1).keys()]).toEqual(['health']);
+    expect(out.get(1).get('health')).toEqual([reg[0]]);
+    expect([...out.get(2).keys()]).toEqual(['agriculture']);
+  });
+  it('keeps several ties of one member in the same sector together', () => {
+    const reg = [
+      { person_number: 3, interest: 'Krankenkasse X', paid: true },
+      { person_number: 3, interest: 'Krankenkasse X', paid: true },
+    ];
+    expect(paidTiesBySector(reg, overrides).get(3).get('health')).toHaveLength(2);
   });
 });

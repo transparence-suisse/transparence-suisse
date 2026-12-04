@@ -16,7 +16,7 @@
 // as "no disclosure found", so the output is a set of CANDIDATES for review,
 // never a finding of breach. Reported as such.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
-import { classifyBillCached } from './lib/metrics.mjs';
+import { classifyBillCached, paidTiesBySector } from './lib/metrics.mjs';
 
 const ODATA = 'https://ws.parlament.ch/odata.svc';
 const UA = 'swiss-lobbyrinth-observatory/0.3 (open research; polite crawler)';
@@ -65,16 +65,7 @@ if (existsSync(SB_CACHE)) {
 // ---- 2. paid ties per member, by sector
 const overrides = JSON.parse(readFileSync('scripts/data/sector_overrides.json', 'utf8')).sectors;
 const register = JSON.parse(readFileSync('public/data/person_interest.json', 'utf8'));
-const paidBySector = new Map();
-for (const r of register) {
-  if (!r.paid) continue;
-  const sec = classifyBillCached(r.interest, overrides);
-  if (!sec) continue;
-  if (!paidBySector.has(r.person_number)) paidBySector.set(r.person_number, new Map());
-  const m = paidBySector.get(r.person_number);
-  if (!m.has(sec)) m.set(sec, []);
-  m.get(sec).push(r);
-}
+const paidBySector = paidTiesBySector(register, overrides);   // personNumber -> Map(sector -> [interest])
 console.log(`  members with a classifiable paid tie: ${paidBySector.size}`);
 
 // ---- 3. stream speeches, keep only the ones the rule could bite on

@@ -71,6 +71,25 @@ python -m st_release.accuracy --ledger build/ledger.json --n 300 --seed 20261201
 
 `PYTHONPATH=release:rules:measures pytest release/tests -q` (offline, tiny fixtures): allowlist and denylist enforcement, manifest checksums, accuracy sampling determinism, fuzzy-tier exclusion, pseudonym handling, refusal when rules fail, the tree is dirty, an envelope is invalid or a retraction is missing from the log.
 
+### Test strength
+
+A green suite only helps if it would turn red when the code is wrong. Three checks look after that:
+
+- **Weakened tests.** `python release/st_release/test_guard.py --base <ref>` lists deleted test files, new
+  skip/xfail/only markers, files that lose assertions and changed snapshots. CI runs it on every push and
+  pull request (job `test-guard`, deliberately not a required check: red means a person must look), and
+  `publish_public.sh` stops on it until the changes have been reviewed (`TESTS_REVIEWED=1`).
+- **Mutation testing, by hand.** `python -m st_release.mutate <module> <tests…>` changes one operator or
+  constant at a time and lists the changes the tests did not catch. Run it after changing the publication
+  rules or the release guards, for example
+  `python -m st_release.mutate rules/st_rules/person_metrics.py rules/tests/test_person_metrics.py`.
+  A survivor is either a missing test or a change that cannot alter behaviour; decide which, and add a test
+  for the first kind.
+- **Duplication, by hand.** `npx jscpd@5.4.3 --min-lines 10 --min-tokens 80 --format python,javascript
+  core adapters rules measures release site harvest/scripts` (ignore `node_modules`, `.venv`, `db`, `build`,
+  `public` and data files). Logic that two producers share belongs in `harvest/scripts/lib/` or a shared
+  Python package, so two published measures cannot drift apart.
+
 ## Not done here
 
 Nothing is uploaded or tagged. Publishing the bundle (hosting, DOI, signing) and the right-of-reply process for named organisations are separate decisions.

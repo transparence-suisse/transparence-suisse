@@ -13,7 +13,7 @@
 // usually comes from working in the domain. It is a disclosure question, not
 // an accusation, and the answer belongs in public rather than in nobody's hands.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { classifyBillCached } from './lib/metrics.mjs';
+import { classifyBillCached, paidTiesBySector } from './lib/metrics.mjs';
 
 const ODATA = 'https://ws.parlament.ch/odata.svc';
 const UA = 'swiss-lobbyrinth-observatory/0.3 (open research; polite crawler)';
@@ -50,16 +50,7 @@ const overrides = JSON.parse(readFileSync('scripts/data/sector_overrides.json', 
 const register = JSON.parse(readFileSync('public/data/person_interest.json', 'utf8'));
 
 // paid ties per member, classified into policy sectors
-const paidBySector = new Map();   // personNumber -> Map(sector -> [interest])
-for (const r of register) {
-  if (!r.paid) continue;
-  const sec = classifyBillCached(r.interest, overrides);
-  if (!sec) continue;
-  if (!paidBySector.has(r.person_number)) paidBySector.set(r.person_number, new Map());
-  const m = paidBySector.get(r.person_number);
-  if (!m.has(sec)) m.set(sec, []);
-  m.get(sec).push(r);
-}
+const paidBySector = paidTiesBySector(register, overrides);   // personNumber -> Map(sector -> [interest])
 
 const seen = new Set();
 const assignments = [], matches = [];

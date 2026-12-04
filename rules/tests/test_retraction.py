@@ -97,3 +97,38 @@ def test_built_site_pages_are_scanned(mini):
     (mini / "build/site").mkdir(parents=True)
     (mini / "build/site/index.html").write_text("no canton disclose")
     assert [v.file for v in retraction.check(mini)] == ["build/site/index.html"]
+
+
+# Edges (added after a mutation-testing pass showed them untested).
+
+def test_quote_marker_on_the_same_line(mini):
+    (mini / "README.md").write_text("ok\nOnce: 11 of 15 <!-- st-rules: quotes-retraction -->\n")
+    assert retraction.check(mini) == []
+
+
+def test_quote_marker_never_exempts_published_pages_or_data(mini):
+    (mini / "build/site").mkdir(parents=True)
+    (mini / "build/site/index.html").write_text("<!-- st-rules: quotes-retraction -->\n11 of 15\n")
+    write_json(mini / "harvest/public/data/foo.json", {"m": "st-rules: quotes-retraction 11 of 15"})
+    assert sorted(v.file for v in retraction.check(mini)) == ["build/site/index.html", "harvest/public/data/foo.json"]
+
+
+def test_at_most_three_hits_per_pattern_and_file(mini):
+    (mini / "README.md").write_text("11 of 15\n" * 5)
+    assert rules(retraction.check(mini)) == [("README.md", 1), ("README.md", 2), ("README.md", 3)]
+
+
+def test_each_prose_file_is_scanned_once(mini):
+    (mini / "harvest/README.md").write_text("11 of 15\n")
+    assert rules(retraction.check(mini)) == [("harvest/README.md", 1)]
+
+
+def _entry(i, why="x" * 41):
+    return {"id": f"r{i}", "claimed": "c", "why_false": why, "retracted": "2026-01-01", "forbid": ["zzz"]}
+
+
+def test_ledger_needs_more_than_five_entries_and_real_reasons():
+    assert retraction.ledger_problems({"retractions": [_entry(i) for i in range(6)]}) == []
+    assert retraction.ledger_problems({"retractions": [_entry(i) for i in range(5)]}) == ["ledger has 5 or fewer entries"]
+    short = [_entry(i) for i in range(5)] + [_entry(9, why="x" * 40)]
+    assert retraction.ledger_problems({"retractions": short}) == ["r9 does not say why it was false"]

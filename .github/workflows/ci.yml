@@ -82,6 +82,22 @@ jobs:
           node-version: 22
       - run: npm ci --ignore-scripts
       - run: npx vitest run
+  test-guard:
+    # Lists deleted, skipped or weakened tests for a person to review. Deliberately not a required check:
+    # red here means "look at the test changes", not "the change is wrong".
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Compare the test suites with the previous state
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 release/st_release/test_guard.py --base "$BASE"
   dependency-review:
     # Pull requests only: flags new dependencies with known vulnerabilities or a changed licence.
     if: github.event_name == 'pull_request'

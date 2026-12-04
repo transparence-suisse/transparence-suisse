@@ -64,7 +64,7 @@ def test_personal_local_part():
 def test_file_level_aggregation_and_line(tmp_path):
     p = write_json(tmp_path / "harvest/public/data/x.json", [{"holders": ["a"]}, {"holders": ["b"]}])
     vs = pp.check_json(p, tmp_path)
-    assert len(vs) == 1 and "2 occurrence" in vs[0].message and vs[0].line == 3
+    assert len(vs) == 1 and vs[0].message.startswith("2 occurrence(s)") and vs[0].line == 3
 
 
 def test_html_personal_email(tmp_path):
@@ -93,3 +93,25 @@ def test_check_skips_unparseable_files(mini):
 
 def test_real_repo_names_no_private_individuals(real_root):
     assert pp.check(real_root) == []
+
+
+# Edges (added after a mutation-testing pass showed them untested).
+
+def test_local_part_edges():
+    assert pp.personal_local_part("@example.org") is False
+    assert pp.personal_local_part("maxmey@example.org", "Max Mey")           # three-letter name parts count
+    assert pp.personal_local_part("info.mueller@example.org") is False      # one generic part is enough
+    assert pp.personal_local_part("mueller.info@example.org") is False
+
+
+@pytest.mark.parametrize("v", [0, False, None, "", [], {}])
+def test_empty_holder_values_are_fine(v):
+    assert reasons({"holders": v, "holder": v}) == []
+
+
+def test_html_reports_the_first_personal_address(tmp_path):
+    p = tmp_path / "site/static/a.html"
+    p.parent.mkdir(parents=True)
+    p.write_text("<p>info@example.org</p>\n<p>anna.beispiel@example.org</p>\n\n<p>hans.muster@example.org</p>\n")
+    vs = pp.check_html(p, tmp_path)
+    assert len(vs) == 1 and vs[0].line == 2 and vs[0].message.startswith("2 personal")
