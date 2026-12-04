@@ -22,6 +22,13 @@ data, what the source says.
 - Confirmed errors are listed in `docs/CORRECTIONS.md` with the date and the reason, without repeating
   personal data.
 
+## Vulnerability disclosure
+
+For a security vulnerability, please keep the details private until a fix is published or 90 days have
+passed since your report, whichever comes first. A confirmed vulnerability is fixed as soon as possible,
+normally within 30 days; the fix is then described in a published security advisory on GitHub, crediting
+the reporter if they wish. If a fix takes longer, you will be told why and when to expect it.
+
 ## Factual errors in public records
 
 Wrong numbers, wrong organisation data or broken sources can be reported as a public issue:
