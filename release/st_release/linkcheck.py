@@ -3,9 +3,10 @@
     python release/st_release/linkcheck.py https://transparence-suisse.github.io/transparence-suisse/
 
 Crawls the pages under the base URL, then requests each external link once. Exit status 1 if a link is
-broken: HTTP 404 or 410, a server error that persists, or a host that does not resolve or answer. Statuses
-that usually mean "not for scripts" (401, 403, 429, a bot check) are listed as warnings and do not fail the
-run, because people with a browser get through. Redirects are listed so the link can be updated.
+broken: HTTP 404 or 410, a server error that persists, or a host name that no longer resolves. Statuses
+that usually mean "not for scripts" (401, 403, 429, a bot check) and connections that get no answer are listed
+as warnings and do not fail the run: people with a browser get through, and some cantonal sites refuse the
+cloud machines GitHub Actions runs on. A host name that no longer resolves is broken. Redirects are listed so the link can be updated.
 
 Runs weekly in GitHub Actions (.github/workflows/linkcheck.yml). Standard library only.
 """
@@ -13,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import socket
 import sys
 import time
 import urllib.error
@@ -47,8 +49,12 @@ def fetch(url: str, timeout: int = 30) -> tuple[int | str, str | None, str]:
             return r.status, r.geturl(), body
     except urllib.error.HTTPError as e:
         return e.code, None, ""
-    except Exception as e:  # noqa: BLE001 - any transport failure is a result, not a crash
-        return type(e).__name__, None, ""
+    except urllib.error.URLError as e:
+        if isinstance(e.reason, socket.gaierror):
+            return "DNS", None, ""  # the host name no longer resolves
+        return "no answer", None, ""
+    except Exception:  # noqa: BLE001 - any transport failure is a result, not a crash
+        return "no answer", None, ""
 
 
 def crawl(base: str, get: Fetch) -> tuple[list[Result], dict[str, set[str]]]:
@@ -93,7 +99,7 @@ def check(urls: list[str], get: Fetch, retries: int = 1, pause: float = 5.0) -> 
 def classify(r: Result) -> str:
     if r.status == 200:
         return "moved" if r.final and r.final.rstrip("/") != r.url.rstrip("/") else "ok"
-    if r.status in TOLERATED:
+    if r.status in TOLERATED or r.status == "no answer":
         return "warning"
     if isinstance(r.status, int) and 200 <= r.status < 400:
         return "ok"
@@ -112,7 +118,7 @@ def report(base: str, get: Fetch = fetch, pause: float = 5.0) -> tuple[int, str]
             groups[kind].append(f"  {r.status} {r.url}{extra}  (on {', '.join(where[:3])})")
     lines = [f"{len(pages)} pages, {len(external)} external links"]
     for kind, title in (("broken", "broken"), ("moved", "redirected (update the link)"),
-                        ("warning", "not answered for scripts (check in a browser)")):
+                        ("warning", "not answered here (check in a browser)")):
         if groups[kind]:
             lines += [f"{title}: {len(groups[kind])}", *groups[kind]]
     return (1 if groups["broken"] else 0), "\n".join(lines)

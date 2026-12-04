@@ -111,8 +111,9 @@ raw caches and the unredacted ledger are not tracked, so they cannot be copied.
 ## Links of the published site
 
 `.github/workflows/linkcheck.yml` runs `release/st_release/linkcheck.py` every week against the live site: it
-crawls the site's own pages and requests every external link once. A 404, 410, a persistent server error or a
-host that does not answer fails the run; redirects are listed so the link can be updated; 401, 403 and 429
+crawls the site's own pages and requests every external link once. A 404, 410, a persistent server error or a host name that no
+longer resolves fails the run; connections that get no answer (some cantonal sites refuse cloud machines) are
+warnings; redirects are listed so the link can be updated; 401, 403 and 429
 (bot checks) are listed as warnings, because a person with a browser gets through. Run it by hand with the
 site's URL as the only argument.
 

@@ -40,7 +40,7 @@ def test_report_classifies_and_fails_only_on_broken_links():
     assert code == 1
     assert "broken: 1\n  404 https://gone.ch/y  (on a.html)" in text
     assert "redirected (update the link): 1\n  200 https://moved.ch/old -> https://moved.ch/new" in text
-    assert "not answered for scripts (check in a browser): 1\n  403 https://wall.ch/z" in text
+    assert "not answered here (check in a browser): 1\n  403 https://wall.ch/z" in text
 
 
 def test_warnings_and_redirects_alone_pass():
@@ -56,7 +56,8 @@ def test_a_missing_own_page_is_broken():
 
 
 def test_transport_errors_and_persistent_server_errors_are_broken():
-    assert lc.classify(lc.Result("u", "URLError")) == "broken"
+    assert lc.classify(lc.Result("u", "DNS")) == "broken"
+    assert lc.classify(lc.Result("u", "no answer")) == "warning"
     assert lc.classify(lc.Result("u", 503)) == "broken"
     assert lc.classify(lc.Result("u", 301)) == "ok"
     assert lc.classify(lc.Result("u", 200, "u/")) == "ok"
@@ -74,3 +75,19 @@ def test_server_errors_are_retried_once_but_404_is_not():
     res = lc.check(["https://flaky.ch/", "https://gone.ch/"], get, pause=0)
     assert [r.status for r in res] == [200, 404]
     assert calls.count("https://flaky.ch/") == 2 and calls.count("https://gone.ch/") == 1
+
+
+def test_fetch_tells_a_dead_host_name_from_a_refused_connection(monkeypatch):
+    import socket
+    import urllib.error
+
+    def raise_(exc):
+        def f(*a, **k):
+            raise exc
+        return f
+    monkeypatch.setattr(lc.urllib.request, "urlopen", raise_(urllib.error.URLError(socket.gaierror(8, "nodename"))))
+    assert lc.fetch("https://gone.invalid/")[0] == "DNS"
+    monkeypatch.setattr(lc.urllib.request, "urlopen", raise_(urllib.error.URLError(ConnectionRefusedError())))
+    assert lc.fetch("https://x.ch/")[0] == "no answer"
+    monkeypatch.setattr(lc.urllib.request, "urlopen", raise_(TimeoutError()))
+    assert lc.fetch("https://x.ch/")[0] == "no answer"
