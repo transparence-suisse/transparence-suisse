@@ -58,6 +58,7 @@ jobs:
           uv run python -m st_adapters.cli --out ../build/ledger.json
           uv run python -m st_measures.cli
           uv run python -m st_rules check --ledger ../build/ledger.json
+          uv run python -m st_release.schema_check --root ..
       - name: Build the local site and test it (nothing is deployed)
         working-directory: core
         env:

@@ -32,9 +32,12 @@ else
 fi
 (cd harvest && run node scripts/build_datapackage.mjs)
 
-step "2/7 guard against data loss"
+step "2/7 guard against data loss, table schemas"
 "$PY" -m st_release.refresh_guard --repo "$ROOT" || {
   echo "  stopped: a source lost data. Nothing committed. Undo: git checkout -- harvest/public/data"; exit 1; }
+"$PY" -m st_release.schema_check --root "$ROOT" || {
+  echo "  stopped: a harvest file no longer matches its table schema (release/st_release/schemas.json)."
+  echo "  A changed source format needs a reviewed schema change. Nothing committed. Undo: git checkout -- harvest/public/data"; exit 1; }
 
 step "3/7 lead snapshot and measures"
 run "$PY" -m st_measures.lead_extracts

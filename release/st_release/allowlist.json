@@ -183,6 +183,12 @@
    "reason": "Harvest build metadata for the data directory."
   },
   {
+   "source": "release/st_release/schemas.json",
+   "dest": "data/harvest/schemas.json",
+   "origin": "repo",
+   "reason": "Table schemas (Frictionless) of the harvest files in this bundle: field names, types, required fields and keys. The release gate checks every shipped harvest file against them."
+  },
+  {
    "dest": "data/ledger_public.json.gz",
    "origin": "generated",
    "generator": "ledger_public",

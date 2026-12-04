@@ -3354,5 +3354,9 @@
  "ffa0922f2c6ec149": {
   "src": "Retracted: 2026-09-11",
   "fr": "Retiré: 2026-09-11"
+ },
+ "e566e8f5a37f272c": {
+  "src": "`data/harvest/schemas.json`: Table schemas (Frictionless) of the harvest files in this bundle: field names, types, required fields and keys. The release gate checks every shipped harvest file against them.",
+  "fr": "`data/harvest/schemas.json`: schémas de table (Frictionless) des fichiers de données de cette publication : noms des champs, types, champs obligatoires et clés. Le contrôle de publication vérifie chaque fichier livré selon ces schémas."
  }
 }

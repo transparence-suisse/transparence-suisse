@@ -1,0 +1,934 @@
+{
+ "$comment": "Table schemas (Frictionless Table Schema) of the harvest files that ship in the release. Checked by st_release.schema_check in CI, in the monthly refresh and as a release gate. Fields are closed: a field not listed here fails the check, so new data (possibly personal) cannot reach a release unreviewed.",
+ "resources": [
+  {
+   "name": "procurement",
+   "path": "harvest/public/data/procurement.json",
+   "records": "contracts",
+   "required_top_level": [
+    "schema",
+    "generated_at",
+    "legal_basis",
+    "source",
+    "coverage",
+    "contracts",
+    "privacy"
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "department",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "supplier",
+      "type": "string"
+     },
+     {
+      "name": "zip",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string"
+     },
+     {
+      "name": "object",
+      "type": "string"
+     },
+     {
+      "name": "procedure",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "from",
+      "type": "date"
+     },
+     {
+      "name": "to",
+      "type": "date"
+     },
+     {
+      "name": "value_chf",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "publication",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "supplier_withheld",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "cantonal_interests",
+   "path": "harvest/public/data/cantonal_interests.json",
+   "records": "declarations",
+   "required_top_level": [
+    "schema",
+    "generated_at",
+    "what_this_is",
+    "why_it_matters",
+    "sources",
+    "coverage",
+    "declarations"
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "canton",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "parliament",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "member",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "party",
+      "type": "string"
+     },
+     {
+      "name": "interest",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "start",
+      "type": "string",
+      "description": "Start date as the register states it. Two Basel-Landschaft entries carry a three-digit year in the source (203-06-20, 190-01-01); they are published unchanged.",
+      "constraints": {
+       "pattern": "^\\d{3,4}-\\d{2}-\\d{2}$"
+      }
+     },
+     {
+      "name": "end",
+      "type": "date"
+     }
+    ]
+   }
+  },
+  {
+   "name": "finance_disclosures",
+   "path": "harvest/public/data/finance_disclosures.json",
+   "records": "donations",
+   "required_top_level": [
+    "schema",
+    "generated_at",
+    "natural_person_policy",
+    "legal_basis",
+    "source",
+    "coverage",
+    "donations"
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "register",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "campaign_id",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "campaign",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "actor",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "actor_category",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "type": "string"
+     },
+     {
+      "name": "form",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "donor_type",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "contribution",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "donor",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "value_chf",
+      "type": "number",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "granted_on",
+      "type": "date",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "service",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "consultations",
+   "path": "harvest/public/data/consultations.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "uri",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "event_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "title_de",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "start",
+      "type": "date"
+     },
+     {
+      "name": "end",
+      "type": "date"
+     },
+     {
+      "name": "institutions",
+      "type": "array",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "acts",
+      "type": "array",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "duration_days",
+      "type": "integer",
+      "description": "Days from start to end as Fedlex states them; one 1992 record has its end before its start (negative). Measures use only durations above zero."
+     }
+    ],
+    "primaryKey": [
+     "event_id"
+    ]
+   }
+  },
+  {
+   "name": "historic_consultations",
+   "path": "harvest/public/data/historic_consultations.json",
+   "records": "consultations",
+   "required_top_level": [
+    "schema",
+    "generated_at",
+    "source",
+    "file",
+    "coverage",
+    "caveats",
+    "consultations"
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "department",
+      "type": "string"
+     },
+     {
+      "name": "department_abbr",
+      "type": "string"
+     },
+     {
+      "name": "office",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "start",
+      "type": "date"
+     },
+     {
+      "name": "end",
+      "type": "date"
+     },
+     {
+      "name": "duration_days",
+      "type": "integer",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "addressees",
+      "type": "string"
+     },
+     {
+      "name": "bbl_reference",
+      "type": "string"
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
+   "name": "committee_memberships",
+   "path": "harvest/public/data/committee_memberships.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "politician_id",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "committee_id",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "is_current",
+      "type": "boolean",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
+   "name": "committees",
+   "path": "harvest/public/data/committees.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "committee_number",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "abbreviation",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name_de",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "chamber",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "committee_type",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "policy_area",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "detailed_description",
+      "type": "string"
+     },
+     {
+      "name": "policy_focus",
+      "type": "array",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
+   "name": "person_committee_history",
+   "path": "harvest/public/data/person_committee_history.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "person_number",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "committee",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "abbr",
+      "type": "string"
+     },
+     {
+      "name": "council",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "from",
+      "type": "date"
+     },
+     {
+      "name": "to",
+      "type": "date"
+     }
+    ]
+   }
+  },
+  {
+   "name": "person_party_history",
+   "path": "harvest/public/data/person_party_history.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "person_number",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "group",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "group_name",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "from",
+      "type": "date",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "to",
+      "type": "date"
+     }
+    ]
+   }
+  },
+  {
+   "name": "person_interest",
+   "path": "harvest/public/data/person_interest.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "person_number",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "interest",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "paid",
+      "type": "boolean",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "interest_type",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "modified",
+      "type": "date",
+      "constraints": {
+       "required": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "mandates",
+   "path": "harvest/public/data/mandates.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "politician_id",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "organization_name",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "organization_id",
+      "type": "string"
+     },
+     {
+      "name": "role_title",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "mandate_type",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "industry_sector",
+      "type": "string"
+     },
+     {
+      "name": "sector_color",
+      "type": "string"
+     },
+     {
+      "name": "interest_group",
+      "type": "string"
+     },
+     {
+      "name": "target_committee",
+      "type": "string"
+     },
+     {
+      "name": "is_paid",
+      "type": "boolean"
+     },
+     {
+      "name": "org_type",
+      "type": "string"
+     },
+     {
+      "name": "is_current",
+      "type": "boolean",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source_document",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
+   "name": "politicians",
+   "path": "harvest/public/data/politicians.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "person_number",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "first_name",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "last_name",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "full_name",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "party",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "party_full",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "chamber",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "council",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "canton",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "birth_year",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "gender",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "bio_summary",
+      "type": "string"
+     },
+     {
+      "name": "parliamentary_id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "is_active",
+      "type": "boolean",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
+   "name": "occupations",
+   "path": "harvest/public/data/occupations.json",
+   "schema": {
+    "fields": [
+     {
+      "name": "person_number",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "occupation",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "employer",
+      "type": "string"
+     },
+     {
+      "name": "job_title",
+      "type": "string"
+     },
+     {
+      "name": "start",
+      "type": "date",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "end",
+      "type": "date"
+     }
+    ]
+   }
+  }
+ ]
+}

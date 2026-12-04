@@ -15,6 +15,7 @@ Needs the Python environment of `core/` with `release/`, `rules/` and `measures/
 2. Every envelope in `build/measures/*.json` loads and passes `Measurement.validate()` (names the claim it tests, has a base rate, caveats, known sources, no verdict words).
 3. The git working tree is clean. `--allow-dirty` is for development: it is recorded in `MANIFEST.json` (`dirty`, `allow_dirty`, `dirty_files`) and stated in the datasheet.
 4. `st_release/allowlist.json` validates (below).
+4a. Every shipped harvest file has a table schema in `st_release/schemas.json` (Frictionless Table Schema) and matches it: field types, required values, ISO dates, minimums, unique keys. Fields are closed, so a field the schema does not list stops the release: new data, possibly about persons, needs a reviewed schema change first. `python -m st_release.schema_check` runs the same check; CI and the monthly refresh run it too. The schemas ship in the bundle as `data/harvest/schemas.json`.
 5. After the build: no retracted sentence in any shipped Markdown file, `docs/CORRECTIONS.md` lists every retraction, the allowlist and the bundle match exactly, and the bundle verifies against its own manifest.
 
 ## Allowlist-only (CLAUDE.md rule 4)
@@ -37,6 +38,7 @@ Validation rules:
 | `data/ledger_public.json.gz` | public ledger export |
 | `data/measures/*.json` | measurement envelopes |
 | `data/harvest/*.json` | allowlisted record-layer files |
+| `data/harvest/schemas.json` | their table schemas |
 | `docs/gaps/README.md` | register gaps layer |
 | `docs/CORRECTIONS.md` | public correction log |
 | `DATASHEET.md` | sources and licences, coverage, gaps, ethics, how to report an error |

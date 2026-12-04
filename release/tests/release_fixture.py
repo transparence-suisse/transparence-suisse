@@ -85,6 +85,11 @@ def make_repo(tmp: Path, *, extra_observations: list[dict] | None = None) -> dic
     (data / "datapackage.json").write_text(json.dumps({"resources": [
         {"path": "participation.json", "reproducible_from_published_data": False},
         {"path": "finance_disclosures.json", "reproducible_from_published_data": True}]}), encoding="utf-8")
+    (root / "release/st_release").mkdir(parents=True)
+    (root / "release/st_release/schemas.json").write_text(json.dumps({"resources": [{
+        "name": "finance_disclosures", "path": "harvest/public/data/finance_disclosures.json", "records": "donations",
+        "schema": {"fields": [{"name": k, "type": "any"} for k in dict.fromkeys(k for d in DONATIONS for k in d)]},
+    }]}), encoding="utf-8")
     (root / "rules/st_rules").mkdir(parents=True)
     (root / "rules/st_rules/layers.json").write_text(json.dumps({"layers": {
         "finance_disclosures.json": "record", "politicians.json": "record",

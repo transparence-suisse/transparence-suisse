@@ -37,6 +37,7 @@ from typing import Any
 from st_release import accuracy as acc
 from st_release import corrections as corr
 from st_release import datasheet
+from st_release import schema_check
 
 REPO = Path(__file__).resolve().parents[2]
 ALLOWLIST = Path(__file__).with_name("allowlist.json")
@@ -74,6 +75,28 @@ def deny_reason(rel: str) -> str | None:
         if fnmatch.fnmatch(p.name, pat):
             return f"file name matches {pat!r} on the hard denylist"
     return None
+
+
+# ----------------------------------------------------------------------------------- schemas
+# Shipped harvest files without records to check: _meta.json is the producer's run summary (counts per file).
+SCHEMA_EXEMPT = {"harvest/public/data/_meta.json"}
+
+
+def schema_gate(entries: list[dict], root: Path) -> None:
+    """Every shipped harvest JSON file has a table schema in the repository's schemas.json and passes it."""
+    path = root / "release/st_release/schemas.json"
+    if not path.is_file():
+        raise PreconditionError(f"no table schemas at {path}")
+    resources = {r["path"]: r for r in schema_check.load(path)}
+    shipped = sorted(e["source"] for e in entries if e.get("origin") == "repo"
+                     and e.get("source", "").startswith("harvest/public/data/") and e["source"].endswith(".json")
+                     and e["source"] not in SCHEMA_EXEMPT)
+    missing = [s for s in shipped if s not in resources]
+    if missing:
+        raise PreconditionError("shipped harvest files without a table schema in schemas.json: " + ", ".join(missing))
+    problems = [p for s in shipped for p in schema_check.check_resource(resources[s], root)]
+    if problems:
+        raise PreconditionError("harvest files do not match their table schemas:\n" + "\n".join(problems[:30]))
 
 
 # --------------------------------------------------------------------------------- allowlist
@@ -412,6 +435,7 @@ def publish(o: Options) -> Path:
     entries = load_allowlist(o.allowlist)
     layers, repro = load_layers(root)
     validate_allowlist(entries, root, build_dir, layers, repro)
+    schema_gate(entries, root)
     retractions = corr.load_retractions(root)
 
     bundle = (o.out / o.version).resolve()
