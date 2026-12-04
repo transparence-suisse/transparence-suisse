@@ -1,0 +1,21 @@
+name: linkcheck
+# Weekly check of the published site: its own pages and every external link on them (sources, laws,
+# authorities). A broken link fails the run; links that only refuse scripts are listed as warnings.
+# Reads the public site only; needs no token beyond reading this repository.
+on:
+  schedule:
+    - cron: "41 5 * * 2"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the links of the live site
+        run: python3 release/st_release/linkcheck.py https://transparence-suisse.github.io/transparence-suisse/

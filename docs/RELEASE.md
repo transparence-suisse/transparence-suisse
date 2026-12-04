@@ -108,6 +108,14 @@ current HEAD with `release/publish_public.sh <public-clone> "message"`: it copie
 with gitleaks and pushes to main, where CI runs and the Pages workflow rebuilds the site. Lead files,
 raw caches and the unredacted ledger are not tracked, so they cannot be copied.
 
+## Links of the published site
+
+`.github/workflows/linkcheck.yml` runs `release/st_release/linkcheck.py` every week against the live site: it
+crawls the site's own pages and requests every external link once. A 404, 410, a persistent server error or a
+host that does not answer fails the run; redirects are listed so the link can be updated; 401, 403 and 429
+(bot checks) are listed as warnings, because a person with a browser gets through. Run it by hand with the
+site's URL as the only argument.
+
 ## Backup of the local cache
 
 `harvest/db` holds raw source pages, some of which cannot be fetched again (old register states, archived
