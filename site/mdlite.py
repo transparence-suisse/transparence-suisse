@@ -23,7 +23,8 @@ def slug(s: str) -> str:
 
 
 def inline(s: str) -> str:
-    s = _COMMENT.sub("", s)
+    # NUL marks the code placeholders below; one in the input would crash or duplicate them (and is not HTML)
+    s = _COMMENT.sub("", s.replace("\x00", ""))
     codes: list[str] = []
 
     def stash(m: re.Match) -> str:
@@ -57,7 +58,7 @@ def _cells(line: str) -> list[str]:
 def _table(rows: list[str], table_label: str) -> str:
     head = _cells(rows[0])
     body = [_cells(r) for r in rows[2:]]
-    out = [f'<div class="scroll" role="region" tabindex="0" aria-label="{html.escape(table_label)}"><table><thead><tr>']
+    out = [f'<div class="scroll" role="region" tabindex="0" aria-label="{html.escape(table_label.replace(chr(0), ''))}"><table><thead><tr>']
     for h in head:
         out.append(f"<th scope=\"col\">{inline(h)}</th>")
     out.append("</tr></thead><tbody>")
@@ -95,7 +96,7 @@ def render(text: str, h_shift: int = 1, table_label: str = "Table", omit=None, i
     """`omit(line) -> bool` drops a line (used for retracted sentences). Heading ids are `id_prefix` + slug and
     unique within the page part (a repeated heading gets -2, -3, ...), so two documents never clash."""
     seen = _seen if _seen is not None else set()
-    text = _COMMENT.sub("", text)
+    text = _COMMENT.sub("", text.replace("\x00", ""))
     lines = text.splitlines()
     out: list[str] = []
     i = 0

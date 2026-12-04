@@ -89,6 +89,11 @@ A green suite only helps if it would turn red when the code is wrong. Three chec
   core adapters rules measures release site harvest/scripts` (ignore `node_modules`, `.venv`, `db`, `build`,
   `public` and data files). Logic that two producers share belongs in `harvest/scripts/lib/` or a shared
   Python package, so two published measures cannot drift apart.
+- **Randomized inputs.** `site/tests/test_render_fuzz.py` feeds the Markdown renderer, the number
+  localisation and the attribute escape thousands of generated strings (HTML, entities, quotes, control
+  characters, link schemes, Markdown syntax) with fixed seeds, and checks that the output holds only the
+  renderer's own tags, no event-handler attributes and only http(s) or mailto links. It runs with the site
+  tests. Its first run found that a NUL character in source text crashed the renderer.
 
 ## Not done here
 
@@ -100,6 +105,14 @@ The public repository (github.com/transparence-suisse/transparence-suisse) has i
 current HEAD with `release/publish_public.sh <public-clone> "message"`: it copies the tree only, scans it
 with gitleaks and pushes to main, where CI runs and the Pages workflow rebuilds the site. Lead files,
 raw caches and the unredacted ledger are not tracked, so they cannot be copied.
+
+## Backup of the local cache
+
+`harvest/db` holds raw source pages, some of which cannot be fetched again (old register states, archived
+snapshots). `release/backup_cache.sh <folder outside the repository>` writes a dated `.tar.gz` with a
+`.sha256`, takes the SQLite database with SQLite's online backup, checks the archive's file list and the
+database's integrity, and makes both files read-only. Run it after every refresh and keep a copy on a second
+disk. The archive is private like the cache.
 
 ## Monthly data refresh
 
