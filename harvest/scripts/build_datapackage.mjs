@@ -4,11 +4,12 @@
 import { readFileSync, writeFileSync, statSync, readdirSync, existsSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import { layerOf, RETIREMENTS } from './lib/layers.mjs';
+import { readJsonIfExists } from './lib/io.mjs';
 const OVR = JSON.parse(readFileSync('scripts/data/sector_overrides.json', 'utf8'));
 const MODEL_LABELS = Object.keys(OVR.sectors).length, MODEL_BY = OVR._meta?.classified_by ?? 'unknown', MODEL_DATE = OVR._meta?.date ?? 'unknown';
 
 const OUT = 'public/data';
-const rows = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')).length ?? null; } catch { return null; } };
+const rows = (f) => readJsonIfExists(`${OUT}/${f}`)?.length ?? null;
 const kb = (f) => Math.round(statSync(`${OUT}/${f}`).size / 1024);
 
 const pkg = {

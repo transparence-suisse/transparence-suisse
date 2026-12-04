@@ -10,10 +10,11 @@
 // from 2005. Judging the 1970s against it is judging practice by a standard
 // that had not been written. The interesting question runs the other way —
 // what did practice look like before the rule, and did the rule change it?
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
-const read = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const read = (f) => readJsonIfExists(`${OUT}/${f}`);
 const historic = read('historic_consultations.json');
 const modern = read('consultations.json') || [];
 

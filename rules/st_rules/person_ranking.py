@@ -31,7 +31,7 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
-from st_rules.common import Violation, line_of, rel
+from st_rules.common import Violation, line_of, rel, unreadable
 
 RULE = "no-person-ranking"
 
@@ -107,8 +107,8 @@ def check_file(path: Path, root: Path) -> list[Violation]:
     try:
         text = path.read_text(encoding="utf-8")
         doc = json.loads(text)
-    except (OSError, ValueError):
-        return []
+    except (OSError, ValueError) as e:
+        return [unreadable(RULE, rel(path, root), e)]
     out: list[Violation] = []
     for (idk, rk), n in find_hits(doc).items():
         leaf = rk.rsplit(".", 1)[-1]

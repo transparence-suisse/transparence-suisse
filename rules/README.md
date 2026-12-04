@@ -16,4 +16,4 @@ Prints `RULE file:line message`; exit 1 on any violation except warnings.
 | `ledger-integrity` | `sl_ledger.snapshot` format | Only with `--ledger`: registered sources, content hash, edge types, no PERSON from `parl_access_register`/`internet_archive`, pseudonymous PERSON carries only `individual:<12 hex>`, unique content keys. |
 | `numbers-in-prose` | warning | README numbers (3+ digits or `%`) found in no `harvest/public/data` JSON. Top 30. Coincidental matches hide drift; treat as a hint. |
 
-Rules do not fix anything; they report. Tests: `PYTHONPATH=rules pytest rules/tests`.
+Rules do not fix anything; they report. A file a rule cannot read or parse (damaged JSON, a broken gzip, a page that is not UTF-8) fails that rule with "cannot be read or parsed, so it was not checked": an unchecked file never counts as clean. Tests: `PYTHONPATH=rules pytest rules/tests`.

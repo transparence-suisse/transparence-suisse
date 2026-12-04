@@ -22,7 +22,7 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
-from st_rules.common import Violation, line_of, published_pages, rel
+from st_rules.common import Violation, line_of, published_pages, rel, unreadable
 
 RULE = "private-persons"
 
@@ -103,8 +103,8 @@ def check_json(path: Path, root: Path) -> list[Violation]:
     try:
         text = path.read_text(encoding="utf-8")
         doc = json.loads(text)
-    except (OSError, ValueError):
-        return []
+    except (OSError, ValueError) as e:
+        return [unreadable(RULE, rel(path, root), e)]
     out: list[Violation] = []
     for reason, (n, key) in find_hits(doc).items():
         m = re.search(r'"%s"\s*:' % re.escape(key), text)
@@ -116,8 +116,8 @@ def check_json(path: Path, root: Path) -> list[Violation]:
 def check_html(path: Path, root: Path) -> list[Violation]:
     try:
         text = path.read_text(encoding="utf-8")
-    except OSError:
-        return []
+    except (OSError, ValueError) as e:
+        return [unreadable(RULE, rel(path, root), e)]
     out: list[Violation] = []
     seen = 0
     first = None

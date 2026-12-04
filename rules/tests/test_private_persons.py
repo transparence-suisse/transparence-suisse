@@ -86,9 +86,10 @@ def test_check_walks_data_and_pages(mini):
     assert all(v.rule == "private-persons" for v in vs)
 
 
-def test_check_skips_unparseable_files(mini):
+def test_check_flags_unparseable_files(mini):
+    # a file the rule cannot parse has not been checked: it fails the rule (it used to be skipped)
     (mini / "harvest/public/data/bad.json").write_text("{not json")
-    assert pp.check(mini) == []
+    assert [(v.file, v.line) for v in pp.check(mini)] == [("harvest/public/data/bad.json", 1)]
 
 
 def test_real_repo_names_no_private_individuals(real_root):

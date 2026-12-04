@@ -19,7 +19,7 @@ import re
 from collections.abc import Iterator
 from pathlib import Path
 
-from st_rules.common import Violation, line_of, rel
+from st_rules.common import Violation, line_of, rel, unreadable
 
 RULE = "contact-details"
 
@@ -102,25 +102,27 @@ def check(root: Path, ledger_path: Path | None = None) -> list[Violation]:
     data = root / "harvest" / "public" / "data"
     if data.is_dir():
         for f in sorted(data.glob("*.json")):
-            text = f.read_text(encoding="utf-8")
             try:
+                text = f.read_text(encoding="utf-8")
                 doc = json.loads(text)
-            except ValueError:
+            except (OSError, ValueError) as e:
+                out.append(unreadable(RULE, rel(f, root), e))
                 continue
             out += _scan(doc, text, rel(f, root), root, f, streets=False)
         for f in sorted(data.glob("*.json.gz")):
             try:
                 text = gzip.decompress(f.read_bytes()).decode("utf-8")
                 doc = json.loads(text)
-            except (OSError, ValueError):
+            except (OSError, ValueError) as e:
+                out.append(unreadable(RULE, rel(f, root), e))
                 continue
             out += _scan(doc, text, rel(f, root), root, f, streets=True)
     if ledger_path is not None and ledger_path.is_file():
-        text = ledger_path.read_text(encoding="utf-8")
         try:
+            text = ledger_path.read_text(encoding="utf-8")
             doc = json.loads(text)
-        except ValueError:
-            doc = None
-        if doc is not None:
+        except (OSError, ValueError) as e:
+            out.append(unreadable(RULE, str(ledger_path), e))
+        else:
             out += _scan(doc, text, str(ledger_path), root, ledger_path, streets=False, skip=_ID_KEYS)
     return out

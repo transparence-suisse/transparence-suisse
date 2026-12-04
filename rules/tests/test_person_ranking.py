@@ -66,9 +66,10 @@ def test_file_level_aggregation_and_line(tmp_path):
     assert len(vs) == 1 and "3 record(s)" in vs[0].message and vs[0].line == 4
 
 
-def test_check_skips_unparseable_files(mini):
+def test_check_flags_unparseable_files(mini):
+    # a file the rule cannot parse has not been checked: it fails the rule (it used to be skipped)
     (mini / "harvest/public/data/bad.json").write_text("{not json")
-    assert pr.check(mini) == []
+    assert [(v.file, v.line) for v in pr.check(mini)] == [("harvest/public/data/bad.json", 1)]
 
 
 def test_real_repo_has_no_person_ranking(real_root):

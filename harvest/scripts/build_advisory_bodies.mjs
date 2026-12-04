@@ -16,9 +16,10 @@
 // Everything here is declared, lawful and ordinary. The finding is the census.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { classifyBillCached } from './lib/metrics.mjs';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
-const read = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const read = (f) => readJsonIfExists(`${OUT}/${f}`);
 const register = read('person_interest.json') || [];
 const politicians = read('politicians.json') || [];
 const overrides = JSON.parse(readFileSync('scripts/data/sector_overrides.json', 'utf8')).sectors;

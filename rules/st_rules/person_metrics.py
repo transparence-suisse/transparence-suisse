@@ -33,7 +33,7 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
-from st_rules.common import Violation, line_of, rel
+from st_rules.common import Violation, line_of, rel, unreadable
 from st_rules.person_ranking import person_id_keys
 
 RULE = "no-person-metrics"
@@ -125,8 +125,8 @@ def _load(path: Path):
         raw = path.read_bytes()
         text = (gzip.decompress(raw) if path.name.endswith(".gz") else raw).decode("utf-8")
         return text, json.loads(text)
-    except (OSError, ValueError):
-        return None, None
+    except (OSError, ValueError) as e:
+        return None, e
 
 
 def check(root: Path) -> list[Violation]:
@@ -137,7 +137,8 @@ def check(root: Path) -> list[Violation]:
             continue
         for p in sorted(list(data.glob("*.json")) + list(data.glob("*.json.gz"))):
             text, doc = _load(p)
-            if doc is None:
+            if text is None:
+                out.append(unreadable(RULE, rel(p, root), doc))
                 continue
             for (kind, key), n in find_hits(doc, extended).items():
                 m = re.search(r'"%s"\s*:' % re.escape(key), text)

@@ -10,11 +10,12 @@
 // both sides of the same file, and neither register mentions the other. That is
 // not wrongdoing: expertise is bought where it exists, and the bodies that have
 // it are usually the bodies with an interest. It is simply invisible.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { sameBody, norm, keys } from './lib/orgmatch.mjs';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
-const read = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const read = (f) => readJsonIfExists(`${OUT}/${f}`);
 const proc = read('procurement.json');
 const register = read('person_interest.json') || [];
 const badges = read('badges.json');

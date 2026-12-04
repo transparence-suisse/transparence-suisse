@@ -15,11 +15,12 @@
 //   1. Who provides the secretariats, and does anyone provide several?
 //   2. Do the bodies running groups ALSO hold building-access passes?
 //   3. Does a group's own chair hold a paid mandate from the body running it?
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { norm, sameBody } from './lib/orgmatch.mjs';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
-const read = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const read = (f) => readJsonIfExists(`${OUT}/${f}`);
 const reg = read('parl_groups.json');
 const badges = read('badges.json');
 const interests = read('person_interest.json') || [];

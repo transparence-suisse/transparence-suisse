@@ -20,11 +20,12 @@
 // It is a count of CHANNELS, not of influence. A body holding four of them has
 // four lawful routes into the process; whether it uses them, and to what
 // effect, is not measurable from any register and is not claimed here.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { sameBody, norm } from './lib/orgmatch.mjs';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
-const read = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const read = (f) => readJsonIfExists(`${OUT}/${f}`);
 const interests = read('person_interest.json') || [];
 const badges = read('badges.json');
 const groups = read('parl_groups.json');

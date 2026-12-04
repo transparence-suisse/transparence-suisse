@@ -10,11 +10,12 @@
 // a cantonal tie and a cantonal register cannot see a federal one, so an
 // organisation sitting in both is invisible to each — and the multi-level reach
 // is precisely what an interest group builds.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { sameBody, norm, keys } from './lib/orgmatch.mjs';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
-const read = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const read = (f) => readJsonIfExists(`${OUT}/${f}`);
 const cantonal = read('cantonal_interests.json');
 const federal = read('person_interest.json') || [];
 const rows = cantonal?.declarations || [];

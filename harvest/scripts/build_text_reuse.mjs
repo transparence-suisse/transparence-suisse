@@ -20,6 +20,7 @@
 // lines within one chamber, where neither explanation applies.
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
 const DIR = 'db/business-texts';
@@ -27,7 +28,7 @@ if (!existsSync(DIR)) { console.error('no harvested texts — run: node scripts/
 const docs = readdirSync(DIR).filter((f) => f.endsWith('.json'))
   .flatMap((f) => JSON.parse(readFileSync(`${DIR}/${f}`, 'utf8')));
 
-const politicians = (() => { try { return JSON.parse(readFileSync(`${OUT}/politicians.json`, 'utf8')); } catch { return []; } })();
+const politicians = readJsonIfExists(`${OUT}/politicians.json`) ?? [];
 const partyOf = new Map();
 for (const p of politicians) {
   const key = `${p.last_name} ${p.first_name}`.toLowerCase();

@@ -15,10 +15,11 @@
 // reach it does not have.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { sameBody } from './lib/orgmatch.mjs';
+import { readJsonIfExists } from './lib/io.mjs';
 
 const OUT = 'public/data';
 const corpus = JSON.parse(readFileSync('scripts/data/known_cases.json', 'utf8'));
-const read = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const read = (f) => readJsonIfExists(`${OUT}/${f}`);
 const at = (obj, path) => path.split('.').reduce((o, k) => (o == null ? o : o[k]), obj);
 
 function runProbe(p) {

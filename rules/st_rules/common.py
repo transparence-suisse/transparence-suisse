@@ -18,6 +18,12 @@ class Violation:
         return f"{self.rule} {self.file}:{self.line} {self.message}"
 
 
+def unreadable(rule: str, file: str, err: Exception) -> Violation:
+    """A file a rule cannot read or parse has not been checked, so it fails the rule instead of passing it."""
+    return Violation(rule, file, 1, f"cannot be read or parsed, so it was not checked: {type(err).__name__}: "
+                                    f"{str(err).splitlines()[0] if str(err) else ''}")
+
+
 def find_root(start: Path | None = None) -> Path:
     """Locate the monorepo root: $ST_RULES_ROOT, else walk up to a dir with CLAUDE.md + harvest/."""
     env = os.environ.get("ST_RULES_ROOT")
