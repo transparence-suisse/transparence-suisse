@@ -24,8 +24,6 @@ def _resolve(labels, **kw):
 
 
 def _id_of(result, label, otype=NodeType.ORGANIZATION):
-    from sl_resolution import mention_key
-
     return result.canonical_id(ObservedNode(type=otype, label=label))
 
 

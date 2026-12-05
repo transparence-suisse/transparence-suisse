@@ -1,5 +1,3 @@
-import subprocess
-import sys
 
 from st_release import mutate
 

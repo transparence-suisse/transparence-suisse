@@ -65,6 +65,8 @@ From `build/ledger.json`:
 python -m st_release.accuracy --ledger build/ledger.json --n 300 --seed 20261201 --out /tmp/ACCURACY.md
 ```
 
+The monthly refresh (`release/refresh.sh`, step 4) also checks every ledger record that has a checker, not a sample, and stops on any mismatch: `python -m st_release.accuracy --all --strict`. A sample of 300 rarely contains records of a small file (the access-badge register has under 200), so a checker or adapter fault confined to one file can pass the sample; the full run catches it. Comparison rules that are not plain equality: register dates in the Swiss form (01.09.2026) are read as calendar dates; a member named in a register by surname and first name matches the official name of the member it was linked to when every name part of the register entry is in it, accents aside; a consultation window whose end lies before its start is expected empty in the ledger.
+
 ## Corrections
 
 `docs/CORRECTIONS.md` is generated once from the retraction ledger and the merge corrections (`python -m st_release.corrections --write docs/CORRECTIONS.md`) and then edited by hand under "Corrections after this release"; regeneration keeps that section. The release refuses to build if a retraction id is missing.

@@ -26,6 +26,9 @@ jobs:
       - name: Sync
         working-directory: core
         run: uv sync --all-packages --frozen
+      - name: Python static check (redefinitions, undefined names, unused imports)
+        working-directory: core
+        run: uv run ruff check --isolated --select F --per-file-ignores "test_content_quality_wp33.py:F811" packages services apps ../adapters ../measures ../release ../rules ../site
       - name: Lint workflows (zizmor, offline)
         run: uvx --from zizmor==1.33.1 zizmor --offline .github/workflows
       - name: Test

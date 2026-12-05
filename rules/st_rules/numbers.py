@@ -13,7 +13,6 @@ zero-padded ids are ignored. Output is capped at the top 30 by occurrence.
 
 from __future__ import annotations
 
-import json
 import re
 from collections import Counter
 from pathlib import Path

@@ -15,6 +15,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
 import build as sb  # noqa: E402
 import test_site as ts  # noqa: E402
+# `built` is a pytest fixture imported from test_content_quality; pyflakes reads each use as a redefinition
 from test_content_quality import built, page_files, prose  # noqa: E402,F401
 
 pytestmark = pytest.mark.skipif(ts.BUNDLE is None, reason="no release bundle (build/release/<version>)")

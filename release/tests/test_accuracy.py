@@ -140,5 +140,72 @@ def test_sample_does_not_depend_on_ids_or_retrieval_times(tmp_path):
 def test_iso_date_keeps_only_calendar_dates():
     assert acc.iso_date("2024-02-29") == "2024-02-29"
     assert acc.iso_date("2024-02-29T10:00:00") == "2024-02-29"
-    for v in ("190-01-01", "203-06-20", "2025-02-29", "", None, 20240101):
+    assert acc.iso_date("01.09.2026") == "2026-09-01"  # Swiss form, as in the access-badge register
+    assert acc.iso_date(" 29.02.2024 ") == "2024-02-29"
+    for v in ("190-01-01", "203-06-20", "2025-02-29", "31.02.2026", "1.9.2026", "", " ", None, 20240101):
         assert acc.iso_date(v) is None
+
+
+def test_badge_register_date_in_swiss_form_matches_the_ledger(tmp_path):
+    """The badge register writes its date as 01.09.2026; the ledger holds 2026-09-01. Both are the same date."""
+    (tmp_path / "badges.json").write_text(json.dumps({
+        "register_date": "01.09.2026", "chamber": "NR",
+        "members": [{"member": "Muster Anna", "canton": "BE", "faction": "X", "badges": [
+            {"type": "interest_representative", "employer": "Verband A"},
+            {"type": "guest", "employer": ""}]}],
+    }), encoding="utf-8")
+    obs = {
+        "subject": {"label": "Anna Muster", "attributes": {}},
+        "object": {"label": "Verband A", "attributes": {}},
+        "attributes": {"badge_count": 1, "register_date": "2026-09-01", "chamber": "NR"},
+        "document": {"uri": "harvest/public/data/badges.json", "source_record_id": "badges/Muster Anna|Verband A"},
+    }
+    ctx = acc.Ctx(tmp_path)
+    assert acc.evaluate(acc.chk_badges(obs, ctx)).status == acc.MATCH
+    obs["attributes"]["register_date"] = "2026-01-09"  # day and month swapped
+    assert acc.evaluate(acc.chk_badges(obs, ctx)).status == acc.MISMATCH
+
+
+def test_register_name_accepts_the_official_name_of_the_matched_member():
+    ok = lambda ledger, source: not acc.failures([acc.register_name("member", ledger, source)])  # noqa: E731
+    assert ok("Nicolò Paganini", "Paganini Nicolo")
+    assert ok("Judith Bellaiche", "Bellaïche Judith")
+    assert ok("Christa Markwalder Bär", "Markwalder Christa")
+    assert ok("Anna Muster-Beispiel", "Muster-Beispiel Anna")
+    assert not ok("Christa Markwalder", "Markwalder Christa Bär")  # a register name part the ledger lacks
+    assert not ok("Hans Muster", "Muster Anna")
+    assert not ok("Hans Muster", "")
+
+
+def test_cantonal_interest_containing_the_id_separator_is_found(tmp_path):
+    (tmp_path / "cantonal_interests.json").write_text(json.dumps({"declarations": [{
+        "canton": "BS", "parliament": "Grosser Rat", "member": "Anna Muster", "party": "X",
+        "interest": "Verein A | Perspektiven", "role": "Präsident", "category": "Führung", "start": None, "end": None,
+    }]}), encoding="utf-8")
+    obs = {
+        "subject": {"label": "Anna Muster", "attributes": {"canton": "BS", "parliament": "Grosser Rat", "party": "X"}},
+        "object": {"label": "Verein A | Perspektiven", "attributes": {}},
+        "attributes": {"role": "Präsident", "category": "Führung"},
+        "document": {"uri": "harvest/public/data/cantonal_interests.json",
+                     "source_record_id": "cantonal/BS/Anna Muster|Verein A | Perspektiven|Präsident|Führung|36"},
+    }
+    assert acc.evaluate(acc.chk_cantonal(obs, acc.Ctx(tmp_path))).status == acc.MATCH
+
+
+def test_inverted_consultation_window_is_expected_empty():
+    assert not acc.failures(acc.window(None, None, "1992-11-25", "1992-02-15"))
+    assert acc.failures(acc.window("1992-11-25", "1992-02-15", "1992-11-25", "1992-02-15"))
+    assert not acc.failures(acc.window("2024-01-01", "2024-03-01", "2024-01-01", "2024-03-01"))
+    assert acc.failures(acc.window(None, None, "2024-01-01", "2024-03-01"))
+
+
+def test_strict_full_run_fails_on_any_mismatch(tmp_path):
+    repo = make_repo(tmp_path)
+    args = ["--ledger", str(repo["ledger"]), "--data-dir", str(repo["data"]), "--all", "--strict"]
+    assert acc.main(args) == 0
+    led = json.loads(repo["ledger"].read_text())
+    checked = [o for o in led["observations"] if o["document"].get("uri", "").endswith("finance_disclosures.json")]
+    checked[0]["attributes"]["amount_chf"] = "999999"
+    repo["ledger"].write_text(json.dumps(led))
+    assert acc.main(args) == 1
+    assert acc.main(args[:-1]) == 0  # without --strict a mismatch is reported, not fatal

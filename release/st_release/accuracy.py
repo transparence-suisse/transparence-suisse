@@ -28,6 +28,7 @@ import json
 import random
 import re
 import sys
+import unicodedata
 from collections import Counter
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -71,11 +72,6 @@ def person(name: str, label: Any, pn: Any, source_name: str | None) -> Check:
     return tok(name, label, source_name)
 
 
-def iso_date(v: Any) -> str:
-    m = re.fullmatch(r"(\d{2})\.(\d{2})\.(\d{4})", norm(v))
-    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else norm(v)
-
-
 def eq(name: str, observed: Any, expected: Any) -> Check:
     return (name, observed, expected, "eq")
 
@@ -89,11 +85,26 @@ def tok(name: str, observed: Any, expected: Any) -> Check:
     return (name, observed, expected, "tokens")
 
 
+def folded_tokens(v: Any) -> frozenset[str]:
+    """Name tokens without accents: the badge register writes Paganini Nicolo, the parliament Nicolò Paganini."""
+    t = unicodedata.normalize("NFKD", norm(v).casefold().replace(",", " ").replace("-", " "))
+    return frozenset("".join(c for c in t if not unicodedata.combining(c)).split())
+
+
+def register_name(name: str, observed: Any, expected: Any) -> Check:
+    """A member named in a register by surname and first name, labelled in the ledger by the official name of
+    the member it was matched to. Every name part of the register entry must be in the official name (accents
+    aside); the official name may hold more (a second first name or surname: Christa Markwalder Bär)."""
+    return (name, observed, expected, "register_name")
+
+
 def failures(checks: list[Check]) -> list[str]:
     out = []
     for name, o, e, mode in checks:
         if mode == "tokens":
             ok = tokens(o) == tokens(e)
+        elif mode == "register_name":
+            ok = bool(folded_tokens(e)) and folded_tokens(e) <= folded_tokens(o)
         else:
             ok = norm(o) == norm(e)
         if not ok:
@@ -191,11 +202,16 @@ def _val(obs: dict, key: str) -> Any:
 
 
 def iso_date(v: Any) -> str | None:
-    """A register date as the ledger can hold it: an ISO calendar date, else nothing. The adapters leave a date
-    they cannot read empty (two Basel-Landschaft entries carry a three-digit year, e.g. 190-01-01)."""
-    if not isinstance(v, str) or not v:
+    """A register date as the ledger can hold it: an ISO calendar date, else nothing. Sources write either
+    ISO dates or the Swiss form 01.09.2026 (the access-badge register). The adapters leave a date they cannot
+    read empty (two Basel-Landschaft entries carry a three-digit year, e.g. 190-01-01)."""
+    if not isinstance(v, str) or not v.strip():
         return None
+    v = v.strip()
     try:
+        m = re.fullmatch(r"(\d{2})\.(\d{2})\.(\d{4})", v)
+        if m:
+            return date(int(m[3]), int(m[2]), int(m[1])).isoformat()
         return date.fromisoformat(v[:10]).isoformat()
     except ValueError:
         return None
@@ -253,10 +269,11 @@ def chk_cantonal(obs: dict, ctx: Ctx) -> list[list[Check]] | None:
     if not rid.startswith("cantonal/"):
         return None
     canton, _, rest = rid[len("cantonal/"):].partition("/")
+    # member|interest|role|category|index; an interest may itself contain "|" (Verein X | Perspektiven)
     parts = rest.split("|")
-    if len(parts) < 4:
+    if len(parts) < 5:
         return None
-    member, interest, role, category = parts[0], parts[1], parts[2], parts[3]
+    member, interest, role, category = parts[0], "|".join(parts[1:-3]), parts[-3], parts[-2]
     role = "" if role == "None" else role  # the ledger writes a missing role as the string None
     s, o = _nodes(obs)
     cands = []
@@ -311,10 +328,16 @@ def chk_consultations(obs: dict, ctx: Ctx) -> list[list[Check]] | None:
             eq("title", s["label"], (r.get("title_de") or "").strip()),
             eq("status", _attr(s, "status"), r.get("status")),
             eq("institution_listed", o["label"] in (r.get("institutions") or []), True),
-            eq("valid_from", _val(obs, "valid_from"), r.get("start")),
-            eq("valid_to", _val(obs, "valid_to"), r.get("end")),
+            *window(_val(obs, "valid_from"), _val(obs, "valid_to"), r.get("start"), r.get("end")),
         ])
     return cands
+
+
+def window(obs_from: Any, obs_to: Any, start: Any, end: Any) -> list[Check]:
+    """A consultation window whose end lies before its start (one 1992 record) is left empty in the ledger."""
+    if iso_date(start) and iso_date(end) and iso_date(start) > iso_date(end):
+        start = end = None
+    return [eq("valid_from", obs_from, start), eq("valid_to", obs_to, end)]
 
 
 def chk_historic(obs: dict, ctx: Ctx) -> list[list[Check]] | None:
@@ -390,7 +413,7 @@ def chk_badges(obs: dict, ctx: Ctx) -> list[list[Check]] | None:
         if n == 0:
             continue
         cands.append([
-            tok("member", s["label"], member),
+            register_name("member", s["label"], member),
             eq("employer", o["label"], employer),
             eq("badge_count", _oattr(obs, "badge_count"), n),
             eq("register_date", _oattr(obs, "register_date"), iso_date(d.get("register_date"))),
@@ -409,7 +432,7 @@ def chk_badge_history(obs: dict, ctx: Ctx) -> list[list[Check]] | None:
         if norm(r.get("employer")) != norm(employer):
             continue
         cands.append([
-            tok("member", s["label"], member),
+            register_name("member", s["label"], member),
             eq("employer", o["label"], r.get("employer")),
             eq("snapshots", _oattr(obs, "snapshots"), r.get("snapshots")),
             eq("valid_from", _val(obs, "valid_from"), r.get("first")),
@@ -768,8 +791,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--seed", type=int, default=DEFAULT_SEED)
     ap.add_argument("--out", type=Path, default=None, help="write ACCURACY.md here")
     ap.add_argument("--json", type=Path, default=None)
+    ap.add_argument("--all", action="store_true", help="check every observation that has a checker, not a sample")
+    ap.add_argument("--strict", action="store_true",
+                    help="exit 1 unless every checked observation matches (used by the monthly refresh)")
     args = ap.parse_args(argv)
     obs = json.loads(args.ledger.read_text(encoding="utf-8"))["observations"]
+    if args.all:
+        args.n = len(obs)
     res = run_audit(obs, args.data_dir, args.n, args.seed)
     cmd = f"python -m st_release.accuracy --ledger {args.ledger} --n {args.n} --seed {args.seed}"
     if args.out:
@@ -781,6 +809,9 @@ def main(argv: list[str] | None = None) -> int:
           f"cp_lower95={res['cp_lower_95']:.4f}")
     for p in res["problems"][:30]:
         print(" ", p["file"], p["record"], p["status"], p["detail"][:2])
+    if args.strict and res["match"] != res["n_sampled"]:
+        print("not every checked observation matches its source record; each case needs an explanation and a fix")
+        return 1
     return 0
 
 

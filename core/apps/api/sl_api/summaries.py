@@ -280,7 +280,6 @@ def sector_summary(store: InMemoryGraphStore, name: str) -> dict[str, Any]:
             org_members[e.object_id].add(e.subject_id)
             mp_orgs[e.subject_id].add(e.object_id)
 
-    pmap = person_party_map(store)
     orgs = sorted(
         ({"id": str(oid), "name": _name(store, oid), "members": len(ms)}
          for oid, ms in org_members.items()),

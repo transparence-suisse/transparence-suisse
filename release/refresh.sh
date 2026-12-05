@@ -44,8 +44,10 @@ run "$PY" -m st_measures.lead_extracts
 run "$PY" -m st_adapters.cli --out "$ROOT/build/ledger.json"
 run "$PY" -m st_measures.cli
 
-step "4/7 publication rules"
+step "4/7 publication rules, accuracy of every record"
 run "$PY" -m st_rules check --root "$ROOT" --ledger "$ROOT/build/ledger.json"
+# every ledger record with a checker against the file it cites (a few minutes); stops on any mismatch
+run "$PY" -m st_release.accuracy --ledger "$ROOT/build/ledger.json" --all --strict --out "$ROOT/build/ACCURACY_FULL.md"
 
 step "5/7 tests"
 # one pytest run per suite, as in CI: the suites share test file names (test_simap.py ...)
