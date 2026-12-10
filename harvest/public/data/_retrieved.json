@@ -1,0 +1,93 @@
+{
+ "about": "Date on which each harvested file the ledger reads was downloaded from its source (for derived files: the date it was built from the downloaded documents). Written by release/refresh.sh for every file a refresh changes. Entries before the first refresh after 2026-12-10 were reconstructed from the evidence named in each entry. The ledger states these dates as the retrieval time of every observation, and the datasheet shows them per source.",
+ "files": {
+  "badge_history.json": {
+   "date": "2026-12-01",
+   "evidence": "generated_at in the file (archived register copies read on that day)"
+  },
+  "badges.json": {
+   "date": "2026-09-10",
+   "evidence": "fetched_at in the file"
+  },
+  "cantonal_interests.json": {
+   "date": "2026-09-09",
+   "evidence": "generated_at in the file"
+  },
+  "committee_memberships.json": {
+   "date": "2026-09-10",
+   "evidence": "parliament dump, generated_at in _meta.json"
+  },
+  "committees.json": {
+   "date": "2026-09-10",
+   "evidence": "parliament dump, generated_at in _meta.json"
+  },
+  "consultations.json": {
+   "date": "2026-09-09",
+   "evidence": "file modification time of the harvest output"
+  },
+  "finance_disclosures.json": {
+   "date": "2026-09-09",
+   "evidence": "generated_at in the file"
+  },
+  "former_members.json": {
+   "date": "2026-12-01",
+   "evidence": "generated_at in the file"
+  },
+  "historic_consultations.json": {
+   "date": "2026-09-09",
+   "evidence": "generated_at in the file"
+  },
+  "mandates.json": {
+   "date": "2026-09-10",
+   "evidence": "parliament dump, generated_at in _meta.json"
+  },
+  "occupations.json": {
+   "date": "2026-09-09",
+   "evidence": "file modification time of the harvest output"
+  },
+  "parl_groups.json": {
+   "date": "2026-09-10",
+   "evidence": "generated_at in the file"
+  },
+  "participation.json": {
+   "date": "2026-12-04",
+   "evidence": "generated_at in the file (built from consultation documents downloaded earlier)"
+  },
+  "person_committee_history.json": {
+   "date": "2026-07-14",
+   "evidence": "file modification time of the harvest output"
+  },
+  "person_interest.json": {
+   "date": "2026-09-09",
+   "evidence": "file modification time of the harvest output"
+  },
+  "person_party_history.json": {
+   "date": "2026-07-14",
+   "evidence": "file modification time of the harvest output"
+  },
+  "politicians.json": {
+   "date": "2026-09-10",
+   "evidence": "parliament dump, generated_at in _meta.json"
+  },
+  "procurement.json": {
+   "date": "2026-09-09",
+   "evidence": "generated_at in the file"
+  },
+  "respondents.json": {
+   "date": "2026-12-04",
+   "evidence": "generated_at in the file (built from consultation documents downloaded earlier)"
+  },
+  "simap_awards.json.gz": {
+   "date": "2026-12-02",
+   "evidence": "generated_at in the file (API read on that day)"
+  },
+  "simap_awards_archive.json.gz": {
+   "date": "2026-12-02",
+   "evidence": "generated_at in the file (archive read on that day)"
+  },
+  "subsidies.json": {
+   "date": "2026-12-02",
+   "evidence": "generated_at in the file"
+  }
+ }
+}

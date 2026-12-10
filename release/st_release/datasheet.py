@@ -149,8 +149,10 @@ def render_datasheet(cov: dict, sources: dict[str, Any], allowlist_entries: list
     w(f"- Observations dropped from the ledger export because they carried a fuzzy link marker: "
       f"{n(cov['export']['dropped_fuzzy_observations'])} observations, "
       f"{cov['export']['dropped_fuzzy_entities']} entity observations.")
-    w("- Names of natural-person donors: only the pseudonym `individual:<12 hex>` the finance register "
-      f"publishes is kept ({n(cov['export']['pseudonymised_nodes'])} distinct pseudonymous donors, "
+    w("- Names of natural-person donors: replaced by the pseudonym `individual:<12 hex>`, which this project "
+      "derives from a hash of the name. It keeps the names out of these files but does not make the donors "
+      "anonymous: the Federal Audit Office publishes the names, and place, date and amount identify each entry "
+      f"there ({n(cov['export']['pseudonymised_nodes'])} distinct pseudonymous donors, "
       f"mentioned {n(cov['export']['pseudonymised_node_mentions'])} times across the exported observations).")
     w("- Scores, ranks or ratings of natural persons. None exist in this data.")
     w("")
@@ -214,7 +216,7 @@ def render_datasheet(cov: dict, sources: dict[str, Any], allowlist_entries: list
     w("3. Retracted sentences are forbidden; the retraction ledger is enforced before release.")
     w("4. Release is allowlist-only. Raw data and the local database never ship.")
     w("5. Every base rate names the claim it refutes.")
-    w("6. Natural-person donors appear only under the register's own pseudonym.")
+    w("6. Natural-person donors appear only under a pseudonym derived from the name; the source publishes the names.")
     w("")
     w("## Allowlist (what may ship, and why)")
     w("")

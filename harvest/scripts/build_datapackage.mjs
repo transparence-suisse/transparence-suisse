@@ -70,6 +70,7 @@ const pkg = {
     { path: 'interest_groups.json', format: 'json', rowCount: rows('interest_groups.json'), description: 'Reference table linking interest domains to the committee that regulates them.' },
     { path: 'vote_records.json', format: 'json', rowCount: rows('vote_records.json'), description: 'A 40-per-member slice of the vote matrix, kept as the fallback input when the full gzipped CSV is unavailable.' },
     { path: '_meta.json', format: 'json', rowCount: 1, description: 'Build metadata for the parlament.ch acquisition: generation time, source, and row counts per table.' },
+    { path: '_retrieved.json', format: 'json', rowCount: 1, description: 'Download date of every harvested file the ledger reads, with the evidence for each date; kept current by the monthly refresh (release/st_release/retrieved.py).' },
     { path: 'committees.json', format: 'json', rowCount: rows('committees.json'), description: 'Parliamentary committees.' },
     { path: 'committee_memberships.json', format: 'json', rowCount: rows('committee_memberships.json'), description: 'Committee seats (Popolo Membership-like).' },
     { path: 'parliamentary_votes.json', format: 'json', rowCount: rows('parliamentary_votes.json'), description: 'Per-vote tallies, current term, National Council.' },

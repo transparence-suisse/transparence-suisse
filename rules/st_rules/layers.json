@@ -2,6 +2,7 @@
   "_generated_from": "harvest/scripts/lib/layers.mjs",
   "layers": {
     "_meta.json": "record",
+    "_retrieved.json": "record",
     "politicians.json": "record",
     "political_parties.json": "retired",
     "person_party_history.json": "record",

@@ -49,6 +49,7 @@ T: dict[str, dict[str, str]] = {
         "other_lang": "Français", "other_lang_label": "Cette page en français",
         "main_nav": "Hauptnavigation",
         "foot_no_tracking": "Keine Cookies, kein Tracking, keine externen Anfragen; die Seite funktioniert ohne JavaScript.",
+        "foot_not_official": "Keine amtliche Veröffentlichung. Massgebend sind die Veröffentlichungen der zitierten Register und Behörden.",
         "foot_version": "Datenstand",
         "foot_dev": "Entwicklungsstand: aus einem nicht bereinigten Arbeitsbaum gebaut.",
         "content_lang_note": "Die Inhalte dieser Seite stammen aus den Dateien des Releases. Zitierte Titel (etwa von parlamentarischen Geschäften) und Abstimmungstexte stehen in der Sprache der Quelle; das Parlament führt manche Abstimmungstexte auch in der deutschen Fassung nur auf Italienisch oder Französisch.",
@@ -147,7 +148,7 @@ T: dict[str, dict[str, str]] = {
         "data_lang_note": "Die Dokumente des Releases sind auf Englisch verfasst und hier ins Deutsche übersetzt; der englische Originaltext im Release gilt.",
         "data_licence_h": "Lizenz und Quellenhinweise",
         "data_licence_p": "Daten und Texte stehen unter CC BY-SA 4.0. Der Code steht unter der MIT-Lizenz, der Kern der Datenverarbeitung unter AGPL-3.0. Jede Beobachtung nennt ihre Quelle; die Hinweise der Quellen (Parlament, Lobbywatch, opendata.swiss, EFK, simap.ch, lexfind.ch, Internet Archive, kantonale Parlamente) stehen in der Lizenzdatei des Release-Pakets. Nichts hier ist eine amtliche Veröffentlichung.",
-        "data_dev": "Dieser Release wurde mit der Option für nicht bereinigte Arbeitsbäume gebaut. Er ist ein Entwicklungsstand.",
+        "data_dev": "Dieses Release wurde mit der Option für nicht bereinigte Arbeitsbäume gebaut. Es ist ein Entwicklungsstand.",
         "data_report": "Fehler melden: siehe Datenblatt.",
         # method
         "method_title": "Methode & Ethik",
@@ -156,8 +157,8 @@ T: dict[str, dict[str, str]] = {
         "method_rules": [
             "Keine Bewertung und keine Rangliste von Personen. Personen werden nur genannt, wenn zwei Register dieselbe Tatsache ausdrücklich bestätigen.",
             "Jede veröffentlichte Zahl stammt aus einer Datendatei des Releases. Diese Seite schreibt keine Zahl von Hand.",
-            "Zurückgezogene Aussagen sind verboten. Ein Verzeichnis hält sie fest, und der Release bricht ab, wenn eine wieder auftaucht.",
-            "Der Release besteht nur aus Dateien auf einer Freigabeliste. Rohdaten und die lokale Datenbank gehören nie dazu.",
+            "Zurückgezogene Aussagen sind verboten. Ein Verzeichnis hält sie fest, und das Release bricht ab, wenn eine wieder auftaucht.",
+            "Das Release besteht nur aus Dateien auf einer Freigabeliste. Rohdaten und die lokale Datenbank gehören nie dazu.",
             "Jede Basisrate nennt die Aussage, die sie widerlegt oder prüft.",
         ],
         "method_base_h": "Basisraten statt Verdacht",
@@ -173,7 +174,7 @@ T: dict[str, dict[str, str]] = {
         "method_datasheet_h": "Ethikregeln und Grenzen laut Datenblatt",
         "method_datasheet_p": "Auszug aus dem Datenblatt des Releases (Original englisch, hier übersetzt).",
         "method_repro_h": "Reproduzierbarkeit",
-        "method_repro_p": "Jede Messdatei nennt den Befehl, der sie erzeugt. Der Release ist für einen Stand von Code, Ledger und Zeitstempel deterministisch; die Prüfsummen erlauben den Vergleich zweier Builds.",
+        "method_repro_p": "Jede Messdatei nennt den Befehl, der sie erzeugt. Das Release ist für einen Stand von Code, Ledger und Zeitstempel deterministisch; die Prüfsummen erlauben den Vergleich zweier Builds.",
         # kit
         "kit_title": "Gemeinde-Kit",
         "kit_lede": "Material für alle, die ihre eigene Gemeinde prüfen wollen: Vorlagen für Öffentlichkeitsgesuche, ein Schema für Gemeindevergaben und Vergleichswerte. Das Projekt sammelt keine Gemeindedaten zentral.",
@@ -198,6 +199,7 @@ T: dict[str, dict[str, str]] = {
         "other_lang": "Deutsch", "other_lang_label": "Diese Seite auf Deutsch",
         "main_nav": "Navigation principale",
         "foot_no_tracking": "Pas de cookies, pas de suivi, aucune requête externe; le site fonctionne sans JavaScript.",
+        "foot_not_official": "Ce n’est pas une publication officielle. Seules font foi les publications des registres et des autorités citées.",
         "foot_version": "État des données",
         "foot_dev": "État de développement: construit à partir d’un arbre de travail non nettoyé.",
         "content_lang_note": "Le contenu de cette page provient du fichier de la publication; il est traduit en français. Un passage sans traduction à jour reste dans la langue de la source (allemand ou anglais) et est signalé comme tel. Les titres d’objets parlementaires et les textes de vote cités restent dans la langue de la source.",
@@ -213,7 +215,7 @@ T: dict[str, dict[str, str]] = {
         "not_items": [
             "Il n’évalue, ne classe et ne compare aucune personne. Il n’y a ni note ni palmarès de personnes.",
             "Il n’affirme aucune corruption. La corruption n’est quasiment jamais consignée dans un registre; un outil fondé sur les registres ne peut pas la trouver.",
-            "Il ne conclut pas de l’absence d’une inscription qu’aucun lien n’existe. Les registres reposent en partie sur des déclarations, en partie ils sont lacunaires.",
+            "Il ne conclut pas de l’absence d’une inscription qu’aucun lien n’existe. Les registres reposent en partie sur l’autodéclaration et sont en partie lacunaires.",
             "Il ne nomme une personne que si deux registres confirment expressément le même fait. Ce site n’en nomme aucune.",
             "Il n’utilise aucune affirmation retirée. Les corrections figurent ouvertement dans le journal des corrections.",
         ],
@@ -238,7 +240,7 @@ T: dict[str, dict[str, str]] = {
         "gap_version": "version du", "gap_retrieved": "consultée le",
         "gap_no_history": "Aucun objet de réforme antérieur n’est recensé pour cette lacune.",
         "gap_evidence_h": "Preuve",
-        "gap_evidence_p": "Le fichier et le chemin indiquent l’origine de chaque donnée. La colonne « Rôle » indique à quoi sert la donnée : valeur mesurée (le résultat de la mesure), contexte (arrière-plan) ou taux de référence (la grandeur de comparaison).",
+        "gap_evidence_p": "Le fichier et le chemin indiquent l’origine de chaque donnée. La colonne «Rôle» indique à quoi sert la donnée: valeur mesurée (le résultat de la mesure), contexte (arrière-plan) ou taux de référence (la grandeur de comparaison).",
         "gap_role_h": "Rôle",
         "gap_history_n": "{r} objets sur {c} retenus ont pu être consultés.",
         "gaps_history_n": "{r} objets sur {c} retenus ont pu être consultés",
@@ -252,7 +254,7 @@ T: dict[str, dict[str, str]] = {
         "gap_closes": "Comble",
         "gap_comparative_h": "Pratiques comparables (contexte, pas une affirmation sur l’effet)",
         "gap_history_h": "Tentatives de réforme antérieures",
-        "gap_history_p": "Objets de Curia Vista; la sélection est curatée et non exhaustive.",
+        "gap_history_p": "Objets de Curia Vista; la sélection est établie par le projet et n’est pas exhaustive.",
         "gap_by_type": "par type", "gap_by_outcome": "par issue",
         "gap_business": "Objet", "gap_type": "Type", "gap_title": "Titre", "gap_status": "Statut",
         "gap_submitted": "déposé", "gap_votes": "Votes au conseil (totaux)",
@@ -277,7 +279,7 @@ T: dict[str, dict[str, str]] = {
         "m_quantiles": "Distribution (quantiles)", "m_key": "Grandeur", "m_value": "Valeur",
         "m_note": "Remarque",
         "data_title": "Données",
-        "data_lede": "La publication est un paquet accompagné de sommes de contrôle. Tout ce qui figure ici provient de ces fichiers; rien en dehors de la liste de publication n’y figure.",
+        "data_lede": "La publication est un paquet accompagné de sommes de contrôle. Tout ce qui figure ici provient de ces fichiers; rien en dehors de la liste d’autorisation n’y figure.",
         "data_dl_h": "Téléchargement",
         "data_dl_zip": "Publication au format ZIP",
         "data_dl_sha": "Somme de contrôle (SHA-256)",
@@ -291,7 +293,7 @@ T: dict[str, dict[str, str]] = {
         "data_corrections_p": "Les affirmations retirées ne sont pas répétées ici. Sont montrés la date, la justification et les fichiers concernés; le texte intégral figure dans le journal des corrections de la publication.",
         "data_lang_note": "Les documents de la publication sont rédigés en anglais; ils sont traduits ici en français. Le texte original fait foi.",
         "data_licence_h": "Licence et mentions des sources",
-        "data_licence_p": "Les données et les textes sont sous CC BY-SA 4.0. Le code est sous licence MIT, le noyau du traitement des données sous AGPL-3.0. Chaque observation indique sa source ; les mentions des sources (Parlement, Lobbywatch, opendata.swiss, CDF, simap.ch, lexfind.ch, Internet Archive, parlements cantonaux) figurent dans le fichier de licence de la publication. Rien ici n’est une publication officielle.",
+        "data_licence_p": "Les données et les textes sont sous CC BY-SA 4.0. Le code est sous licence MIT, le noyau du traitement des données sous AGPL-3.0. Chaque observation indique sa source; les mentions des sources (Parlement, Lobbywatch, opendata.swiss, CDF, simap.ch, lexfind.ch, Internet Archive, parlements cantonaux) figurent dans le fichier de licence de la publication. Rien ici n’est une publication officielle.",
         "data_dev": "Cette publication a été construite avec l’option pour arbres de travail non nettoyés. C’est un état de développement.",
         "data_report": "Signaler une erreur: voir la fiche technique.",
         "method_title": "Méthode et éthique",
@@ -313,11 +315,11 @@ T: dict[str, dict[str, str]] = {
             ("étayée", "Les données sont compatibles avec l’affirmation. Ce n’est pas non plus une preuve."),
         ],
         "method_limits_h": "Limites",
-        "method_limits_p": "Les registres reposent en partie sur des déclarations, en partie ils sont lacunaires. Une inscription absente ne prouve pas l’absence de lien. Les liens entre organisations d’une source à l’autre ne sont pas publiés tant qu’un contrôle n’a pas établi leur exactitude; chaque organisation apparaît telle que la source la désigne.",
+        "method_limits_p": "Les registres reposent en partie sur l’autodéclaration et sont en partie lacunaires. Une inscription absente ne prouve pas l’absence de lien. Les liens entre organisations d’une source à l’autre ne sont pas publiés tant qu’un contrôle n’a pas établi leur exactitude; chaque organisation apparaît telle que la source la désigne.",
         "method_datasheet_h": "Règles d’éthique et limites selon la fiche technique",
         "method_datasheet_p": "Extrait de la fiche technique de la publication (original en anglais, traduit ici).",
         "method_repro_h": "Reproductibilité",
-        "method_repro_p": "Chaque fichier de mesure indique la commande qui le produit. La publication est déterministe pour un état donné du code, du ledger et de l’horodatage; les sommes de contrôle permettent de comparer deux constructions.",
+        "method_repro_p": "Chaque fichier de mesure indique la commande qui le produit. La publication est déterministe pour un état donné du code, du registre des observations et de l’horodatage; les sommes de contrôle permettent de comparer deux versions construites.",
         "kit_title": "Kit communal",
         "kit_lede": "Matériel pour toute personne qui veut examiner sa propre commune: modèles de demandes d’accès aux documents officiels, schéma pour les marchés communaux et valeurs de comparaison. Le projet ne collecte pas de données communales de façon centralisée.",
         "kit_missing": "Le kit communal ne fait pas partie de cette publication et n’est donc pas présenté ici. Dès que le kit figurera sur la liste d’autorisation, il apparaîtra à cet endroit.",
@@ -753,6 +755,7 @@ class Site:
 {polish.drop_empty_headings(localize_html(p.body))}
 </div></main>
 <footer class="site"><div class="wrap">
+<p>{e(t['foot_not_official'])}</p>
 <p>{e(t['foot_no_tracking'])}</p>{legal_link}
 <p>{e(t['foot_version'])}: <code>{e(m['version'])}</code>, <code>{e(m['git_commit'][:7])}</code>, {e(m['generated_at'][:10])}{dev}</p>
 </div></footer>

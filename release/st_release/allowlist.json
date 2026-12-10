@@ -114,7 +114,7 @@
    "source": "harvest/public/data/finance_disclosures.json",
    "dest": "data/harvest/finance_disclosures.json",
    "origin": "repo",
-   "reason": "EFK political-finance register; natural-person donors are already pseudonymised in the file; cited by ledger observations."
+   "reason": "EFK political-finance register; natural-person donors appear under a pseudonym this project derives from the name (not anonymous: the EFK publishes the names); cited by ledger observations."
   },
   {
    "source": "harvest/public/data/consultations.json",
@@ -192,7 +192,7 @@
    "dest": "data/ledger_public.json.gz",
    "origin": "generated",
    "generator": "ledger_public",
-   "reason": "Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors reduced to the register pseudonym."
+   "reason": "Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors shown only by their pseudonym."
   },
   {
    "dest": "COVERAGE.json",

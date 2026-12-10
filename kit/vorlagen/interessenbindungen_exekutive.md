@@ -2,7 +2,7 @@
 
 **Ausfüllhilfe (vor dem Versand löschen)**
 
-Platzhalter wie in `vergaben.md`: `{{GESETZ_NAME}}`, `{{GESETZ_NUMMER}}`, `{{GESETZ_LINK}}` stammen aus `kit/oeffentlichkeitsprinzip.json`; dazu `{{GEMEINDE}}`, `{{STAND_DATUM}}` (Stichtag der Liste, zum Beispiel das Datum Ihres Gesuchs) und `{{ABSENDER}}`.
+Platzhalter wie in `vergaben.md`: `{{GESETZ_NAME}}`, `{{GESETZ_NUMMER}}`, `{{GESETZ_LINK}}` stammen aus `kit/oeffentlichkeitsprinzip.json`; dazu `{{GEMEINDE}}`, `{{STAND_DATUM}}` (Stichtag der Liste, zum Beispiel das Datum Ihres Gesuchs) `{{ABSENDER}}`, `{{ORT}}`, `{{DATUM}}` und `{{FRIST_HINWEIS}}` (Feld `antwortfrist.hinweis`).
 
 Hinweise:
 
@@ -22,7 +22,7 @@ An den Gemeinderat / die Gemeindeverwaltung von {{GEMEINDE}}
 
 Sehr geehrte Damen und Herren
 
-gestützt auf {{GESETZ_NAME}} ({{GESETZ_NUMMER}}, {{GESETZ_LINK}}) ersuche ich um Zugang zu den folgenden amtlichen Dokumenten der Gemeinde {{GEMEINDE}}.
+Gestützt auf {{GESETZ_NAME}} ({{GESETZ_NUMMER}}, {{GESETZ_LINK}}) ersuche ich um Zugang zu den folgenden amtlichen Dokumenten der Gemeinde {{GEMEINDE}}.
 
 **Gewünschte Dokumente**
 
@@ -37,7 +37,7 @@ gestützt auf {{GESETZ_NAME}} ({{GESETZ_NUMMER}}, {{GESETZ_LINK}}) ersuche ich u
 - Ich bitte um Zustellung in elektronischer Form. Wenn Teile aus Gründen des Datenschutzes nicht zugänglich sind, bitte ich um Zugang zum übrigen Teil und um den Hinweis auf die Gesetzesbestimmung, auf die sich die Einschränkung stützt.
 - Falls Gebühren anfallen, bitte ich um eine vorgängige Information über den voraussichtlichen Betrag.
 - Frist: {{FRIST_HINWEIS}}. Ich danke für eine zeitnahe Bearbeitung.
-- Bei einer ganz oder teilweisen Ablehnung bitte ich um eine anfechtbare Verfügung oder um den Hinweis auf das Schlichtungsverfahren, sofern Ihr Kanton eines kennt.
+- Bei vollständiger oder teilweiser Ablehnung bitte ich um eine anfechtbare Verfügung oder um den Hinweis auf das Schlichtungsverfahren, sofern Ihr Kanton eines kennt.
 
 Freundliche Grüsse
 

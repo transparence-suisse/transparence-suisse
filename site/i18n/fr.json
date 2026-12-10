@@ -45,7 +45,7 @@
  },
  "033ff08203586fe3": {
   "src": "Das Fehlen eines Verzeichnisses von Interessenbindungen sagt nichts über Interessenbindungen selbst.",
-  "fr": "L'absence d'un registre des liens d'intérêts ne dit rien des liens d'intérêts eux-mêmes."
+  "fr": "L’absence d’un registre des liens d’intérêts ne dit rien des liens d’intérêts eux-mêmes."
  },
  "03f04e44b101ed07": {
   "src": "Die Botschaftsanalyse liest Selbstauskünfte der Verwaltung; Organisationsnamen in den Passagen sind per Muster extrahiert und unzuverlässig.",
@@ -57,7 +57,7 @@
  },
  "04ae0de89f1a3842": {
   "src": "Why: One fraction mixed cases for which re-finding could not be defined. The retraction ledger forbids the earlier wording.",
-  "fr": "Pourquoi : une seule fraction mélangeait des cas pour lesquels le fait de retrouver ne pouvait pas être défini. Le registre des rétractations interdit la formulation antérieure."
+  "fr": "Pourquoi: une seule fraction mélangeait des cas pour lesquels le fait de retrouver ne pouvait pas être défini. Le registre des rétractations interdit la formulation antérieure."
  },
  "04daf3e1d50c883c": {
   "src": "Placebo values include round numbers (500k, 1M) which attract mass independent of procedure thresholds.",
@@ -73,7 +73,7 @@
  },
  "07575a374ac71547": {
   "src": "Per notice (a lot counts as its own notice): share with procedure 'direct' by count and by CHF value (notices with a stated value only), per authority level and canton; share of direct awards whose free-text justification cites an article (the ground is not a structured field). Compared with the federal pooled share of direct awards (measurement of federal procurement). Cantons with fewer than 50 notices get no place in the quantile table. Deterministic.",
-  "fr": "Par avis (un lot compte comme un avis distinct): part de la procédure 'direct' en nombre et en valeur en CHF (avis avec valeur indiquée uniquement), par niveau d’autorité et par canton; part des adjudications de gré à gré dont la justification en texte libre cite un article (le motif n’est pas un champ structuré). Comparée à la part fédérale agrégée des adjudications de gré à gré (mesure des marchés fédéraux). Les cantons de moins de 50 avis ne figurent pas dans le tableau des quantiles. Déterministe."
+  "fr": "Par avis (un lot compte comme un avis distinct): part de la procédure «direct» en nombre et en valeur en CHF (avis avec valeur indiquée uniquement), par niveau d’autorité et par canton; part des adjudications de gré à gré dont la justification en texte libre cite un article (le motif n’est pas un champ structuré). Comparée à la part fédérale agrégée des adjudications de gré à gré (mesure des marchés fédéraux). Les cantons de moins de 50 avis ne figurent pas dans le tableau des quantiles. Déterministe."
  },
  "0770e4162c211406": {
   "src": "Parlamentarische Interessenbindungen mit der Angabe der finanziellen Entschädigungen ergänzen",
@@ -97,7 +97,7 @@
  },
  "08bd7631a748d389": {
   "src": "`data/measures/consultation_periods.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
-  "fr": "`data/measures/consultation_periods.json` : fichier de mesure (schéma measure/*@1) : validé, nomme l’affirmation qu’il teste, contient les réserves et la commande de reproduction."
+  "fr": "`data/measures/consultation_periods.json`: fichier de mesure (schéma measure/*@1): validé, nomme l’affirmation qu’il teste, contient les réserves et la commande de reproduction."
  },
  "08cb326713d9a74a": {
   "src": "Annahme der Motion",
@@ -109,7 +109,7 @@
  },
  "09412561e03a62d0": {
   "src": "Nur 9 Konferenzen mit Prüfung; die übrigen sind nur namentlich erfasst.",
-  "fr": "Seules 9 conférences ont été vérifiées ; les autres sont uniquement recensées par leur nom."
+  "fr": "Seules 9 conférences ont été vérifiées; les autres sont uniquement recensées par leur nom."
  },
  "09a0f9fbed3b1ab3": {
   "src": "Release is allowlist-only. Raw data and the local database never ship.",
@@ -117,7 +117,7 @@
  },
  "09a4a2f0ae3a2c51": {
   "src": "Why: A person is named only on facts that two registers state outright, and a name match is not that.",
-  "fr": "Pourquoi : une personne n’est nommée que sur des faits que deux registres énoncent expressément, et une concordance de noms n’en est pas un."
+  "fr": "Pourquoi: une personne n’est nommée que sur des faits que deux registres énoncent expressément, et une concordance de noms n’en est pas un."
  },
  "09ec89b8a5007b62": {
   "src": "2. Beratungsaufträge",
@@ -165,7 +165,7 @@
  },
  "0ca81e2f4addf33f": {
   "src": "Die Vernehmlassungsfrist beträgt mindestens drei Monate (so seit 1. April 2016; von 2005 bis 2016: drei Monate) und wird über Ferien- und Feiertage verlängert; seit 2016 verlängert sich die Mindestfrist um drei Wochen über den 15. Juli bis 15. August, um zwei Wochen über Weihnachten und Neujahr und um eine Woche über Ostern. Bei Dringlichkeit kann sie ausnahmsweise verkürzt werden.",
-  "fr": "Le délai de consultation est d’au moins trois mois (ainsi depuis le 1er avril 2016 ; de 2005 à 2016 : trois mois) et il est prolongé en tenant compte des vacances et des jours fériés ; depuis 2016, le délai minimal est prolongé de trois semaines s’il couvre la période du 15 juillet au 15 août, de deux semaines à Noël et au Nouvel An et d’une semaine à Pâques. En cas d’urgence, il peut exceptionnellement être raccourci."
+  "fr": "Le délai de consultation est d’au moins trois mois (ainsi depuis le 1er avril 2016; de 2005 à 2016: trois mois) et il est prolongé en tenant compte des vacances et des jours fériés; depuis 2016, le délai minimal est prolongé de trois semaines s’il couvre la période du 15 juillet au 15 août, de deux semaines à Noël et au Nouvel An et d’une semaine à Pâques. En cas d’urgence, il peut exceptionnellement être raccourci."
  },
  "0d2c496f3735d6a8": {
   "src": "Stellen Sie aus den erhaltenen Dokumenten eine Liste nach dem Schema `kit/schema/gemeinde_vergaben.schema.json` zusammen.",
@@ -189,7 +189,7 @@
  },
  "0e21929cc1701bd4": {
   "src": "Die Liste der Eingeladenen ist nicht in den Daten; die Basisrate bezieht sich auf Eingebende, nicht Eingeladene.",
-  "fr": "La liste des destinataires de la consultation ne figure pas dans les données ; le taux de base porte sur les participants, non sur les destinataires."
+  "fr": "La liste des destinataires de la consultation ne figure pas dans les données; le taux de base porte sur les participants, non sur les destinataires."
  },
  "0e504e5fefbd9f5f": {
   "src": "**Der Schluss, den die Zahl bricht:** «Wer mehrere angegebene Mandate hat, ist deshalb auffällig.»",
@@ -201,7 +201,7 @@
  },
  "0e87454041a63920": {
   "src": "Die Zahl der Vereinbarungen stammt aus der Interkantonalen Rechtssammlung (Intlex auf lexfind.ch) und zählt auch zweiseitige Grenz-, Gegenrechts- und Verwaltungsvereinbarungen; sie ist keine Zahl der Konkordate im engen Sinn, und die Sammlung ist nicht als vollständig zugesichert. Datum, Zahl der Vertragsparteien und zuständige Konferenz sind in der Systematik nicht angegeben und nur bei vier Einträgen aus anderen Quellen gesetzt.",
-  "fr": "Le nombre de conventions provient du Recueil systématique du droit intercantonal (Intlex sur lexfind.ch) et inclut des conventions bilatérales de frontière, de réciprocité et administratives ; ce n’est pas un nombre de concordats au sens strict, et l’exhaustivité du recueil n’est pas garantie. La date, le nombre de parties et la conférence compétente ne figurent pas dans la systématique et ne sont renseignés que pour quatre entrées, à partir d’autres sources."
+  "fr": "Le nombre de conventions provient du Recueil systématique du droit intercantonal (Intlex sur lexfind.ch) et inclut des conventions bilatérales de frontière, de réciprocité et administratives; ce n’est pas un nombre de concordats au sens strict, et l’exhaustivité du recueil n’est pas garantie. La date, le nombre de parties et la conférence compétente ne figurent pas dans la systématique et ne sont renseignés que pour quatre entrées, à partir d’autres sources."
  },
  "0ebb2b649bb1c75a": {
   "src": "VS Wallis",
@@ -209,7 +209,7 @@
  },
  "0f2dcebb5a932e49": {
   "src": "Der Bund hat eine Regel (Öffentlichkeitsgesetz, einklagbarer Zugang). Für die Konferenzen sind in den Daten nur selbstgesetzte Grundsätze belegt, und nur bei einem Teil der Konferenzen geprüft; ob ein kantonales Gesetz sie erfasst, ist offen. Weder 'gleich' noch 'ungleich' lässt sich aus Veröffentlichungsanteilen allein ableiten, da der Bund keinen vergleichbaren Anteil hat.",
-  "fr": "La Confédération a une règle (loi sur la transparence, accès justiciable). Pour les conférences, seuls des principes qu'elles se sont fixés elles-mêmes sont attestés dans les données, et seulement pour une partie d'entre elles ; savoir si une loi cantonale les couvre reste ouvert. Ni 'égal' ni 'inégal' ne peut être déduit des seules parts de publication, la Confédération n'ayant pas de part comparable."
+  "fr": "La Confédération a une règle (loi sur la transparence, accès justiciable). Pour les conférences, seuls des principes qu’elles se sont fixés elles-mêmes sont attestés dans les données, et seulement pour une partie d’entre elles; savoir si une loi cantonale les couvre reste ouvert. Ni «égal» ni «inégal» ne peut être déduit des seules parts de publication, la Confédération n’ayant pas de part comparable."
  },
  "0f9e4ac7221a0aea": {
   "src": "Der Anteil bezahlter Einträge bezieht sich auf die Teilmenge, die einer Bundesgremien-Struktur zugeordnet werden konnte, nicht auf alle Mandate.",
@@ -225,7 +225,7 @@
  },
  "1035bf1fde2a0f94": {
   "src": "Vor dem 1. September 2005 galt die Vernehmlassungsverordnung von 1991; deren Fristvorschrift wurde nicht gelesen, diese Vernehmlassungen werden deshalb nicht beurteilt.",
-  "fr": "Avant le 1er septembre 2005, l’ordonnance sur la procédure de consultation de 1991 était en vigueur ; sa disposition sur le délai n’a pas été lue, ces consultations ne sont donc pas évaluées."
+  "fr": "Avant le 1er septembre 2005, l’ordonnance sur la procédure de consultation de 1991 était en vigueur; sa disposition sur le délai n’a pas été lue, ces consultations ne sont donc pas évaluées."
  },
  "104010d4ef408599": {
   "src": "keine Folge gegeben",
@@ -245,7 +245,7 @@
  },
  "118687a95f1a61ad": {
   "src": "Art. 2 und 6 auf Fedlex gelesen; dass die interkantonalen Konferenzen nicht genannt sind, ist ein Befund aus diesem Wortlaut.",
-  "fr": "Art. 2 et 6 lus sur Fedlex ; le fait que les conférences intercantonales ne soient pas mentionnées est un constat tiré de ce texte."
+  "fr": "Art. 2 et 6 lus sur Fedlex; le fait que les conférences intercantonales ne soient pas mentionnées est un constat tiré de ce texte."
  },
  "119ddbb83f6209bc": {
   "src": "**Gegenüber den Behörden fair bleiben.** Gemeinden arbeiten oft mit kleinen Verwaltungen im Milizsystem. Gesuche möglichst eng fassen, Fristen respektieren, Gebührenhinweise ernst nehmen. Gleiche Gesuche an mehrere Gemeinden sind in Ordnung; massenhafte, unspezifische Gesuche schaden dem Anliegen.",
@@ -329,7 +329,7 @@
  },
  "173ab0f8158064c9": {
   "src": "Observed unit-supplier pairs with direct awards in two or more years (1668) are 1.04x the all-federal shuffle mean (1604.8) and below the department-level shuffle mean (2157.2), which keeps each unit's direct-award count and the supplier popularity in its department. 3 of 200 all-federal and 200 of 200 department-level simulations reach or exceed the observed count. Repetition is what chance plus domain specialisation produce; it does not exceed that, so it cannot by itself show a relationship beyond ordinary continuity.",
-  "fr": "Les paires unité-fournisseur observées avec des adjudications de gré à gré sur au moins deux années (1668) représentent 1,04 fois la moyenne du brassage à l’échelle fédérale (1604,8) et se situent sous la moyenne du brassage au niveau des départements (2157,2), qui conserve pour chaque unité le nombre d’adjudications de gré à gré et la popularité des fournisseurs dans le département. 3 simulations sur 200 à l’échelle fédérale et 200 sur 200 au niveau des départements atteignent ou dépassent le nombre observé. La répétition correspond à ce que produisent le hasard et la spécialisation par domaine ; elle ne va pas au-delà et ne peut donc, à elle seule, prouver une relation allant au-delà de la continuité ordinaire."
+  "fr": "Les paires unité-fournisseur observées avec des adjudications de gré à gré sur au moins deux années (1668) représentent 1,04 fois la moyenne du brassage à l’échelle fédérale (1604,8) et se situent sous la moyenne du brassage au niveau des départements (2157,2), qui conserve pour chaque unité le nombre d’adjudications de gré à gré et la popularité des fournisseurs dans le département. 3 simulations sur 200 à l’échelle fédérale et 200 sur 200 au niveau des départements atteignent ou dépassent le nombre observé. La répétition correspond à ce que produisent le hasard et la spécialisation par domaine; elle ne va pas au-delà et ne peut donc, à elle seule, prouver une relation allant au-delà de la continuité ordinaire."
  },
  "175c96e4e1ce2a09": {
   "src": "Freigabe von öffentlichen Finanzzahlen als Open Government Data",
@@ -337,7 +337,7 @@
  },
  "17ad4e41196a34a7": {
   "src": "Pro Vernehmlassung (Eröffnungs- und Schlussdatum aus Fedlex) wird die Frist mit dem Minimum verglichen, das am Eröffnungsdatum galt: ab 1. September 2005 drei Monate (VlG Art. 7), ab 1. April 2016 drei Monate plus die gesetzlichen Verlängerungen für 15. Juli bis 15. August, Weihnachten und Neujahr sowie Ostern, soweit die Frist die Zeit vollständig umfasst. Vor dem 1. September 2005 wird kein Minimum unterstellt; diese Vernehmlassungen werden nur beschrieben. Ergebnis pro Regelzeitraum, nie als Gesamtanteil über alle Jahre.",
-  "fr": "Pour chaque consultation (dates d’ouverture et de clôture tirées de Fedlex), le délai est comparé au minimum en vigueur à la date d’ouverture : depuis le 1er septembre 2005, trois mois (LCo art. 7) ; depuis le 1er avril 2016, trois mois plus les prolongations légales pour la période du 15 juillet au 15 août, pour Noël et le Nouvel An ainsi que pour Pâques, pour autant que le délai couvre entièrement la période. Avant le 1er septembre 2005, aucun minimum n’est supposé ; ces consultations sont seulement décrites. Résultat par période de règle, jamais comme part globale sur toutes les années."
+  "fr": "Pour chaque consultation (dates d’ouverture et de clôture tirées de Fedlex), le délai est comparé au minimum en vigueur à la date d’ouverture: depuis le 1er septembre 2005, trois mois (LCo art. 7); depuis le 1er avril 2016, trois mois plus les prolongations légales pour la période du 15 juillet au 15 août, pour Noël et le Nouvel An ainsi que pour Pâques, pour autant que le délai couvre entièrement la période. Avant le 1er septembre 2005, aucun minimum n’est supposé; ces consultations sont seulement décrites. Résultat par période de règle, jamais comme part globale sur toutes les années."
  },
  "17fcf8be76e5ff25": {
   "src": "Interessenvertretung im Bundeshaus. Klare Spielregeln und Transparenz",
@@ -377,7 +377,7 @@
  },
  "1b589eae0825f1f8": {
   "src": "Von 9 betrachteten Konferenzen hat 0 ein auffindbares Verzeichnis von Interessenbindungen oder Mandaten, bei 8 wurde keines gefunden, bei 1 wurde es nicht geprüft. Eine veröffentlichte Rechnung fand sich bei 3, bei 1 nicht, bei 5 wurde sie nicht geprüft. Ein Register der Konferenzen mit Rechtsform, Finanzierung und Mandaten der Sekretariate gibt es nicht. «Nicht gefunden» heisst nicht «nicht vorhanden», und «nicht geprüft» ist keine Aussage über das Vorhandensein; die Lücke liegt in dem, was die Register erfassen.",
-  "fr": "Sur 9 conférences examinées, 0 dispose d’un répertoire retrouvable des liens d’intérêts ou des mandats ; pour 8, aucun n’a été trouvé, pour 1, il n’a pas été vérifié. Des comptes publiés ont été trouvés pour 3, pas pour 1, et n’ont pas été vérifiés pour 5. Il n’existe pas de registre des conférences avec la forme juridique, le financement et les mandats des secrétariats. « Non trouvé » ne signifie pas « inexistant », et « non vérifié » n’est pas un constat sur l’existence ; la lacune tient à ce que les registres consignent."
+  "fr": "Sur 9 conférences examinées, 0 dispose d’un répertoire retrouvable des liens d’intérêts ou des mandats; pour 8, aucun n’a été trouvé, pour 1, il n’a pas été vérifié. Des comptes publiés ont été trouvés pour 3, pas pour 1, et n’ont pas été vérifiés pour 5. Il n’existe pas de registre des conférences avec la forme juridique, le financement et les mandats des secrétariats. «Non trouvé» ne signifie pas «inexistant», et «non vérifié» n’est pas un constat sur l’existence; la lacune tient à ce que les registres consignent."
  },
  "1b876afd6a1f4f5f": {
   "src": "Antrag der Minderheit (Annahme der Motion)",
@@ -401,7 +401,7 @@
  },
  "1c4608349af07546": {
   "src": "Sample: 300 observations drawn uniformly without replacement (fixed random seed, given in the command below) from 128’137 observations in the public ledger whose cited file has a checker. The draw sorts by observation id first, so it does not depend on file order.",
-  "fr": "Échantillon : 300 observations tirées uniformément sans remise (graine aléatoire fixe, indiquée dans la commande ci-dessous) parmi 128’137 observations du registre public dont le fichier cité dispose d’une routine de contrôle. Le tirage trie d’abord par identifiant d’observation et ne dépend donc pas de l’ordre du fichier."
+  "fr": "Échantillon: 300 observations tirées uniformément sans remise (graine aléatoire fixe, indiquée dans la commande ci-dessous) parmi 128’137 observations du registre public dont le fichier cité dispose d’une routine de contrôle. Le tirage trie d’abord par identifiant d’observation et ne dépend donc pas de l’ordre du fichier."
  },
  "1c4efd392fdb7d0d": {
   "src": "Anteil dieser Gruppen an allen untersuchten Gruppen (ohne bilaterale Gruppen)",
@@ -421,11 +421,11 @@
  },
  "1d744843e9c49e71": {
   "src": "Die Kantone antworten aus Anspruch; viele Organisationen antworten nur einmal.",
-  "fr": "Les cantons répondent de plein droit ; de nombreuses organisations ne répondent qu'une seule fois."
+  "fr": "Les cantons répondent de plein droit; de nombreuses organisations ne répondent qu’une seule fois."
  },
  "1dc5da6daefa8293": {
   "src": "Einladungsverfahren ab CHF 300’000; freihändig darunter (Bauleistungen)",
-  "fr": "Procédure sur invitation dès CHF 300’000 ; gré à gré en dessous (travaux de construction)"
+  "fr": "Procédure sur invitation dès CHF 300’000; gré à gré en dessous (travaux de construction)"
  },
  "1e1269bcf5a4bd82": {
   "src": "Für ehemalige Kommissionsmitglieder gelten Karenzzeiten nach dem Verhaltenskodex; Kontext, nicht gegen die Primärquelle geprüft.",
@@ -485,7 +485,7 @@
  },
  "2405ca9e5859ebc1": {
   "src": "Der Ausgang wird aus dem Statusverlauf in Curia Vista abgeleitet (dieselbe Regel wie bei den früheren Reformversuchen). Curia Vista unterscheidet im Verlauf nicht zwischen Ablehnung, Abschreibung und Rückzug; «nicht angenommen» umfasst alle drei. Abstimmungen im Rat gibt es nur, wo elektronisch abgestimmt wurde.",
-  "fr": "L’issue est déduite de l’historique des statuts dans Curia Vista (même règle que pour les précédentes tentatives de réforme). Curia Vista ne distingue pas, dans cet historique, entre rejet, classement et retrait ; « non adopté » les recouvre tous les trois. Il n’y a de votes au conseil que lorsqu’un vote électronique a eu lieu."
+  "fr": "L’issue est déduite de l’historique des statuts dans Curia Vista (même règle que pour les précédentes tentatives de réforme). Curia Vista ne distingue pas, dans cet historique, entre rejet, classement et retrait; «non adopté» les recouvre tous les trois. Il n’y a de votes au conseil que lorsqu’un vote électronique a eu lieu."
  },
  "24ccef1102142b13": {
   "src": "Bei Tätigkeiten nach Abs. 1 Bst. b-e ist anzugeben, ob das Mandat ehrenamtlich oder bezahlt ist; Spesen fallen nicht in Betracht.",
@@ -493,7 +493,7 @@
  },
  "254e8e22d5c863a8": {
   "src": "Why: The project does not score or rank persons.",
-  "fr": "Pourquoi : le projet n’évalue ni ne classe des personnes."
+  "fr": "Pourquoi: le projet n’évalue ni ne classe des personnes."
  },
  "2597f7e3f9be2d0c": {
   "src": "Welche Vergaben sind als strukturierte, einheitliche Daten veröffentlicht?",
@@ -505,7 +505,7 @@
  },
  "25ae267a2bd1ecfc": {
   "src": "A high direct-award share in cantonal and municipal procurement indicates that competition is being avoided.",
-  "fr": "Une part élevée d'adjudications de gré à gré dans les marchés publics cantonaux et communaux indique que la concurrence est évitée."
+  "fr": "Une part élevée d’adjudications de gré à gré dans les marchés publics cantonaux et communaux indique que la concurrence est évitée."
  },
  "25fb5e1db02e17f2": {
   "src": "Gesuch schriftlich einreichen, Eingang festhalten, Antwort und Fristen notieren. Bei Ablehnung die Eskalationsstelle der Tabelle nutzen oder eine anfechtbare Verfügung verlangen.",
@@ -549,7 +549,7 @@
  },
  "29e0e3527418f490": {
   "src": "`intercantonal_consultations` (measure/intercantonal_consultations@1): sources fedlex, intercantonal_conferences; 1 claim(s) tested.",
-  "fr": "`intercantonal_consultations` (measure/intercantonal_consultations@1) : sources fedlex, intercantonal_conferences ; 1 affirmation(s) testée(s)."
+  "fr": "`intercantonal_consultations` (measure/intercantonal_consultations@1): sources fedlex, intercantonal_conferences; 1 affirmation(s) testée(s)."
  },
  "2a76b2a8a5e94beb": {
   "src": "Eine Beteiligung ist rechtmässig und im Milizsystem normal; die Lücke betrifft Sichtbarkeit, nicht Verhalten.",
@@ -577,11 +577,11 @@
  },
  "2bc235fbb6790083": {
   "src": "Namen sind vom Extraktor teils abgeschnitten (Zeilenumbruch); exakter Namensvergleich unterschätzt deshalb.",
-  "fr": "Les noms sont parfois tronqués par l'extracteur (saut de ligne) ; la comparaison de noms exacts sous-estime donc."
+  "fr": "Les noms sont parfois tronqués par l’extracteur (saut de ligne); la comparaison de noms exacts sous-estime donc."
  },
  "2ca37a8214c61851": {
   "src": "Die interkantonale Ebene ist beim Zugang zu Informationen so transparent wie die Bundesebene.",
-  "fr": "Le niveau intercantonal est aussi transparent que le niveau fédéral en matière d'accès à l'information."
+  "fr": "Le niveau intercantonal est aussi transparent que le niveau fédéral en matière d’accès à l’information."
  },
  "2d083629b610bdd4": {
   "src": "Das Register nennt die Gruppe, ihre Mitglieder und eine Kontaktstelle. Wer das Sekretariat führt, steht dort häufig als Adresse, wer es bezahlt und zu welchen Bedingungen, nicht. Für 82,0 % der Gruppen wird das Sekretariat von einer externen Organisation gestellt; dass das die Regel ist, folgt aus dem Milizsystem, macht aber die Finanzierung zur entscheidenden, nicht erfassten Angabe.",
@@ -621,7 +621,7 @@
  },
  "2f11e4c4c415d470": {
   "src": "Vernehmlassungen mit Eröffnung seit dem 1. April 2016: Anteil mit Frist unter dem damals geltenden Minimum (VlG Art. 7 Abs. 3)",
-  "fr": "Consultations ouvertes depuis le 1er avril 2016 : part des délais inférieurs au minimum alors en vigueur (LCo art. 7 al. 3)"
+  "fr": "Consultations ouvertes depuis le 1er avril 2016: part des délais inférieurs au minimum alors en vigueur (LCo art. 7 al. 3)"
  },
  "2f13f06d1f41f354": {
   "src": "`LICENSE.md`: Licence of the bundle, required at the bundle root by the release gate.",
@@ -633,7 +633,7 @@
  },
  "30987498191eabc9": {
   "src": "Die Anteile sind Untergrenzen der Veröffentlichung, nicht Belege für ihr Fehlen; Seiten hinter Anmeldung oder mit Zugriffssperre wurden nicht gelesen.",
-  "fr": "Les parts sont des limites inférieures de la publication, non des preuves de son absence ; les pages derrière une connexion ou un blocage d’accès n’ont pas été lues."
+  "fr": "Les parts sont des limites inférieures de la publication, non des preuves de son absence; les pages derrière une connexion ou un blocage d’accès n’ont pas été lues."
  },
  "314882fa730174e9": {
   "src": "Anteil freihändiger Vergaben nach Anzahl, Bundesverwaltung",
@@ -653,7 +653,7 @@
  },
  "31f38e9936ecb44f": {
   "src": "Suppliers not identifiable as legal persons are not named in the file and play no part here.",
-  "fr": "Les fournisseurs non identifiables comme personnes morales ne sont pas nommés dans le fichier et n'interviennent pas ici."
+  "fr": "Les fournisseurs non identifiables comme personnes morales ne sont pas nommés dans le fichier et n’interviennent pas ici."
  },
  "31fe562e0ecb5e8a": {
   "src": "Why it is false: Extra-parliamentary commissions are a public register under Art. 57a–57f RVOG and Art. 8k RVOV, published at admin.ch with members and, since 2016, their interest ties. The claim holds only for informal ad-hoc groups that are not APK. ",
@@ -761,7 +761,7 @@
  },
  "379e58447ca34a13": {
   "src": "opendata.swiss / admin.ch: open use, attribution required",
-  "fr": "opendata.swiss / admin.ch : utilisation libre, mention de la source obligatoire"
+  "fr": "opendata.swiss / admin.ch: utilisation libre, mention de la source obligatoire"
  },
  "3895303632019f7c": {
   "src": "OCDS wird international von öffentlichen Auftraggebern verwendet; Kontext, nicht gegen die Primärquelle geprüft.",
@@ -865,7 +865,7 @@
  },
  "40cc79aac0a63e56": {
   "src": "A retracted sentence is forbidden in published text; the publication rules fail the release if one reappears. The copy of this log in the release bundle quotes retracted sentences only to refute them; the web pages show a placeholder instead.",
-  "fr": "Une phrase retirée est interdite dans les textes publiés; les règles de publication font échouer la publication si l’une d’elles réapparaît. La version de ce registre dans le paquet de publication ne cite les phrases retirées que pour les réfuter ; les pages web affichent un espace réservé à la place."
+  "fr": "Une phrase retirée est interdite dans les textes publiés; les règles de publication font échouer la publication si l’une d’elles réapparaît. La version de ce registre dans le paquet de publication ne cite les phrases retirées que pour les réfuter; les pages web affichent un espace réservé à la place."
  },
  "41002aef1c286560": {
   "src": "Wahrscheinlichkeit, dass zwei zufällig gezogene Ratsmitglieder mindestens eine Gruppe teilen",
@@ -885,7 +885,7 @@
  },
  "41e44fdcfa40a0fb": {
   "src": "Das Fehlen eines Verzeichnisses sagt nichts über Interessenbindungen selbst; Sekretariate werden nur als Organisation genannt, keine Person.",
-  "fr": "L’absence d’un répertoire ne dit rien des liens d’intérêts eux-mêmes ; les secrétariats ne sont nommés qu’en tant qu’organisation, jamais une personne."
+  "fr": "L’absence d’un répertoire ne dit rien des liens d’intérêts eux-mêmes; les secrétariats ne sont nommés qu’en tant qu’organisation, jamais une personne."
  },
  "41fdfaa66847253c": {
   "src": "`data/harvest/_meta.json`: Harvest build metadata for the data directory.",
@@ -965,7 +965,7 @@
  },
  "47a5bdf1fb6337c2": {
   "src": "Concentration and repeat pairs are computed on named suppliers only. In 944 of 30’624 contracts (3.1 %, worth CHF 224’100’817, 0.8 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier. Small suppliers are therefore under-represented, and a unit whose large contracts are withheld looks less concentrated than it may be.",
-  "fr": "La concentration et les paires répétées sont calculées uniquement sur les fournisseurs dont le nom est publié. Pour 944 des 30’624 contrats (3,1 %, d'une valeur de CHF 224’100’817, 0,8 % de la valeur), le nom du fournisseur n'est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent ici dans chaque part par procédure et par valeur, mais ne peuvent être attribués à aucun fournisseur. Les petits fournisseurs sont donc sous-représentés, et une unité dont de grands contrats ne sont pas attribués paraît moins concentrée qu'elle ne l'est peut-être."
+  "fr": "La concentration et les paires répétées sont calculées uniquement sur les fournisseurs dont le nom est publié. Pour 944 des 30’624 contrats (3,1 %, d’une valeur de CHF 224’100’817, 0,8 % de la valeur), le nom du fournisseur n’est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent ici dans chaque part par procédure et par valeur, mais ne peuvent être attribués à aucun fournisseur. Les petits fournisseurs sont donc sous-représentés, et une unité dont de grands contrats ne sont pas attribués paraît moins concentrée qu’elle ne l’est peut-être."
  },
  "483eac0539c5278c": {
   "src": "Für alle 26 Kantone wurde eine Regelung zum Zugang zu amtlichen Dokumenten gefunden; ein Kanton ganz ohne Regelung kam nicht vor. In Schaffhausen steht sie im Organisationsgesetz, in Luzern in dessen Titel 5a, nicht in einem eigenen Gesetz.",
@@ -1009,7 +1009,7 @@
  },
  "4b3faa91d28a86f1": {
   "src": "In 944 of 30’624 contracts (3.1 %, worth CHF 224’100’817, 0.8 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier.",
-  "fr": "Pour 944 des 30’624 contrats (3,1 %, d'une valeur de CHF 224’100’817, 0,8 % de la valeur), le nom du fournisseur n'est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent ici dans chaque part par procédure et par valeur, mais ne peuvent être attribués à aucun fournisseur."
+  "fr": "Pour 944 des 30’624 contrats (3,1 %, d’une valeur de CHF 224’100’817, 0,8 % de la valeur), le nom du fournisseur n’est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent ici dans chaque part par procédure et par valeur, mais ne peuvent être attribués à aucun fournisseur."
  },
  "4b6ccbf9444e4b58": {
   "src": "Why: A procuring body is named, not located, and a personal work e-mail is a private person's contact detail. The publication rule on contact details now also scans compressed data files and the ledger snapshot and flags street addresses and postal boxes in authority labels.",
@@ -1025,7 +1025,7 @@
  },
  "4bc45cc1f7df0ae8": {
   "src": "What: The longitudinal analysis file listed, for each legislative term, the five members with the lowest share of recorded votes, by person number. That is a ranking of persons. The lists are removed; the file now gives only the distribution of participation per term (number of members, 10th percentile, quartiles, median). Two empty sections that rested on the withdrawn tie-vote bloc analysis (bloc replication, pivotal votes) are removed as well, and the file no longer reads the retired findings file, so it is reproducible from published data again. The publication rules now treat such lists as a violation.",
-  "fr": "Quoi : le fichier des analyses longitudinales indiquait, pour chaque législature, les cinq membres ayant la plus faible part de votes enregistrés, avec leur numéro de personne. C’est un classement de personnes. Ces listes sont supprimées ; le fichier ne donne plus que la distribution de la participation par législature (nombre de membres, 10e centile, quartiles, médiane). Deux sections vides qui reposaient sur l’analyse retirée des blocs de vote (réplication des blocs, votes décisifs) sont également supprimées, et le fichier ne lit plus le fichier de constats retiré ; il peut ainsi de nouveau être recalculé à partir des données publiées. Les règles de publication traitent désormais de telles listes comme une violation."
+  "fr": "Quoi: le fichier des analyses longitudinales indiquait, pour chaque législature, les cinq membres ayant la plus faible part de votes enregistrés, avec leur numéro de personne. C’est un classement de personnes. Ces listes sont supprimées; le fichier ne donne plus que la distribution de la participation par législature (nombre de membres, 10e centile, quartiles, médiane). Deux sections vides qui reposaient sur l’analyse retirée des blocs de vote (réplication des blocs, votes décisifs) sont également supprimées, et le fichier ne lit plus le fichier de constats retiré; il peut ainsi de nouveau être recalculé à partir des données publiées. Les règles de publication traitent désormais de telles listes comme une violation."
  },
  "4c10b7452d7bca50": {
   "src": "Lobbying und Transparenz im Bundeshaus",
@@ -1057,7 +1057,7 @@
  },
  "4f4397ec68135500": {
   "src": "Eine Konferenz kann ihre Stellungnahme im Namen der Kantone abgeben oder die Kantone eigene; die Zählung sagt nichts über den Einfluss.",
-  "fr": "Une conférence peut prendre position au nom des cantons, ou les cantons chacun pour eux ; le décompte ne dit rien de l'influence."
+  "fr": "Une conférence peut prendre position au nom des cantons, ou les cantons chacun pour eux; le décompte ne dit rien de l’influence."
  },
  "4fff0e7c1eb1a3cf": {
   "src": "Das Transparenzregister erfasst Mitgliedschaften und Finanzierungsangaben der Organisationen; Kontext, nicht gegen die Primärquelle geprüft.",
@@ -1113,7 +1113,7 @@
  },
  "542b2d614d24d4dc": {
   "src": "What: The project README summarised the re-finding of documented Swiss cases as one fraction over all cases and made a broader claim about techniques no watchdog can see. It now states separately: re-finding by name is defined for the 7 Swiss cases that name an organisation, and 4 of those are re-found; the other 8 documented cases are reported on their own and not folded into one fraction.",
-  "fr": "Quoi : le README du projet résumait le fait de retrouver des cas suisses documentés en une seule fraction sur l’ensemble des cas et formulait une affirmation plus large sur des techniques qu’aucun observateur ne peut voir. Il indique désormais séparément : retrouver un cas par son nom n’est défini que pour les 7 cas suisses qui nomment une organisation, et 4 d’entre eux sont retrouvés ; les 8 autres cas documentés sont présentés à part et ne sont pas réunis dans une fraction."
+  "fr": "Quoi: le README du projet résumait le fait de retrouver des cas suisses documentés en une seule fraction sur l’ensemble des cas et formulait une affirmation plus large sur des techniques qu’aucun observateur ne peut voir. Il indique désormais séparément: retrouver un cas par son nom n’est défini que pour les 7 cas suisses qui nomment une organisation, et 4 d’entre eux sont retrouvés; les 8 autres cas documentés sont présentés à part et ne sont pas réunis dans une fraction."
  },
  "543efda28078e6d1": {
   "src": "SG St. Gallen",
@@ -1121,7 +1121,7 @@
  },
  "54679642eaeaceff": {
   "src": "Authorities are not classified by size or mandate; level comes from the simap institution tree.",
-  "fr": "Les autorités ne sont classées ni par taille ni par mandat ; le niveau provient de l'arborescence des institutions de simap."
+  "fr": "Les autorités ne sont classées ni par taille ni par mandat; le niveau provient de l’arborescence des institutions de simap."
  },
  "54bfa4373eaf9569": {
   "src": "unchecked",
@@ -1157,7 +1157,7 @@
  },
  "55e832755000c5e9": {
   "src": "Die Kantone erscheinen im Mittel in 24,4 % der ausgewerteten Vernehmlassungen als Eingebende, die SODK als häufigste Konferenz in 5,5 %. Wer Konferenzen daran misst, liest eine Erfassungslücke der Verzeichnisse als Verhalten. Die Rate widerlegt den Schluss «Konferenz fehlt im Verzeichnis, also nimmt sie nicht Stellung»; die Verzeichnisse schneiden Namen teils ab und kennen die Eingeladenen nicht.",
-  "fr": "Les cantons apparaissent en moyenne dans 24,4 % des consultations analysées comme participants, la CDAS, conférence la plus fréquente, dans 5,5 %. Mesurer les conférences à cette aune revient à lire une lacune de saisie des répertoires comme un comportement. Ce taux réfute la conclusion « la conférence manque dans le répertoire, donc elle ne prend pas position » ; les répertoires tronquent parfois les noms et ne connaissent pas les invités."
+  "fr": "Les cantons apparaissent en moyenne dans 24,4 % des consultations analysées comme participants, la CDAS, conférence la plus fréquente, dans 5,5 %. Mesurer les conférences à cette aune revient à lire une lacune de saisie des répertoires comme un comportement. Ce taux réfute la conclusion «la conférence manque dans le répertoire, donc elle ne prend pas position»; les répertoires tronquent parfois les noms et ne connaissent pas les invités."
  },
  "55f416d9c4d0058a": {
   "src": "The earlier years show how the direct-award share of published notices behaved over time and across the IVöB 2019 dates, the only breaks the data can be read against. A share of a procedure type among published notices does not separate lawful use (below the thresholds, listed exceptions) from avoidable use, in any year; the longer series does not add the missing step, so the verdict stays open.",
@@ -1193,7 +1193,7 @@
  },
  "5911e49f2b162374": {
   "src": "What: The consultation respondents file listed private individuals who answered federal consultations (58 distinct names). They are removed from the name lists and only counted; organisation counts and category totals are recomputed (distinct respondents fall from 1’405 to 1’347).",
-  "fr": "Quoi: le fichier des participants aux consultations énumérait des particuliers ayant répondu à des consultations fédérales (58 noms distincts). Ils sont retirés des listes de noms et seulement comptés; les nombres d'organisations et les totaux par catégorie sont recalculés (les participants distincts passent de 1’405 à 1’347)."
+  "fr": "Quoi: le fichier des participants aux consultations énumérait des particuliers ayant répondu à des consultations fédérales (58 noms distincts). Ils sont retirés des listes de noms et seulement comptés; les nombres d’organisations et les totaux par catégorie sont recalculés (les participants distincts passent de 1’405 à 1’347)."
  },
  "591a4ddce0c33911": {
   "src": "Externe Sekretariate sind die Ausgangslage: Das Milizparlament stellt den Gruppen weder Budget noch Personal. Die Rate widerlegt den Schluss von «Organisation X führt das Sekretariat» auf besondere Nähe; sie macht die Finanzierungsangabe nicht überflüssig, sondern zeigt, wo sie fehlt.",
@@ -1213,7 +1213,7 @@
  },
  "5b3d2f8b62641d54": {
   "src": "Errichtet die KdK als ständige Konferenz mit Plenarkonferenz, Leitendem Ausschuss und Sekretariat; keine Bestimmung zu Öffentlichkeit der Dokumente.",
-  "fr": "Institue la CdC comme conférence permanente avec assemblée plénière, bureau et secrétariat ; aucune disposition sur la publicité des documents."
+  "fr": "Institue la CdC comme conférence permanente avec assemblée plénière, bureau et secrétariat; aucune disposition sur la publicité des documents."
  },
  "5b50676f9af6ff2b": {
   "src": "[Datenschutz- und Öffentlichkeitsbeauftragter des Kantons Thurgau](https://www.datenschutz-tg.ch/oe/)",
@@ -1233,7 +1233,7 @@
  },
  "5ce23dced3b8e77b": {
   "src": "What: A third privacy audit still found about 80 natural persons among some 1,700 reviewed supplier names of federal contracts: initials such as \"C.M.\", sole-trader wording in English and French, and contact persons written after a legal form. A supplier or authority name is now published only when it carries a clear marker of an organisation (a legal form, a public body, a consortium, an association, a foundation, a university, a hospital); every name without such a marker is withheld, however harmless it looks. Anything written after the last legal form of a name (a contact, a branch) is cut. Contracts with a withheld supplier rose from 944 (CHF 224.1 million) to 1,734 (CHF 492.1 million), 1.7 % of the CHF 29.2 billion in the file; 818 of those contracts (CHF 273.7 million) are newly withheld. About 80 clearly organisational names without a legal form (for example Energie Wasser Bern, Swiss TPH) were put on an explicit list and stay public. The cantonal and municipal award notices follow the same rule for suppliers, and authority labels that were persons or pairs of persons are withheld (49 of 22,221 notices, and 71 of 24,614 in the archive).",
-  "fr": "Quoi : un troisième audit de confidentialité a encore trouvé environ 80 personnes physiques parmi quelque 1,700 noms de fournisseurs de contrats fédéraux examinés : des initiales comme « C.M. », des formulations d’entreprise individuelle en anglais et en français, et des personnes de contact écrites après une forme juridique. Un nom de fournisseur ou d’autorité n’est désormais publié que s’il porte une marque claire d’organisation (une forme juridique, une collectivité publique, un consortium, une association, une fondation, une université, un hôpital) ; tout nom sans une telle marque est retenu, aussi anodin qu’il paraisse. Tout ce qui est écrit après la dernière forme juridique d’un nom (un contact, une succursale) est coupé. Les contrats dont le fournisseur est retenu sont passés de 944 (CHF 224.1 millions) à 1,734 (CHF 492.1 millions), soit 1.7 % des CHF 29.2 milliards du fichier ; 818 de ces contrats (CHF 273.7 millions) sont nouvellement retenus. Environ 80 noms clairement organisationnels sans forme juridique (par exemple Energie Wasser Bern, Swiss TPH) figurent sur une liste explicite et restent publics. Les avis d’adjudication cantonaux et communaux suivent la même règle pour les fournisseurs, et les libellés d’autorités qui étaient des personnes ou des paires de personnes sont retenus (49 de 22,221 avis, et 71 de 24,614 dans l’archive)."
+  "fr": "Quoi: un troisième audit de confidentialité a encore trouvé environ 80 personnes physiques parmi quelque 1,700 noms de fournisseurs de contrats fédéraux examinés: des initiales comme «C.M.», des formulations d’entreprise individuelle en anglais et en français, et des personnes de contact écrites après une forme juridique. Un nom de fournisseur ou d’autorité n’est désormais publié que s’il porte une marque claire d’organisation (une forme juridique, une collectivité publique, un consortium, une association, une fondation, une université, un hôpital); tout nom sans une telle marque est retenu, aussi anodin qu’il paraisse. Tout ce qui est écrit après la dernière forme juridique d’un nom (un contact, une succursale) est coupé. Les contrats dont le fournisseur est retenu sont passés de 944 (CHF 224.1 millions) à 1,734 (CHF 492.1 millions), soit 1.7 % des CHF 29.2 milliards du fichier; 818 de ces contrats (CHF 273.7 millions) sont nouvellement retenus. Environ 80 noms clairement organisationnels sans forme juridique (par exemple Energie Wasser Bern, Swiss TPH) figurent sur une liste explicite et restent publics. Les avis d’adjudication cantonaux et communaux suivent la même règle pour les fournisseurs, et les libellés d’autorités qui étaient des personnes ou des paires de personnes sont retenus (49 de 22,221 avis, et 71 de 24,614 dans l’archive)."
  },
  "5dcfd000227930a8": {
   "src": "Für mehr Transparenz bei Einkünften, Entschädigungen und anderen Vorteilen von Mitgliedern der eidgenössischen Räte",
@@ -1241,11 +1241,11 @@
  },
  "5dfb1001ce338e80": {
   "src": "Abstimmungen werden pro Fraktion gezeigt; «Ja» folgt dem Bedeutungstext der Abstimmung, der den Antrag der Mehrheit oder den der Minderheit meinen kann.",
-  "fr": "Les votes sont présentés par groupe parlementaire ; « Oui » suit le libellé de la proposition soumise au vote, qui peut désigner la proposition de la majorité ou celle de la minorité."
+  "fr": "Les votes sont présentés par groupe parlementaire; «Oui» suit le libellé de la proposition soumise au vote, qui peut désigner la proposition de la majorité ou celle de la minorité."
  },
  "5e67749d52c3c36d": {
   "src": "Why it is false: An outside-run secretariat is the normal case for parliamentary groups, not a feature of the slates. Among the 23 attributed slates, 19 had one, which is about what chance predicts from the share across all registered groups (19.4). The statement described the base rate, not a finding.",
-  "fr": "Pourquoi c’est faux : un secrétariat assuré par une organisation externe est le cas normal pour les groupes parlementaires, pas une particularité des listes. Parmi les 23 listes attribuées, 19 en avaient un, ce qui correspond à peu près à ce que le hasard prédit à partir de la part observée sur l’ensemble des groupes enregistrés (19,4). L’énoncé décrivait le taux de base, pas un résultat."
+  "fr": "Pourquoi c’est faux: un secrétariat assuré par une organisation externe est le cas normal pour les groupes parlementaires, pas une particularité des listes. Parmi les 23 listes attribuées, 19 en avaient un, ce qui correspond à peu près à ce que le hasard prédit à partir de la part observée sur l’ensemble des groupes enregistrés (19,4). L’énoncé décrivait le taux de base, pas un résultat."
  },
  "5ecfa7800dfd5a0e": {
   "src": "Observations dropped from the ledger export because they carried a fuzzy link marker: 0 observations, 0 entity observations.",
@@ -1269,7 +1269,7 @@
  },
  "60d57243bb29ddf5": {
   "src": "How large is the direct-award share among cantonal and municipal award notices on simap.ch, how does it compare with the federal contract list, and how many direct awards state a legal ground?",
-  "fr": "Quelle est la part des adjudications de gré à gré parmi les avis d'adjudication cantonaux et communaux sur simap.ch, comment se compare-t-elle à la liste fédérale des contrats, et combien d'adjudications de gré à gré indiquent un motif légal ?"
+  "fr": "Quelle est la part des adjudications de gré à gré parmi les avis d’adjudication cantonaux et communaux sur simap.ch, comment se compare-t-elle à la liste fédérale des contrats, et combien d’adjudications de gré à gré indiquent un motif légal?"
  },
  "60e62187d617f9a9": {
   "src": "Einkommen aus Mandaten in Bandbreiten",
@@ -1277,11 +1277,11 @@
  },
  "6109613357d22b96": {
   "src": "What: The federal procurement file named natural persons and sole traders as suppliers of federal contracts. A supplier name is now kept only when it names a legal person (a domestic or foreign legal form), a public body or armed force (including foreign governments), a consortium or joint venture, an association, foundation, aid organisation or university. Names without such a marker are withheld when they look like a natural person: a given name next to a surname or initial, a title or trade role, or a short personal name without a business word; a trade name that opens with a given name is withheld as well. When in doubt the name is withheld. Result: 944 of 30’624 contracts (728 distinct supplier names, CHF 224’100’817 of CHF 29’209’346’075) carry no supplier name, with postcode and place also dropped; the file records both counts. A first version of this filter (2 December) withheld 3’214 contracts worth CHF 12.46 bn, because it also caught consortia, foreign governments and foreign firms; it was replaced on 3 December.",
-  "fr": "Quoi: le fichier des marchés fédéraux nommait des personnes physiques et des entreprises individuelles comme fournisseurs de marchés fédéraux. Un nom de fournisseur n'est désormais conservé que s'il désigne une personne morale (forme juridique suisse ou étrangère), un organisme public ou une force armée (y compris des gouvernements étrangers), un consortium ou une communauté de travail, une association, une fondation, une organisation d'entraide ou une haute école. Les noms sans une telle marque sont retenus lorsqu'ils ressemblent à une personne physique: un prénom à côté d'un nom ou d'une initiale, un titre ou une désignation de métier, ou un nom de personne court sans mot commercial; de même une raison sociale qui commence par un prénom. En cas de doute, le nom n'est pas publié. Résultat: 944 des 30’624 contrats (728 noms de fournisseurs distincts, CHF 224’100’817 sur CHF 29’209’346’075) ne portent pas de nom de fournisseur, le code postal et la localité sont aussi supprimés; le fichier consigne les deux chiffres. Une première version de ce filtre (2 décembre) retenait 3’214 contrats d'une valeur de CHF 12,46 milliards, parce qu'elle saisissait aussi des consortiums, des gouvernements et des entreprises étrangers; elle a été remplacée le 3 décembre."
+  "fr": "Quoi: le fichier des marchés fédéraux nommait des personnes physiques et des entreprises individuelles comme fournisseurs de marchés fédéraux. Un nom de fournisseur n’est désormais conservé que s’il désigne une personne morale (forme juridique suisse ou étrangère), un organisme public ou une force armée (y compris des gouvernements étrangers), un consortium ou une communauté de travail, une association, une fondation, une organisation d’entraide ou une haute école. Les noms sans une telle marque sont retenus lorsqu’ils ressemblent à une personne physique: un prénom à côté d’un nom ou d’une initiale, un titre ou une désignation de métier, ou un nom de personne court sans mot commercial; de même une raison sociale qui commence par un prénom. En cas de doute, le nom n’est pas publié. Résultat: 944 des 30’624 contrats (728 noms de fournisseurs distincts, CHF 224’100’817 sur CHF 29’209’346’075) ne portent pas de nom de fournisseur, le code postal et la localité sont aussi supprimés; le fichier consigne les deux chiffres. Une première version de ce filtre (2 décembre) retenait 3’214 contrats d’une valeur de CHF 12,46 milliards, parce qu’elle saisissait aussi des consortiums, des gouvernements et des entreprises étrangers; elle a été remplacée le 3 décembre."
  },
  "612a02234e74e1b7": {
   "src": "Welche Angabe zu Zugang, Rechnung und Mandaten der Sekretariate enthält ein Register oder Gesetz für die interkantonalen Konferenzen?",
-  "fr": "Quelle information sur l’accès, les comptes et les mandats des secrétariats un registre ou une loi contient-il pour les conférences intercantonales ?"
+  "fr": "Quelle information sur l’accès, les comptes et les mandats des secrétariats un registre ou une loi contient-il pour les conférences intercantonales?"
  },
  "6175435cc2b14614": {
   "src": "Checked: 300. Agreement: 300 of 300 (100.00%). Exact (Clopper-Pearson) 95% lower bound on the true agreement rate: **98.78%** (two-sided interval 98.78% to 100.00%). Strict bound counting unchecked observations as failures: 98.78%.",
@@ -1301,7 +1301,7 @@
  },
  "6320c7a581396187": {
   "src": "Zugangsrecht gilt für die Bundesverwaltung; die Konferenzen sind darin nicht genannt.",
-  "fr": "Le droit d’accès s’applique à l’administration fédérale ; les conférences n’y sont pas mentionnées."
+  "fr": "Le droit d’accès s’applique à l’administration fédérale; les conférences n’y sont pas mentionnées."
  },
  "63818cd1f3e30b00": {
   "src": "Welche Angaben erlauben es, Wechsel zwischen Amt und regulierter Branche nachzuvollziehen?",
@@ -1309,7 +1309,7 @@
  },
  "63944b2d0c52dfcd": {
   "src": "Publication duty depends on thresholds and cantonal law. Awards below the thresholds are not on simap; direct awards below them, the most common kind, are mostly absent. The share is therefore a share of published notices, not of all awards.",
-  "fr": "L'obligation de publier dépend des seuils et du droit cantonal. Les adjudications en dessous des seuils ne figurent pas sur simap ; les adjudications de gré à gré en dessous de ceux-ci, les plus fréquentes, sont pour la plupart absentes. La part est donc une part des avis publiés, non de toutes les adjudications."
+  "fr": "L’obligation de publier dépend des seuils et du droit cantonal. Les adjudications en dessous des seuils ne figurent pas sur simap; les adjudications de gré à gré en dessous de ceux-ci, les plus fréquentes, sont pour la plupart absentes. La part est donc une part des avis publiés, non de toutes les adjudications."
  },
  "641ddffc00f205e7": {
   "src": "`docs/gaps/README.md`: register gaps layer. `docs/CORRECTIONS.md`: public correction log.",
@@ -1365,7 +1365,7 @@
  },
  "6995d94efe5a755f": {
   "src": "In wie vielen der ausgewerteten Vernehmlassungen des Bundes erscheint jede Konferenz auf der Liste der Eingebenden, verglichen mit allen Eingebenden und mit den Kantonen?",
-  "fr": "Dans combien des consultations fédérales analysées chaque conférence figure-t-elle sur la liste des participants, comparé à l'ensemble des participants et aux cantons ?"
+  "fr": "Dans combien des consultations fédérales analysées chaque conférence figure-t-elle sur la liste des participants, comparé à l’ensemble des participants et aux cantons?"
  },
  "6ac72c843aa86446": {
   "src": "Es gibt keine Datei mit Referenzwerten. Das Gesuch (Vorlage «Boden und Zonen») liefert Beschlüsse; ein Vergleichswert müsste erst erhoben werden.",
@@ -1393,7 +1393,7 @@
  },
  "6c3d63ac0f754063": {
   "src": "Die Konferenzen der Kantonsregierungen und der Direktorinnen und Direktoren bereiten Bundesvorlagen und Konkordate vor und geben Stellungnahmen ab. Es gibt kein Register der Konferenzen mit Rechtsform, Finanzierung und Mandaten ihrer Sekretariate; von 9 betrachteten Konferenzen wurde ein Verzeichnis von Interessenbindungen oder externen Mandaten des Sekretariats bei 0 gefunden, bei 8 gesucht und nicht gefunden, bei 1 nicht geprüft. Die Interkantonale Rechtssammlung führt 215 Vereinbarungen, ohne Gewähr für Vollständigkeit; bei 211 davon nennt keine Quelle die zuständige Konferenz.",
-  "fr": "Les conférences des gouvernements cantonaux et des directrices et directeurs préparent des projets fédéraux et des concordats et prennent position. Il n’existe aucun registre des conférences avec leur forme juridique, leur financement et les mandats de leurs secrétariats ; sur 9 conférences examinées, un répertoire des liens d’intérêts ou des mandats externes du secrétariat a été trouvé pour 0, recherché sans succès pour 8, non vérifié pour 1. Le Recueil systématique intercantonal recense 215 conventions, sans garantie d’exhaustivité ; pour 211 d’entre elles, aucune source n’indique la conférence responsable."
+  "fr": "Les conférences des gouvernements cantonaux et des directrices et directeurs préparent des projets fédéraux et des concordats et prennent position. Il n’existe aucun registre des conférences avec leur forme juridique, leur financement et les mandats de leurs secrétariats; sur 9 conférences examinées, un répertoire des liens d’intérêts ou des mandats externes du secrétariat a été trouvé pour 0, recherché sans succès pour 8, non vérifié pour 1. Le Recueil systématique intercantonal recense 215 conventions, sans garantie d’exhaustivité; pour 211 d’entre elles, aucune source n’indique la conférence responsable."
  },
  "6c62ecb74127b02a": {
   "src": "`data/harvest/mandates.json`: Interest ties (Lobbywatch-primary); person-linked influence fields were removed; cited by ledger observations.",
@@ -1461,7 +1461,7 @@
  },
  "6fbdebe17f333b86": {
   "src": "Der Vernehmlassungsabgleich beruht auf exaktem Namen ohne feste Kennung und unterschätzt; er trägt kein Urteil über das Verhalten der Konferenzen.",
-  "fr": "L’appariement des consultations repose sur le nom exact sans identifiant fixe et sous-estime ; il ne porte aucun jugement sur le comportement des conférences."
+  "fr": "L’appariement des consultations repose sur le nom exact sans identifiant fixe et sous-estime; il ne porte aucun jugement sur le comportement des conférences."
  },
  "701c3f94bdcee1fb": {
   "src": "[Datenschutzbeauftragte des Kantons Basel-Stadt](https://www.bs.ch/datenschutzbeauftragte)",
@@ -1501,7 +1501,7 @@
  },
  "718d6cae51f4e406": {
   "src": "The legal ground is read from free text by pattern (article citation in German, French or Italian): a justification that names a ground without an article, or in other words, counts as 'not stated', and so does an empty justification (counted separately). The share is a lower bound of stated grounds.",
-  "fr": "Le motif légal est lu dans le texte libre par motif (citation d'article en allemand, français ou italien) : une justification qui nomme un motif sans article, ou en d'autres termes, compte comme 'not stated', de même qu'une justification vide (comptée séparément). La part est une borne inférieure des motifs indiqués."
+  "fr": "Le motif légal est lu dans le texte libre par motif (citation d’article en allemand, français ou italien): une justification qui nomme un motif sans article, ou en d’autres termes, compte comme «not stated», de même qu’une justification vide (comptée séparément). La part est une borne inférieure des motifs indiqués."
  },
  "71a97ecfd221a8d5": {
   "src": "How concentrated are suppliers per awarding unit, how much direct-award value goes to a unit's top supplier, and how often does a unit award directly to the same supplier in two or more years, relative to chance?",
@@ -1529,7 +1529,7 @@
  },
  "72e5e986b0366aa0": {
   "src": "Die vierte Evaluierungsrunde zur Schweiz (Bericht 2016, Addenda 2022 und 2024) betrifft die Korruptionsprävention bei Parlamentsmitgliedern; ob und wie sie Regeln zu Geschenken und gesponserten Reisen empfiehlt, wurde nicht gegen den Wortlaut geprüft (nicht verifiziert). Kontext.",
-  "fr": "Le quatrième cycle d’évaluation de la Suisse (rapport de 2016, addendas de 2022 et de 2024) porte sur la prévention de la corruption chez les parlementaires ; la question de savoir si, et comment, il recommande des règles sur les cadeaux et les voyages sponsorisés n’a pas été vérifiée sur le texte (non vérifié). Contexte."
+  "fr": "Le quatrième cycle d’évaluation de la Suisse (rapport de 2016, addendas de 2022 et de 2024) porte sur la prévention de la corruption chez les parlementaires; la question de savoir si, et comment, il recommande des règles sur les cadeaux et les voyages sponsorisés n’a pas été vérifiée sur le texte (non vérifié). Contexte."
  },
  "73f23699a7aad1d7": {
   "src": "Value shares are dominated by a few large contracts; count and value shares are both given.",
@@ -1537,7 +1537,7 @@
  },
  "74295563a35e8367": {
   "src": "`data/measures/gap_intercantonal_level.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
-  "fr": "`data/measures/gap_intercantonal_level.json` : enveloppe de mesure (schéma measure/*@1) : validée, nomme l’affirmation qu’elle teste, comporte des réserves et la commande de reproduction."
+  "fr": "`data/measures/gap_intercantonal_level.json`: enveloppe de mesure (schéma measure/*@1): validée, nomme l’affirmation qu’elle teste, comporte des réserves et la commande de reproduction."
  },
  "743bec623d4dee71": {
   "src": "angenommen",
@@ -1577,11 +1577,11 @@
  },
  "785186c4d588b56c": {
   "src": "`data/measures/intercantonal_consultations.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Conferences and cantons only; no person named.",
-  "fr": "`data/measures/intercantonal_consultations.json` : enveloppe de mesure (schéma measure/*@1) : validée, nomme l’affirmation qu’elle teste, comporte des réserves et la commande de reproduction. Conférences et cantons uniquement ; aucune personne n’est nommée."
+  "fr": "`data/measures/intercantonal_consultations.json`: enveloppe de mesure (schéma measure/*@1): validée, nomme l’affirmation qu’elle teste, comporte des réserves et la commande de reproduction. Conférences et cantons uniquement; aucune personne n’est nommée."
  },
  "78dde943dec2e5a7": {
   "src": "Der Anteil kurzer Fristen wird je nach Regelzeitraum getrennt ausgewiesen, weil das Minimum sich geändert hat: bis 31. März 2016 drei Monate, seither drei Monate plus gesetzliche Verlängerungen. Er ist eine Ausgangslage für Fristenfragen, kein Urteil über einzelne Verfahren; eine Verkürzung ist bei Dringlichkeit zulässig. Vernehmlassungen vor dem 1. September 2005 (430) werden nicht beurteilt.",
-  "fr": "La part des délais courts est indiquée séparément pour chaque période de règle, car le minimum a changé : jusqu’au 31 mars 2016, trois mois ; depuis, trois mois plus les prolongations légales. Elle donne un point de départ pour les questions de délais et ne juge aucune procédure ; un raccourcissement est admis en cas d’urgence. Les consultations d’avant le 1er septembre 2005 (430) ne sont pas évaluées."
+  "fr": "La part des délais courts est indiquée séparément pour chaque période de règle, car le minimum a changé: jusqu’au 31 mars 2016, trois mois; depuis, trois mois plus les prolongations légales. Elle donne un point de départ pour les questions de délais et ne juge aucune procédure; un raccourcissement est admis en cas d’urgence. Les consultations d’avant le 1er septembre 2005 (430) ne sont pas évaluées."
  },
  "790b3cefb827af64": {
   "src": "Wichtigste Befunde:",
@@ -1617,7 +1617,7 @@
  },
  "7acbf0eb01c4e611": {
   "src": "Why: The project promises that natural persons and sole traders are never published. A test that guesses whether a name looks like a person lets some through; a rule that asks for a positive marker does not.",
-  "fr": "Pourquoi : le projet promet que les personnes physiques et les entreprises individuelles ne sont jamais publiées. Un test qui devine si un nom ressemble à une personne en laisse passer certaines ; une règle qui exige une marque positive, non."
+  "fr": "Pourquoi: le projet promet que les personnes physiques et les entreprises individuelles ne sont jamais publiées. Un test qui devine si un nom ressemble à une personne en laisse passer certaines; une règle qui exige une marque positive, non."
  },
  "7af3a7889d77ca8e": {
   "src": "Wortlaut gelesen.",
@@ -1657,11 +1657,11 @@
  },
  "7d5a6c697c76bc6c": {
   "src": "Bei 944 von 30’624 Verträgen (3,1 %, Vertragswert CHF 224’100’817) ist der Lieferantenname nicht veröffentlicht, weil der Lieferant eine natürliche Person oder nicht als juristische Person erkennbar ist. Diese Verträge zählen in den Anteilen nach Anzahl und Wert mit, fehlen aber im Namensabgleich (85 von 7’569 Lieferanten mit veröffentlichtem Namen); der Abgleich erfasst nur Lieferanten mit veröffentlichtem Namen.",
-  "fr": "Pour 944 contrats sur 30’624 (3,1 %, valeur contractuelle de CHF 224’100’817), le nom du fournisseur n’est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent dans les parts par nombre et par valeur, mais manquent dans le rapprochement des noms (85 fournisseurs sur 7’569 dont le nom est publié) ; le rapprochement ne porte que sur les fournisseurs dont le nom est publié."
+  "fr": "Pour 944 contrats sur 30’624 (3,1 %, valeur contractuelle de CHF 224’100’817), le nom du fournisseur n’est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent dans les parts par nombre et par valeur, mais manquent dans le rapprochement des noms (85 fournisseurs sur 7’569 dont le nom est publié); le rapprochement ne porte que sur les fournisseurs dont le nom est publié."
  },
  "7de0ce862985119d": {
   "src": "Vernehmlassungen mit Eröffnung vom 1. September 2005 bis 31. März 2016: Anteil mit Frist unter drei Monaten (VlG Art. 7 Abs. 2)",
-  "fr": "Consultations ouvertes du 1er septembre 2005 au 31 mars 2016 : part des délais inférieurs à trois mois (LCo art. 7 al. 2)"
+  "fr": "Consultations ouvertes du 1er septembre 2005 au 31 mars 2016: part des délais inférieurs à trois mois (LCo art. 7 al. 2)"
  },
  "7def83ce391546b9": {
   "src": "Nicht verifiziert: Abwesenheit einer Norm wurde nicht systematisch in allen Erlassen geprüft.",
@@ -1697,11 +1697,11 @@
  },
  "8051b8207ddafa23": {
   "src": "The share counts a procedure type among published notices. Direct awards are lawful on listed grounds (IVöB Art. 21) and below the thresholds, and the notice does not say which threshold applied, so a high share cannot be told apart from lawful use. The comparison with the federal list shows whether the cantonal and municipal level sits above or below it; it does not show that any award was avoidable. The audit finding concerns individual contracts, which a share does not reach.",
-  "fr": "La part compte un type de procédure parmi les avis publiés. Les adjudications de gré à gré sont licites pour les motifs énumérés (AIMP art. 21) et en dessous des seuils, et l'avis n'indique pas quel seuil s'appliquait ; une part élevée ne se distingue donc pas d'un usage licite. La comparaison avec la liste fédérale montre si le niveau cantonal et communal se situe au-dessus ou en dessous de celle-ci ; elle ne montre pas qu'une adjudication était évitable. La constatation de contrôle porte sur des contrats individuels, que cette part n'atteint pas."
+  "fr": "La part compte un type de procédure parmi les avis publiés. Les adjudications de gré à gré sont licites pour les motifs énumérés (AIMP art. 21) et en dessous des seuils, et l’avis n’indique pas quel seuil s’appliquait; une part élevée ne se distingue donc pas d’un usage licite. La comparaison avec la liste fédérale montre si le niveau cantonal et communal se situe au-dessus ou en dessous de celle-ci; elle ne montre pas qu’une adjudication était évitable. La constatation de contrôle porte sur des contrats individuels, que cette part n’atteint pas."
  },
  "80aad6101e9eba68": {
   "src": "Von 2005 bis März 2016 ist die Verlängerung über Ferien nicht beziffert; geprüft wird nur die Dauer von drei Monaten.",
-  "fr": "De 2005 à mars 2016, la prolongation pour les vacances n’est pas chiffrée ; seule la durée de trois mois est vérifiée."
+  "fr": "De 2005 à mars 2016, la prolongation pour les vacances n’est pas chiffrée; seule la durée de trois mois est vérifiée."
  },
  "80e5687996eca8b2": {
   "src": "GRECO (Europarat)",
@@ -1737,11 +1737,11 @@
  },
  "8388745aae6581c6": {
   "src": "A project is listed by its newest publication; a project whose award was followed by a later publication (correction, abandonment) is not counted as an award.",
-  "fr": "Un projet est répertorié selon sa publication la plus récente ; un projet dont l'adjudication a été suivie d'une publication ultérieure (rectification, interruption) n'est pas compté comme adjudication."
+  "fr": "Un projet est répertorié selon sa publication la plus récente; un projet dont l’adjudication a été suivie d’une publication ultérieure (rectification, interruption) n’est pas compté comme adjudication."
  },
  "83e62c94d75b396f": {
   "src": "Einladungsverfahren ab CHF 150’000; freihändig darunter (Lieferungen, Dienstleistungen)",
-  "fr": "Procédure sur invitation dès CHF 150’000 ; gré à gré en dessous (fournitures, services)"
+  "fr": "Procédure sur invitation dès CHF 150’000; gré à gré en dessous (fournitures, services)"
  },
  "84561a3adc4e004b": {
   "src": "Kapitalbeteiligungen von Ratsmitgliedern",
@@ -1749,7 +1749,7 @@
  },
  "84a45014f38ac085": {
   "src": "54 units with >= 20 contracts that carry a published supplier name; 56 units reach that number when contracts without a supplier name are counted too, which is the base of the direct-award measure",
-  "fr": "54 unités comptant au moins 20 contrats dont le nom du fournisseur est publié ; 56 unités atteignent ce nombre si l’on compte aussi les contrats sans nom de fournisseur, ce qui est la base de la mesure des adjudications de gré à gré"
+  "fr": "54 unités comptant au moins 20 contrats dont le nom du fournisseur est publié; 56 unités atteignent ce nombre si l’on compte aussi les contrats sans nom de fournisseur, ce qui est la base de la mesure des adjudications de gré à gré"
  },
  "85301bed302f72fd": {
   "src": "Vernehmlassungen seit dem 1. April 2016 mit Frist unter dem Minimum",
@@ -1771,9 +1771,9 @@
   "src": "Kanton",
   "fr": "Canton"
  },
- "86372038a6dbacdb": {
-  "src": "`data/harvest/finance_disclosures.json`: EFK political-finance register; natural-person donors are already pseudonymised in the file; cited by ledger observations.",
-  "fr": "`data/harvest/finance_disclosures.json`: registre du financement politique du CDF; les donateurs personnes physiques y sont déjà pseudonymisés; cité par des observations du registre."
+ "cb301e129a3023d0": {
+  "src": "`data/harvest/finance_disclosures.json`: EFK political-finance register; natural-person donors appear under a pseudonym this project derives from the name (not anonymous: the EFK publishes the names); cited by ledger observations.",
+  "fr": "`data/harvest/finance_disclosures.json`: registre du financement politique du CDF; les donateurs personnes physiques figurent sous un pseudonyme que ce projet dérive du nom (pas anonyme: le CDF publie les noms); cité par des observations du registre."
  },
  "864a26e38c6d1f29": {
   "src": "[Beauftragte Person für Öffentlichkeit und Datenschutz Schwyz/Obwalden/Nidwalden](https://www.kdsb.ch)",
@@ -1841,7 +1841,7 @@
  },
  "8a4f7350dcc31696": {
   "src": "Die Verlängerungen seit 2016 werden nur gezählt, wenn die Frist die genannte Zeit vollständig umfasst; der Anteil unter dem Minimum ist eher unterschätzt.",
-  "fr": "Les prolongations depuis 2016 ne sont comptées que si le délai couvre entièrement la période citée ; la part inférieure au minimum est plutôt sous-estimée."
+  "fr": "Les prolongations depuis 2016 ne sont comptées que si le délai couvre entièrement la période citée; la part inférieure au minimum est plutôt sous-estimée."
  },
  "8a6ce2c1e1f8b6c2": {
   "src": "Why: The project's rule on private individuals and the change to the building-pass register already withheld private holders in the current pass data; the derived files re-published them. The 3 e-mail \"hosts\" also counted as outside organisations, so the share of groups with an outside-run secretariat moves from 84.2% to 82.0% (139 groups) and the host count from 105 to 102.",
@@ -1869,7 +1869,7 @@
  },
  "8bf12a67a3e237aa": {
   "src": "Die Kurztabelle wird aus der JSON-Datei erzeugt. Links zu den Gesetzestexten, Nummern, Gebühren und Fristen stehen in [`kantone.md`](kantone.md) und in der JSON-Datei. «nicht geprüft» heisst: nicht verifiziert.",
-  "fr": "Le tableau court est généré à partir du fichier JSON. Les liens vers les textes de loi, les numéros, les émoluments et les délais figurent dans [`kantone.md`](kantone.md) et dans le fichier JSON. « Non vérifié » signifie : non vérifié."
+  "fr": "Le tableau court est généré à partir du fichier JSON. Les liens vers les textes de loi, les numéros, les émoluments et les délais figurent dans [`kantone.md`](kantone.md) et dans le fichier JSON. «Non vérifié» signifie: non vérifié."
  },
  "8c20ec97c680caff": {
   "src": "Das Projekt behauptet nicht, dass Seitenwechsel häufig oder problematisch sind; es zeigt, dass sie nicht gemessen werden können.",
@@ -1925,7 +1925,7 @@
  },
  "8ecd0541f6e5e16f": {
   "src": "Observed unit-supplier pairs with direct awards in two or more years (1654) are 1.03x the all-federal shuffle mean (1606.1) and below the department-level shuffle mean (2065.9), which keeps each unit's direct-award count and the supplier popularity in its department. 8 of 200 all-federal and 200 of 200 department-level simulations reach or exceed the observed count. Repetition is what chance plus domain specialisation produce; it does not exceed that, so it cannot by itself show a relationship beyond ordinary continuity.",
-  "fr": "Les paires unité-fournisseur observées avec des adjudications de gré à gré sur au moins deux années (1654) représentent 1,03 fois la moyenne du brassage à l’échelle fédérale (1606,1) et se situent sous la moyenne du brassage au niveau des départements (2065,9), qui conserve pour chaque unité le nombre d’adjudications de gré à gré et la popularité des fournisseurs dans le département. 8 simulations sur 200 à l’échelle fédérale et 200 sur 200 au niveau des départements atteignent ou dépassent le nombre observé. La répétition correspond à ce que produisent le hasard et la spécialisation par domaine ; elle ne va pas au-delà et ne peut donc, à elle seule, prouver une relation allant au-delà de la continuité ordinaire."
+  "fr": "Les paires unité-fournisseur observées avec des adjudications de gré à gré sur au moins deux années (1654) représentent 1,03 fois la moyenne du brassage à l’échelle fédérale (1606,1) et se situent sous la moyenne du brassage au niveau des départements (2065,9), qui conserve pour chaque unité le nombre d’adjudications de gré à gré et la popularité des fournisseurs dans le département. 8 simulations sur 200 à l’échelle fédérale et 200 sur 200 au niveau des départements atteignent ou dépassent le nombre observé. La répétition correspond à ce que produisent le hasard et la spécialisation par domaine; elle ne va pas au-delà et ne peut donc, à elle seule, prouver une relation allant au-delà de la continuité ordinaire."
  },
  "8f36cbbeb60681b9": {
   "src": "Einsicht grundsätzlich kostenlos; bei erheblichem Aufwand angemessene Verfahrensgebühr, Kostenvorschuss möglich, vorgängige Information.",
@@ -2017,7 +2017,7 @@
  },
  "95f1e6f4c6cc02e4": {
   "src": "Why: A private person as procuring party, or a contact person in the label, is neither a legal person nor a public body; the project publishes neither.",
-  "fr": "Pourquoi: un particulier comme adjudicateur ou une personne de contact dans le libellé n'est ni une personne morale ni un organisme public; le projet ne publie ni l'un ni l'autre."
+  "fr": "Pourquoi: un particulier comme adjudicateur ou une personne de contact dans le libellé n’est ni une personne morale ni un organisme public; le projet ne publie ni l’un ni l’autre."
  },
  "95f574f2e077e84b": {
   "src": "What: Per-person influence fields were removed from the published data: the impact, impact rank and lobby influence figures on person-linked records, the influence score per person, and the party loyalty score.",
@@ -2027,13 +2027,13 @@
   "src": "erledigt",
   "fr": "liquidé"
  },
- "96a0ecbf71e5a8a0": {
-  "src": "Names of natural-person donors: only the pseudonym `individual:<12 hex>` the finance register publishes is kept (149 distinct pseudonymous donors, mentioned 467 times across the exported observations).",
-  "fr": "Noms des donateurs personnes physiques: seul est conservé le pseudonyme `individual:<12 hex>` que publie le registre du financement (149 donateurs pseudonymes distincts, mentionnés 467 fois dans les observations exportées)."
+ "91b4a2b6a4b0d75c": {
+  "src": "Names of natural-person donors: replaced by the pseudonym `individual:<12 hex>`, which this project derives from a hash of the name. It keeps the names out of these files but does not make the donors anonymous: the Federal Audit Office publishes the names, and place, date and amount identify each entry there (149 distinct pseudonymous donors, mentioned 467 times across the exported observations).",
+  "fr": "Noms des donateurs personnes physiques: remplacés par le pseudonyme `individual:<12 hex>`, que ce projet forme à partir d’une valeur de hachage du nom. Il tient les noms hors de ces fichiers, mais ne rend pas les donateurs anonymes: le Contrôle fédéral des finances publie les noms, et le lieu, la date et le montant désignent chaque entrée de manière univoque (149 donateurs pseudonymes distincts, mentionnés 467 fois dans les observations exportées)."
  },
  "96ab7db513e40ab7": {
   "src": "Der Fedlex-Datensatz kann auch Anhörungen enthalten, für die das Minimum von drei Monaten nicht gilt; Verlängerungen der Frist während des Verfahrens sind nicht immer erfasst.",
-  "fr": "Le jeu de données de Fedlex peut aussi contenir des auditions, auxquelles le minimum de trois mois ne s’applique pas ; les prolongations de délai en cours de procédure ne sont pas toujours enregistrées."
+  "fr": "Le jeu de données de Fedlex peut aussi contenir des auditions, auxquelles le minimum de trois mois ne s’applique pas; les prolongations de délai en cours de procédure ne sont pas toujours enregistrées."
  },
  "9706ab88d9113d24": {
   "src": "Die Gruppen erhalten, soweit möglich, administrative Arbeitserleichterungen und Sitzungszimmer; kein Budget, keine Offenlegung ihrer Finanzierung.",
@@ -2105,11 +2105,11 @@
  },
  "9b17a19d56b3d341": {
   "src": "Bei exaktem Namen liegt der höchste Anteil einer Konferenz weit unter dem mittleren Anteil der Kantone, und auch die Obergrenze mit Abkürzungsvarianten erreicht ihn nicht. Das Verzeichnis der Eingaben schneidet Namen aber teils ab und kennt die Eingeladenen nicht; die Unterzählung lässt sich mit exaktem Namensabgleich nicht beziffern. Ein Urteil über das Verhalten der Konferenzen trägt das nicht.",
-  "fr": "Avec le nom exact, la part la plus élevée d'une conférence reste bien en dessous de la part moyenne des cantons, et la borne supérieure incluant les variantes abrégées ne l'atteint pas non plus. Or la liste des avis reçus tronque parfois les noms et ignore les destinataires ; la sous-estimation ne peut pas être chiffrée par une comparaison de noms exacts. Cela ne permet aucun jugement sur le comportement des conférences."
+  "fr": "Avec le nom exact, la part la plus élevée d’une conférence reste bien en dessous de la part moyenne des cantons, et la borne supérieure incluant les variantes abrégées ne l’atteint pas non plus. Or la liste des avis reçus tronque parfois les noms et ignore les destinataires; la sous-estimation ne peut pas être chiffrée par une comparaison de noms exacts. Cela ne permet aucun jugement sur le comportement des conférences."
  },
  "9b1b8496151ba9d8": {
   "src": "Direct awards above the thresholds are published; open and selective awards are published with the tender. The mix of what is published differs by canton and over time (IVöB 2019 entered into force canton by canton).",
-  "fr": "Les adjudications de gré à gré au-dessus des seuils sont publiées ; les adjudications en procédure ouverte ou sélective sont publiées avec l'appel d'offres. La composition de ce qui est publié varie selon les cantons et dans le temps (l'AIMP 2019 est entré en vigueur canton par canton)."
+  "fr": "Les adjudications de gré à gré au-dessus des seuils sont publiées; les adjudications en procédure ouverte ou sélective sont publiées avec l’appel d’offres. La composition de ce qui est publié varie selon les cantons et dans le temps (l’AIMP 2019 est entré en vigueur canton par canton)."
  },
  "9b430def4cad9348": {
   "src": "UR Uri",
@@ -2147,9 +2147,9 @@
   "src": "Mit dem \"legislativen Fussabdruck\" das Vertrauen in Verwaltung und Parlament stärken",
   "fr": "Renforcer la confiance dans l’administration et le Parlement grâce à l’«empreinte législative»"
  },
- "9e4107403d20b9e8": {
-  "src": "`data/ledger_public.json.gz`: Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors reduced to the register pseudonym.",
-  "fr": "`data/ledger_public.json.gz`: export public du registre: charges utiles brutes retirées, provenance conservée, liens d’organisations entre sources de niveau approximatif exclus, donateurs personnes physiques réduits au pseudonyme du registre."
+ "3e8ef7a0dfe97f7d": {
+  "src": "`data/ledger_public.json.gz`: Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors shown only by their pseudonym.",
+  "fr": "`data/ledger_public.json.gz`: export public du registre: charges utiles brutes retirées, provenance conservée, liens d’organisations entre sources de niveau approximatif exclus, donateurs personnes physiques indiqués seulement par leur pseudonyme."
  },
  "9e546b96cadb0a6c": {
   "src": "Date: 2026-12-02",
@@ -2161,7 +2161,7 @@
  },
  "9edb757b2a4d6bfc": {
   "src": "Values are as published, VAT treatment differs between notices, lot notices count per lot, and some notices carry no value.",
-  "fr": "Les valeurs sont celles publiées, le traitement de la TVA diffère selon les avis, les avis par lots comptent par lot, et certains avis n'indiquent aucune valeur."
+  "fr": "Les valeurs sont celles publiées, le traitement de la TVA diffère selon les avis, les avis par lots comptent par lot, et certains avis n’indiquent aucune valeur."
  },
  "a0b08d5c1c367c17": {
   "src": "Pro Kanton: Gesetz, Nummer, Textlink, Geltung für Gemeinden, Gebühren, Antwortfrist, Eskalationsstelle. Jedes Feld mit Quelle und Prüfstatus.",
@@ -2173,7 +2173,7 @@
  },
  "a15194d4a30b6aa7": {
   "src": "`simap_direct_awards` (measure/simap_direct_awards@1): sources simap, bkb_procurement; 1 claim(s) tested.",
-  "fr": "`simap_direct_awards` (measure/simap_direct_awards@1) : sources simap, bkb_procurement ; 1 affirmation(s) testée(s)."
+  "fr": "`simap_direct_awards` (measure/simap_direct_awards@1): sources simap, bkb_procurement; 1 affirmation(s) testée(s)."
  },
  "a1a2438bd9f90420": {
   "src": "Angegebene Interessenbindungen je Ratsmitglied, Bundesparlament",
@@ -2245,7 +2245,7 @@
  },
  "a7477e49f5c0aaf3": {
   "src": "What: Kept supplier names in the federal procurement file sometimes named a natural person as a contact after the company (\"<company> c/o <person>\" or \"<company> - <person>\"). Names are now cut at such contact phrases, and a trailing segment that names a person is dropped. No kept supplier name contains a contact person any more.",
-  "fr": "Quoi: des noms de fournisseurs conservés dans le fichier des marchés fédéraux nommaient parfois une personne physique comme contact après l'entreprise («<entreprise> c/o <personne>» ou «<entreprise> - <personne>»). Les noms sont désormais coupés à ces mentions de contact, et un segment final qui nomme une personne est supprimé. Aucun nom de fournisseur conservé ne contient plus de personne de contact."
+  "fr": "Quoi: des noms de fournisseurs conservés dans le fichier des marchés fédéraux nommaient parfois une personne physique comme contact après l’entreprise («<entreprise> c/o <personne>» ou «<entreprise> - <personne>»). Les noms sont désormais coupés à ces mentions de contact, et un segment final qui nomme une personne est supprimé. Aucun nom de fournisseur conservé ne contient plus de personne de contact."
  },
  "a81235276640048b": {
   "src": "Dasselbe, Landrat Basel-Landschaft",
@@ -2265,7 +2265,7 @@
  },
  "a8ad23038e3a0024": {
   "src": "What: Removed the list of the 15 members of parliament with the most parliamentary-group seats, sorted by count, from the group findings, and an empty list of the same kind from the disclosure findings, together with the code that produced them. The publication rule against per-person figures now also catches such lists and scores on pairs of named persons.",
-  "fr": "Quoi: la liste des 15 parlementaires ayant le plus de sièges dans des groupes parlementaires, triée par nombre, a été retirée des constats sur les groupes, de même qu'une liste vide du même type dans les constats sur les déclarations, avec le code qui les produisait. La règle de publication contre les chiffres par personne saisit désormais aussi de telles listes et des valeurs portant sur des paires de personnes nommées."
+  "fr": "Quoi: la liste des 15 parlementaires ayant le plus de sièges dans des groupes parlementaires, triée par nombre, a été retirée des constats sur les groupes, de même qu’une liste vide du même type dans les constats sur les déclarations, avec le code qui les produisait. La règle de publication contre les chiffres par personne saisit désormais aussi de telles listes et des valeurs portant sur des paires de personnes nommées."
  },
  "a92e9ad6794ffdfe": {
   "src": "General limits:",
@@ -2301,11 +2301,11 @@
  },
  "aa99d04c25995925": {
   "src": "Wie oft ist die Vernehmlassungsfrist kürzer als das Minimum, das bei der Eröffnung der Vernehmlassung galt?",
-  "fr": "À quelle fréquence le délai de consultation est-il plus court que le minimum en vigueur à l’ouverture de la consultation ?"
+  "fr": "À quelle fréquence le délai de consultation est-il plus court que le minimum en vigueur à l’ouverture de la consultation?"
  },
  "ab4a119cf9926cad": {
   "src": "Stichprobe: 73 geparste von 150 untersuchten Berichten; Berichte ohne Verzeichnis der Eingaben fehlen.",
-  "fr": "Échantillon : 73 rapports analysés sur 150 examinés ; les rapports sans liste des avis reçus manquent."
+  "fr": "Échantillon: 73 rapports analysés sur 150 examinés; les rapports sans liste des avis reçus manquent."
  },
  "ab563146d31e33ff": {
   "src": "Gebühren",
@@ -2357,7 +2357,7 @@
  },
  "ae27bceaba095b4e": {
   "src": "Erzeugt aus der Datei `oeffentlichkeitsprinzip.json`. Stand: 2026-12-01. «nicht geprüft» heisst: nicht verifiziert oder im Gesetzestext nicht geregelt; es wurde nichts geraten. Jedes Feld mit Quelle und Prüfstatus steht in der JSON-Datei. Das Kit ist keine Rechtsberatung; vor einem Gesuch den aktuellen Text im verlinkten Erlass prüfen.",
-  "fr": "Généré à partir du fichier `oeffentlichkeitsprinzip.json`. État : 2026-12-01. « Non vérifié » signifie : non vérifié ou non réglé dans le texte de loi ; rien n’a été deviné. Chaque champ avec source et état de vérification figure dans le fichier JSON. Le kit n’est pas un conseil juridique ; avant une demande, vérifier le texte actuel dans l’acte lié."
+  "fr": "Généré à partir du fichier `oeffentlichkeitsprinzip.json`. État: 2026-12-01. «Non vérifié» signifie: non vérifié ou non réglé dans le texte de loi; rien n’a été deviné. Chaque champ avec source et état de vérification figure dans le fichier JSON. Le kit n’est pas un conseil juridique; avant une demande, vérifier le texte actuel dans l’acte lié."
  },
  "ae75c509debe27f9": {
   "src": "`data/measures/gap_procurement_below_threshold_ocds.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
@@ -2397,7 +2397,7 @@
  },
  "b126a58f3edefa29": {
   "src": "Register der interkantonalen Konferenzen und Konkordate (Rechtsform, Sitz, Mitglieder, Sekretariatsträger als Organisation, Jahresrechnung), geführt vom Interkantonalen Publikationsorgan oder der KdK, mit Pflichtverzeichnis der externen Mandate des Sekretariats; Geltung eines Öffentlichkeitsgesetzes für die Konferenzen, entweder durch Konkordatsklausel oder durch das Gesetz des Sitzkantons.",
-  "fr": "Registre des conférences intercantonales et des concordats (forme juridique, siège, membres, organisation porteuse du secrétariat, comptes annuels), tenu par l’organe de publication intercantonal ou la CdC, avec un répertoire obligatoire des mandats externes du secrétariat ; application d’une loi sur la transparence aux conférences, par une clause concordataire ou par la loi du canton siège."
+  "fr": "Registre des conférences intercantonales et des concordats (forme juridique, siège, membres, organisation porteuse du secrétariat, comptes annuels), tenu par l’organe de publication intercantonal ou la CdC, avec un répertoire obligatoire des mandats externes du secrétariat; application d’une loi sur la transparence aux conférences, par une clause concordataire ou par la loi du canton siège."
  },
  "b140000abe6ca20d": {
   "src": "Das Register zeigt, ob ein Mandat bezahlt ist, nicht wie viel; wie stark finanzielle Bindungen ins Gewicht fallen, ist daraus nicht ablesbar.",
@@ -2445,7 +2445,7 @@
  },
  "b66f4f8c8d333e39": {
   "src": "Wortlaut beider Fassungen auf Fedlex gelesen (Fassung 2005: Abs. 2 und 3; Fassung 2016: Abs. 3 und 4, AS 2016 925).",
-  "fr": "Texte des deux versions lu sur Fedlex (version de 2005 : al. 2 et 3 ; version de 2016 : al. 3 et 4, RO 2016 925)."
+  "fr": "Texte des deux versions lu sur Fedlex (version de 2005: al. 2 et 3; version de 2016: al. 3 et 4, RO 2016 925)."
  },
  "b6c1d18a3d695b64": {
   "src": "Für besonderen Aufwand kann eine Gebühr erhoben werden.",
@@ -2469,11 +2469,11 @@
  },
  "b7cd5d447644ff69": {
   "src": "`data/measures/*.json`: 21 measurement envelopes. Each states its question, method, coverage, base rate, the claim it tests, caveats and the command that reproduces it.",
-  "fr": "`data/measures/*.json` : 21 fichiers de mesure. Chacun indique sa question, sa méthode, sa couverture, son taux de référence, l’affirmation qu’il teste, ses réserves et la commande qui le reproduit."
+  "fr": "`data/measures/*.json`: 21 fichiers de mesure. Chacun indique sa question, sa méthode, sa couverture, son taux de référence, l’affirmation qu’il teste, ses réserves et la commande qui le reproduit."
  },
  "b7e25fccdcd5856f": {
   "src": "**Der Schluss, den die Zahl bricht:** «Ein hoher Anteil freihändiger Vergaben in einer Einheit zeigt, dass der Wettbewerb umgangen wird.» Diese Behauptung prüft die Messung «Freihändige Vergaben» (Messdatei `procurement_direct_awards.json` im Release, Abschnitt «Geprüfte Aussage»); ihr Ergebnis ist «offen». Der Schritt vom Verfahrensnamen zum Motiv gilt nicht: Die Zahl zeigt, wie oft ohne Wettbewerb vergeben wird, nicht warum. Das Verzeichnis der zurückgezogenen Aussagen (Korrekturverzeichnis) führt nur Aussagen, die dieses Projekt selbst veröffentlicht und zurückgezogen hat; diese gehört nicht dazu.",
-  "fr": "**La conclusion que ce chiffre met en échec :** « Une part élevée d’adjudications de gré à gré dans une unité montre que la concurrence est contournée. » Cette affirmation est testée par la mesure « Adjudications de gré à gré » (fichier de mesure `procurement_direct_awards.json` dans la publication, section « Affirmation testée ») ; son résultat est « indéterminée ». Le passage du nom de la procédure au motif n’est pas valable : le chiffre montre à quelle fréquence on adjuge sans concurrence, pas pourquoi. Le journal des corrections (affirmations retirées) ne recense que les affirmations que ce projet a lui-même publiées puis retirées ; celle-ci n’en fait pas partie."
+  "fr": "**La conclusion que ce chiffre met en échec:** «Une part élevée d’adjudications de gré à gré dans une unité montre que la concurrence est contournée.» Cette affirmation est testée par la mesure «Adjudications de gré à gré» (fichier de mesure `procurement_direct_awards.json` dans la publication, section «Affirmation testée»); son résultat est «indéterminée». Le passage du nom de la procédure au motif n’est pas valable: le chiffre montre à quelle fréquence on adjuge sans concurrence, pas pourquoi. Le journal des corrections (affirmations retirées) ne recense que les affirmations que ce projet a lui-même publiées puis retirées; celle-ci n’en fait pas partie."
  },
  "b84a1048bce2e82a": {
   "src": "Contract category and treaty status are not in the data, so each threshold applies to an unknown subset of the contracts in its window.",
@@ -2505,7 +2505,7 @@
  },
  "babc271ca03ba7a7": {
   "src": "`data/measures/intercantonal_publication.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Conferences and cantons only; no person named.",
-  "fr": "`data/measures/intercantonal_publication.json` : enveloppe de mesure (schéma measure/*@1) : validée, nomme l’affirmation qu’elle teste, comporte des réserves et la commande de reproduction. Conférences et cantons uniquement ; aucune personne n’est nommée."
+  "fr": "`data/measures/intercantonal_publication.json`: enveloppe de mesure (schéma measure/*@1): validée, nomme l’affirmation qu’elle teste, comporte des réserves et la commande de reproduction. Conférences et cantons uniquement; aucune personne n’est nommée."
  },
  "badc69df3437376d": {
   "src": "Share of contracts with procedure 'Freihändiges Verfahren', by count and by CHF value, per unit and department; units with >= 20 contracts form the base-rate distribution (quantiles, IQR, percentile rank, Tukey fence). Deterministic, no randomness.",
@@ -2557,7 +2557,7 @@
  },
  "bf76f93a2c6f86ec": {
   "src": "Die Fristzahlen gelten je Regelzeitraum (Eröffnungsdatum); für die Zeit vor dem 1. September 2005 wird kein Minimum unterstellt. Seit 2016 werden die gesetzlichen Verlängerungen nur gezählt, wenn die Frist die genannte Zeit vollständig umfasst; das Ergebnis ist eher unterschätzt.",
-  "fr": "Les chiffres sur les délais valent pour chaque période de règle (date d’ouverture) ; pour la période antérieure au 1er septembre 2005, aucun minimum n’est supposé. Depuis 2016, les prolongations légales ne sont comptées que si le délai couvre entièrement la période citée ; le résultat est plutôt sous-estimé."
+  "fr": "Les chiffres sur les délais valent pour chaque période de règle (date d’ouverture); pour la période antérieure au 1er septembre 2005, aucun minimum n’est supposé. Depuis 2016, les prolongations légales ne sont comptées que si le délai couvre entièrement la période citée; le résultat est plutôt sous-estimé."
  },
  "bf803a77520022ba": {
   "src": "Der Wechsel zwischen öffentlichem Amt und Branche ist aus den Registern nicht rekonstruierbar: Das Berufsregister führt nur aktuelle Tätigkeiten (3 Einträge mit Enddatum).",
@@ -2581,7 +2581,7 @@
  },
  "c09968e6115756d1": {
   "src": "Es gibt kein Verzeichnis, wer wann an einem Entwurf beteiligt war oder wen die Verwaltung angehört hat. Sichtbar sind nur die Vernehmlassung (bei den seit dem 1. April 2016 eröffneten Verfahren liegt die Frist bei 11,6 % unter dem damals geltenden Minimum, 113 von 971; bei den von 2005 bis März 2016 eröffneten bei 51,8 % unter drei Monaten) und einzelne Sätze in Botschaften (7,7 % offenbaren externe Mitwirkung). Teilnehmerlisten waren nur in 73 von 150 untersuchten Berichten lesbar.",
-  "fr": "Il n’existe aucun répertoire indiquant qui a participé à quel moment à un projet ni qui l’administration a entendu. Seule la consultation est visible (pour les procédures ouvertes depuis le 1er avril 2016, le délai est inférieur au minimum alors en vigueur dans 11,6 % des cas, soit 113 sur 971 ; pour celles ouvertes de 2005 à mars 2016, inférieur à trois mois dans 51,8 % des cas), ainsi que quelques phrases dans les messages (7,7 % révèlent une participation externe). Les listes de participants n’étaient lisibles que dans 73 des 150 rapports examinés."
+  "fr": "Il n’existe aucun répertoire indiquant qui a participé à quel moment à un projet ni qui l’administration a entendu. Seule la consultation est visible (pour les procédures ouvertes depuis le 1er avril 2016, le délai est inférieur au minimum alors en vigueur dans 11,6 % des cas, soit 113 sur 971; pour celles ouvertes de 2005 à mars 2016, inférieur à trois mois dans 51,8 % des cas), ainsi que quelques phrases dans les messages (7,7 % révèlent une participation externe). Les listes de participants n’étaient lisibles que dans 73 des 150 rapports examinés."
  },
  "c0c64c69669c0504": {
   "src": "Deklarationen, die einer Bundesgremien-Struktur zugeordnet sind",
@@ -2637,7 +2637,7 @@
  },
  "c4a7cf229c7e7ec6": {
   "src": "CC BY-SA 4.0 (current data only; historised data is copyright-protected, not licensed); attribution required, ShareAlike if Lobbywatch is the main source",
-  "fr": "CC BY-SA 4.0 (données actuelles uniquement ; les données historisées sont protégées par le droit d’auteur et non licenciées) ; mention de la source obligatoire, partage dans les mêmes conditions si Lobbywatch est la source principale"
+  "fr": "CC BY-SA 4.0 (données actuelles uniquement; les données historisées sont protégées par le droit d’auteur et non licenciées); mention de la source obligatoire, partage dans les mêmes conditions si Lobbywatch est la source principale"
  },
  "c5d429f4c4396df5": {
   "src": "What: In the simap notice files (platform and archive) the authority label sometimes carried an e-mail address (one named person's work address), a telephone number, a postal box or a street address. They are removed from 159 notices (151 and 8); only the body's name stays. Trailing blanks in 1,000 further labels were trimmed.",
@@ -2657,7 +2657,7 @@
  },
  "c9044a572e463bd1": {
   "src": "Anteil der SODK an den ausgewerteten Vernehmlassungen (exakter Name; höchster Wert der Konferenzen in den heutigen Daten)",
-  "fr": "Part de la CDAS dans les consultations analysées (nom exact ; valeur la plus élevée parmi les conférences dans les données actuelles)"
+  "fr": "Part de la CDAS dans les consultations analysées (nom exact; valeur la plus élevée parmi les conférences dans les données actuelles)"
  },
  "c916fb557922a0d1": {
   "src": "Anteil bezahlt unter diesen Einträgen",
@@ -2685,7 +2685,7 @@
  },
  "cb52f6633397fcba": {
   "src": "Eine kürzere Frist ist bei Dringlichkeit zulässig (VlG Art. 7); das Mass zählt, wie oft das vorkommt, nicht ob ein Einzelfall begründet war.",
-  "fr": "Un délai plus court est admis en cas d’urgence (LCo art. 7) ; la mesure compte la fréquence du cas, pas si un cas isolé était justifié."
+  "fr": "Un délai plus court est admis en cas d’urgence (LCo art. 7); la mesure compte la fréquence du cas, pas si un cas isolé était justifié."
  },
  "cb65d1e7e932f621": {
   "src": "`data/harvest/person_party_history.json`: Parliamentary group history by person number; cited by ledger observations.",
@@ -2801,7 +2801,7 @@
  },
  "d6eb1ea0ca8bf430": {
   "src": "What: In the simap notice files (platform and archive), some procuring-party labels were only a natural person (a private individual tendering a contract, given as a name or as initials) or ended with a contact person. Such labels are now withheld (30 notices on the platform file, 62 in the archive), and contact-person endings are cut from 22 further labels.",
-  "fr": "Quoi: dans les fichiers d'avis simap (plateforme et archives), certains libellés d'adjudicateur ne contenaient qu'une personne physique (un particulier qui met un marché en soumission, avec son nom ou ses initiales) ou se terminaient par une personne de contact. Ces libellés ne sont désormais plus publiés (30 avis dans le fichier de la plateforme, 62 dans les archives), et la personne de contact finale est coupée dans 22 autres libellés."
+  "fr": "Quoi: dans les fichiers d’avis simap (plateforme et archives), certains libellés d’adjudicateur ne contenaient qu’une personne physique (un particulier qui met un marché en soumission, avec son nom ou ses initiales) ou se terminaient par une personne de contact. Ces libellés ne sont désormais plus publiés (30 avis dans le fichier de la plateforme, 62 dans les archives), et la personne de contact finale est coupée dans 22 autres libellés."
  },
  "d7433c7992d8466d": {
   "src": "Unternehmen, die das Sekretariat einer parlamentarischen Gruppe führen",
@@ -2817,7 +2817,7 @@
  },
  "d8aa45b379b939ce": {
   "src": "Seiten hinter Anmeldung oder mit HTTP 403 (etwa edk.ch) wurden nicht gelesen.",
-  "fr": "Les pages derrière une connexion ou avec HTTP 403 (par exemple edk.ch) n'ont pas été lues."
+  "fr": "Les pages derrière une connexion ou avec HTTP 403 (par exemple edk.ch) n’ont pas été lues."
  },
  "d900f9d43ff7efba": {
   "src": "What: Published data named private individuals. The building-pass history listed 613 distinct pass holders (963 holder entries across 757 pairs of sponsoring member and employer that appear in at least three captured versions of the register, plus 91 in a top-40 excerpt). The access-history findings repeated 47 of them (30 pairs), the group findings 25, the procurement findings 12, and the watch digest carried 79 pass-holder rows. The register of parliamentary groups gave the name of the secretariat contact for 139 groups and an e-mail address for 137, and in 3 groups a personal e-mail address had been recorded as the hosting organisation. Holder and contact names and the personal part of e-mail addresses are removed; only counts of holders, the sponsoring member, the employer or hosting organisation and the e-mail domain remain.",
@@ -2831,9 +2831,9 @@
   "src": "1 Mandat(e) in Betrieben des Bundes, keines in Präsidium oder Geschäftsführung. Die Rolle 'mitglied' des Registers trennt Verwaltungsrat und Geschäftsleitung nicht; ParlG Art. 14 lit. e erfasst nur geschäftsleitende Organe von Organisationen mit Verwaltungsaufgaben. Weder Bestätigung noch Widerlegung ist daraus ableitbar.",
   "fr": "1 mandat(s) dans des entreprises de la Confédération, aucun à la présidence ou à la direction. Le rôle «mitglied» du registre ne distingue pas le conseil d’administration de la direction; l’art. 14 let. e ParlG ne vise que les organes de direction des organisations chargées de tâches administratives. On ne peut en tirer ni confirmation ni réfutation."
  },
- "d9e84a3bc9e5284a": {
-  "src": "Natural-person donors appear only under the register's own pseudonym.",
-  "fr": "Les donateurs personnes physiques n’apparaissent que sous le pseudonyme du registre lui-même."
+ "e855cf83c82aa48a": {
+  "src": "Natural-person donors appear only under a pseudonym derived from the name; the source publishes the names.",
+  "fr": "Les donateurs personnes physiques n’apparaissent que sous un pseudonyme dérivé du nom; la source publie les noms."
  },
  "d9e8d7e51b699141": {
   "src": "Angemessene Gebühr kann in aufgezählten Fällen erhoben werden; Höhe nach Kostenverordnung.",
@@ -2913,7 +2913,7 @@
  },
  "dfafb2986f99bd5c": {
   "src": "Why: Private individuals are not organisations, and no register states more about them than that they submitted an answer.",
-  "fr": "Pourquoi: les particuliers ne sont pas des organisations, et aucun registre ne consigne à leur sujet davantage que le fait qu'ils ont remis une réponse."
+  "fr": "Pourquoi: les particuliers ne sont pas des organisations, et aucun registre ne consigne à leur sujet davantage que le fait qu’ils ont remis une réponse."
  },
  "dfc8231946f0448b": {
   "src": "`kit/schema/gemeinde_vergaben.schema.json`: Gemeinde-Kit: request templates, cantonal transparency rules with official sources, municipal procurement schema (example uses fake data).",
@@ -2929,7 +2929,7 @@
  },
  "e07fe5f7799fcebf": {
   "src": "`data/measures/simap_direct_awards.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Authorities and cantons only; no person named.",
-  "fr": "`data/measures/simap_direct_awards.json` : enveloppe de mesure (schéma measure/*@1) : validée, nomme l'affirmation qu'elle teste, porte des réserves et la commande de reproduction. Autorités et cantons uniquement ; aucune personne nommée."
+  "fr": "`data/measures/simap_direct_awards.json`: enveloppe de mesure (schéma measure/*@1): validée, nomme l’affirmation qu’elle teste, porte des réserves et la commande de reproduction. Autorités et cantons uniquement; aucune personne nommée."
  },
  "e168db0490050850": {
   "src": "Das Kit ist keine Rechtsberatung. Vor einem Gesuch den aktuellen Gesetzestext über den Link prüfen.",
@@ -2961,7 +2961,7 @@
  },
  "e34ecbf0034009b2": {
   "src": "`data/ledger_public.json.gz`: the observation ledger, public export. 182’665 observations and 89’952 entity observations. Each observation keeps its provenance (source id, document URI, content hash, retrieval time, source record id) and drops the raw source payload.",
-  "fr": "`data/ledger_public.json.gz` : le registre des observations, export public. 182’665 observations et 89’952 observations d’entités. Chaque observation conserve sa provenance (identifiant de source, URI du document, empreinte du contenu, date de récupération, identifiant de l’enregistrement source) et omet les données brutes de la source."
+  "fr": "`data/ledger_public.json.gz`: le registre des observations, export public. 182’665 observations et 89’952 observations d’entités. Chaque observation conserve sa provenance (identifiant de source, URI du document, empreinte du contenu, date de récupération, identifiant de l’enregistrement source) et omet les données brutes de la source."
  },
  "e3a28e22d6fafc6b": {
   "src": "Why it is false: The chamber ratifies the parliamentary group. Retracted after practitioner review. ",
@@ -2973,11 +2973,11 @@
  },
  "e3ee67bd2bc617f1": {
   "src": "Why: The project does not score or rank persons. A low participation share also has reasons no register records (illness, parental leave, council presidency).",
-  "fr": "Pourquoi : le projet n’évalue ni ne classe des personnes. Une faible part de participation a en outre des raisons qu’aucun registre ne consigne (maladie, congé parental, présidence du conseil)."
+  "fr": "Pourquoi: le projet n’évalue ni ne classe des personnes. Une faible part de participation a en outre des raisons qu’aucun registre ne consigne (maladie, congé parental, présidence du conseil)."
  },
  "e3f78ec21172b041": {
   "src": "Für Vernehmlassungen, die zwischen dem 1. September 2005 und dem 31. März 2016 eröffnet wurden, liegt die Frist bei 51,8 % von 1’107 unter drei Monaten; das trägt die Aussage nicht. Für Eröffnungen seit dem 1. April 2016 sind es 11,6 % von 971; Ausnahme ist das nicht, aber seltener. Die Daten enthalten den Grund einer Verkürzung nicht (Dringlichkeit ist zulässig), also lässt sich keine einzelne Verkürzung als unzulässig beurteilen.",
-  "fr": "Pour les consultations ouvertes entre le 1er septembre 2005 et le 31 mars 2016, le délai est inférieur à trois mois dans 51,8 % des 1’107 cas ; cela ne soutient pas l’affirmation. Pour les ouvertures depuis le 1er avril 2016, c’est le cas pour 11,6 % des 971 consultations ; ce n’est pas la règle, mais plus rare. Les données ne contiennent pas le motif d’un raccourcissement (l’urgence est admise) ; aucun raccourcissement isolé ne peut donc être jugé inadmissible."
+  "fr": "Pour les consultations ouvertes entre le 1er septembre 2005 et le 31 mars 2016, le délai est inférieur à trois mois dans 51,8 % des 1’107 cas; cela ne soutient pas l’affirmation. Pour les ouvertures depuis le 1er avril 2016, c’est le cas pour 11,6 % des 971 consultations; ce n’est pas la règle, mais plus rare. Les données ne contiennent pas le motif d’un raccourcissement (l’urgence est admise); aucun raccourcissement isolé ne peut donc être jugé inadmissible."
  },
  "e406943ade03d0a2": {
   "src": "Wer wissen will, wer wann Zugang hatte, findet im amtlichen Bestand nur den aktuellen Zustand; ältere Stände existieren nur, weil sie aus Archiven rekonstruiert wurden (48 lesbare Versionen).",
@@ -3001,7 +3001,7 @@
  },
  "e4cc888e5f60d5b3": {
   "src": "What: The data of the earlier SwissLobby application still held named scores of persons: 60 pairs of members with their voting agreement, 200 pairs with their number of jointly signed items, and authored and co-signed counts for each of 239 members. These are removed, together with the views that ranked persons: the list of members holding the most mandates, the most active members per sector, the closest voting pairs, the most similar members, the named interlock pairs on the front page, the persons with the highest network position and the page on co-signing. Voting agreement is now given per pair of parties, and legislative activity as totals per topic and type. The publication rules now also scan this data and flag pairs of named persons carrying a number.",
-  "fr": "Quoi : les données de l’ancienne application SwissLobby contenaient encore des scores nominatifs de personnes : 60 paires de membres avec leur concordance de vote, 200 paires avec leur nombre d’objets cosignés, et des nombres d’objets déposés et cosignés pour chacun des 239 membres. Ils sont supprimés, de même que les vues qui classaient des personnes : la liste des membres ayant le plus de mandats, les membres les plus actifs par secteur, les paires votant le plus souvent ensemble, les membres les plus semblables, les paires d’imbrications nommées sur la page d’accueil, les personnes ayant la position la plus élevée dans le réseau et la page sur la cosignature. La concordance de vote est désormais donnée par paire de partis, et l’activité législative en totaux par thème et par type. Les règles de publication examinent désormais aussi ces données et signalent les paires de personnes nommées assorties d’un nombre."
+  "fr": "Quoi: les données de l’ancienne application SwissLobby contenaient encore des scores nominatifs de personnes: 60 paires de membres avec leur concordance de vote, 200 paires avec leur nombre d’objets cosignés, et des nombres d’objets déposés et cosignés pour chacun des 239 membres. Ils sont supprimés, de même que les vues qui classaient des personnes: la liste des membres ayant le plus de mandats, les membres les plus actifs par secteur, les paires votant le plus souvent ensemble, les membres les plus semblables, les paires d’imbrications nommées sur la page d’accueil, les personnes ayant la position la plus élevée dans le réseau et la page sur la cosignature. La concordance de vote est désormais donnée par paire de partis, et l’activité législative en totaux par thème et par type. Les règles de publication examinent désormais aussi ces données et signalent les paires de personnes nommées assorties d’un nombre."
  },
  "e53093821f79524b": {
   "src": "Der Weg privater Interessen in den Entwurf wird nachvollziehbar.",
@@ -3057,7 +3057,7 @@
  },
  "e887e95a94021536": {
   "src": "What: The supplier findings named members of parliament next to suppliers (for example as holders of a paid mandate or sponsors of a building pass). The link between a supplier and a register organisation is made by comparing names; no identifier that both registers state is involved. The members are no longer named; only the number of paid mandates and building passes per organisation is shown.",
-  "fr": "Quoi : les constats sur les fournisseurs nommaient des membres du Parlement à côté de fournisseurs (par exemple comme titulaires d’un mandat rémunéré ou parrains d’un badge d’accès). Le lien entre un fournisseur et une organisation d’un registre est établi en comparant des noms ; aucun identifiant énoncé par les deux registres n’intervient. Les membres ne sont plus nommés ; seul le nombre de mandats rémunérés et de badges d’accès par organisation est indiqué."
+  "fr": "Quoi: les constats sur les fournisseurs nommaient des membres du Parlement à côté de fournisseurs (par exemple comme titulaires d’un mandat rémunéré ou parrains d’un badge d’accès). Le lien entre un fournisseur et une organisation d’un registre est établi en comparant des noms; aucun identifiant énoncé par les deux registres n’intervient. Les membres ne sont plus nommés; seul le nombre de mandats rémunérés et de badges d’accès par organisation est indiqué."
  },
  "e8a9ea9a0ed12934": {
   "src": "`data/harvest/person_committee_history.json`: Parliamentary committee history by person number (parlament.ch OData); cited by ledger observations.",
@@ -3077,7 +3077,7 @@
  },
  "e9ee87b07369e0ec": {
   "src": "simap.ch API terms: free read access without account, reuse allowed, data unaltered, with the notice that this is not an official publication",
-  "fr": "Conditions de l'API simap.ch : accès en lecture libre sans compte, réutilisation autorisée, données non modifiées, avec la mention qu'il ne s'agit pas d'une publication officielle"
+  "fr": "Conditions de l’API simap.ch: accès en lecture libre sans compte, réutilisation autorisée, données non modifiées, avec la mention qu’il ne s’agit pas d’une publication officielle"
  },
  "ea2651f307d456a6": {
   "src": "Legislativer Fussabdruck für Entwürfe der Verwaltung",
@@ -3089,7 +3089,7 @@
  },
  "eae8ae4843dac62d": {
   "src": "Nur die geprüften Konferenzen sind erfasst, die übrigen sind nur namentlich genannt; die Interkantonale Rechtssammlung zählt auch zweiseitige Vereinbarungen und sichert ihre Vollständigkeit nicht zu.",
-  "fr": "Seules les conférences examinées sont couvertes, les autres ne sont que nommées ; le Recueil systématique du droit intercantonal compte aussi des conventions bilatérales et ne garantit pas son exhaustivité."
+  "fr": "Seules les conférences examinées sont couvertes, les autres ne sont que nommées; le Recueil systématique du droit intercantonal compte aussi des conventions bilatérales et ne garantit pas son exhaustivité."
  },
  "eafbccffef8d50de": {
   "src": "Material für Medienschaffende und Einwohnerinnen und Einwohner, die ihre eigene Gemeinde prüfen wollen. Leitgedanke: lokale Kontrolle stärken, statt Gemeindedaten zentral zu sammeln. Das Projekt hält keine Gemeindedaten; das Kit liefert Werkzeuge, mit denen man sie selbst beschafft und einordnet.",
@@ -3145,7 +3145,7 @@
  },
  "eef12399ac02930a": {
   "src": "Why: A person named only as a company's contact is a private person, and no register states anything about them that the project could publish.",
-  "fr": "Pourquoi: une personne nommée seulement comme contact d'une entreprise est une personne privée, et aucun registre ne consigne à son sujet quoi que ce soit que le projet pourrait publier."
+  "fr": "Pourquoi: une personne nommée seulement comme contact d’une entreprise est une personne privée, et aucun registre ne consigne à son sujet quoi que ce soit que le projet pourrait publier."
  },
  "ef637385cadb5989": {
   "src": "nicht geprüft",
@@ -3177,7 +3177,7 @@
  },
  "f117a5b888fd2d23": {
   "src": "The register does not record what an advisory seat involves: no time commitment, no fee, no minutes. A seat that means one dinner a year and a seat that means monthly influence over an association's legislative strategy look identical here.",
-  "fr": "Le registre n’indique pas ce qu’implique un siège consultatif : ni charge de travail, ni indemnité, ni procès-verbaux. Un siège qui représente un dîner par an et un siège qui représente une influence mensuelle sur la stratégie législative d’une association y paraissent identiques."
+  "fr": "Le registre n’indique pas ce qu’implique un siège consultatif: ni charge de travail, ni indemnité, ni procès-verbaux. Un siège qui représente un dîner par an et un siège qui représente une influence mensuelle sur la stratégie législative d’une association y paraissent identiques."
  },
  "f157ed01c01a2df9": {
   "src": "Deklarationspflicht für Einkünfte aus ausserparlamentarischen Mandaten nach Einkommensklassen",
@@ -3185,7 +3185,7 @@
  },
  "f2009f566cff9a6c": {
   "src": "Leads and retired layers (exploratory and withdrawn analysis layers; none is published).",
-  "fr": "Pistes et couches d’analyse retirées (couches exploratoires ou abandonnées ; aucune n’est publiée)."
+  "fr": "Pistes et couches d’analyse retirées (couches exploratoires ou abandonnées; aucune n’est publiée)."
  },
  "f3691b4214bd9c17": {
   "src": "Supplier matching is by normalised name only (no company register ids); spelling variants split a supplier, so repeats and concentration are understated.",
@@ -3229,7 +3229,7 @@
  },
  "f529f568bce46498": {
   "src": "Welche Dokumente veröffentlichen die interkantonalen Konferenzen (Statuten, Jahresbericht, Rechnung, Beschlüsse, Protokolle, Vernehmlassungsantworten, Verzeichnis von Interessenbindungen)?",
-  "fr": "Quels documents les conférences intercantonales publient-elles (statuts, rapport annuel, comptes, décisions, procès-verbaux, réponses aux consultations, registre des liens d'intérêts) ?"
+  "fr": "Quels documents les conférences intercantonales publient-elles (statuts, rapport annuel, comptes, décisions, procès-verbaux, réponses aux consultations, registre des liens d’intérêts)?"
  },
  "f53a6a657451fb15": {
   "src": "Konferenzen mit gefundenem Verzeichnis von Interessenbindungen oder Mandaten",
@@ -3241,7 +3241,7 @@
  },
  "f62cd502e8fe261f": {
   "src": "`intercantonal_publication` (measure/intercantonal_publication@1): sources fedlex, intercantonal_conferences; 1 claim(s) tested.",
-  "fr": "`intercantonal_publication` (measure/intercantonal_publication@1) : sources fedlex, intercantonal_conferences ; 1 affirmation(s) testée(s)."
+  "fr": "`intercantonal_publication` (measure/intercantonal_publication@1): sources fedlex, intercantonal_conferences; 1 affirmation(s) testée(s)."
  },
  "f6452e27344b61a9": {
   "src": "Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.",
@@ -3293,7 +3293,7 @@
  },
  "f9ac5609e7c558a0": {
   "src": "What: The text-reuse file is withdrawn from the published data. It listed 753 cross-party pairs and 514 same-member pairs of named members of parliament with a similarity score for their interventions. No version without names is published; no measurement or page of this site used the file.",
-  "fr": "Quoi: le fichier sur la réutilisation de textes est retiré des données publiées. Il contenait 753 paires interpartis et 514 paires d'un même parlementaire, chaque fois des parlementaires nommés avec une valeur de similarité de leurs interventions. Aucune version sans noms n'est publiée; aucune mesure ni aucune page de ce site n'utilisait le fichier."
+  "fr": "Quoi: le fichier sur la réutilisation de textes est retiré des données publiées. Il contenait 753 paires interpartis et 514 paires d’un même parlementaire, chaque fois des parlementaires nommés avec une valeur de similarité de leurs interventions. Aucune version sans noms n’est publiée; aucune mesure ni aucune page de ce site n’utilisait le fichier."
  },
  "f9b0ca7f77ba75f4": {
   "src": "Publikation von Vorankündigung, Ausschreibung, Zuschlag und Abbruch im offenen und selektiven Verfahren sowie von freihändigen Zuschlägen ab dem massgebenden Schwellenwert auf der gemeinsamen Plattform.",
@@ -3305,7 +3305,7 @@
  },
  "fa21fd7a1b329c0b": {
   "src": "Sample: 300 observations drawn uniformly without replacement (fixed random seed, given in the command below) from 128’927 observations in the public ledger whose cited file has a checker. The draw sorts by observation id first, so it does not depend on file order.",
-  "fr": "Échantillon: 300 observations tirées uniformément sans remise (graine aléatoire fixe, indiquée dans la commande ci-dessous) parmi 128’927 observations du registre public dont le fichier cité dispose d'une routine de contrôle. Le tirage trie d'abord par identifiant d'observation et ne dépend donc pas de l'ordre du fichier."
+  "fr": "Échantillon: 300 observations tirées uniformément sans remise (graine aléatoire fixe, indiquée dans la commande ci-dessous) parmi 128’927 observations du registre public dont le fichier cité dispose d’une routine de contrôle. Le tirage trie d’abord par identifiant d’observation et ne dépend donc pas de l’ordre du fichier."
  },
  "fa29dd410b5a33ee": {
   "src": "Das Gewicht bezahlter Mandate wird erkennbar, ohne genaue Beträge offenzulegen (Verhältnismässigkeit im Milizsystem).",
@@ -3325,7 +3325,7 @@
  },
  "fb5dfb3f92dbe12e": {
   "src": "`data/ledger_public.json.gz`: the observation ledger, public export. 183’534 observations and 91’414 entity observations. Each observation keeps its provenance (source id, document URI, content hash, retrieval time, source record id) and drops the raw source payload.",
-  "fr": "`data/ledger_public.json.gz`: le registre des observations, export public. 183’534 observations et 91’414 observations d'entités. Chaque observation conserve sa provenance (identifiant de source, URI du document, empreinte du contenu, date de récupération, identifiant de l'enregistrement source) et omet les données brutes de la source."
+  "fr": "`data/ledger_public.json.gz`: le registre des observations, export public. 183’534 observations et 91’414 observations d’entités. Chaque observation conserve sa provenance (identifiant de source, URI du document, empreinte du contenu, date de récupération, identifiant de l’enregistrement source) et omet les données brutes de la source."
  },
  "fc685660eebf62ec": {
   "src": "Geschenke, Einladungen und Reisen von Dritten",
@@ -3341,7 +3341,7 @@
  },
  "fea4832a1db6345e": {
   "src": "Cross-source organisation links that are only approximate matches (none are published; see known limits).",
-  "fr": "Liens entre organisations de sources différentes qui ne sont que des correspondances approximatives (aucun n’est publié ; voir les limites connues)."
+  "fr": "Liens entre organisations de sources différentes qui ne sont que des correspondances approximatives (aucun n’est publié; voir les limites connues)."
  },
  "fee6079cb1fba14d": {
   "src": "Erstrat angenommen, Zweitrat nicht",
@@ -3357,11 +3357,11 @@
  },
  "e566e8f5a37f272c": {
   "src": "`data/harvest/schemas.json`: Table schemas (Frictionless) of the harvest files in this bundle: field names, types, required fields and keys. The release gate checks every shipped harvest file against them.",
-  "fr": "`data/harvest/schemas.json`: schémas de table (Frictionless) des fichiers de données de cette publication : noms des champs, types, champs obligatoires et clés. Le contrôle de publication vérifie chaque fichier livré selon ces schémas."
+  "fr": "`data/harvest/schemas.json`: schémas de table (Frictionless) des fichiers de données de cette publication: noms des champs, types, champs obligatoires et clés. Le contrôle de publication vérifie chaque fichier livré selon ces schémas."
  },
  "117dc5cb72d2720f": {
   "src": "`data/measures/*.json`: 23 measurement envelopes. Each states its question, method, coverage, base rate, the claim it tests, caveats and the command that reproduces it.",
-  "fr": "`data/measures/*.json` : 23 fichiers de mesure. Chacun indique sa question, sa méthode, sa couverture, son taux de référence, l’affirmation qu’il teste, ses réserves et la commande qui le reproduit."
+  "fr": "`data/measures/*.json`: 23 fichiers de mesure. Chacun indique sa question, sa méthode, sa couverture, son taux de référence, l’affirmation qu’il teste, ses réserves et la commande qui le reproduit."
  },
  "38c079c4fce010ce": {
   "src": "`data/measures/kit_consultancy_contracts.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
@@ -3466,5 +3466,9 @@
  "f41085be7c62f924": {
   "src": "Grenzen (aus der Messdatei, `caveats[1]` und `caveats[2]`): Es sind drei Kantone, die ein maschinenlesbares Register veröffentlichen, vermutlich die transparenteren. Die drei Register fragen Unterschiedliches (Kategorie und Funktion, Art und Daten, Art und Rolle); die Zahlen sind deshalb zwischen den Kantonen nicht vergleichbar und nur lose mit dem Bund. Es sind Parlamente, keine Gemeindeexekutiven, und die Zahlen sagen nichts über Entschädigungen. Sie dürfen daher **nicht** als Schwelle für ein Gemeinderatsmitglied dienen. Sie zeigen nur, dass mehrere angegebene Bindungen in Parlamenten üblich sind und dass die Frage nicht «wie viele», sondern «welche Bindung trifft auf welchen Beschluss» heissen muss (Ausstandsregeln, Vorlage `kit/vorlagen/interessenbindungen_exekutive.md`).",
   "fr": "Limites (tirées du fichier de mesure, `caveats[1]` et `caveats[2]`): ce sont trois cantons qui publient un registre lisible par machine, vraisemblablement les plus transparents. Les trois registres demandent des choses différentes (catégorie et fonction, nature et dates, nature et rôle); les chiffres ne sont donc pas comparables entre cantons et ne le sont que lâchement avec la Confédération. Ce sont des parlements et non des exécutifs communaux, et les chiffres ne disent rien des indemnités. Ils ne doivent donc **pas** servir de seuil pour un membre d’un exécutif communal. Ils montrent seulement que plusieurs liens déclarés sont usuels dans les parlements et que la question doit être non pas «combien» mais «quel lien touche quelle décision» (règles de récusation, modèle `kit/vorlagen/interessenbindungen_exekutive.md`)."
+ },
+ "574ebea03117f289": {
+  "src": "Parliamentary Services terms: source «Parlamentsdienste der Bundesversammlung, Bern», content unaltered, download date shown, not presented as an official publication",
+  "fr": "Conditions d’utilisation des Services du Parlement: source «Parlamentsdienste der Bundesversammlung, Bern», contenu non modifié, date du téléchargement indiquée, pas présenté comme une publication officielle"
  }
 }

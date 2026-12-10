@@ -31,6 +31,9 @@ else
   (cd harvest && run node scripts/build_all.mjs)
 fi
 (cd harvest && run node scripts/build_datapackage.mjs)
+# the download date of every rewritten file (shown per source in the datasheet; required by the Parliament's terms)
+if [[ ${1:-} != --no-fetch ]]; then run "$PY" -m st_release.retrieved --update
+else run "$PY" -m st_release.retrieved --update --note "rebuilt from earlier downloads"; fi
 
 step "2/7 guard against data loss, table schemas"
 "$PY" -m st_release.refresh_guard --repo "$ROOT" || {

@@ -90,3 +90,6 @@ harvest/public/data/text_reuse.json
 harvest/public/data/watch_digest.json
 .claude/launch.json
 .claude/settings.local.json
+
+# notes for the maintainer, never published
+private/

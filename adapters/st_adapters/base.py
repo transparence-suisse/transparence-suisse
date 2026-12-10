@@ -20,9 +20,11 @@ Rules every adapter must follow (enforced in review and, where possible, in test
 
 from __future__ import annotations
 
+import json
 from collections import Counter
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from datetime import UTC, date, datetime, time
 from pathlib import Path
 
 from sl_provenance import EntityObservation, Observation
@@ -59,8 +61,27 @@ class Adapter:
 _DOC_CACHE: dict[tuple[str, Path], DocumentRef] = {}
 
 
+RETRIEVED = "_retrieved.json"
+
+
+def retrieved_on(path: Path) -> datetime | None:
+    """The download date of a harvested file, from ``_retrieved.json`` next to it.
+
+    None when the data directory has no such table (test fixtures). A file missing from an existing table
+    is an error: a published observation must state when its source was downloaded (the Parliament's terms
+    of use require the download date to be visible)."""
+    table = path.parent / RETRIEVED
+    if not table.is_file():
+        return None
+    files = json.loads(table.read_text(encoding="utf-8"))["files"]
+    if path.name not in files:
+        raise KeyError(f"{path.name} has no download date in {table}; add it (release/st_release/retrieved.py)")
+    return datetime.combine(date.fromisoformat(files[path.name]["date"]), time(0, 0), tzinfo=UTC)
+
+
 def doc_for_file(source_id: str, path: Path, record_id: str | None = None) -> DocumentRef:
-    """DocumentRef for one record of a harvested file, hashing the file once."""
+    """DocumentRef for one record of a harvested file, hashing the file once. The retrieval time is the
+    file's download date from ``_retrieved.json``, not the time the ledger is built."""
     key = (source_id, path)
     base = _DOC_CACHE.get(key)
     if base is None:
@@ -70,6 +91,9 @@ def doc_for_file(source_id: str, path: Path, record_id: str | None = None) -> Do
             content=path.read_bytes(),
             media_type="application/json",
         )
+        when = retrieved_on(path)
+        if when is not None:
+            base = base.model_copy(update={"retrieved_at": when})
         _DOC_CACHE[key] = base
     return base.model_copy(update={"source_record_id": record_id}) if record_id else base
 

@@ -643,9 +643,9 @@
   "src": "`data/measures/simap_direct_awards_timeseries.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command. Authorities and cantons only; no person named.",
   "de": "`data/measures/simap_direct_awards_timeseries.json`: Messumschlag (Schema measure/*@1): validiert, benennt die Behauptung, die er prüft, und enthält Vorbehalte sowie den Befehl zur Reproduktion. Nur Behörden und Kantone; keine Person wird genannt."
  },
- "86372038a6dbacdb": {
-  "src": "`data/harvest/finance_disclosures.json`: EFK political-finance register; natural-person donors are already pseudonymised in the file; cited by ledger observations.",
-  "de": "`data/harvest/finance_disclosures.json`: Register der Politikfinanzierung der EFK; natürliche Personen als Spender sind in der Datei bereits pseudonymisiert; von Beobachtungen des Ledgers zitiert."
+ "cb301e129a3023d0": {
+  "src": "`data/harvest/finance_disclosures.json`: EFK political-finance register; natural-person donors appear under a pseudonym this project derives from the name (not anonymous: the EFK publishes the names); cited by ledger observations.",
+  "de": "`data/harvest/finance_disclosures.json`: Register der Politikfinanzierung der EFK; natürliche Personen als Spender erscheinen unter einem Pseudonym, das dieses Projekt aus dem Namen ableitet (nicht anonym: Die EFK veröffentlicht die Namen); von Beobachtungen des Ledgers zitiert."
  },
  "86571fe636fd00f7": {
   "src": "In 1’734 of 30’624 contracts (5.7 %, worth CHF 492’060’162, 1.7 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier.",
@@ -735,9 +735,9 @@
   "src": "What: Per-person influence fields were removed from the published data: the impact, impact rank and lobby influence figures on person-linked records, the influence score per person, and the party loyalty score.",
   "de": "Was: Felder zum Einfluss einzelner Personen wurden aus den veröffentlichten Daten entfernt: die Zahlen zu Wirkung, Rang und Lobbyeinfluss bei personenbezogenen Datensätzen, der Einflusswert pro Person und der Wert zur Fraktionstreue."
  },
- "96a0ecbf71e5a8a0": {
-  "src": "Names of natural-person donors: only the pseudonym `individual:<12 hex>` the finance register publishes is kept (149 distinct pseudonymous donors, mentioned 467 times across the exported observations).",
-  "de": "Namen von Spenderinnen und Spendern, die natürliche Personen sind: Nur das Pseudonym `individual:<12 hex>`, das das Finanzierungsregister veröffentlicht, bleibt erhalten (149 verschiedene pseudonyme Spenderinnen und Spender, die in den exportierten Beobachtungen 467-mal vorkommen)."
+ "91b4a2b6a4b0d75c": {
+  "src": "Names of natural-person donors: replaced by the pseudonym `individual:<12 hex>`, which this project derives from a hash of the name. It keeps the names out of these files but does not make the donors anonymous: the Federal Audit Office publishes the names, and place, date and amount identify each entry there (149 distinct pseudonymous donors, mentioned 467 times across the exported observations).",
+  "de": "Namen von Spenderinnen und Spendern, die natürliche Personen sind: ersetzt durch das Pseudonym `individual:<12 hex>`, das dieses Projekt aus einem Hashwert des Namens bildet. Es hält die Namen aus diesen Dateien heraus, macht die Spenderinnen und Spender aber nicht anonym: Die Eidgenössische Finanzkontrolle veröffentlicht die Namen, und Ort, Datum und Betrag bezeichnen jeden Eintrag dort eindeutig (149 verschiedene pseudonyme Spenderinnen und Spender, 467-mal in den exportierten Beobachtungen genannt)."
  },
  "983f3e08ae84d631": {
   "src": "A high direct-award share in a unit indicates that competition is being circumvented.",
@@ -763,9 +763,9 @@
   "src": "Publication duty depends on thresholds and cantonal law; awards below them are mostly absent.",
   "de": "Die Veröffentlichungspflicht hängt von den Schwellenwerten und vom kantonalen Recht ab; Vergaben darunter fehlen grösstenteils."
  },
- "9e4107403d20b9e8": {
-  "src": "`data/ledger_public.json.gz`: Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors reduced to the register pseudonym.",
-  "de": "`data/ledger_public.json.gz`: Öffentlicher Ledger-Export: Rohdaten entfernt, Herkunftsnachweise beibehalten, quellenübergreifende Organisationsverknüpfungen der Fuzzy-Stufe ausgeschlossen, natürliche Personen als Spender auf das Pseudonym des Registers reduziert."
+ "3e8ef7a0dfe97f7d": {
+  "src": "`data/ledger_public.json.gz`: Public ledger export: raw payloads dropped, provenance kept, fuzzy-tier cross-source org links excluded, natural-person donors shown only by their pseudonym.",
+  "de": "`data/ledger_public.json.gz`: Öffentlicher Ledger-Export: Rohdaten entfernt, Herkunftsnachweise beibehalten, quellenübergreifende Organisationsverknüpfungen der Fuzzy-Stufe ausgeschlossen, natürliche Personen als Spender nur mit ihrem Pseudonym."
  },
  "9e546b96cadb0a6c": {
   "src": "Date: 2026-12-02",
@@ -999,9 +999,9 @@
   "src": "What: Published data named private individuals. The building-pass history listed 613 distinct pass holders (963 holder entries across 757 pairs of sponsoring member and employer that appear in at least three captured versions of the register, plus 91 in a top-40 excerpt). The access-history findings repeated 47 of them (30 pairs), the group findings 25, the procurement findings 12, and the watch digest carried 79 pass-holder rows. The register of parliamentary groups gave the name of the secretariat contact for 139 groups and an e-mail address for 137, and in 3 groups a personal e-mail address had been recorded as the hosting organisation. Holder and contact names and the personal part of e-mail addresses are removed; only counts of holders, the sponsoring member, the employer or hosting organisation and the e-mail domain remain.",
   "de": "Was: Veröffentlichte Daten nannten Privatpersonen. Die Ausweis-Historie führte 613 verschiedene Inhaberinnen und Inhaber von Gebäudeausweisen auf (963 Inhabereinträge zu 757 Paaren aus einführendem Mitglied und Arbeitgeber, die in mindestens drei erfassten Fassungen des Registers vorkommen, dazu 91 in einem Top-40-Ausschnitt). Die Befunde zur Zutrittshistorie wiederholten 47 davon (30 Paare), die Gruppenbefunde 25, die Vergabebefunde 12, und die Beobachtungsübersicht enthielt 79 Zeilen mit Ausweisinhabenden. Das Register der parlamentarischen Gruppen nannte den Namen der Kontaktperson des Sekretariats für 139 Gruppen und eine E-Mail-Adresse für 137, und bei 3 Gruppen war eine persönliche E-Mail-Adresse als Trägerorganisation erfasst worden. Namen von Inhabenden und Kontakten sowie der persönliche Teil der E-Mail-Adressen sind entfernt; nur Zählungen der Inhabenden, das einführende Mitglied, die Arbeitgeberin oder Trägerorganisation und die E-Mail-Domain bleiben."
  },
- "d9e84a3bc9e5284a": {
-  "src": "Natural-person donors appear only under the register's own pseudonym.",
-  "de": "Natürliche Personen als Spender erscheinen nur unter dem eigenen Pseudonym des Registers."
+ "e855cf83c82aa48a": {
+  "src": "Natural-person donors appear only under a pseudonym derived from the name; the source publishes the names.",
+  "de": "Spenderinnen und Spender, die natürliche Personen sind, erscheinen nur unter einem aus dem Namen abgeleiteten Pseudonym; die Quelle veröffentlicht die Namen."
  },
  "da7163dc9de680aa": {
   "src": "Every published number comes from a data file in this bundle.",
@@ -1230,5 +1230,9 @@
  "028edfaf2389eaf5": {
   "src": "`data/measures/kit_declarations_per_member.json`: Measurement envelope (schema measure/*@1): validated, names the claim it tests, carries caveats and the reproducing command.",
   "de": "`data/measures/kit_declarations_per_member.json`: Messumschlag (Schema measure/*@1): validiert, nennt die geprüfte Behauptung, enthält Vorbehalte und den Befehl zur Reproduktion."
+ },
+ "574ebea03117f289": {
+  "src": "Parliamentary Services terms: source «Parlamentsdienste der Bundesversammlung, Bern», content unaltered, download date shown, not presented as an official publication",
+  "de": "Nutzungsbedingungen der Parlamentsdienste: Quelle «Parlamentsdienste der Bundesversammlung, Bern», Inhalt unverändert, Datum des Downloads angegeben, nicht als amtliche Veröffentlichung dargestellt"
  }
 }

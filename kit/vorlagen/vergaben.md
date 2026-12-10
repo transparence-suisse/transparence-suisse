@@ -11,6 +11,8 @@
 | `{{ZEITRAUM}}` | Zum Beispiel «1. Januar 2024 bis 31. Dezember 2025» | |
 | `{{SCHWELLE_CHF}}` | Betrag, ab dem Vergaben aufgelistet werden sollen | Wählen Sie einen Betrag, der zum kommunalen Reglement passt |
 | `{{ABSENDER}}` | Ihr Name und Ihre Postadresse | Die meisten Gesetze verlangen eine Zustelladresse; eine Begründung ist in der Regel nicht nötig |
+| `{{ORT}}`, `{{DATUM}}` | Ort und Datum des Briefs | |
+| `{{FRIST_HINWEIS}}` | Frist für den Entscheid laut Gesetz, oder «keine bestimmte Frist» | Feld `antwortfrist.hinweis` |
 
 Prüfen Sie vorher in der Tabelle, ob das Gesetz Ihres Kantons für Gemeinden gilt (`gilt_fuer_gemeinden`). Gilt es nicht (zum Beispiel Graubünden), nennen Sie stattdessen das kommunale Reglement, sofern die Gemeinde eines hat, oder bitten Sie um die Dokumente ohne Gesetzesbezug.
 
@@ -26,7 +28,7 @@ An den Gemeinderat / die Gemeindeverwaltung von {{GEMEINDE}}
 
 Sehr geehrte Damen und Herren
 
-gestützt auf {{GESETZ_NAME}} ({{GESETZ_NUMMER}}, {{GESETZ_LINK}}) ersuche ich um Zugang zu den folgenden amtlichen Dokumenten der Gemeinde {{GEMEINDE}}.
+Gestützt auf {{GESETZ_NAME}} ({{GESETZ_NUMMER}}, {{GESETZ_LINK}}) ersuche ich um Zugang zu den folgenden amtlichen Dokumenten der Gemeinde {{GEMEINDE}}.
 
 **Gewünschte Dokumente**
 
@@ -46,7 +48,7 @@ Für Beschaffungen (Lieferungen, Bau- und Dienstleistungen) im Zeitraum {{ZEITRA
 - Sollte nur ein Teil der Dokumente zugänglich sein, bitte ich um Zugang zu diesem Teil und um die Angabe der Gesetzesbestimmung, auf die sich die Einschränkung stützt.
 - Falls das Gesetz Gebühren vorsieht und die Bearbeitung kostenpflichtig wird, bitte ich um eine vorgängige Information über den voraussichtlichen Betrag.
 - Das Gesetz sieht gegebenenfalls eine Frist für den Entscheid vor: {{FRIST_HINWEIS}}. Ich danke für eine zeitnahe Bearbeitung.
-- Bei einer ganz oder teilweisen Ablehnung bitte ich um eine anfechtbare Verfügung oder um den Hinweis auf das Schlichtungsverfahren, sofern Ihr Kanton eines kennt.
+- Bei vollständiger oder teilweiser Ablehnung bitte ich um eine anfechtbare Verfügung oder um den Hinweis auf das Schlichtungsverfahren, sofern Ihr Kanton eines kennt.
 
 Für Rückfragen stehe ich gerne zur Verfügung. Vielen Dank für Ihre Bemühungen.
 

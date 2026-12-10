@@ -247,7 +247,7 @@ def _clean_node(node: dict, stats: dict) -> dict | None:
     pseudonymous_person = n.get("type") == "PERSON" and (n.get("attributes") or {}).get("pseudonymous") == "true"
     if n.get("type") == "PSEUDONYMOUS_DONOR" or pseudonymous_person:
         if not PSEUDONYM.fullmatch(n.get("label") or ""):
-            return None  # not a register pseudonym: never ship
+            return None  # not in the pseudonym form: never ship
         stats["pseudonymised_nodes"] += 1
         return {"type": n["type"], "label": n["label"], "lang": None, "source_key": None,
                 "source_key_scheme": None,

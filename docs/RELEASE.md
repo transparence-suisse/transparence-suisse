@@ -67,6 +67,10 @@ python -m st_release.accuracy --ledger build/ledger.json --n 300 --seed 20261201
 
 The monthly refresh (`release/refresh.sh`, step 4) also checks every ledger record that has a checker, not a sample, and stops on any mismatch: `python -m st_release.accuracy --all --strict`. A sample of 300 rarely contains records of a small file (the access-badge register has under 200), so a checker or adapter fault confined to one file can pass the sample; the full run catches it. Comparison rules that are not plain equality: register dates in the Swiss form (01.09.2026) are read as calendar dates; a member named in a register by surname and first name matches the official name of the member it was linked to when every name part of the register entry is in it, accents aside; a consultation window whose end lies before its start is expected empty in the ledger.
 
+## Download dates
+
+`harvest/public/data/_retrieved.json` records, for every harvested file the ledger reads, the date it was downloaded and the evidence for that date. The adapters state it as the retrieval time of each observation (a file missing from the table stops the ledger build), and the datasheet shows it per source. The Parliamentary Services' terms of use require the download date to be visible. The monthly refresh updates the entry of every file it rewrites (`python -m st_release.retrieved --update`); `--check` lists adapter inputs without a date.
+
 ## Corrections
 
 `docs/CORRECTIONS.md` is generated once from the retraction ledger and the merge corrections (`python -m st_release.corrections --write docs/CORRECTIONS.md`) and then edited by hand under "Corrections after this release"; regeneration keeps that section. The release refuses to build if a retraction id is missing.

@@ -37,6 +37,12 @@ class Source(BaseModel):
 
 
 # The authoritative registry. Mirrors docs/architecture/data-sources.md.
+# https://www.parlament.ch/de/über-das-parlament/fakten-und-zahlen/open-data-web-services, "Nutzungsbedingungen"
+PARLIAMENT_TERMS = (
+    "Parliamentary Services terms: source «Parlamentsdienste der Bundesversammlung, Bern», content unaltered, "
+    "download date shown, not presented as an official publication"
+)
+
 SOURCES: dict[str, Source] = {
     s.id: s
     for s in (
@@ -45,7 +51,7 @@ SOURCES: dict[str, Source] = {
             name="Swiss Parliament OData web service",
             tier=SourceTier.PRIMARY_OFFICIAL,
             base_url="https://ws.parlament.ch/odata.svc",
-            license="opendata.swiss: open use, attribution required",
+            license=PARLIAMENT_TERMS,
             languages=(Lang.DE, Lang.FR, Lang.IT, Lang.EN),
             notes="PersonInterest is self-declared by MPs; absence of a tie is not evidence.",
         ),
@@ -81,7 +87,7 @@ SOURCES: dict[str, Source] = {
             name="Art. 69 ParlG building-pass register (parlament.ch PDF)",
             tier=SourceTier.OFFICIAL_GAZETTE,
             base_url="https://www.parlament.ch/centers/documents/de/zutrittsberechtigte-nr.pdf",
-            license="official publication",
+            license=PARLIAMENT_TERMS,
             languages=(Lang.DE,),
             notes="PDF overwritten in place; history rebuilt from Internet Archive. Pass holders are private individuals: never create PERSON nodes for them.",
         ),
@@ -90,7 +96,7 @@ SOURCES: dict[str, Source] = {
             name="Art. 63 ParlG register of parliamentary groups (parlament.ch PDF)",
             tier=SourceTier.OFFICIAL_GAZETTE,
             base_url="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf",
-            license="official publication",
+            license=PARLIAMENT_TERMS,
             languages=(Lang.DE, Lang.FR),
         ),
         Source(

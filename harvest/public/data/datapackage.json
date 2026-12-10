@@ -137,6 +137,15 @@
       "reproducible_from_published_data": true
     },
     {
+      "path": "_retrieved.json",
+      "format": "json",
+      "rowCount": 1,
+      "description": "Download date of every harvested file the ledger reads, with the evidence for each date; kept current by the monthly refresh (release/st_release/retrieved.py).",
+      "layer": "record",
+      "produced_by": null,
+      "reproducible_from_published_data": true
+    },
+    {
       "path": "committees.json",
       "format": "json",
       "rowCount": 181,
@@ -568,7 +577,7 @@
     "record": "System one, the transparency layer: published facts with provenance. Assembles, joins and timestamps; selects nothing and concludes nothing.",
     "lead": "System two, the watchdog: reads only record files, matches against documented technique, ranks by corroboration across registers, and compares over time. Every output is a question with named evidence, never a verdict.",
     "counts": {
-      "record": 42
+      "record": 43
     },
     "not_reproducible_from_published_data": [
       "participation.json",

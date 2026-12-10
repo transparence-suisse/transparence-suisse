@@ -48,6 +48,7 @@ export const VERDICT_WORDS = [
 export const LAYERS = {
   // ---- SYSTEM ONE: the record ---------------------------------------------
   '_meta.json': RECORD,
+  '_retrieved.json': RECORD, // download date of each file the ledger reads (release/st_release/retrieved.py)
   'politicians.json': RECORD,
   'political_parties.json': RETIRED,
   'person_party_history.json': RECORD,
