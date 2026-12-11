@@ -42,7 +42,7 @@
     "modeltext": "node scripts/fetch_submission_corpus.mjs --limit=25 && node scripts/build_model_text.mjs"
   },
   "dependencies": {
-    "better-sqlite3": "^12.10.0",
+    "better-sqlite3": "^13.2.0",
     "fflate": "^0.8.3"
   },
   "devDependencies": {
