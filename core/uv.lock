@@ -438,7 +438,7 @@ wheels = [
 
 [[package]]
 name = "graphdatascience"
-version = "2.4"
+version = "2.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "multimethod" },
@@ -452,9 +452,9 @@ dependencies = [
     { name = "textdistance" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/f0/e13f8e1b49dd927f5d84b8e131bb22e6f54c435aab57321cecd1548cb263/graphdatascience-2.4.tar.gz", hash = "sha256:03a65d64fcbd389db6a794a89933935fc0c6c85987beeccdac37325eccba3ef8", size = 1800955, upload-time = "2026-11-19T15:43:44.338Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ec/fe/c509b0af91570e5522d61be1130da6a970fe8a0b49974b4e6068b409df38/graphdatascience-2.5.tar.gz", hash = "sha256:4033d9cac344aedd376b3c981b88ccf74f838eae525d71814ff6cc404465dfe8", size = 1802084, upload-time = "2026-12-04T13:54:02.708Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d9/2f/4b45e1e7423a135924789ad3b5fde39062049eaed7d80f1b0aa3e1dc7e08/graphdatascience-2.4-py3-none-any.whl", hash = "sha256:eb983a3b3d4da926f4235af30b6fffc9daebb25b5385964cf512bf31d86609ac", size = 2181514, upload-time = "2026-11-19T15:43:42.723Z" },
+    { url = "https://files.pythonhosted.org/packages/76/5f/dbadf8d260c6c77dd76864bfededc680ee1f84399a01f1f8a340cceedaa6/graphdatascience-2.5-py3-none-any.whl", hash = "sha256:e316d14923342d253cf4f502af6fca158956efdacb0eee1c20f967256fc95916", size = 2185270, upload-time = "2026-12-04T13:54:00.812Z" },
 ]
 
 [[package]]
