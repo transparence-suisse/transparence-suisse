@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/former-members@1",
- "generated_at": "2026-12-01T14:45:41.560Z",
+ "generated_at": "2026-12-18T13:21:34.036Z",
  "question": "Which official name, council and membership period belongs to each PersonNumber that appears in the faction history, committee history or Wikidata spine?",
  "why_this_is_not_otherwise_available": "The history files carry bare PersonNumbers with periods and no names, so a former member named in an archived pass register cannot be tied to a number.",
  "source": {
@@ -20,10 +20,10 @@
   ]
  },
  "coverage": {
-  "person_numbers_requested": 3716,
-  "person_numbers_named": 3704,
+  "person_numbers_requested": 3719,
+  "person_numbers_named": 3707,
   "person_numbers_without_a_row": 12,
-  "council_stints": 6753
+  "council_stints": 6757
  },
  "caveats": [
   "One row per council stint; a person who sat in both councils has several rows.",
@@ -18507,7 +18507,7 @@
    "last_name": "Bäumle",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "G",
+   "faction": "FRAKTIONSLOS",
    "from": "2003-12-01",
    "to": "2007-12-02"
   },
@@ -18518,7 +18518,7 @@
    "last_name": "Bäumle",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "FRAKTIONSLOS",
+   "faction": "G",
    "from": "2003-12-01",
    "to": "2007-12-02"
   },
@@ -20124,7 +20124,7 @@
    "last_name": "König",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "P",
+   "faction": "FRAKTIONSLOS",
    "from": "1972-02-28",
    "to": "1975-11-30"
   },
@@ -20135,7 +20135,7 @@
    "last_name": "König",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "FRAKTIONSLOS",
+   "faction": "P",
    "from": "1972-02-28",
    "to": "1975-11-30"
   },
@@ -20432,7 +20432,7 @@
    "last_name": "Schlumpf",
    "council": "Nationalrat",
    "canton": "GR",
-   "faction": "DE",
+   "faction": "V",
    "from": "1966-12-14",
    "to": "1974-05-31"
   },
@@ -20443,7 +20443,7 @@
    "last_name": "Schlumpf",
    "council": "Nationalrat",
    "canton": "GR",
-   "faction": "V",
+   "faction": "DE",
    "from": "1966-12-14",
    "to": "1974-05-31"
   },
@@ -21334,7 +21334,7 @@
    "last_name": "Müller",
    "council": "Nationalrat",
    "canton": "SG",
-   "faction": "M-E",
+   "faction": "V",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -21345,7 +21345,7 @@
    "last_name": "Müller",
    "council": "Nationalrat",
    "canton": "SG",
-   "faction": "V",
+   "faction": "M-E",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -22643,7 +22643,7 @@
    "last_name": "Arnold",
    "council": "Nationalrat",
    "canton": "BS",
-   "faction": "T",
+   "faction": "FRAKTIONSLOS",
    "from": "1951-12-03",
    "to": "1953-06-01"
   },
@@ -22654,7 +22654,7 @@
    "last_name": "Arnold",
    "council": "Nationalrat",
    "canton": "BS",
-   "faction": "FRAKTIONSLOS",
+   "faction": "T",
    "from": "1951-12-03",
    "to": "1953-06-01"
   },
@@ -23402,29 +23402,29 @@
    "last_name": "Baumann",
    "council": "Ständerat",
    "canton": "AR",
+   "faction": "RL",
+   "from": "1911-12-04",
+   "to": "1934-03-22"
+  },
+  {
+   "person_number": 1473,
+   "name": "Baumann Johannes",
+   "first_name": "Johannes",
+   "last_name": "Baumann",
+   "council": "Ständerat",
+   "canton": "AR",
+   "faction": "RL",
+   "from": "1911-12-04",
+   "to": "1934-03-22"
+  },
+  {
+   "person_number": 1473,
+   "name": "Baumann Johannes",
+   "first_name": "Johannes",
+   "last_name": "Baumann",
+   "council": "Ständerat",
+   "canton": "AR",
    "faction": null,
-   "from": "1911-12-04",
-   "to": "1934-03-22"
-  },
-  {
-   "person_number": 1473,
-   "name": "Baumann Johannes",
-   "first_name": "Johannes",
-   "last_name": "Baumann",
-   "council": "Ständerat",
-   "canton": "AR",
-   "faction": "RL",
-   "from": "1911-12-04",
-   "to": "1934-03-22"
-  },
-  {
-   "person_number": 1473,
-   "name": "Baumann Johannes",
-   "first_name": "Johannes",
-   "last_name": "Baumann",
-   "council": "Ständerat",
-   "canton": "AR",
-   "faction": "RL",
    "from": "1911-12-04",
    "to": "1934-03-22"
   },
@@ -24887,29 +24887,29 @@
    "last_name": "Böhi",
    "council": "Ständerat",
    "canton": "TG",
+   "faction": "RL",
+   "from": "1910-04-04",
+   "to": "1935-12-01"
+  },
+  {
+   "person_number": 1570,
+   "name": "Albert Böhi",
+   "first_name": "Albert",
+   "last_name": "Böhi",
+   "council": "Ständerat",
+   "canton": "TG",
+   "faction": "RL",
+   "from": "1910-04-04",
+   "to": "1935-12-01"
+  },
+  {
+   "person_number": 1570,
+   "name": "Albert Böhi",
+   "first_name": "Albert",
+   "last_name": "Böhi",
+   "council": "Ständerat",
+   "canton": "TG",
    "faction": null,
-   "from": "1910-04-04",
-   "to": "1935-12-01"
-  },
-  {
-   "person_number": 1570,
-   "name": "Albert Böhi",
-   "first_name": "Albert",
-   "last_name": "Böhi",
-   "council": "Ständerat",
-   "canton": "TG",
-   "faction": "RL",
-   "from": "1910-04-04",
-   "to": "1935-12-01"
-  },
-  {
-   "person_number": 1570,
-   "name": "Albert Böhi",
-   "first_name": "Albert",
-   "last_name": "Böhi",
-   "council": "Ständerat",
-   "canton": "TG",
-   "faction": "RL",
    "from": "1910-04-04",
    "to": "1935-12-01"
   },
@@ -25096,29 +25096,29 @@
    "last_name": "Bolli",
    "council": "Ständerat",
    "canton": "SH",
+   "faction": "RL",
+   "from": "1906-11-13",
+   "to": "1933-09-01"
+  },
+  {
+   "person_number": 1581,
+   "name": "Beat Heinrich Bolli",
+   "first_name": "Beat Heinrich",
+   "last_name": "Bolli",
+   "council": "Ständerat",
+   "canton": "SH",
+   "faction": "RL",
+   "from": "1906-11-13",
+   "to": "1933-09-01"
+  },
+  {
+   "person_number": 1581,
+   "name": "Beat Heinrich Bolli",
+   "first_name": "Beat Heinrich",
+   "last_name": "Bolli",
+   "council": "Ständerat",
+   "canton": "SH",
    "faction": null,
-   "from": "1906-11-13",
-   "to": "1933-09-01"
-  },
-  {
-   "person_number": 1581,
-   "name": "Beat Heinrich Bolli",
-   "first_name": "Beat Heinrich",
-   "last_name": "Bolli",
-   "council": "Ständerat",
-   "canton": "SH",
-   "faction": "RL",
-   "from": "1906-11-13",
-   "to": "1933-09-01"
-  },
-  {
-   "person_number": 1581,
-   "name": "Beat Heinrich Bolli",
-   "first_name": "Beat Heinrich",
-   "last_name": "Bolli",
-   "council": "Ständerat",
-   "canton": "SH",
-   "faction": "RL",
    "from": "1906-11-13",
    "to": "1933-09-01"
   },
@@ -25206,29 +25206,29 @@
    "last_name": "Bonjour",
    "council": "Nationalrat",
    "canton": "VD",
+   "faction": "RL",
+   "from": "1908-11-01",
+   "to": "1917-12-02"
+  },
+  {
+   "person_number": 1588,
+   "name": "Félix Bonjour",
+   "first_name": "Félix",
+   "last_name": "Bonjour",
+   "council": "Nationalrat",
+   "canton": "VD",
+   "faction": "RL",
+   "from": "1908-11-01",
+   "to": "1917-12-02"
+  },
+  {
+   "person_number": 1588,
+   "name": "Félix Bonjour",
+   "first_name": "Félix",
+   "last_name": "Bonjour",
+   "council": "Nationalrat",
+   "canton": "VD",
    "faction": null,
-   "from": "1908-11-01",
-   "to": "1917-12-02"
-  },
-  {
-   "person_number": 1588,
-   "name": "Félix Bonjour",
-   "first_name": "Félix",
-   "last_name": "Bonjour",
-   "council": "Nationalrat",
-   "canton": "VD",
-   "faction": "RL",
-   "from": "1908-11-01",
-   "to": "1917-12-02"
-  },
-  {
-   "person_number": 1588,
-   "name": "Félix Bonjour",
-   "first_name": "Félix",
-   "last_name": "Bonjour",
-   "council": "Nationalrat",
-   "canton": "VD",
-   "faction": "RL",
    "from": "1908-11-01",
    "to": "1917-12-02"
   },
@@ -26691,29 +26691,29 @@
    "last_name": "Brügger",
    "council": "Ständerat",
    "canton": "GR",
+   "faction": "M-E",
+   "from": "1907-04-02",
+   "to": "1930-01-29"
+  },
+  {
+   "person_number": 1661,
+   "name": "Friedrich Brügger",
+   "first_name": "Friedrich",
+   "last_name": "Brügger",
+   "council": "Ständerat",
+   "canton": "GR",
+   "faction": "M-E",
+   "from": "1907-04-02",
+   "to": "1930-01-29"
+  },
+  {
+   "person_number": 1661,
+   "name": "Friedrich Brügger",
+   "first_name": "Friedrich",
+   "last_name": "Brügger",
+   "council": "Ständerat",
+   "canton": "GR",
    "faction": null,
-   "from": "1907-04-02",
-   "to": "1930-01-29"
-  },
-  {
-   "person_number": 1661,
-   "name": "Friedrich Brügger",
-   "first_name": "Friedrich",
-   "last_name": "Brügger",
-   "council": "Ständerat",
-   "canton": "GR",
-   "faction": "M-E",
-   "from": "1907-04-02",
-   "to": "1930-01-29"
-  },
-  {
-   "person_number": 1661,
-   "name": "Friedrich Brügger",
-   "first_name": "Friedrich",
-   "last_name": "Brügger",
-   "council": "Ständerat",
-   "canton": "GR",
-   "faction": "M-E",
    "from": "1907-04-02",
    "to": "1930-01-29"
   },
@@ -26856,7 +26856,7 @@
    "last_name": "Brunner",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "DL",
+   "faction": "LINKE",
    "from": "1866-12-03",
    "to": "1894-03-11"
   },
@@ -26867,7 +26867,7 @@
    "last_name": "Brunner",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "LINKE",
+   "faction": "DL",
    "from": "1866-12-03",
    "to": "1894-03-11"
   },
@@ -27021,29 +27021,29 @@
    "last_name": "Büeler",
    "council": "Nationalrat",
    "canton": "SZ",
+   "faction": "M-E",
+   "from": "1896-12-07",
+   "to": "1919-11-01"
+  },
+  {
+   "person_number": 1685,
+   "name": "Jos. Ferd. Anton Büeler",
+   "first_name": "Jos. Ferd. Anton",
+   "last_name": "Büeler",
+   "council": "Nationalrat",
+   "canton": "SZ",
+   "faction": "M-E",
+   "from": "1896-12-07",
+   "to": "1919-11-01"
+  },
+  {
+   "person_number": 1685,
+   "name": "Jos. Ferd. Anton Büeler",
+   "first_name": "Jos. Ferd. Anton",
+   "last_name": "Büeler",
+   "council": "Nationalrat",
+   "canton": "SZ",
    "faction": null,
-   "from": "1896-12-07",
-   "to": "1919-11-01"
-  },
-  {
-   "person_number": 1685,
-   "name": "Jos. Ferd. Anton Büeler",
-   "first_name": "Jos. Ferd. Anton",
-   "last_name": "Büeler",
-   "council": "Nationalrat",
-   "canton": "SZ",
-   "faction": "M-E",
-   "from": "1896-12-07",
-   "to": "1919-11-01"
-  },
-  {
-   "person_number": 1685,
-   "name": "Jos. Ferd. Anton Büeler",
-   "first_name": "Jos. Ferd. Anton",
-   "last_name": "Büeler",
-   "council": "Nationalrat",
-   "canton": "SZ",
-   "faction": "M-E",
    "from": "1896-12-07",
    "to": "1919-11-01"
   },
@@ -30849,7 +30849,7 @@
    "last_name": "Deonna",
    "council": "Nationalrat",
    "canton": "GE",
-   "faction": "L",
+   "faction": "LE",
    "from": "1963-12-02",
    "to": "1972-09-10"
   },
@@ -30860,7 +30860,7 @@
    "last_name": "Deonna",
    "council": "Nationalrat",
    "canton": "GE",
-   "faction": "LE",
+   "faction": "L",
    "from": "1963-12-02",
    "to": "1972-09-10"
   },
@@ -32708,29 +32708,29 @@
    "last_name": "Eugster",
    "council": "Nationalrat",
    "canton": "AR",
+   "faction": "RL",
+   "from": "1902-12-01",
+   "to": "1921-03-01"
+  },
+  {
+   "person_number": 2000,
+   "name": "Arthur Eugster",
+   "first_name": "Arthur",
+   "last_name": "Eugster",
+   "council": "Nationalrat",
+   "canton": "AR",
+   "faction": "RL",
+   "from": "1902-12-01",
+   "to": "1921-03-01"
+  },
+  {
+   "person_number": 2000,
+   "name": "Arthur Eugster",
+   "first_name": "Arthur",
+   "last_name": "Eugster",
+   "council": "Nationalrat",
+   "canton": "AR",
    "faction": null,
-   "from": "1902-12-01",
-   "to": "1921-03-01"
-  },
-  {
-   "person_number": 2000,
-   "name": "Arthur Eugster",
-   "first_name": "Arthur",
-   "last_name": "Eugster",
-   "council": "Nationalrat",
-   "canton": "AR",
-   "faction": "RL",
-   "from": "1902-12-01",
-   "to": "1921-03-01"
-  },
-  {
-   "person_number": 2000,
-   "name": "Arthur Eugster",
-   "first_name": "Arthur",
-   "last_name": "Eugster",
-   "council": "Nationalrat",
-   "canton": "AR",
-   "faction": "RL",
    "from": "1902-12-01",
    "to": "1921-03-01"
   },
@@ -32807,29 +32807,29 @@
    "last_name": "Evéquoz",
    "council": "Nationalrat",
    "canton": "VS",
+   "faction": "M-E",
+   "from": "1902-12-01",
+   "to": "1928-12-02"
+  },
+  {
+   "person_number": 2004,
+   "name": "Raymond Evéquoz",
+   "first_name": "Raymond",
+   "last_name": "Evéquoz",
+   "council": "Nationalrat",
+   "canton": "VS",
+   "faction": "M-E",
+   "from": "1902-12-01",
+   "to": "1928-12-02"
+  },
+  {
+   "person_number": 2004,
+   "name": "Raymond Evéquoz",
+   "first_name": "Raymond",
+   "last_name": "Evéquoz",
+   "council": "Nationalrat",
+   "canton": "VS",
    "faction": null,
-   "from": "1902-12-01",
-   "to": "1928-12-02"
-  },
-  {
-   "person_number": 2004,
-   "name": "Raymond Evéquoz",
-   "first_name": "Raymond",
-   "last_name": "Evéquoz",
-   "council": "Nationalrat",
-   "canton": "VS",
-   "faction": "M-E",
-   "from": "1902-12-01",
-   "to": "1928-12-02"
-  },
-  {
-   "person_number": 2004,
-   "name": "Raymond Evéquoz",
-   "first_name": "Raymond",
-   "last_name": "Evéquoz",
-   "council": "Nationalrat",
-   "canton": "VS",
-   "faction": "M-E",
    "from": "1902-12-01",
    "to": "1928-12-02"
   },
@@ -34930,29 +34930,29 @@
    "last_name": "Garbani",
    "council": "Nationalrat",
    "canton": "TI",
+   "faction": "RL",
+   "from": "1909-12-06",
+   "to": "1922-06-22"
+  },
+  {
+   "person_number": 2114,
+   "name": "Evaristo Garbani",
+   "first_name": "Evaristo",
+   "last_name": "Garbani",
+   "council": "Nationalrat",
+   "canton": "TI",
+   "faction": "RL",
+   "from": "1909-12-06",
+   "to": "1922-06-22"
+  },
+  {
+   "person_number": 2114,
+   "name": "Evaristo Garbani",
+   "first_name": "Evaristo",
+   "last_name": "Garbani",
+   "council": "Nationalrat",
+   "canton": "TI",
    "faction": null,
-   "from": "1909-12-06",
-   "to": "1922-06-22"
-  },
-  {
-   "person_number": 2114,
-   "name": "Evaristo Garbani",
-   "first_name": "Evaristo",
-   "last_name": "Garbani",
-   "council": "Nationalrat",
-   "canton": "TI",
-   "faction": "RL",
-   "from": "1909-12-06",
-   "to": "1922-06-22"
-  },
-  {
-   "person_number": 2114,
-   "name": "Evaristo Garbani",
-   "first_name": "Evaristo",
-   "last_name": "Garbani",
-   "council": "Nationalrat",
-   "canton": "TI",
-   "faction": "RL",
    "from": "1909-12-06",
    "to": "1922-06-22"
   },
@@ -35106,29 +35106,29 @@
    "last_name": "Geel",
    "council": "Ständerat",
    "canton": "SG",
+   "faction": "RL",
+   "from": "1896-12-07",
+   "to": "1931-03-01"
+  },
+  {
+   "person_number": 2124,
+   "name": "Johannes G. jun. Geel",
+   "first_name": "Johannes G. jun.",
+   "last_name": "Geel",
+   "council": "Ständerat",
+   "canton": "SG",
+   "faction": "RL",
+   "from": "1896-12-07",
+   "to": "1931-03-01"
+  },
+  {
+   "person_number": 2124,
+   "name": "Johannes G. jun. Geel",
+   "first_name": "Johannes G. jun.",
+   "last_name": "Geel",
+   "council": "Ständerat",
+   "canton": "SG",
    "faction": null,
-   "from": "1896-12-07",
-   "to": "1931-03-01"
-  },
-  {
-   "person_number": 2124,
-   "name": "Johannes G. jun. Geel",
-   "first_name": "Johannes G. jun.",
-   "last_name": "Geel",
-   "council": "Ständerat",
-   "canton": "SG",
-   "faction": "RL",
-   "from": "1896-12-07",
-   "to": "1931-03-01"
-  },
-  {
-   "person_number": 2124,
-   "name": "Johannes G. jun. Geel",
-   "first_name": "Johannes G. jun.",
-   "last_name": "Geel",
-   "council": "Ständerat",
-   "canton": "SG",
-   "faction": "RL",
    "from": "1896-12-07",
    "to": "1931-03-01"
   },
@@ -36041,29 +36041,29 @@
    "last_name": "Graber",
    "council": "Nationalrat",
    "canton": "NE",
+   "faction": "S",
+   "from": "1912-06-03",
+   "to": "1943-12-05"
+  },
+  {
+   "person_number": 2184,
+   "name": "Ernest-Paul Graber",
+   "first_name": "Ernest-Paul",
+   "last_name": "Graber",
+   "council": "Nationalrat",
+   "canton": "NE",
+   "faction": "S",
+   "from": "1912-06-03",
+   "to": "1943-12-05"
+  },
+  {
+   "person_number": 2184,
+   "name": "Ernest-Paul Graber",
+   "first_name": "Ernest-Paul",
+   "last_name": "Graber",
+   "council": "Nationalrat",
+   "canton": "NE",
    "faction": null,
-   "from": "1912-06-03",
-   "to": "1943-12-05"
-  },
-  {
-   "person_number": 2184,
-   "name": "Ernest-Paul Graber",
-   "first_name": "Ernest-Paul",
-   "last_name": "Graber",
-   "council": "Nationalrat",
-   "canton": "NE",
-   "faction": "S",
-   "from": "1912-06-03",
-   "to": "1943-12-05"
-  },
-  {
-   "person_number": 2184,
-   "name": "Ernest-Paul Graber",
-   "first_name": "Ernest-Paul",
-   "last_name": "Graber",
-   "council": "Nationalrat",
-   "canton": "NE",
-   "faction": "S",
    "from": "1912-06-03",
    "to": "1943-12-05"
   },
@@ -37031,29 +37031,29 @@
    "last_name": "Häberlin",
    "council": "Nationalrat",
    "canton": "TG",
+   "faction": "RL",
+   "from": "1904-12-05",
+   "to": "1920-02-12"
+  },
+  {
+   "person_number": 2246,
+   "name": "Häberlin",
+   "first_name": "Heinrich",
+   "last_name": "Häberlin",
+   "council": "Nationalrat",
+   "canton": "TG",
+   "faction": "RL",
+   "from": "1904-12-05",
+   "to": "1920-02-12"
+  },
+  {
+   "person_number": 2246,
+   "name": "Häberlin",
+   "first_name": "Heinrich",
+   "last_name": "Häberlin",
+   "council": "Nationalrat",
+   "canton": "TG",
    "faction": null,
-   "from": "1904-12-05",
-   "to": "1920-02-12"
-  },
-  {
-   "person_number": 2246,
-   "name": "Häberlin",
-   "first_name": "Heinrich",
-   "last_name": "Häberlin",
-   "council": "Nationalrat",
-   "canton": "TG",
-   "faction": "RL",
-   "from": "1904-12-05",
-   "to": "1920-02-12"
-  },
-  {
-   "person_number": 2246,
-   "name": "Häberlin",
-   "first_name": "Heinrich",
-   "last_name": "Häberlin",
-   "council": "Nationalrat",
-   "canton": "TG",
-   "faction": "RL",
    "from": "1904-12-05",
    "to": "1920-02-12"
   },
@@ -38593,7 +38593,7 @@
    "last_name": "Hitz",
    "council": "Nationalrat",
    "canton": "GR",
-   "faction": "KO",
+   "faction": "FRAKTIONSLOS",
    "from": "1922-01-23",
    "to": "1925-12-06"
   },
@@ -38604,7 +38604,7 @@
    "last_name": "Hitz",
    "council": "Nationalrat",
    "canton": "GR",
-   "faction": "FRAKTIONSLOS",
+   "faction": "KO",
    "from": "1922-01-23",
    "to": "1925-12-06"
   },
@@ -38791,29 +38791,29 @@
    "last_name": "Hofmann",
    "council": "Nationalrat",
    "canton": "TG",
+   "faction": "F-SP",
+   "from": "1898-10-24",
+   "to": "1927-03-10"
+  },
+  {
+   "person_number": 2339,
+   "name": "Emil Hofmann",
+   "first_name": "Emil",
+   "last_name": "Hofmann",
+   "council": "Nationalrat",
+   "canton": "TG",
+   "faction": "F-SP",
+   "from": "1898-10-24",
+   "to": "1927-03-10"
+  },
+  {
+   "person_number": 2339,
+   "name": "Emil Hofmann",
+   "first_name": "Emil",
+   "last_name": "Hofmann",
+   "council": "Nationalrat",
+   "canton": "TG",
    "faction": null,
-   "from": "1898-10-24",
-   "to": "1927-03-10"
-  },
-  {
-   "person_number": 2339,
-   "name": "Emil Hofmann",
-   "first_name": "Emil",
-   "last_name": "Hofmann",
-   "council": "Nationalrat",
-   "canton": "TG",
-   "faction": "F-SP",
-   "from": "1898-10-24",
-   "to": "1927-03-10"
-  },
-  {
-   "person_number": 2339,
-   "name": "Emil Hofmann",
-   "first_name": "Emil",
-   "last_name": "Hofmann",
-   "council": "Nationalrat",
-   "canton": "TG",
-   "faction": "F-SP",
    "from": "1898-10-24",
    "to": "1927-03-10"
   },
@@ -39253,7 +39253,7 @@
    "last_name": "Huber",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "LINKE",
+   "faction": "MITTE",
    "from": "1849-04-16",
    "to": "1863-12-06"
   },
@@ -39264,7 +39264,7 @@
    "last_name": "Huber",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "MITTE",
+   "faction": "LINKE",
    "from": "1849-04-16",
    "to": "1863-12-06"
   },
@@ -39451,40 +39451,40 @@
    "last_name": "Hungerbühler",
    "council": "Nationalrat",
    "canton": "SG",
-   "faction": "LINKE",
-   "from": "1848-11-06",
-   "to": "1875-12-05"
-  },
-  {
-   "person_number": 2378,
-   "name": "Hungerbühler Johann Matthias",
-   "first_name": "Johann Matthias",
-   "last_name": "Hungerbühler",
-   "council": "Nationalrat",
-   "canton": "SG",
-   "faction": "LINKE",
-   "from": "1848-11-06",
-   "to": "1875-12-05"
-  },
-  {
-   "person_number": 2378,
-   "name": "Hungerbühler Johann Matthias",
-   "first_name": "Johann Matthias",
-   "last_name": "Hungerbühler",
-   "council": "Nationalrat",
-   "canton": "SG",
-   "faction": "LINKE",
-   "from": "1848-11-06",
-   "to": "1875-12-05"
-  },
-  {
-   "person_number": 2378,
-   "name": "Hungerbühler Johann Matthias",
-   "first_name": "Johann Matthias",
-   "last_name": "Hungerbühler",
-   "council": "Nationalrat",
-   "canton": "SG",
    "faction": "MITTE",
+   "from": "1848-11-06",
+   "to": "1875-12-05"
+  },
+  {
+   "person_number": 2378,
+   "name": "Hungerbühler Johann Matthias",
+   "first_name": "Johann Matthias",
+   "last_name": "Hungerbühler",
+   "council": "Nationalrat",
+   "canton": "SG",
+   "faction": "LINKE",
+   "from": "1848-11-06",
+   "to": "1875-12-05"
+  },
+  {
+   "person_number": 2378,
+   "name": "Hungerbühler Johann Matthias",
+   "first_name": "Johann Matthias",
+   "last_name": "Hungerbühler",
+   "council": "Nationalrat",
+   "canton": "SG",
+   "faction": "LINKE",
+   "from": "1848-11-06",
+   "to": "1875-12-05"
+  },
+  {
+   "person_number": 2378,
+   "name": "Hungerbühler Johann Matthias",
+   "first_name": "Johann Matthias",
+   "last_name": "Hungerbühler",
+   "council": "Nationalrat",
+   "canton": "SG",
+   "faction": "LINKE",
    "from": "1848-11-06",
    "to": "1875-12-05"
   },
@@ -42278,29 +42278,29 @@
    "last_name": "Kunz",
    "council": "Ständerat",
    "canton": "BE",
-   "faction": null,
-   "from": "1907-04-02",
-   "to": "1919-11-01"
-  },
-  {
-   "person_number": 2542,
-   "name": "Gottfried Kunz",
-   "first_name": "Gottfried",
-   "last_name": "Kunz",
-   "council": "Ständerat",
-   "canton": "BE",
-   "faction": null,
-   "from": "1907-04-02",
-   "to": "1919-11-01"
-  },
-  {
-   "person_number": 2542,
-   "name": "Gottfried Kunz",
-   "first_name": "Gottfried",
-   "last_name": "Kunz",
-   "council": "Ständerat",
-   "canton": "BE",
    "faction": "RL",
+   "from": "1907-04-02",
+   "to": "1919-11-01"
+  },
+  {
+   "person_number": 2542,
+   "name": "Gottfried Kunz",
+   "first_name": "Gottfried",
+   "last_name": "Kunz",
+   "council": "Ständerat",
+   "canton": "BE",
+   "faction": null,
+   "from": "1907-04-02",
+   "to": "1919-11-01"
+  },
+  {
+   "person_number": 2542,
+   "name": "Gottfried Kunz",
+   "first_name": "Gottfried",
+   "last_name": "Kunz",
+   "council": "Ständerat",
+   "canton": "BE",
+   "faction": null,
    "from": "1907-04-02",
    "to": "1919-11-01"
   },
@@ -45468,7 +45468,7 @@
    "last_name": "Miville",
    "council": "Nationalrat",
    "canton": "BS",
-   "faction": null,
+   "faction": "FRAKTIONSLOS",
    "from": "1943-12-06",
    "to": "1951-12-02"
   },
@@ -45479,7 +45479,7 @@
    "last_name": "Miville",
    "council": "Nationalrat",
    "canton": "BS",
-   "faction": "FRAKTIONSLOS",
+   "faction": null,
    "from": "1943-12-06",
    "to": "1951-12-02"
   },
@@ -47129,7 +47129,7 @@
    "last_name": "Nicole",
    "council": "Nationalrat",
    "canton": "GE",
-   "faction": "S",
+   "faction": "FRAKTIONSLOS",
    "from": "1919-12-01",
    "to": "1941-06-12"
   },
@@ -47140,7 +47140,7 @@
    "last_name": "Nicole",
    "council": "Nationalrat",
    "canton": "GE",
-   "faction": "FRAKTIONSLOS",
+   "faction": "S",
    "from": "1919-12-01",
    "to": "1941-06-12"
   },
@@ -48548,29 +48548,29 @@
    "last_name": "Pettavel",
    "council": "Ständerat",
    "canton": "NE",
+   "faction": "RL",
+   "from": "1908-06-01",
+   "to": "1921-04-01"
+  },
+  {
+   "person_number": 2916,
+   "name": "Auguste H. Pettavel",
+   "first_name": "Auguste H.",
+   "last_name": "Pettavel",
+   "council": "Ständerat",
+   "canton": "NE",
+   "faction": "RL",
+   "from": "1908-06-01",
+   "to": "1921-04-01"
+  },
+  {
+   "person_number": 2916,
+   "name": "Auguste H. Pettavel",
+   "first_name": "Auguste H.",
+   "last_name": "Pettavel",
+   "council": "Ständerat",
+   "canton": "NE",
    "faction": null,
-   "from": "1908-06-01",
-   "to": "1921-04-01"
-  },
-  {
-   "person_number": 2916,
-   "name": "Auguste H. Pettavel",
-   "first_name": "Auguste H.",
-   "last_name": "Pettavel",
-   "council": "Ständerat",
-   "canton": "NE",
-   "faction": "RL",
-   "from": "1908-06-01",
-   "to": "1921-04-01"
-  },
-  {
-   "person_number": 2916,
-   "name": "Auguste H. Pettavel",
-   "first_name": "Auguste H.",
-   "last_name": "Pettavel",
-   "council": "Ständerat",
-   "canton": "NE",
-   "faction": "RL",
    "from": "1908-06-01",
    "to": "1921-04-01"
   },
@@ -49571,29 +49571,29 @@
    "last_name": "Python",
    "council": "Ständerat",
    "canton": "FR",
+   "faction": "M-E",
+   "from": "1896-12-07",
+   "to": "1920-10-09"
+  },
+  {
+   "person_number": 2969,
+   "name": "Georges Python",
+   "first_name": "Georges",
+   "last_name": "Python",
+   "council": "Ständerat",
+   "canton": "FR",
+   "faction": "M-E",
+   "from": "1896-12-07",
+   "to": "1920-10-09"
+  },
+  {
+   "person_number": 2969,
+   "name": "Georges Python",
+   "first_name": "Georges",
+   "last_name": "Python",
+   "council": "Ständerat",
+   "canton": "FR",
    "faction": null,
-   "from": "1896-12-07",
-   "to": "1920-10-09"
-  },
-  {
-   "person_number": 2969,
-   "name": "Georges Python",
-   "first_name": "Georges",
-   "last_name": "Python",
-   "council": "Ständerat",
-   "canton": "FR",
-   "faction": "M-E",
-   "from": "1896-12-07",
-   "to": "1920-10-09"
-  },
-  {
-   "person_number": 2969,
-   "name": "Georges Python",
-   "first_name": "Georges",
-   "last_name": "Python",
-   "council": "Ständerat",
-   "canton": "FR",
-   "faction": "M-E",
    "from": "1896-12-07",
    "to": "1920-10-09"
   },
@@ -50341,7 +50341,7 @@
    "last_name": "Richard",
    "council": "Ständerat",
    "canton": "GE",
-   "faction": null,
+   "faction": "L",
    "from": "1893-12-04",
    "to": "1914-12-06"
   },
@@ -50352,7 +50352,7 @@
    "last_name": "Richard",
    "council": "Ständerat",
    "canton": "GE",
-   "faction": "L",
+   "faction": null,
    "from": "1893-12-04",
    "to": "1914-12-06"
   },
@@ -51386,7 +51386,7 @@
    "last_name": "Roth",
    "council": "Nationalrat",
    "canton": "AR",
-   "faction": null,
+   "faction": "MITTE",
    "from": "1859-05-02",
    "to": "1866-12-02"
   },
@@ -51397,7 +51397,7 @@
    "last_name": "Roth",
    "council": "Nationalrat",
    "canton": "AR",
-   "faction": "MITTE",
+   "faction": null,
    "from": "1859-05-02",
    "to": "1866-12-02"
   },
@@ -53696,7 +53696,7 @@
    "last_name": "Schneider",
    "council": "Nationalrat",
    "canton": "BS",
-   "faction": "S",
+   "faction": null,
    "from": "1919-12-01",
    "to": "1939-12-03"
   },
@@ -53707,7 +53707,7 @@
    "last_name": "Schneider",
    "council": "Nationalrat",
    "canton": "BS",
-   "faction": null,
+   "faction": "S",
    "from": "1919-12-01",
    "to": "1939-12-03"
   },
@@ -54224,7 +54224,7 @@
    "last_name": "Schüpbach",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": null,
+   "faction": "RL",
    "from": "1911-12-04",
    "to": "1935-12-01"
   },
@@ -54235,7 +54235,7 @@
    "last_name": "Schüpbach",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "RL",
+   "faction": null,
    "from": "1911-12-04",
    "to": "1935-12-01"
   },
@@ -54411,7 +54411,7 @@
    "last_name": "Schwarzenbach",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "FRAKTIONSLOS",
+   "faction": "P",
    "from": "1967-12-04",
    "to": "1979-03-01"
   },
@@ -54422,7 +54422,7 @@
    "last_name": "Schwarzenbach",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "P",
+   "faction": "FRAKTIONSLOS",
    "from": "1967-12-04",
    "to": "1979-03-01"
   },
@@ -54906,29 +54906,29 @@
    "last_name": "Simon",
    "council": "Ständerat",
    "canton": "VD",
+   "faction": "RL",
+   "from": "1901-03-18",
+   "to": "1928-12-02"
+  },
+  {
+   "person_number": 3265,
+   "name": "Henri-François Simon",
+   "first_name": "Henri-François",
+   "last_name": "Simon",
+   "council": "Ständerat",
+   "canton": "VD",
+   "faction": "RL",
+   "from": "1901-03-18",
+   "to": "1928-12-02"
+  },
+  {
+   "person_number": 3265,
+   "name": "Henri-François Simon",
+   "first_name": "Henri-François",
+   "last_name": "Simon",
+   "council": "Ständerat",
+   "canton": "VD",
    "faction": null,
-   "from": "1901-03-18",
-   "to": "1928-12-02"
-  },
-  {
-   "person_number": 3265,
-   "name": "Henri-François Simon",
-   "first_name": "Henri-François",
-   "last_name": "Simon",
-   "council": "Ständerat",
-   "canton": "VD",
-   "faction": "RL",
-   "from": "1901-03-18",
-   "to": "1928-12-02"
-  },
-  {
-   "person_number": 3265,
-   "name": "Henri-François Simon",
-   "first_name": "Henri-François",
-   "last_name": "Simon",
-   "council": "Ständerat",
-   "canton": "VD",
-   "faction": "RL",
    "from": "1901-03-18",
    "to": "1928-12-02"
   },
@@ -55148,29 +55148,29 @@
    "last_name": "Spahn",
    "council": "Nationalrat",
    "canton": "SH",
-   "faction": null,
-   "from": "1900-12-03",
-   "to": "1919-11-01"
-  },
-  {
-   "person_number": 3281,
-   "name": "Carl A. Spahn",
-   "first_name": "Carl A.",
-   "last_name": "Spahn",
-   "council": "Nationalrat",
-   "canton": "SH",
-   "faction": null,
-   "from": "1900-12-03",
-   "to": "1919-11-01"
-  },
-  {
-   "person_number": 3281,
-   "name": "Carl A. Spahn",
-   "first_name": "Carl A.",
-   "last_name": "Spahn",
-   "council": "Nationalrat",
-   "canton": "SH",
    "faction": "RL",
+   "from": "1900-12-03",
+   "to": "1919-11-01"
+  },
+  {
+   "person_number": 3281,
+   "name": "Carl A. Spahn",
+   "first_name": "Carl A.",
+   "last_name": "Spahn",
+   "council": "Nationalrat",
+   "canton": "SH",
+   "faction": null,
+   "from": "1900-12-03",
+   "to": "1919-11-01"
+  },
+  {
+   "person_number": 3281,
+   "name": "Carl A. Spahn",
+   "first_name": "Carl A.",
+   "last_name": "Spahn",
+   "council": "Nationalrat",
+   "canton": "SH",
+   "faction": null,
    "from": "1900-12-03",
    "to": "1919-11-01"
   },
@@ -56633,29 +56633,29 @@
    "last_name": "Sträuli",
    "council": "Nationalrat",
    "canton": "ZH",
+   "faction": "RL",
+   "from": "1911-03-27",
+   "to": "1934-03-01"
+  },
+  {
+   "person_number": 3359,
+   "name": "Hans Sträuli",
+   "first_name": "Hans",
+   "last_name": "Sträuli",
+   "council": "Nationalrat",
+   "canton": "ZH",
+   "faction": "RL",
+   "from": "1911-03-27",
+   "to": "1934-03-01"
+  },
+  {
+   "person_number": 3359,
+   "name": "Hans Sträuli",
+   "first_name": "Hans",
+   "last_name": "Sträuli",
+   "council": "Nationalrat",
+   "canton": "ZH",
    "faction": null,
-   "from": "1911-03-27",
-   "to": "1934-03-01"
-  },
-  {
-   "person_number": 3359,
-   "name": "Hans Sträuli",
-   "first_name": "Hans",
-   "last_name": "Sträuli",
-   "council": "Nationalrat",
-   "canton": "ZH",
-   "faction": "RL",
-   "from": "1911-03-27",
-   "to": "1934-03-01"
-  },
-  {
-   "person_number": 3359,
-   "name": "Hans Sträuli",
-   "first_name": "Hans",
-   "last_name": "Sträuli",
-   "council": "Nationalrat",
-   "canton": "ZH",
-   "faction": "RL",
    "from": "1911-03-27",
    "to": "1934-03-01"
   },
@@ -58745,29 +58745,29 @@
    "last_name": "Vigier",
    "council": "Ständerat",
    "canton": "SO",
+   "faction": null,
+   "from": "1856-07-07",
+   "to": "1886-03-18"
+  },
+  {
+   "person_number": 3484,
+   "name": "Jos. Wilhelm V. Vigier",
+   "first_name": "Jos. Wilhelm V.",
+   "last_name": "Vigier",
+   "council": "Ständerat",
+   "canton": "SO",
+   "faction": null,
+   "from": "1856-07-07",
+   "to": "1886-03-18"
+  },
+  {
+   "person_number": 3484,
+   "name": "Jos. Wilhelm V. Vigier",
+   "first_name": "Jos. Wilhelm V.",
+   "last_name": "Vigier",
+   "council": "Ständerat",
+   "canton": "SO",
    "faction": "DL",
-   "from": "1856-07-07",
-   "to": "1886-03-18"
-  },
-  {
-   "person_number": 3484,
-   "name": "Jos. Wilhelm V. Vigier",
-   "first_name": "Jos. Wilhelm V.",
-   "last_name": "Vigier",
-   "council": "Ständerat",
-   "canton": "SO",
-   "faction": null,
-   "from": "1856-07-07",
-   "to": "1886-03-18"
-  },
-  {
-   "person_number": 3484,
-   "name": "Jos. Wilhelm V. Vigier",
-   "first_name": "Jos. Wilhelm V.",
-   "last_name": "Vigier",
-   "council": "Ständerat",
-   "canton": "SO",
-   "faction": null,
    "from": "1856-07-07",
    "to": "1886-03-18"
   },
@@ -58833,29 +58833,29 @@
    "last_name": "Vincent",
    "council": "Nationalrat",
    "canton": "GE",
+   "faction": "T",
+   "from": "1947-12-01",
+   "to": "1980-12-19"
+  },
+  {
+   "person_number": 3490,
+   "name": "Vincent Jean",
+   "first_name": "Jean",
+   "last_name": "Vincent",
+   "council": "Nationalrat",
+   "canton": "GE",
+   "faction": "T",
+   "from": "1947-12-01",
+   "to": "1980-12-19"
+  },
+  {
+   "person_number": 3490,
+   "name": "Vincent Jean",
+   "first_name": "Jean",
+   "last_name": "Vincent",
+   "council": "Nationalrat",
+   "canton": "GE",
    "faction": null,
-   "from": "1947-12-01",
-   "to": "1980-12-19"
-  },
-  {
-   "person_number": 3490,
-   "name": "Vincent Jean",
-   "first_name": "Jean",
-   "last_name": "Vincent",
-   "council": "Nationalrat",
-   "canton": "GE",
-   "faction": "T",
-   "from": "1947-12-01",
-   "to": "1980-12-19"
-  },
-  {
-   "person_number": 3490,
-   "name": "Vincent Jean",
-   "first_name": "Jean",
-   "last_name": "Vincent",
-   "council": "Nationalrat",
-   "canton": "GE",
-   "faction": "T",
    "from": "1947-12-01",
    "to": "1980-12-19"
   },
@@ -60274,29 +60274,29 @@
    "last_name": "Walther",
    "council": "Nationalrat",
    "canton": "LU",
-   "faction": "M-E",
-   "from": "1908-09-29",
-   "to": "1943-12-05"
-  },
-  {
-   "person_number": 3583,
-   "name": "Heinrich Walther",
-   "first_name": "Heinrich",
-   "last_name": "Walther",
-   "council": "Nationalrat",
-   "canton": "LU",
-   "faction": "M-E",
-   "from": "1908-09-29",
-   "to": "1943-12-05"
-  },
-  {
-   "person_number": 3583,
-   "name": "Heinrich Walther",
-   "first_name": "Heinrich",
-   "last_name": "Walther",
-   "council": "Nationalrat",
-   "canton": "LU",
    "faction": null,
+   "from": "1908-09-29",
+   "to": "1943-12-05"
+  },
+  {
+   "person_number": 3583,
+   "name": "Heinrich Walther",
+   "first_name": "Heinrich",
+   "last_name": "Walther",
+   "council": "Nationalrat",
+   "canton": "LU",
+   "faction": "M-E",
+   "from": "1908-09-29",
+   "to": "1943-12-05"
+  },
+  {
+   "person_number": 3583,
+   "name": "Heinrich Walther",
+   "first_name": "Heinrich",
+   "last_name": "Walther",
+   "council": "Nationalrat",
+   "canton": "LU",
+   "faction": "M-E",
    "from": "1908-09-29",
    "to": "1943-12-05"
   },
@@ -60736,7 +60736,7 @@
    "last_name": "Weder",
    "council": "Nationalrat",
    "canton": "SG",
-   "faction": null,
+   "faction": "MITTE",
    "from": "1861-07-01",
    "to": "1872-10-17"
   },
@@ -60747,7 +60747,7 @@
    "last_name": "Weder",
    "council": "Nationalrat",
    "canton": "SG",
-   "faction": "MITTE",
+   "faction": null,
    "from": "1861-07-01",
    "to": "1872-10-17"
   },
@@ -63860,7 +63860,7 @@
    "last_name": "Grunder",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "V",
+   "faction": "BD",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -63882,7 +63882,7 @@
    "last_name": "Grunder",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "BD",
+   "faction": "V",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -64146,7 +64146,7 @@
    "last_name": "Jositsch",
    "council": "Ständerat",
    "canton": "ZH",
-   "faction": "S",
+   "faction": "FRAKTIONSLOS",
    "from": "2023-12-04",
    "to": null
   },
@@ -64157,7 +64157,7 @@
    "last_name": "Jositsch",
    "council": "Ständerat",
    "canton": "ZH",
-   "faction": "FRAKTIONSLOS",
+   "faction": "S",
    "from": "2023-12-04",
    "to": null
   },
@@ -64201,7 +64201,7 @@
    "last_name": "Lumengo",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "S",
+   "faction": "FRAKTIONSLOS",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -64212,7 +64212,7 @@
    "last_name": "Lumengo",
    "council": "Nationalrat",
    "canton": "BE",
-   "faction": "FRAKTIONSLOS",
+   "faction": "S",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -64993,7 +64993,7 @@
    "last_name": "Luginbühl",
    "council": "Ständerat",
    "canton": "BE",
-   "faction": "V",
+   "faction": "BD",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -65015,7 +65015,7 @@
    "last_name": "Luginbühl",
    "council": "Ständerat",
    "canton": "BE",
-   "faction": "BD",
+   "faction": "V",
    "from": "2007-12-03",
    "to": "2011-12-04"
   },
@@ -65730,7 +65730,7 @@
    "last_name": "Stadler",
    "council": "Ständerat",
    "canton": "UR",
-   "faction": "M-E",
+   "faction": "FRAKTIONSLOS",
    "from": "2010-06-01",
    "to": "2011-12-04"
   },
@@ -65741,7 +65741,7 @@
    "last_name": "Stadler",
    "council": "Ständerat",
    "canton": "UR",
-   "faction": "FRAKTIONSLOS",
+   "faction": "M-E",
    "from": "2010-06-01",
    "to": "2011-12-04"
   },
@@ -69349,7 +69349,7 @@
    "last_name": "Buffat",
    "council": "Nationalrat",
    "canton": "VD",
-   "faction": "V",
+   "faction": "FRAKTIONSLOS",
    "from": "2023-12-04",
    "to": null
   },
@@ -69360,7 +69360,7 @@
    "last_name": "Buffat",
    "council": "Nationalrat",
    "canton": "VD",
-   "faction": "FRAKTIONSLOS",
+   "faction": "V",
    "from": "2023-12-04",
    "to": null
   },
@@ -69461,6 +69461,17 @@
    "canton": "TI",
    "faction": "V",
    "from": "2023-12-04",
+   "to": "2026-12-09"
+  },
+  {
+   "person_number": 4159,
+   "name": "Chiesa",
+   "first_name": "Marco",
+   "last_name": "Chiesa",
+   "council": "Bundesrat",
+   "canton": "TI",
+   "faction": null,
+   "from": "2027-01-01",
    "to": null
   },
   {
@@ -70746,7 +70757,7 @@
    "last_name": "Jauslin",
    "council": "Nationalrat",
    "canton": "AG",
-   "faction": "RL",
+   "faction": "GL",
    "from": "2023-12-04",
    "to": null
   },
@@ -70757,7 +70768,7 @@
    "last_name": "Jauslin",
    "council": "Nationalrat",
    "canton": "AG",
-   "faction": "GL",
+   "faction": "RL",
    "from": "2023-12-04",
    "to": null
   },
@@ -71241,7 +71252,7 @@
    "last_name": "Frei",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "S",
+   "faction": "GL",
    "from": "2018-12-10",
    "to": "2019-12-01"
   },
@@ -71252,7 +71263,7 @@
    "last_name": "Frei",
    "council": "Nationalrat",
    "canton": "ZH",
-   "faction": "GL",
+   "faction": "S",
    "from": "2018-12-10",
    "to": "2019-12-01"
   },
@@ -73892,7 +73903,7 @@
    "last_name": "Poggia",
    "council": "Ständerat",
    "canton": "GE",
-   "faction": "FRAKTIONSLOS",
+   "faction": "V",
    "from": "2023-12-04",
    "to": null
   },
@@ -73903,7 +73914,7 @@
    "last_name": "Poggia",
    "council": "Ständerat",
    "canton": "GE",
-   "faction": "V",
+   "faction": "FRAKTIONSLOS",
    "from": "2023-12-04",
    "to": null
   },
@@ -74312,6 +74323,39 @@
    "canton": "BE",
    "faction": "G",
    "from": "2026-06-01",
+   "to": null
+  },
+  {
+   "person_number": 18110,
+   "name": "Soldati",
+   "first_name": "Roberta",
+   "last_name": "Soldati",
+   "council": "Nationalrat",
+   "canton": "TI",
+   "faction": "V",
+   "from": "2026-09-28",
+   "to": null
+  },
+  {
+   "person_number": 18118,
+   "name": "Rathgeb",
+   "first_name": "Christian",
+   "last_name": "Rathgeb",
+   "council": "Nationalrat",
+   "canton": "GR",
+   "faction": "RL",
+   "from": "2026-11-30",
+   "to": null
+  },
+  {
+   "person_number": 18120,
+   "name": "Schoop",
+   "first_name": "Adrian",
+   "last_name": "Schoop",
+   "council": "Nationalrat",
+   "canton": "AG",
+   "faction": "RL",
+   "from": "2026-12-07",
    "to": null
   }
  ]

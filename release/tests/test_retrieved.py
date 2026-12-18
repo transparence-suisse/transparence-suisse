@@ -23,6 +23,16 @@ def test_update_dates_only_changed_inputs():
     assert "leads.json" not in table["files"]
 
 
+def test_parliament_dump_files_take_the_dump_date_even_when_patched_later():
+    table = {"files": {"politicians.json": {"date": "2026-09-10", "evidence": "x"}}}
+    # politicians.json was rewritten (ids added) but the dump itself is from September: no new date
+    assert rt.update(table, {"politicians.json"}, {"politicians.json"}, date(2026, 12, 18), meta="2026-09-10") == []
+    assert table["files"]["politicians.json"]["date"] == "2026-09-10"
+    # a new dump moves the date, whether or not git sees the file as changed
+    assert rt.update(table, set(), {"politicians.json"}, date(2026, 12, 18), meta="2026-12-18") == ["politicians.json"]
+    assert table["files"]["politicians.json"] == {"date": "2026-12-18", "evidence": "parliament dump, generated_at in _meta.json"}
+
+
 def test_observations_carry_the_download_date_not_the_build_time(tmp_path):
     f = tmp_path / "x.json"
     f.write_text("[]")

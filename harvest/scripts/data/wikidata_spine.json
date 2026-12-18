@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "fetched_at": "2026-07-03T01:41:34.703Z",
+  "fetched_at": "2026-12-18T13:56:34.675Z",
   "source": "https://query.wikidata.org (P1307, P8474)",
-  "rows": 3713
+  "rows": 3716
  },
  "spine": {
   "1": {
@@ -3310,7 +3310,7 @@
    "lobbywatch_id": null
   },
   "1206": {
-   "wikidata_qid": "Q365345",
+   "wikidata_qid": "Q2939354",
    "lobbywatch_id": null
   },
   "1207": {
@@ -10729,7 +10729,7 @@
    "wikidata_qid": "Q545370",
    "lobbywatch_id": null
   },
-  "3137": {
+  "3136": {
    "wikidata_qid": "Q2522310",
    "lobbywatch_id": null
   },
@@ -12058,7 +12058,7 @@
    "lobbywatch_id": null
   },
   "3469": {
-   "wikidata_qid": "Q116119",
+   "wikidata_qid": "Q16832474",
    "lobbywatch_id": null
   },
   "3470": {
@@ -14831,7 +14831,7 @@
   },
   "16706": {
    "wikidata_qid": "Q138608486",
-   "lobbywatch_id": null
+   "lobbywatch_id": "507"
   },
   "16804": {
    "wikidata_qid": "Q61614229",
@@ -14845,6 +14845,10 @@
    "wikidata_qid": "Q138498177",
    "lobbywatch_id": null
   },
+  "17101": {
+   "wikidata_qid": "Q138767069",
+   "lobbywatch_id": null
+  },
   "17201": {
    "wikidata_qid": "Q23059413",
    "lobbywatch_id": null
@@ -14855,6 +14859,14 @@
   },
   "17401": {
    "wikidata_qid": "Q138745237",
+   "lobbywatch_id": null
+  },
+  "17404": {
+   "wikidata_qid": "Q61944633",
+   "lobbywatch_id": null
+  },
+  "18118": {
+   "wikidata_qid": "Q15794241",
    "lobbywatch_id": null
   }
  }

@@ -1,8 +1,8 @@
 {
  "schema": "evidence-layer/parl-groups@1",
- "generated_at": "2026-09-10T03:04:26.359Z",
+ "generated_at": "2026-12-18T13:09:07.544Z",
  "source": "https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf",
- "as_of": "2026-09-01",
+ "as_of": "2026-12-14",
  "legal_basis": "Art. 63 ParlG: members interested in a subject may form parliamentary groups; the groups notify the Parliamentary Services of their constitution and membership, which keep a public register.",
  "groups": [
   {
@@ -184,12 +184,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "FR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Dandrès Christian",
@@ -676,12 +670,6 @@
      "canton": "SH"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -754,6 +742,12 @@
      "canton": "VD"
     },
     {
+     "name": "Michel Simon",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "SO"
+    },
+    {
      "name": "Molina Fabian",
      "council": "Nationalrat",
      "faction": "Fraktion S",
@@ -818,12 +812,6 @@
      "council": "Nationalrat",
      "faction": "Groupe S",
      "canton": "GE"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Roduit Benjamin",
@@ -1138,12 +1126,6 @@
      "council": "Ständerat",
      "faction": "Fraktion V",
      "canton": "SH"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Graf Maya",
@@ -1488,12 +1470,6 @@
      "canton": "UR"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Herzog Eva",
      "council": "Ständerat",
      "faction": "Fraktion S",
@@ -1688,12 +1664,6 @@
      "canton": "FR"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Grossen Jürg",
      "council": "Nationalrat",
      "faction": "Fraktion GL",
@@ -1722,12 +1692,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion V",
      "canton": "BE"
-    },
-    {
-     "name": "Marchesi Piero",
-     "council": "Nationalrat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Maret Marianne",
@@ -2050,12 +2014,6 @@
      "canton": "ZH"
     },
     {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
-    },
-    {
      "name": "Roduit Benjamin",
      "council": "Nationalrat",
      "faction": "Groupe M-E",
@@ -2224,12 +2182,6 @@
      "canton": "FR"
     },
     {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
-    },
-    {
      "name": "Clivaz Christophe",
      "council": "Nationalrat",
      "faction": "Groupe G",
@@ -2312,12 +2264,6 @@
      "council": "Ständerat",
      "faction": "Fraktion V",
      "canton": "SG"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Gmür-Schönenberger Andrea",
@@ -2522,12 +2468,6 @@
      "council": "Ständerat",
      "faction": "Fraktion M-E",
      "canton": "TI"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ritter Markus",
@@ -2815,12 +2755,6 @@
      "canton": "SH"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Gianini Simone",
      "council": "Nationalrat",
      "faction": "Fraktion RL",
@@ -3025,12 +2959,6 @@
      "canton": "TI"
     },
     {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
-    },
-    {
      "name": "Ritter Markus",
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
@@ -3194,10 +3122,6 @@
    "kind": "subject",
    "presidents": [
     {
-     "name": "Anna Giacometti",
-     "role": "Präsident/in"
-    },
-    {
      "name": "Niklaus-Samuel Gugger",
      "role": "Präsident/in"
     },
@@ -3317,12 +3241,6 @@
      "canton": "BE"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -3423,12 +3341,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion S",
      "canton": "GR"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ritter Markus",
@@ -3727,7 +3639,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -3909,12 +3821,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion S",
      "canton": "GR"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Rutz Gregor",
@@ -4343,6 +4249,12 @@
      "canton": "TG"
     },
     {
+     "name": "Mahaim Raphaël",
+     "council": "Nationalrat",
+     "faction": "Groupe G",
+     "canton": "VD"
+    },
+    {
      "name": "Müller-Altermatt Stefan",
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
@@ -4515,6 +4427,12 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "SG"
+    },
+    {
+     "name": "Portmann Barbara",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "AG"
     },
     {
      "name": "Pult Jon",
@@ -4695,10 +4613,10 @@
      "canton": "AG"
     },
     {
-     "name": "Riniker Maja",
+     "name": "Rumy Farah",
      "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
+     "faction": "Fraktion S",
+     "canton": "SO"
     },
     {
      "name": "Salzmann Werner",
@@ -4717,6 +4635,12 @@
      "council": "Nationalrat",
      "faction": "Fraktion V",
      "canton": "ZH"
+    },
+    {
+     "name": "Zybach Ursula",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "BE"
     }
    ]
   },
@@ -4728,6 +4652,10 @@
     {
      "name": "Marc Jost",
      "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Delphine Klopfenstein Broggini",
+     "role": "Coprésident/e"
     },
     {
      "name": "Tiana Angelina Moser",
@@ -4769,6 +4697,12 @@
      "council": "Nationalrat",
      "faction": "Fraktion G",
      "canton": "AG"
+    },
+    {
+     "name": "Klopfenstein Broggini Delphine",
+     "council": "Nationalrat",
+     "faction": "Groupe G",
+     "canton": "GE"
     },
     {
      "name": "Moser Tiana Angelina",
@@ -4825,6 +4759,12 @@
    "activities": "Veranstaltungen und Vernetzung zu Community, Wissenschaft und Wirtschaft.",
    "members": [
     {
+     "name": "Alijaj Islam",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "ZH"
+    },
+    {
      "name": "Andrey Gerhard",
      "council": "Nationalrat",
      "faction": "Fraktion G",
@@ -4847,6 +4787,12 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "SZ"
+    },
+    {
+     "name": "Bullakaj Arbër",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "SG"
     },
     {
      "name": "Chappuis Isabelle",
@@ -4879,6 +4825,12 @@
      "canton": "ZH"
     },
     {
+     "name": "Golay Roger",
+     "council": "Nationalrat",
+     "faction": "Groupe V",
+     "canton": "GE"
+    },
+    {
      "name": "Gredig Corina",
      "council": "Nationalrat",
      "faction": "Fraktion GL",
@@ -4907,6 +4859,12 @@
      "council": "Ständerat",
      "faction": "Fraktion S",
      "canton": "BS"
+    },
+    {
+     "name": "Jauslin Matthias Samuel",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "AG"
     },
     {
      "name": "Jositsch Daniel",
@@ -4955,12 +4913,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion V",
      "canton": "TI"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Roth Franziska",
@@ -5143,12 +5095,6 @@
      "canton": "FR"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Giezendanner Benjamin",
      "council": "Nationalrat",
      "faction": "Fraktion V",
@@ -5195,12 +5141,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "SG"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Rumy Farah",
@@ -5439,6 +5379,12 @@
      "canton": "JU"
     },
     {
+     "name": "Kolly Nicolas",
+     "council": "Nationalrat",
+     "faction": "Groupe V",
+     "canton": "FR"
+    },
+    {
      "name": "Meier Andreas",
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
@@ -5449,12 +5395,6 @@
      "council": "Nationalrat",
      "faction": "Groupe V",
      "canton": "FR"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Roduit Benjamin",
@@ -5669,12 +5609,6 @@
      "council": "Nationalrat",
      "faction": "Groupe S",
      "canton": "FR"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ryser Franziska",
@@ -6126,7 +6060,7 @@
    ],
    "secretariat": {
     "email_domain": "l-drive.ch",
-    "host_organisation": "Puidoux"
+    "host_organisation": "L-drive Schweiz Suisse Svizzera"
    },
    "constituted": "2022-06-08",
    "purpose": "Echange d’informations entre moniteurs de conduite et parlementaires.",
@@ -6153,7 +6087,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -6961,6 +6895,62 @@
    ]
   },
   {
+   "name": "Fische und Gewässer",
+   "name_fr": "Poissons et cours d’eau",
+   "kind": "subject",
+   "presidents": [
+    {
+     "name": "Daniel Jositsch",
+     "role": "Präsident/in"
+    }
+   ],
+   "secretariat": {
+    "email_domain": "sfv-fsp.ch",
+    "host_organisation": null
+   },
+   "constituted": "2026-11-03",
+   "purpose": "Förderung des Schutzes der Fische und der Gewässer der Schweiz.",
+   "activities": "Durchführung von Veranstaltungen zu politischen, wirtschaftlichen und kulturellen Themen bezüglich der Thematik Fische und Gewässer.",
+   "members": [
+    {
+     "name": "Jositsch Daniel",
+     "council": "Ständerat",
+     "faction": "Fraktionslos",
+     "canton": "ZH"
+    },
+    {
+     "name": "Regazzi Fabio",
+     "council": "Ständerat",
+     "faction": "Fraktion M-E",
+     "canton": "TI"
+    },
+    {
+     "name": "Roduit Benjamin",
+     "council": "Nationalrat",
+     "faction": "Groupe M-E",
+     "canton": "VS"
+    },
+    {
+     "name": "Sommaruga Carlo",
+     "council": "Ständerat",
+     "faction": "Groupe S",
+     "canton": "GE"
+    },
+    {
+     "name": "Stämpfli Fabienne",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "BE"
+    },
+    {
+     "name": "Weichelt Manuela",
+     "council": "Nationalrat",
+     "faction": "Fraktion G",
+     "canton": "ZG"
+    }
+   ]
+  },
+  {
    "name": "Förderung der wirtschaftlichen Nutzung von Cannabis",
    "name_fr": "Promouvoir l’utilité économique du cannabis",
    "kind": "subject",
@@ -7257,12 +7247,6 @@
      "canton": "FR"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Gmür-Schönenberger Andrea",
      "council": "Ständerat",
      "faction": "Fraktion M-E",
@@ -7411,12 +7395,6 @@
      "council": "Nationalrat",
      "faction": "Groupe S",
      "canton": "GE"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Rosenwasser Anna",
@@ -7619,6 +7597,124 @@
    ]
   },
   {
+   "name": "Frauengesundheit",
+   "name_fr": "Pour la santé des femmes",
+   "kind": "subject",
+   "presidents": [
+    {
+     "name": "Bettina Balmer",
+     "role": "Präsident/in"
+    },
+    {
+     "name": "Tiana Angelina Moser",
+     "role": "Präsident/in"
+    }
+   ],
+   "secretariat": {
+    "email_domain": "hin.ch",
+    "host_organisation": "gynécologie suisse SGGG"
+   },
+   "constituted": "2026-11-16",
+   "purpose": "Die Parlamentarische Gruppe Frauengesundheit setzt sich für eine qualitativ hochstehende, allen zugängliche und sachgerecht finanzierte Gesundheitsversorgung von Frauen ein. Sie will erreichen, dass die Gesundheitspolitik den spezifischen Bedürfnissen von Frauen den erforderlichen Stellenwert einräumt. Diese sollen in Forschung und Datenerhebung, in der Aus- und Weiterbildung, bei der Zulassung von Arzneimitteln und Medizinprodukten, in der Tarifierung sowie in der Versorgung angemessen berücksichtigt werden. Die Gruppe informiert ihre Mitglieder über aktuelle Entwicklungen in der Frauengesundheit. Dazu gehören Prävention und Früherkennung, die Behandlung akuter und chronischer Erkrankungen wie Endometriose, die Geburtshilfe und die Sicherung der Fachkräfte. Zudem fördert sie den Austausch zwischen Parlamentarierinnen und Parlamentariern, Fachpersonen aus Wissenschaft und Praxis sowie Patientinnen.",
+   "activities": null,
+   "members": [
+    {
+     "name": "Balmer Bettina",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "ZH"
+    },
+    {
+     "name": "Moser Tiana Angelina",
+     "council": "Ständerat",
+     "faction": "Fraktion GL",
+     "canton": "ZH"
+    },
+    {
+     "name": "Porchet Léonore",
+     "council": "Nationalrat",
+     "faction": "Groupe G",
+     "canton": "VD"
+    }
+   ]
+  },
+  {
+   "name": "Frauengesundheit 360°",
+   "name_fr": "Santé des femmes 360°",
+   "kind": "subject",
+   "presidents": [
+    {
+     "name": "Céline Amaudruz",
+     "role": "Coprésident/e"
+    },
+    {
+     "name": "Maya Bally",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Bettina Balmer",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Kathrin Bertschy",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Léonore Porchet",
+     "role": "Coprésident/e"
+    },
+    {
+     "name": "Farah Rumy",
+     "role": "Co-Präsident/in"
+    }
+   ],
+   "secretariat": {
+    "email_domain": "instituteforwomenshealth.org",
+    "host_organisation": "Institute for Women's Health"
+   },
+   "constituted": "2026-11-18",
+   "purpose": "Die parlamentarische Gruppe Frauengesundheit setzt sich für die Stärkung der Frauengesundheit in der Schweiz ein. Sie fördert den Austausch und den Dialog zwischen Parlament, Wissenschaft, Gesundheitswesen, Wirtschaft, Verwaltung, Zivilgesellschaft sowie weiteren relevanten Akteurinnen und Akteuren.Die Gruppe trägt dazu bei, die Bedeutung der Frauengesundheit und die spezifischen gesundheitlichen Bedürfnisse von Frauen über alle Lebensphasen hinweg stärker ins gesellschaftliche und politische Bewusstsein zu rücken. Sie setzt sich mit den gesundheitlichen, wissenschaftlichen, gesellschaftlichen und gesundheitspolitischen Rahmenbedingungen auseinander und fördert die Berücksichtigung geschlechtsspezifischer Aspekte in Prävention, Gesundheitsförderung, Diagnostik, Behandlung, Versorgung und Forschung.Ziel der Gruppe ist es, den Wissenstransfer zu stärken, bestehende Herausforderungen und Handlungsfelder sichtbar zu machen und den gesundheitspolitischen Dialog zu fördern. Damit leistet sie einen Beitrag zur Weiterentwicklung der Rahmenbedingungen und zur nachhaltigen Verbesserung der Gesundheit und Gesundheitsversorgung von Frauen in der Schweiz.",
+   "activities": "Die parlamentarische Gruppe versteht sich als Plattform für Information, Austausch, Vernetzung und gesundheitspolitischen Dialog.Ihre Aktivitäten umfassen insbesondere: Auseinandersetzung mit aktuellen und zukünftigen Herausforderungen im Bereich der Frauengesundheit. / Förderung des Dialogs zwischen Politik, Wissenschaft, Gesundheitswesen, Wirtschaft, Verwaltung und weiteren relevanten Akteuren. / Einbezug wissenschaftlicher Erkenntnisse und Best Practices zur Weiterentwicklung der Frauengesundheit. / Sichtbarmachung bestehender Wissens-, Forschungs- und Versorgungslücken sowie möglicher gesundheitspolitischer Handlungsfelder. / Förderung des Bewusstseins für die Bedeutung geschlechtsspezifischer Aspekte in sämtlichen Bereichen der Gesundheitspolitik. / Diskussion von Rahmenbedingungen und Voraussetzungen, die zur Stärkung der Frauengesundheit und zur Verbesserung der Gesundheitsversorgung beitragen können.Die thematischen Schwerpunkte und konkreten Aktivitäten werden von der parlamentarischen Gruppe im Rahmen ihrer Tätigkeit festgelegt.",
+   "members": [
+    {
+     "name": "Amaudruz Céline",
+     "council": "Nationalrat",
+     "faction": "Groupe V",
+     "canton": "GE"
+    },
+    {
+     "name": "Bally Maya",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "AG"
+    },
+    {
+     "name": "Balmer Bettina",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "ZH"
+    },
+    {
+     "name": "Bertschy Kathrin",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "BE"
+    },
+    {
+     "name": "Porchet Léonore",
+     "council": "Nationalrat",
+     "faction": "Groupe G",
+     "canton": "VD"
+    },
+    {
+     "name": "Rumy Farah",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "SO"
+    }
+   ]
+  },
+  {
    "name": "Friedensförderung",
    "name_fr": "Consolidation de la paix",
    "kind": "subject",
@@ -7730,12 +7826,6 @@
      "canton": "GE"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Jositsch Daniel",
      "council": "Ständerat",
      "faction": "Fraktionslos",
@@ -7818,7 +7908,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -7826,12 +7916,6 @@
      "council": "Nationalrat",
      "faction": "Groupe V",
      "canton": "BE"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "de Courten Thomas",
@@ -8212,12 +8296,6 @@
      "canton": "BE"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -8332,6 +8410,12 @@
      "canton": "AG"
     },
     {
+     "name": "Bullakaj Arbër",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "SG"
+    },
+    {
      "name": "Cottier Damien",
      "council": "Nationalrat",
      "faction": "Groupe RL",
@@ -8420,12 +8504,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion S",
      "canton": "GR"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Rosenwasser Anna",
@@ -8642,7 +8720,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -8650,12 +8728,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "FR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Cottier Damien",
@@ -8740,12 +8812,6 @@
      "council": "Nationalrat",
      "faction": "Groupe M-E",
      "canton": "GE"
-    },
-    {
-     "name": "Marchesi Piero",
-     "council": "Nationalrat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Molina Fabian",
@@ -8900,12 +8966,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "TG"
-    },
-    {
-     "name": "Marchesi Piero",
-     "council": "Nationalrat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Meier Andreas",
@@ -9084,12 +9144,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion S",
      "canton": "BE"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Gysin Greta",
@@ -9736,6 +9790,188 @@
    ]
   },
   {
+   "name": "Höhere Fachschulen",
+   "name_fr": "Écoles supérieures",
+   "kind": "subject",
+   "presidents": [
+    {
+     "name": "Simona Brizzi",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Alex Farinelli",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Diana Gutjahr",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Philipp Kutter",
+     "role": "Co-Präsident/in"
+    }
+   ],
+   "secretariat": {
+    "email_domain": "k-hf.ch",
+    "host_organisation": null
+   },
+   "constituted": "2026-09-23",
+   "purpose": "Die Parlamentarische Gruppe Höhere Fachschulen bezweckt: den Aufbau und Betrieb einer Plattform für den politischen Austausch über Themen und Anliegen der Höheren Fachschulen; dieVernetzung von Parlamentarierinnen und Parlamentariern, die sich für Höhere Fachschulen und die Höhere Berufsbildung interessieren und engagieren; die Förderung des Dialogs zwischen den Höheren Fachschulen und der Politik, der Wirtschaft und der Gesellschaft; die Unterstützung geeigneter politischer Rahmenbedingungen für die Höheren Fachschulen und ihre Studierenden; dieOrganisation von themenspezifischen Veranstaltungen und Anlässen",
+   "activities": "Durchführungvon themenspezifischen Anlässen zu Entwicklungen mit Bezug zu den Höheren Fachschulen",
+   "members": [
+    {
+     "name": "Alijaj Islam",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "ZH"
+    },
+    {
+     "name": "Badertscher Christine",
+     "council": "Nationalrat",
+     "faction": "Fraktion G",
+     "canton": "BE"
+    },
+    {
+     "name": "Bally Maya",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "AG"
+    },
+    {
+     "name": "Blunschy Dominik",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "SZ"
+    },
+    {
+     "name": "Brizzi Simona",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "AG"
+    },
+    {
+     "name": "Candinas Martin",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "GR"
+    },
+    {
+     "name": "Durrer-Knobel Regina",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "NW"
+    },
+    {
+     "name": "Farinelli Alex",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "TI"
+    },
+    {
+     "name": "Fehlmann Rielle Laurence",
+     "council": "Nationalrat",
+     "faction": "Groupe S",
+     "canton": "GE"
+    },
+    {
+     "name": "Götte Michael",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "SG"
+    },
+    {
+     "name": "Gutjahr Diana",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "TG"
+    },
+    {
+     "name": "Hübscher Martin",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "ZH"
+    },
+    {
+     "name": "Jositsch Daniel",
+     "council": "Ständerat",
+     "faction": "Fraktionslos",
+     "canton": "ZH"
+    },
+    {
+     "name": "Kutter Philipp",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "ZH"
+    },
+    {
+     "name": "Meier Andreas",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "AG"
+    },
+    {
+     "name": "Michaud Gigon Sophie",
+     "council": "Nationalrat",
+     "faction": "Groupe G",
+     "canton": "VD"
+    },
+    {
+     "name": "Michel Matthias",
+     "council": "Ständerat",
+     "faction": "Fraktion RL",
+     "canton": "ZG"
+    },
+    {
+     "name": "Pfister Gerhard",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "ZG"
+    },
+    {
+     "name": "Portmann Barbara",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "AG"
+    },
+    {
+     "name": "Prelicz-Huber Katharina",
+     "council": "Nationalrat",
+     "faction": "Fraktion G",
+     "canton": "ZH"
+    },
+    {
+     "name": "Roduit Benjamin",
+     "council": "Nationalrat",
+     "faction": "Groupe M-E",
+     "canton": "VS"
+    },
+    {
+     "name": "Rüegsegger Hans Jörg",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "BE"
+    },
+    {
+     "name": "Rumy Farah",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "SO"
+    },
+    {
+     "name": "von Falkenstein Patricia",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "BS"
+    },
+    {
+     "name": "Würth Benedikt",
+     "council": "Ständerat",
+     "faction": "Fraktion M-E",
+     "canton": "SG"
+    }
+   ]
+  },
+  {
    "name": "Inlandbanken (PGI)",
    "name_fr": "Banques domestiques (IPBD)",
    "kind": "subject",
@@ -9800,7 +10036,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -9934,12 +10170,6 @@
      "council": "Ständerat",
      "faction": "Fraktion M-E",
      "canton": "TI"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ritter Markus",
@@ -10213,10 +10443,6 @@
    "kind": "subject",
    "presidents": [
     {
-     "name": "Anna Giacometti",
-     "role": "Co-Präsident/in"
-    },
-    {
      "name": "Greta Gysin",
      "role": "Co-Präsident/in"
     }
@@ -10242,12 +10468,6 @@
      "canton": "AR"
     },
     {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
-    },
-    {
      "name": "Dittli Josef",
      "council": "Ständerat",
      "faction": "Fraktion RL",
@@ -10258,12 +10478,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion RL",
      "canton": "TI"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Gössi Petra",
@@ -10516,6 +10730,12 @@
    "activities": "Jährliches Treffen, das der Vertiefung der zentralen Themen rund um die Käsebranche gewidmet ist und einen Rahmen für einen strukturierten Austausch zwischen Abgeordneten bietet.Rendez-vous annuel dédié à l'approfondissement des enjeux clésautour de la filière fromagère, dans un cadre d'échange structuré entreparlementaires.",
    "members": [
     {
+     "name": "Badertscher Christine",
+     "council": "Nationalrat",
+     "faction": "Fraktion G",
+     "canton": "BE"
+    },
+    {
      "name": "Bischof Edgar",
      "council": "Nationalrat",
      "faction": "Fraktion V",
@@ -10526,6 +10746,18 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "SZ"
+    },
+    {
+     "name": "Brizzi Simona",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "AG"
+    },
+    {
+     "name": "Chassot Isabelle",
+     "council": "Ständerat",
+     "faction": "Groupe M-E",
+     "canton": "FR"
     },
     {
      "name": "Cottier Damien",
@@ -10552,6 +10784,12 @@
      "canton": "SG"
     },
     {
+     "name": "Gapany Johanna",
+     "council": "Ständerat",
+     "faction": "Groupe RL",
+     "canton": "FR"
+    },
+    {
      "name": "Glarner Andreas",
      "council": "Nationalrat",
      "faction": "Fraktion V",
@@ -10562,6 +10800,24 @@
      "council": "Nationalrat",
      "faction": "Groupe RL",
      "canton": "FR"
+    },
+    {
+     "name": "Gössi Petra",
+     "council": "Ständerat",
+     "faction": "Fraktion RL",
+     "canton": "SZ"
+    },
+    {
+     "name": "Hegglin Peter",
+     "council": "Ständerat",
+     "faction": "Fraktion M-E",
+     "canton": "ZG"
+    },
+    {
+     "name": "Hübscher Martin",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "ZH"
     },
     {
      "name": "Kolly Nicolas",
@@ -10689,7 +10945,11 @@
    "presidents": [
     {
      "name": "Christine Bulliard-Marbach",
-     "role": "Präsident/in"
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Fabien Fivaz",
+     "role": "Coprésident/e"
     }
    ],
    "secretariat": {
@@ -10729,6 +10989,12 @@
      "council": "Ständerat",
      "faction": "Fraktion M-E",
      "canton": "OW"
+    },
+    {
+     "name": "Fivaz Fabien",
+     "council": "Ständerat",
+     "faction": "Groupe G",
+     "canton": "NE"
     },
     {
      "name": "Fonio Giorgio",
@@ -10857,12 +11123,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "FR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Ettlin Erich",
@@ -11108,12 +11368,6 @@
      "canton": "TI"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -11154,12 +11408,6 @@
      "council": "Ständerat",
      "faction": "Fraktion RL",
      "canton": "ZG"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Roduit Benjamin",
@@ -11364,12 +11612,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "ZH"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Clivaz Christophe",
@@ -11972,12 +12214,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion V",
      "canton": "TI"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     }
    ]
   },
@@ -12193,10 +12429,6 @@
     {
      "name": "Florence Brenzikofer",
      "role": "Präsident/in"
-    },
-    {
-     "name": "Anna Giacometti",
-     "role": "Präsident/in"
     }
    ],
    "secretariat": {
@@ -12212,12 +12444,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion G",
      "canton": "BL"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Prelicz-Huber Katharina",
@@ -12246,10 +12472,172 @@
    "activities": "Durchführung von Sessionsanlässen (ca. zwei pro Jahr) mit Beiträgen von Expert*innen aus Wirtschaft und Forschung. Ggf. Organisation von Besichtigungen themenrelevanter Institutionen und Unternehmen.",
    "members": [
     {
+     "name": "Bally Maya",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "AG"
+    },
+    {
+     "name": "Balmer Bettina",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "ZH"
+    },
+    {
+     "name": "Berli Rudi",
+     "council": "Nationalrat",
+     "faction": "Groupe G",
+     "canton": "GE"
+    },
+    {
+     "name": "Bischof Edgar",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "AR"
+    },
+    {
      "name": "Blunschy Dominik",
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "SZ"
+    },
+    {
+     "name": "Brizzi Simona",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "AG"
+    },
+    {
+     "name": "Bullakaj Arbër",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "SG"
+    },
+    {
+     "name": "Chappuis Isabelle",
+     "council": "Nationalrat",
+     "faction": "Groupe M-E",
+     "canton": "VD"
+    },
+    {
+     "name": "Christ Katja",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "BS"
+    },
+    {
+     "name": "Cottier Damien",
+     "council": "Nationalrat",
+     "faction": "Groupe RL",
+     "canton": "NE"
+    },
+    {
+     "name": "Fischer Benjamin",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "ZH"
+    },
+    {
+     "name": "Funiciello Tamara",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "BE"
+    },
+    {
+     "name": "Gianini Simone",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "TI"
+    },
+    {
+     "name": "Grossen Jürg",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "BE"
+    },
+    {
+     "name": "Gugger Niklaus-Samuel",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "ZH"
+    },
+    {
+     "name": "Jositsch Daniel",
+     "council": "Ständerat",
+     "faction": "Fraktionslos",
+     "canton": "ZH"
+    },
+    {
+     "name": "Juillard Charles",
+     "council": "Ständerat",
+     "faction": "Groupe M-E",
+     "canton": "JU"
+    },
+    {
+     "name": "Locher Miriam",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "BL"
+    },
+    {
+     "name": "Marti Min Li",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "ZH"
+    },
+    {
+     "name": "Michaud Gigon Sophie",
+     "council": "Nationalrat",
+     "faction": "Groupe G",
+     "canton": "VD"
+    },
+    {
+     "name": "Pfister Gerhard",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "ZG"
+    },
+    {
+     "name": "Portmann Barbara",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "AG"
+    },
+    {
+     "name": "Rumy Farah",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "SO"
+    },
+    {
+     "name": "Schaffner Barbara",
+     "council": "Nationalrat",
+     "faction": "Fraktion GL",
+     "canton": "ZH"
+    },
+    {
+     "name": "Schneider-Schneiter Elisabeth",
+     "council": "Nationalrat",
+     "faction": "Fraktion M-E",
+     "canton": "BL"
+    },
+    {
+     "name": "Stettler Thomas",
+     "council": "Nationalrat",
+     "faction": "Groupe V",
+     "canton": "JU"
+    },
+    {
+     "name": "Suter Gabriela",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "AG"
+    },
+    {
+     "name": "Vietze Kris",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "TG"
     }
    ]
   },
@@ -12320,12 +12708,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "GR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Christ Katja",
@@ -12460,12 +12842,6 @@
      "canton": "TI"
     },
     {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
-    },
-    {
      "name": "Roduit Benjamin",
      "council": "Nationalrat",
      "faction": "Groupe M-E",
@@ -12584,7 +12960,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -12628,12 +13004,6 @@
      "council": "Ständerat",
      "faction": "Groupe M-E",
      "canton": "FR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Clivaz Christophe",
@@ -13174,12 +13544,6 @@
      "canton": "AI"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -13486,12 +13850,6 @@
      "council": "Nationalrat",
      "faction": "Groupe V",
      "canton": "FR"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Rüegger Monika",
@@ -14029,10 +14387,6 @@
      "role": "Präsident/in"
     },
     {
-     "name": "Anna Giacometti",
-     "role": "Präsident/in"
-    },
-    {
      "name": "Maya Graf",
      "role": "Präsident/in"
     }
@@ -14088,12 +14442,6 @@
      "canton": "FR"
     },
     {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
-    },
-    {
      "name": "Cottier Damien",
      "council": "Nationalrat",
      "faction": "Groupe RL",
@@ -14134,12 +14482,6 @@
      "council": "Ständerat",
      "faction": "Fraktion V",
      "canton": "SH"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Graf Maya",
@@ -14188,12 +14530,6 @@
      "council": "Nationalrat",
      "faction": "Groupe G",
      "canton": "VD"
-    },
-    {
-     "name": "Marchesi Piero",
-     "council": "Nationalrat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Meier Andreas",
@@ -14938,6 +15274,10 @@
    "kind": "subject",
    "presidents": [
     {
+     "name": "Laurence Fehlmann Rielle",
+     "role": "Coprésident/e"
+    },
+    {
      "name": "Benjamin Mühlemann",
      "role": "Co-Präsident/in"
     },
@@ -14948,10 +15288,6 @@
     {
      "name": "Estelle Revaz",
      "role": "Coprésident/e"
-    },
-    {
-     "name": "Marionna Schlatter",
-     "role": "Co-Präsident/in"
     },
     {
      "name": "Ueli Schmezer",
@@ -15017,6 +15353,12 @@
      "council": "Nationalrat",
      "faction": "Groupe S",
      "canton": "GE"
+    },
+    {
+     "name": "Gantenbein Laura",
+     "council": "Nationalrat",
+     "faction": "Fraktion G",
+     "canton": "SO"
     },
     {
      "name": "Graf Maya",
@@ -15107,12 +15449,6 @@
      "council": "Nationalrat",
      "faction": "Groupe S",
      "canton": "GE"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Schlatter Marionna",
@@ -15247,12 +15583,6 @@
      "council": "Nationalrat",
      "faction": "Groupe S",
      "canton": "NE"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Graf Maya",
@@ -15690,10 +16020,6 @@
      "role": "Präsident/in"
     },
     {
-     "name": "Maja Riniker",
-     "role": "Präsident/in"
-    },
-    {
      "name": "Sarah Wyss",
      "role": "Co-Präsident/in"
     }
@@ -15923,12 +16249,6 @@
      "canton": "VS"
     },
     {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
-    },
-    {
      "name": "Ruch Daniel",
      "council": "Nationalrat",
      "faction": "Groupe RL",
@@ -16155,12 +16475,6 @@
      "canton": "GR"
     },
     {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -16220,10 +16534,6 @@
      "role": "Co-Präsident/in"
     },
     {
-     "name": "Marco Chiesa",
-     "role": "Coprésident/e"
-    },
-    {
      "name": "Marc Jost",
      "role": "Co-Präsident/in"
     },
@@ -16277,12 +16587,6 @@
      "council": "Ständerat",
      "faction": "Fraktion M-E",
      "canton": "SO"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Christ Katja",
@@ -16402,10 +16706,6 @@
     {
      "name": "Christophe Clivaz",
      "role": "Coprésident/e"
-    },
-    {
-     "name": "Anna Giacometti",
-     "role": "Co-Präsident/in"
     }
    ],
    "secretariat": {
@@ -16457,12 +16757,6 @@
      "council": "Nationalrat",
      "faction": "Groupe RL",
      "canton": "VD"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Klopfenstein Broggini Delphine",
@@ -17011,12 +17305,6 @@
      "canton": "AI"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Grossen Jürg",
      "council": "Nationalrat",
      "faction": "Fraktion GL",
@@ -17323,12 +17611,6 @@
      "canton": "SG"
     },
     {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
-    },
-    {
      "name": "Roth Franziska",
      "council": "Ständerat",
      "faction": "Fraktion S",
@@ -17517,12 +17799,6 @@
      "canton": "FR"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -17653,12 +17929,6 @@
      "council": "Ständerat",
      "faction": "Fraktion M-E",
      "canton": "VS"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Roth Franziska",
@@ -18165,12 +18435,6 @@
      "canton": "SG"
     },
     {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
-    },
-    {
      "name": "Dittli Josef",
      "council": "Ständerat",
      "faction": "Fraktion RL",
@@ -18247,12 +18511,6 @@
      "council": "Ständerat",
      "faction": "Fraktionslos",
      "canton": "ZH"
-    },
-    {
-     "name": "Marchesi Piero",
-     "council": "Nationalrat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Maret Marianne",
@@ -18349,6 +18607,12 @@
      "council": "Ständerat",
      "faction": "Fraktion V",
      "canton": "BE"
+    },
+    {
+     "name": "Schläpfer Therese",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "ZH"
     },
     {
      "name": "Seiler Graf Priska",
@@ -19179,7 +19443,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -19247,12 +19511,6 @@
      "council": "Nationalrat",
      "faction": "Groupe M-E",
      "canton": "VD"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Christ Katja",
@@ -19744,12 +20002,6 @@
      "name": "Riner Christoph",
      "council": "Nationalrat",
      "faction": "Fraktion V",
-     "canton": "AG"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
      "canton": "AG"
     },
     {
@@ -20315,12 +20567,6 @@
      "canton": "GE"
     },
     {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
-    },
-    {
      "name": "Ryser Franziska",
      "council": "Nationalrat",
      "faction": "Fraktion G",
@@ -20395,12 +20641,6 @@
      "canton": "ZH"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Gössi Petra",
      "council": "Ständerat",
      "faction": "Fraktion RL",
@@ -20447,12 +20687,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "SO"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ryser Franziska",
@@ -20885,12 +21119,6 @@
      "canton": "AI"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Gmür-Schönenberger Andrea",
      "council": "Ständerat",
      "faction": "Fraktion M-E",
@@ -20955,12 +21183,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "AI"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ritter Markus",
@@ -21074,10 +21296,6 @@
     {
      "name": "Christine Badertscher",
      "role": "Präsident/in"
-    },
-    {
-     "name": "Anna Giacometti",
-     "role": "Präsident/in"
     }
    ],
    "secretariat": {
@@ -21105,12 +21323,6 @@
      "council": "Nationalrat",
      "faction": "Groupe V",
      "canton": "VD"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Golay Roger",
@@ -21211,8 +21423,8 @@
    ]
   },
   {
-   "name": "Tourismus PGT",
-   "name_fr": "Tourisme GPT",
+   "name": "Tourismus",
+   "name_fr": "Tourisme",
    "kind": "subject",
    "presidents": [
     {
@@ -21263,12 +21475,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "GR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Clivaz Christophe",
@@ -21329,6 +21535,12 @@
      "council": "Nationalrat",
      "faction": "Groupe M-E",
      "canton": "TI"
+    },
+    {
+     "name": "Freymond Sylvain",
+     "council": "Nationalrat",
+     "faction": "Groupe V",
+     "canton": "VD"
     },
     {
      "name": "Friedli Esther",
@@ -21517,6 +21729,12 @@
      "canton": "GR"
     },
     {
+     "name": "Rathgeb Christian",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "GR"
+    },
+    {
      "name": "Regazzi Fabio",
      "council": "Ständerat",
      "faction": "Fraktion M-E",
@@ -21527,12 +21745,6 @@
      "council": "Ständerat",
      "faction": "Fraktion M-E",
      "canton": "VS"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ritter Markus",
@@ -21671,12 +21883,6 @@
      "council": "Ständerat",
      "faction": "Fraktion V",
      "canton": "SH"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Hegglin Peter",
@@ -22009,12 +22215,6 @@
      "canton": "VD"
     },
     {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
-    },
-    {
      "name": "Roth Pasquier Marie-France",
      "council": "Nationalrat",
      "faction": "Groupe M-E",
@@ -22225,12 +22425,6 @@
      "canton": "SG"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Gössi Petra",
      "council": "Ständerat",
      "faction": "Fraktion RL",
@@ -22336,12 +22530,6 @@
      "name": "Riner Christoph",
      "council": "Nationalrat",
      "faction": "Fraktion V",
-     "canton": "AG"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
      "canton": "AG"
     },
     {
@@ -22565,12 +22753,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion V",
      "canton": "BE"
-    },
-    {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
     },
     {
      "name": "Hübscher Martin",
@@ -23203,6 +23385,68 @@
    ]
   },
   {
+   "name": "Wasserkraft",
+   "name_fr": "Force hydraulique",
+   "kind": "subject",
+   "presidents": [
+    {
+     "name": "Christian Imark",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Sidney Kamerzin",
+     "role": "Coprésident/e"
+    },
+    {
+     "name": "Jon Pult",
+     "role": "Co-Präsident/in"
+    },
+    {
+     "name": "Susanne Vincenz-Stauffacher",
+     "role": "Co-Präsident/in"
+    }
+   ],
+   "secretariat": {
+    "email_domain": "hydrosuisse.ch",
+    "host_organisation": "Hydrosuisse"
+   },
+   "constituted": "2026-12-01",
+   "purpose": "Parteiübergreifendes Forum zu Fragen der Wasserkraft. Dient der Wissensvermittlung und dem Erfahrungsaustausch, sowie der Gewinnung von Entscheidungsgrundlagen für wasserkraftrelevante politische Themen. Darüber hinaus fördern wir den Dialog und die Vernetzung zwischen Politik, Wirtschaft, NGOs und Gesellschaft zu Wasserkraftthemen. Es wird ein ergebnisoffener Austausch mit allen politischen Lagern gepflegt. Gemeinsam wollen wir die Energiewende mitgestalten und zu deren erfolgreichen Umsetzung beitragen!",
+   "activities": "Wir organisieren Informations- und Austauschtreffen, Vorträge, Mittagsveranstaltungen und weitere themenspezifische Anlässe im Bereich Wasserkraft und Energiewende. Gegebenenfalls organisieren wir die Besichtigung themenrelevanter Institutionen, Unternehmen, Ämtern und Infrastrukturen.",
+   "members": [
+    {
+     "name": "de Montmollin Simone",
+     "council": "Nationalrat",
+     "faction": "Groupe RL",
+     "canton": "GE"
+    },
+    {
+     "name": "Imark Christian",
+     "council": "Nationalrat",
+     "faction": "Fraktion V",
+     "canton": "SO"
+    },
+    {
+     "name": "Kamerzin Sidney",
+     "council": "Nationalrat",
+     "faction": "Groupe M-E",
+     "canton": "VS"
+    },
+    {
+     "name": "Pult Jon",
+     "council": "Nationalrat",
+     "faction": "Fraktion S",
+     "canton": "GR"
+    },
+    {
+     "name": "Vincenz-Stauffacher Susanne",
+     "council": "Nationalrat",
+     "faction": "Fraktion RL",
+     "canton": "SG"
+    }
+   ]
+  },
+  {
    "name": "Weinbau",
    "name_fr": "Vitivinicole",
    "kind": "subject",
@@ -23261,12 +23505,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "GR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Clivaz Christophe",
@@ -23631,7 +23869,7 @@
     {
      "name": "Buffat Michaël",
      "council": "Nationalrat",
-     "faction": "Groupe V",
+     "faction": "Non inscrit",
      "canton": "VD"
     },
     {
@@ -23657,12 +23895,6 @@
      "council": "Nationalrat",
      "faction": "Fraktion M-E",
      "canton": "GR"
-    },
-    {
-     "name": "Chiesa Marco",
-     "council": "Ständerat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Cottier Damien",
@@ -23887,12 +24119,6 @@
      "canton": "GE"
     },
     {
-     "name": "Marchesi Piero",
-     "council": "Nationalrat",
-     "faction": "Groupe V",
-     "canton": "TI"
-    },
-    {
      "name": "Maret Marianne",
      "council": "Ständerat",
      "faction": "Groupe M-E",
@@ -23969,12 +24195,6 @@
      "council": "Ständerat",
      "faction": "Fraktion M-E",
      "canton": "VS"
-    },
-    {
-     "name": "Riniker Maja",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "AG"
     },
     {
      "name": "Ritter Markus",
@@ -24369,12 +24589,6 @@
      "canton": "BE"
     },
     {
-     "name": "Giacometti Anna",
-     "council": "Nationalrat",
-     "faction": "Fraktion RL",
-     "canton": "GR"
-    },
-    {
      "name": "Graf Maya",
      "council": "Ständerat",
      "faction": "Fraktion G",
@@ -24577,12 +24791,6 @@
      "council": "Nationalrat",
      "faction": "Groupe V",
      "canton": "FR"
-    },
-    {
-     "name": "Marchesi Piero",
-     "council": "Nationalrat",
-     "faction": "Groupe V",
-     "canton": "TI"
     },
     {
      "name": "Meier Andreas",

@@ -19,8 +19,14 @@ def _consultations(res):
     return [e for e in res.entities if e.node.type is NodeType.CONSULTATION]
 
 
+def _rows():
+    import json
+    return json.loads((HARVEST_DATA / "consultations.json").read_text(encoding="utf-8"))
+
+
 def test_modern_count_reproduces(results):
-    assert len(_consultations(results["fedlex_consultations"])) == 2567
+    # every row of the harvest file becomes one consultation (counts follow the monthly refresh)
+    assert len(_consultations(results["fedlex_consultations"])) == len(_rows()) > 2500
 
 
 def test_historic_count_reproduces(results):
@@ -29,9 +35,10 @@ def test_historic_count_reproduces(results):
 
 def test_modern_dated_window_count(results):
     dated = [e for e in _consultations(results["fedlex_consultations"]) if e.validity.valid_from]
-    # 2,513 rows carry both dates; one has end < start and gets no validity. (The structure
-    # file's with_dated_window=2508 applies its own extra filter on window length.)
-    assert len(dated) == 2512
+    # rows with both dates get a validity window, except those whose end is before their start
+    # (2 in December 2026). The structure file's with_dated_window applies its own extra filter.
+    both = [r for r in _rows() if r.get("start") and r.get("end")]
+    assert len(dated) == sum(1 for r in both if r["end"] >= r["start"]) > 2500
 
 
 @pytest.mark.parametrize("name", NAMES)

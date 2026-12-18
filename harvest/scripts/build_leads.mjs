@@ -292,7 +292,12 @@ const doc = {
     why: 'A lead names which of ADR-0009\'s conditions it speaks to and whose condition that is, the record rows behind it, what it cost to retrieve, and what would explain it with no interest acting at all. A claim missing the last of these has not been tested — the parliamentary-group finding this project nearly published died on exactly that omission.',
   },
   generators: {
-    occupancy: { source: 'lead_register.json', validated_by: 'calibration — the documented journalism cases rank at the top of the same ranking, and the reporting threshold is taken from the weakest of them', not: 'a statistical test' },
+    occupancy: { source: 'lead_register.json',
+      // follows the consistency check on the current data; it has failed before and may fail again
+      validated_by: register?.calibration?.not_falsified_by_the_documented_cases
+        ? 'consistency check only — the documented journalism cases rank near the top of the same ranking, and the reporting threshold is taken from the weakest of them'
+        : 'nothing — on the current data the documented cases no longer rank near the top (lead_register.json, calibration), so by its own rule the ranking is discarded and this generator emits no leads',
+      not: 'a statistical test' },
     precedent: { source: 'precedent.json', validated_by: 'recall — 11 of 15 documented cases are re-found by the detectors', not: 'a statistical test' },
     change: { source: 'watch_digest.json', validated_by: 'construction — a diff claims an event, not a rate, so there is no base rate for it to die to', not: 'a statistical test' },
   },

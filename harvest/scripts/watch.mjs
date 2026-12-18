@@ -15,6 +15,9 @@
 // run after this change therefore reports every pass as added/removed once; delete
 // db/watch-state.json to re-baseline.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { orgOnly } from './lib/alerts.mjs';
+// groups in a stored state may carry a secretariat parsed as contact data; it is dropped, never shown
+const hostOnly = (g) => g && ({ ...g, host: orgOnly(g.host) });
 
 const STATE = 'db/watch-state.json';
 mkdirSync('db', { recursive: true });
@@ -53,7 +56,7 @@ const now = {
   // Groups are keyed by name + host, so a change of secretariat provider shows
   // up as a change rather than as a silent substitution.
   groups: groups ? Object.fromEntries((groups.groups || []).map((g) => [g.name, {
-    name: g.name, kind: g.kind, host: g.secretariat?.host_organisation || null,
+    name: g.name, kind: g.kind, host: orgOnly(g.secretariat?.host_organisation),
     domain: g.secretariat?.email_domain || null, members: g.members.length,
     chairs: g.presidents.map((p) => p.name).sort().join('; '),
   }])) : {},
@@ -107,12 +110,13 @@ if (!prev) {
     building_access: { passes_added: b.added.map(noHolder), passes_removed: b.removed.map(noHolder), passes_changed: b.changed.map((x) => ({ from: noHolder(x.from), to: noHolder(x.to) })) },
     consultations: { opened: c.added, changed: c.changed },
     parliamentary_groups: {
-      constituted: g.added, dissolved_or_renamed: g.removed,
-      changed: g.changed,
+      constituted: g.added.map(hostOnly), dissolved_or_renamed: g.removed.map(hostOnly),
+      changed: g.changed.map((x) => ({ from: hostOnly(x.from), to: hostOnly(x.to) })),
       // The one change in this layer that is worth a look on its own: the body
       // providing a group's secretariat is who convenes parliamentarians on
       // that subject, and it is replaced without announcement.
-      secretariat_changed_hands: g.changed.filter((x) => x.from.host !== x.to.host),
+      // a host stored as contact data in an older state is unknown, not a change
+      secretariat_changed_hands: g.changed.map((x) => ({ from: hostOnly(x.from), to: hostOnly(x.to) })).filter((x) => x.from.host && x.to.host && x.from.host !== x.to.host),
     },
     occupations: { added: o.added, removed: o.removed, changed: o.changed },
     watchlist: {

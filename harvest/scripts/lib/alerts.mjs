@@ -50,7 +50,25 @@ export const procurementKey = (c) => [c.year, c.department, c.unit, c.supplier, 
 // hashed procurement contract keys.
 // Older register versions put a person or a personal e-mail in the host field (removed upstream,
 // b4e1a33). Such values are treated as "withheld" (null) so a baseline never leaks them.
-const orgOnly = (h) => { const v = clean(h); return !v || /@|^(frau|herr|madame|monsieur|mme|mr|mrs|ms)\b/i.test(v) ? null : v; };
+// A secretariat entry that is contact data (an e-mail, a phone number, a salutation) is not an organisation:
+// older parses of the groups register stored "Puidoux, +41 21 …" as the host. Such values are dropped whole,
+// so neither the contact nor the place left over from it becomes an organisation or a feed.
+// Official consultation titles sometimes name the member whose motion is being implemented
+// ("Umsetzung Motion 24.3202 Candinas Martin", "Motionen Ettlin Erich 24.3372"). Events name no person, so a
+// name right after or right before a business number is cut; the number still identifies the motion.
+const NOT_A_NAME = new Set(['Motion', 'Motionen', 'Postulat', 'Postulate', 'Initiative', 'Initiativen', 'Standesinitiative',
+  'Parlamentarische', 'Kommission', 'Umsetzung', 'Pa', 'Iv', 'Der', 'Die', 'Das', 'Und']);
+const W = "[A-ZÄÖÜÉÈ][a-zäöüéèàâêîôûçë'’]+(?:-[A-ZÄÖÜÉÈ][a-zäöüéèàâêîôûçë'’]+)?";
+const AFTER = new RegExp(`(\\b\\d{2}\\.\\d{3,4})\\s+(${W}(?:\\s+${W}){0,2})(?=\\s*(?:[),;]|\\bund\\b|$))`, 'gu');
+const INITIATIVE = new RegExp(`(\\b\\d{2}\\.\\d{3,4}\\s+[nsNS]\\s+[Pp]a\\.\\s*Iv\\.)\\s+(${W}(?:\\s+${W}){0,2})\\.`, 'gu');
+const BEFORE = new RegExp(`(${W})\\s+(${W})\\s+(?=\\d{2}\\.\\d{3,4}\\b)`, 'gu');
+export const noPersons = (t) => (t == null ? t : String(t)
+  .replace(AFTER, (m, num, name) => (name.split(/\s+/).some((w) => NOT_A_NAME.has(w)) ? m : num))
+  .replace(INITIATIVE, (m, head, name) => (name.split(/\s+/).some((w) => NOT_A_NAME.has(w)) ? m : head))
+  .replace(BEFORE, (m, a, b) => (NOT_A_NAME.has(a) || NOT_A_NAME.has(b) ? m : '')));
+
+export const CONTACT = /@|\+?\d[\d\s/().-]{7,}\d|^(frau|herr|madame|monsieur|mme|mr|mrs|ms)\b/i;
+export const orgOnly = (h) => { const v = clean(h); return !v || CONTACT.test(v) ? null : v; };
 const uniq = (a) => [...new Set(a.map(clean).filter(Boolean))].sort();
 
 /** files: { mandates, person_interest, parl_groups, consultations, procurement } (parsed JSON, any may be null) */
@@ -58,7 +76,7 @@ export function snapshot(files) {
   const g = {};
   for (const x of files.parl_groups?.groups || []) g[x.name] = orgOnly(x.secretariat?.host_organisation);
   const c = {};
-  for (const x of files.consultations || []) c[x.uri] = { title: clean(x.title_de), start: x.start ?? null, end: x.end ?? null, status: x.status ?? null, institutions: x.institutions || [] };
+  for (const x of files.consultations || []) c[x.uri] = { title: noPersons(clean(x.title_de)), start: x.start ?? null, end: x.end ?? null, status: x.status ?? null, institutions: x.institutions || [] };
   return {
     mandate_orgs: uniq((files.mandates || []).map((m) => m.organization_name)),
     register_orgs: uniq((files.person_interest || []).map((r) => r.interest)),
@@ -85,14 +103,15 @@ export function eventsFromStates(prev, now, files = {}, ctx = {}) {
 
   // Parliamentary groups
   for (const [n, host] of Object.entries(now.groups || {})) {
+    const before = orgOnly(prev.groups?.[n]); // the stored state may predate the contact filter
     if (!(n in prev.groups)) out.push(mk({ type: 'group_new', topic: 'groups', date, orgs: [n, host], src: 'groups',
       field: 'groups.name', from: null, to: n, title: `Neue parlamentarische Gruppe im Register: ${n}`, key: `new|${n}` }));
-    else if (prev.groups[n] && host && prev.groups[n] !== host) out.push(mk({ type: 'group_secretariat_changed', topic: 'groups', date, orgs: [n, prev.groups[n], host], src: 'groups',
-      field: 'secretariat.host_organisation', from: prev.groups[n], to: host,
-      title: `Sekretariat einer parlamentarischen Gruppe gewechselt: ${n}`, key: `sec|${n}|${prev.groups[n]}|${host}` }));
+    else if (before && host && before !== host) out.push(mk({ type: 'group_secretariat_changed', topic: 'groups', date, orgs: [n, before, host], src: 'groups',
+      field: 'secretariat.host_organisation', from: before, to: host,
+      title: `Sekretariat einer parlamentarischen Gruppe gewechselt: ${n}`, key: `sec|${n}|${before}|${host}` }));
   }
   for (const [n, host] of Object.entries(prev.groups || {})) {
-    if (!(n in now.groups)) out.push(mk({ type: 'group_gone', topic: 'groups', date, orgs: [n, host], src: 'groups',
+    if (!(n in now.groups)) out.push(mk({ type: 'group_gone', topic: 'groups', date, orgs: [n, orgOnly(host)], src: 'groups',
       field: 'groups.name', from: n, to: null, title: `Parlamentarische Gruppe nicht mehr im Register: ${n}`,
       summary: 'Auflösung oder Umbenennung sind in der Quelle nicht unterscheidbar.', key: `gone|${n}` }));
   }
@@ -101,12 +120,12 @@ export function eventsFromStates(prev, now, files = {}, ctx = {}) {
   for (const [uri, c] of Object.entries(now.consultations || {})) {
     const p = prev.consultations?.[uri];
     const extra = { url: uri };
-    if (!p) { out.push(mk({ type: 'consultation_opened', topic: 'consultations', date, orgs: [...c.institutions, c.title], src: 'consultations',
+    if (!p) { out.push(mk({ type: 'consultation_opened', topic: 'consultations', date, orgs: c.institutions, src: 'consultations',
       field: 'consultation.uri', from: null, to: uri, extra, title: `Neue Vernehmlassung eröffnet: ${c.title}`, key: `open|${uri}` })); continue; }
     for (const f of ['status', 'start', 'end']) {
       if (p[f] === c[f]) continue;
       const closed = f === 'end' && c.end && c.end <= date;
-      out.push(mk({ type: closed ? 'consultation_closed' : 'consultation_changed', topic: 'consultations', date, orgs: [...c.institutions, c.title], src: 'consultations',
+      out.push(mk({ type: closed ? 'consultation_closed' : 'consultation_changed', topic: 'consultations', date, orgs: c.institutions, src: 'consultations',
         field: `consultation.${f}`, from: p[f], to: c[f], extra,
         title: closed ? `Vernehmlassung abgeschlossen: ${c.title}` : `Vernehmlassung geändert (${f}): ${c.title}`, key: `chg|${uri}|${f}` }));
     }

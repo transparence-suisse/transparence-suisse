@@ -107,6 +107,7 @@ export const LAYERS = {
   'precedent.json': LEAD,             // does this match a technique someone proved?
   'lead_register.json': LEAD,         // who occupies the most stages at once?
   'watch_digest.json': LEAD,          // what changed since the last run?
+  'register_changes.json': LEAD,      // interest declarations added/removed between two register snapshots (fetch_register.mjs)
   // RETIRED 2026-09-11. These three answer the same question about the same
   // committees and disagree with each other: WAK-N reads 14 of 25 members in
   // findings.json and 5 of 25 in the other two. The cause is the source.

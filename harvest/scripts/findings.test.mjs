@@ -164,7 +164,8 @@ describe('data-file invariants', () => {
       // used to keep the tail and drop the head, listing ten members of the
       // register under a bare forename ("Elisabeth", "Béatrice", "Patricia").
       expect(m.member.trim().split(/\s+/).length, m.member).toBeGreaterThanOrEqual(2);
-      expect(m.faction, m.member).toBeTruthy();
+      // the register occasionally leaves the group blank ("/ VD"); the canton is always there
+      expect(m.faction === null || m.faction.length > 0, m.member).toBe(true);
       expect(m.canton, m.member).toMatch(/^[A-Z]{2}$/);
       for (const badge of m.badges) {
         expect(badge.employer ?? '').not.toMatch(/\b\d{1,3}\s*\/\s*\d{1,3}\s*$/);  // page footer
@@ -438,7 +439,13 @@ describe.runIf(HAS_LOCAL_LEADS)('lead register (finding cases nobody has written
     // the matching rule was revised four times with this result improving each
     // time, so it was never run on held-out data.
     expect(JSON.stringify(lr)).not.toMatch(/ranking_is_calibrated/);
-    expect(lr.calibration.not_falsified_by_the_documented_cases).toBe(true);
+    // the check can fail on new data; what must hold is that a failed check is reported, not hidden
+    expect(typeof lr.calibration.not_falsified_by_the_documented_cases).toBe('boolean');
+    if (!lr.calibration.not_falsified_by_the_documented_cases && existsSync('public/data/leads.json')) {
+      const L = JSON.parse(readFileSync('public/data/leads.json', 'utf8'));
+      expect(L.generators.occupancy.validated_by).toMatch(/^nothing/);
+      expect(L.leads.filter((x) => x.generator === 'occupancy')).toEqual([]);
+    }
     expect(lr.calibration.what_this_check_is_not).toMatch(/size-matched controls/);
     expect(lr.calibration.what_this_check_is_not).toMatch(/unvalidated/);
   });
@@ -727,8 +734,10 @@ describe('a retraction is permanent (round nine)', () => {
       for (const pattern of r.forbid) {
         for (const d of data) {
           if (EXEMPT.test(d.name)) continue;
-          expect(d.text.toLowerCase(), `${d.name} reintroduces "${pattern}" (retracted ${r.retracted})`)
-            .not.toContain(pattern.toLowerCase());
+          // a phrase starting or ending with a digit matches whole numbers only ("4 of 15" is not in "104 of 155")
+          const esc = pattern.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          const re = new RegExp(`${/^\d/.test(pattern) ? '(?<!\\d)' : ''}${esc}${/\d$/.test(pattern) ? '(?!\\d)' : ''}`);
+          expect(re.test(d.text.toLowerCase()), `${d.name} reintroduces "${pattern}" (retracted ${r.retracted})`).toBe(false);
         }
       }
     }

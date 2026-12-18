@@ -132,3 +132,11 @@ def test_ledger_needs_more_than_five_entries_and_real_reasons():
     assert retraction.ledger_problems({"retractions": [_entry(i) for i in range(5)]}) == ["ledger has 5 or fewer entries"]
     short = [_entry(i) for i in range(5)] + [_entry(9, why="x" * 40)]
     assert retraction.ledger_problems({"retractions": short}) == ["r9 does not say why it was false"]
+
+
+def test_numbers_match_whole_numbers_only(mini):
+    # "11 of 15" is forbidden in the mini ledger; "111 of 155" and "11 of 150" are other numbers
+    write_json(mini / "harvest/public/data/foo.json", {"t": "111 of 155 rows; 11 of 150 rows"})
+    assert retraction.check(mini) == []
+    write_json(mini / "harvest/public/data/foo.json", {"t": "(11 of 15)"})
+    assert [v.file for v in retraction.check(mini)] == ["harvest/public/data/foo.json"]

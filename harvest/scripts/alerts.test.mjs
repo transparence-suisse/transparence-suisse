@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { snapshot, eventsFromStates, buildFeeds, mergeEvents } from './lib/alerts.mjs';
+import { snapshot, eventsFromStates, buildFeeds, mergeEvents, noPersons } from './lib/alerts.mjs';
 
 const ORG = `Müller & Söhne <AG> "Q" 'x'`;
 const before = {
@@ -53,6 +53,29 @@ describe('alert events from snapshot diffs', () => {
     // G2: baseline host was a person ("Frau ..."); treated as withheld, so no change event
     expect(run().filter((e) => e.type === 'group_secretariat_changed').map((e) => e.title)).toEqual([expect.stringContaining('G1')]);
     expect(JSON.stringify(snapshot(before))).not.toContain('Rohner');
+  });
+  it('a host stored as contact data in an older state is dropped whole (no phone, no leftover place)', () => {
+    const state = snapshot(before);
+    state.groups.G1 = 'Puidoux, +41 21 625 90 30'; // a state written before the contact filter
+    state.groups.G2 = 'publicaffairs@example.ch';
+    const ev = eventsFromStates(state, snapshot(after), after, { date: '2026-12-18' });
+    expect(ev.filter((e) => e.type === 'group_secretariat_changed')).toEqual([]);
+    const s = JSON.stringify(ev) + Object.keys(buildFeeds(ev)).join(' ');
+    for (const n of ['Puidoux', '625 90 30', 'publicaffairs', 'example.ch']) expect(s).not.toContain(n);
+    expect(snapshot({ parl_groups: { groups: [{ name: 'G', secretariat: { host_organisation: 'Bern, 031 123 45 67' } }] } }).groups.G).toBeNull();
+  });
+  it('a consultation title is not an organisation (no feed per law title)', () => {
+    const ev = run().filter((e) => e.topic === 'consultations');
+    expect(ev.length).toBeGreaterThan(0);
+    for (const e of ev) for (const t of ['T1', 'Gesetz X & Y']) expect(e.organisations).not.toContain(t);
+    expect(ev.find((e) => e.type === 'consultation_opened').organisations).toEqual(['EDI']);
+  });
+  it('cuts member names next to business numbers in consultation titles, keeps the number and other words', () => {
+    expect(noPersons('Änderung des Gesetzes (Umsetzung Motion 24.3202 Candinas Martin)')).toBe('Änderung des Gesetzes (Umsetzung Motion 24.3202)');
+    expect(noPersons('Umsetzung der Motionen SGK-S 22.3389, Ettlin Erich 24.3372 und Silberschmidt Andri 24.3633')).toBe('Umsetzung der Motionen SGK-S 22.3389, 24.3372 und 24.3633');
+    expect(noPersons('18.455 n Pa. Iv. Grossen Jürg. Selbstständigkeit ermöglichen')).toBe('18.455 n Pa. Iv. Selbstständigkeit ermöglichen');
+    for (const t of ['Pa.Iv. 18.434 Cybergrooming mit Minderjährigen endlich unter Strafe stellen', 'Pa. Iv. 25.403. Änderung des Schweizerschulengesetzes',
+      '26.425 s pa. Iv. SPK-S. Verfassungsanpassung', 'Umsetzung Motion 23.3498']) expect(noPersons(t)).toBe(t);
   });
   it('names no person', () => {
     const s = JSON.stringify(run()) + JSON.stringify(snapshot(after)) + Object.values(buildFeeds(run())).join('');

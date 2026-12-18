@@ -3470,5 +3470,101 @@
  "574ebea03117f289": {
   "src": "Parliamentary Services terms: source «Parlamentsdienste der Bundesversammlung, Bern», content unaltered, download date shown, not presented as an official publication",
   "fr": "Conditions d’utilisation des Services du Parlement: source «Parlamentsdienste der Bundesversammlung, Bern», contenu non modifié, date du téléchargement indiquée, pas présenté comme une publication officielle"
+ },
+ "15a33299996c2501": {
+  "src": "Gemeldet wird nur, ob ein Mandat bezahlt oder ehrenamtlich ist. Eine Betragsangabe oder Bandbreite fehlt. Bei den Gremien der Bundesverwaltung und verwandten Strukturen ist ein erheblicher Teil der Einträge als bezahlt markiert (39,4 %), ohne dass die Höhe erkennbar wäre.",
+  "fr": "Seul est déclaré le caractère rémunéré ou bénévole d’un mandat. Il n’y a ni montant ni tranche. Pour les organes de l’administration fédérale et les structures apparentées, une part importante des entrées est marquée comme rémunérée (39,4 %), sans que le montant soit connaissable."
+ },
+ "4857de1e6e05e398": {
+  "src": "Das Zutrittsregister erscheint als PDF, das sich selbst überschreibt: Der amtliche Bestand zeigt nur den aktuellen Zustand. Die Reihe musste aus Web-Archiv-Schnappschüssen rekonstruiert werden. Kantonale Register der Interessenbindungen sind nur in wenigen Kantonen maschinenlesbar (3 von 26). Angaben zu Beruf und Interessenbindungen stehen in getrennten Registern; 67,1 % der deklarierten Arbeitgeber-Zeilen erscheinen im Interessenregister desselben Mitglieds nicht.",
+  "fr": "Le registre des badges d’accès paraît sous forme de PDF qui s’écrase lui-même: le fonds officiel ne montre que l’état actuel. La série a dû être reconstituée à partir d’instantanés des archives du web. Les registres cantonaux des liens d’intérêts ne sont lisibles par machine que dans peu de cantons (3 sur 26). Les indications sur la profession et sur les liens d’intérêts figurent dans des registres séparés; 67,1 % des lignes d’employeur déclarées ne figurent pas dans le registre des intérêts du même membre."
+ },
+ "0226527923ec074b": {
+  "src": "Es gibt kein Verzeichnis, wer wann an einem Entwurf beteiligt war oder wen die Verwaltung angehört hat. Sichtbar sind nur die Vernehmlassung (bei den seit dem 1. April 2016 eröffneten Verfahren liegt die Frist bei 11,8 % unter dem damals geltenden Minimum, 118 von 1’001; bei den von 2005 bis März 2016 eröffneten bei 51,8 % unter drei Monaten) und einzelne Sätze in Botschaften (7,7 % offenbaren externe Mitwirkung). Teilnehmerlisten waren nur in 68 von 150 untersuchten Berichten lesbar.",
+  "fr": "Il n’existe aucun répertoire indiquant qui a participé à quel moment à un projet ni qui l’administration a entendu. Seule la consultation est visible (pour les procédures ouvertes depuis le 1er avril 2016, le délai est inférieur au minimum alors en vigueur dans 11,8 % des cas, soit 118 sur 1’001; pour celles ouvertes de 2005 à mars 2016, inférieur à trois mois dans 51,8 % des cas), ainsi que quelques phrases dans les messages (7,7 % révèlent une participation externe). Les listes de participants n’étaient lisibles que dans 68 des 150 rapports examinés."
+ },
+ "85b29343a61b097d": {
+  "src": "Der Entwurfsprozess der Verwaltung hinterlässt ausserhalb der Vernehmlassung kaum Register-Spuren; selbst dort ist die Teilnehmerliste oft nicht lesbar (68 von 150).",
+  "fr": "Le processus d’élaboration de l’administration laisse très peu de traces dans les registres en dehors de la consultation; même là, la liste des participants n’est souvent pas lisible (68 sur 150)."
+ },
+ "c5ae5fbb97643272": {
+  "src": "Das Register nennt die Gruppe, ihre Mitglieder und eine Kontaktstelle. Wer das Sekretariat führt, steht dort häufig als Adresse, wer es bezahlt und zu welchen Bedingungen, nicht. Für 81,3 % der Gruppen wird das Sekretariat von einer externen Organisation gestellt; dass das die Regel ist, folgt aus dem Milizsystem, macht aber die Finanzierung zur entscheidenden, nicht erfassten Angabe.",
+  "fr": "Le registre nomme le groupe, ses membres et un point de contact. Qui tient le secrétariat y figure souvent comme adresse; qui le paie et à quelles conditions n’y figure pas. Pour 81,3 % des groupes, le secrétariat est assuré par une organisation externe; que ce soit la règle découle du système de milice, mais fait du financement l’indication décisive qui n’est pas saisie."
+ },
+ "b6d0b01613834793": {
+  "src": "Das Gruppenregister zeigt, dass externe Sekretariate die Regel sind (81,3 %), nicht, wer sie finanziert; die Einflusskette bleibt an dieser Stelle unsichtbar.",
+  "fr": "Le registre des groupes montre que les secrétariats externes sont la règle (81,3 %), non qui les finance; la chaîne d’influence reste invisible à cet endroit."
+ },
+ "0f747f586f15fe3f": {
+  "src": "Die Basisrate (81,3 %) gilt für alle registrierten Gruppen. Der Anteil der Gruppen mit erkennbarem Sekretariatsträger (115 von 137 untersuchten Gruppen, ohne bilaterale Gruppen) ist eine andere Grösse und wird nicht als Basisrate verwendet.",
+  "fr": "Le taux de base (81,3 %) vaut pour tous les groupes enregistrés. La part des groupes dont le porteur du secrétariat est identifiable (115 des 137 groupes examinés, sans les groupes bilatéraux) est une autre grandeur et n’est pas utilisée comme taux de base."
+ },
+ "d8745cf154b0132b": {
+  "src": "Das Berufsregister verzeichnet aktuelle Tätigkeiten, keine Laufbahnen: Nur wenige Einträge tragen ein Enddatum (7 von 239). Ein Wechsel aus dem Parlament oder der Verwaltung in eine regulierte Branche ist daher nicht messbar. Eine allgemeine Karenzfrist nach Amtsende kennt das Parlamentsrecht nicht; ParlG Art. 14 regelt Unvereinbarkeiten während des Amtes.",
+  "fr": "Le registre professionnel enregistre des activités actuelles, non des carrières: peu d’entrées portent une date de fin (7 sur 239). Un passage du Parlement ou de l’administration vers une branche réglementée n’est donc pas mesurable. Le droit parlementaire ne connaît pas de délai de carence général après la fin du mandat; l’art. 14 ParlG règle les incompatibilités pendant l’exercice de la fonction."
+ },
+ "4658dce424db4f7a": {
+  "src": "Der Wechsel zwischen öffentlichem Amt und Branche ist aus den Registern nicht rekonstruierbar: Das Berufsregister führt nur aktuelle Tätigkeiten (7 Einträge mit Enddatum).",
+  "fr": "Le passage entre une fonction publique et une branche n’est pas reconstituable à partir des registres: le registre professionnel ne contient que des activités actuelles (7 entrées avec date de fin)."
+ },
+ "d227b95cf64991c6": {
+  "src": "Der Bund veröffentlicht Vergaben ab CHF 50’000 einmal jährlich als Liste; darunter nichts. Für Kantone und Gemeinden gibt es keine einheitliche Datenpublikation. Die vorhandene Bundesliste umfasst 51’929 Verträge; 56,6 % davon sind freihändig vergeben, nach Wert aber nur 20,8 %.",
+  "fr": "La Confédération publie les adjudications à partir de CHF 50’000 une fois par an sous forme de liste; en dessous, rien. Il n’existe pas de publication uniforme de données pour les cantons et les communes. La liste fédérale existante comprend 51’929 contrats; 56,6 % d’entre eux sont adjugés de gré à gré, mais en valeur seulement 20,8 %."
+ },
+ "e1fd58745d339ef7": {
+  "src": "Die veröffentlichten Daten decken nur Vergaben ab der Bundesschwelle ab (51’929 Verträge); Kleinvergaben und die kantonale und kommunale Ebene sind nicht als strukturierte Daten verfügbar, die Frage nach dem Weg von Geld und Einfluss bleibt dort offen.",
+  "fr": "Les données publiées ne couvrent que les adjudications à partir du seuil fédéral (51’929 contrats); les petites adjudications et les niveaux cantonal et communal ne sont pas disponibles sous forme de données structurées, et la question du cheminement de l’argent et de l’influence y reste ouverte."
+ },
+ "6a578e529f60e67f": {
+  "src": "Bei 3’015 von 51’929 Verträgen (5,8 %, Vertragswert CHF 906’620’684) ist der Lieferantenname nicht veröffentlicht, weil der Lieferant eine natürliche Person oder nicht als juristische Person erkennbar ist. Diese Verträge zählen in den Anteilen nach Anzahl und Wert mit.",
+  "fr": "Pour 3’015 des 51’929 contrats (5,8 %, valeur contractuelle CHF 906’620’684), le nom du fournisseur n’est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent dans les parts par nombre et par valeur."
+ },
+ "4b7362c1e51c75d5": {
+  "src": "Die Kantone erscheinen im Mittel in 21,1 % der ausgewerteten Vernehmlassungen als Eingebende, die SODK als häufigste Konferenz in 4,4 %. Wer Konferenzen daran misst, liest eine Erfassungslücke der Verzeichnisse als Verhalten. Die Rate widerlegt den Schluss «Konferenz fehlt im Verzeichnis, also nimmt sie nicht Stellung»; die Verzeichnisse schneiden Namen teils ab und kennen die Eingeladenen nicht.",
+  "fr": "Les cantons apparaissent en moyenne dans 21,1 % des consultations analysées comme participants, la CDAS, conférence la plus fréquente, dans 4,4 %. Mesurer les conférences à cette aune revient à lire une lacune de saisie des répertoires comme un comportement. Ce taux réfute la conclusion «la conférence manque dans le répertoire, donc elle ne prend pas position»; les répertoires tronquent parfois les noms et ne connaissent pas les invités."
+ },
+ "f6af9c497c8fc148": {
+  "src": "59 awarding units with >= 20 contracts (all contracts count, whether or not the supplier name is published)",
+  "fr": "59 unités adjudicatrices comptant au moins 20 contrats (tous les contrats comptent, que le nom du fournisseur soit publié ou non)"
+ },
+ "c923f43f3820e813": {
+  "src": "In 3’015 of 51’929 contracts (5.8 %, worth CHF 906’620’684, 1.9 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier.",
+  "fr": "Pour 3’015 des 51’929 contrats (5,8 %, d’une valeur de CHF 906’620’684, 1,9 % de la valeur), le nom du fournisseur n’est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent ici dans chaque part par procédure et par valeur, mais ne peuvent être attribués à aucun fournisseur."
+ },
+ "1dab86d5a3735d1b": {
+  "src": "57 units with >= 20 contracts that carry a published supplier name; 59 units reach that number when contracts without a supplier name are counted too, which is the base of the direct-award measure",
+  "fr": "57 unités comptant au moins 20 contrats dont le nom du fournisseur est publié; 59 unités atteignent ce nombre si l’on compte aussi les contrats sans nom de fournisseur, ce qui est la base de la mesure des adjudications de gré à gré"
+ },
+ "07c1cb605eb8e1de": {
+  "src": "Observed unit-supplier pairs with direct awards in two or more years (3058) are 0.92x the all-federal shuffle mean (3306.1) and below the department-level shuffle mean (3895.5), which keeps each unit's direct-award count and the supplier popularity in its department. 200 of 200 all-federal and 200 of 200 department-level simulations reach or exceed the observed count. Repetition is what chance plus domain specialisation produce; it does not exceed that, so it cannot by itself show a relationship beyond ordinary continuity.",
+  "fr": "Les paires unité-fournisseur observées avec des adjudications de gré à gré sur au moins deux années (3058) représentent 0,92 fois la moyenne du brassage à l’échelle fédérale (3306,1) et se situent sous la moyenne du brassage au niveau des départements (3895,5), qui conserve pour chaque unité le nombre d’adjudications de gré à gré et la popularité des fournisseurs dans le département. 200 simulations sur 200 à l’échelle fédérale et 200 sur 200 au niveau des départements atteignent ou dépassent le nombre observé. La répétition correspond à ce que produisent le hasard et la spécialisation par domaine; elle ne va pas au-delà et ne peut donc, à elle seule, prouver une relation allant au-delà de la continuité ordinaire."
+ },
+ "cfb8fc84729f0189": {
+  "src": "Concentration and repeat pairs are computed on named suppliers only. In 3’015 of 51’929 contracts (5.8 %, worth CHF 906’620’684, 1.9 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier. Small suppliers are therefore under-represented, and a unit whose large contracts are withheld looks less concentrated than it may be.",
+  "fr": "La concentration et les paires répétées sont calculées uniquement sur les fournisseurs dont le nom est publié. Pour 3’015 des 51’929 contrats (5,8 %, d’une valeur de CHF 906’620’684, 1,9 % de la valeur), le nom du fournisseur n’est pas publié, parce que le fournisseur est une personne physique ou ne peut pas être identifié comme personne morale. Ces contrats comptent ici dans chaque part par procédure et par valeur, mais ne peuvent être attribués à aucun fournisseur. Les petits fournisseurs sont donc sous-représentés, et une unité dont de grands contrats ne sont pas attribués paraît moins concentrée qu’elle ne l’est peut-être."
+ },
+ "4f8af33becb12be8": {
+  "src": "5 Mandate in Präsidium oder Geschäftsführung ausserhalb des Bundes gegenüber 0 im Bund (21 gegenüber 1 Mandate insgesamt). Das zeigt Mandate in Betrieben, die Art. 14 ParlG nicht erfasst, aber kein Ausweichen: dafür fehlt der Vergleich vor und nach der Regel oder mit anderen Amtsträgern.",
+  "fr": "5 mandats à la présidence ou à la direction hors de la Confédération contre 0 au niveau fédéral (21 contre 1 mandats au total). Cela montre des mandats dans des entreprises que l’art. 14 ParlG ne vise pas, mais pas un report: il manque pour cela la comparaison avant et après la règle ou avec d’autres titulaires de charges."
+ },
+ "98625b66b1b7b811": {
+  "src": "Für Vernehmlassungen, die zwischen dem 1. September 2005 und dem 31. März 2016 eröffnet wurden, liegt die Frist bei 51,8 % von 1’107 unter drei Monaten; das trägt die Aussage nicht. Für Eröffnungen seit dem 1. April 2016 sind es 11,8 % von 1’001; Ausnahme ist das nicht, aber seltener. Die Daten enthalten den Grund einer Verkürzung nicht (Dringlichkeit ist zulässig), also lässt sich keine einzelne Verkürzung als unzulässig beurteilen.",
+  "fr": "Pour les consultations ouvertes entre le 1er septembre 2005 et le 31 mars 2016, le délai est inférieur à trois mois dans 51,8 % des 1’107 cas; cela ne soutient pas l’affirmation. Pour les ouvertures depuis le 1er avril 2016, c’est le cas pour 11,8 % des 1’001 consultations; ce n’est pas la règle, mais plus rare. Les données ne contiennent pas le motif d’un raccourcissement (l’urgence est admise); aucun raccourcissement isolé ne peut donc être jugé inadmissible."
+ },
+ "2426051e2121d165": {
+  "src": "`data/ledger_public.json.gz`: the observation ledger, public export. 225’495 observations and 114’960 entity observations. Each observation keeps its provenance (source id, document URI, content hash, retrieval time, source record id) and drops the raw source payload.",
+  "fr": "`data/ledger_public.json.gz`: le registre des observations, export public. 225’495 observations et 114’960 observations d’entités. Chaque observation conserve sa provenance (identifiant de source, URI du document, empreinte du contenu, date de récupération, identifiant de l’enregistrement source) et omet les données brutes de la source."
+ },
+ "755465ce67a1beaf": {
+  "src": "Names of natural-person donors: replaced by the pseudonym `individual:<12 hex>`, which this project derives from a hash of the name. It keeps the names out of these files but does not make the donors anonymous: the Federal Audit Office publishes the names, and place, date and amount identify each entry there (151 distinct pseudonymous donors, mentioned 475 times across the exported observations).",
+  "fr": "Noms des donateurs personnes physiques: remplacés par le pseudonyme `individual:<12 hex>`, que ce projet forme à partir d’une valeur de hachage du nom. Il tient les noms hors de ces fichiers, mais ne rend pas les donateurs anonymes: le Contrôle fédéral des finances publie les noms, et le lieu, la date et le montant désignent chaque entrée de manière univoque (151 donateurs pseudonymes distincts, mentionnés 475 fois dans les observations exportées)."
+ },
+ "3faacb0740d6a6a0": {
+  "src": "Sample: 300 observations drawn uniformly without replacement (fixed random seed, given in the command below) from 169’572 observations in the public ledger whose cited file has a checker. The draw sorts by observation id first, so it does not depend on file order.",
+  "fr": "Échantillon: 300 observations tirées uniformément sans remise (graine aléatoire fixe, indiquée dans la commande ci-dessous) parmi 169’572 observations du registre public dont le fichier cité dispose d’une routine de contrôle. Le tirage trie d’abord par identifiant d’observation et ne dépend donc pas de l’ordre du fichier."
+ },
+ "6a95f4a21127cbda": {
+  "src": "Only five years are observed (2021-2025); a long relationship that started earlier or continues later shows as at most five yearly observations.",
+  "fr": "Seules cinq années sont observées (2021-2025); une longue relation commencée plus tôt ou qui se poursuit plus tard apparaît au plus comme cinq observations annuelles."
  }
 }

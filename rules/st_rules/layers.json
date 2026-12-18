@@ -54,6 +54,7 @@
     "precedent.json": "lead",
     "lead_register.json": "lead",
     "watch_digest.json": "lead",
+    "register_changes.json": "lead",
     "findings.json": "retired",
     "capture_history.json": "retired",
     "committee_pipeline.json": "retired",

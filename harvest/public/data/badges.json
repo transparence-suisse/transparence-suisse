@@ -1,14 +1,14 @@
 {
  "schema": "evidence-layer/badges@1",
  "chamber": "National Council",
- "register_date": "01.09.2026",
- "fetched_at": "2026-09-10T01:18:40.972Z",
+ "register_date": "14.12.2026",
+ "fetched_at": "2026-12-18T13:57:43.960Z",
  "legal_basis": "Art. 69 Abs. 2 ParlG — each member may have passes issued for two people; holders and their functions must be entered in a publicly inspectable register.",
  "source": "https://www.parlament.ch/centers/documents/de/zutrittsberechtigte-nr.pdf",
  "counts": {
   "members_listed": 200,
-  "badges": 334,
-  "interest_representatives": 195
+  "badges": 333,
+  "interest_representatives": 193
  },
  "members": [
   {
@@ -93,10 +93,10 @@
     },
     {
      "holder": null,
-     "function_raw": "Invité/e",
-     "type": "other",
-     "employer": null,
-     "holder_withheld": "guest or support"
+     "function_raw": "Représentant/e de milieux intéressés: Attaché aux questions fédérales et intercantonales pour le canton de Genève",
+     "type": "interest_representative",
+     "employer": "Attaché aux questions fédérales et intercantonales pour le canton de Genève",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
   },
@@ -314,13 +314,6 @@
      "type": "interest_representative",
      "employer": "Canton de Vaud (Office des affaires extérieures)",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
-    },
-    {
-     "holder": null,
-     "function_raw": "Représentant/e de milieux intéressés: Schweizerischer Gewerkschaftsbund (SGB)",
-     "type": "interest_representative",
-     "employer": "Schweizerischer Gewerkschaftsbund (SGB)",
-     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
   },
@@ -485,7 +478,7 @@
   },
   {
    "member": "Buffat Michaël",
-   "faction": "V",
+   "faction": null,
    "canton": "VD",
    "badges": [
     {
@@ -529,7 +522,15 @@
    "member": "Bullakaj Arbër",
    "faction": "S",
    "canton": "SG",
-   "badges": []
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
   },
   {
    "member": "Bulliard-Marbach Christine",
@@ -825,10 +826,10 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Persönliche/r Mitarbeiter/in:",
-     "type": "personal_staff",
-     "employer": null,
-     "holder_withheld": "personal staff"
+     "function_raw": "Interessenvertreter/in: polsan ag",
+     "type": "interest_representative",
+     "employer": "polsan ag",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
      "holder": null,
@@ -992,9 +993,9 @@
     },
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Schweizerischer Gehörlosenbund. Public Affairs",
+     "function_raw": "Interessenvertreter/in: Schweizerischer Gehörlosenbund SGB-FSS",
      "type": "interest_representative",
-     "employer": "Schweizerischer Gehörlosenbund. Public Affairs",
+     "employer": "Schweizerischer Gehörlosenbund SGB-FSS",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
@@ -1071,7 +1072,15 @@
    "member": "Fischer Benjamin",
    "faction": "V",
    "canton": "ZH",
-   "badges": []
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Gast:",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
   },
   {
    "member": "Fonio Giorgio",
@@ -1200,27 +1209,6 @@
    ]
   },
   {
-   "member": "Giacometti Anna",
-   "faction": "RL",
-   "canton": "GR",
-   "badges": [
-    {
-     "holder": null,
-     "function_raw": "Interessenvertreter/in: Schweizerischer Gehörlosenbund SGB-FSS",
-     "type": "interest_representative",
-     "employer": "Schweizerischer Gehörlosenbund SGB-FSS",
-     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
-    },
-    {
-     "holder": null,
-     "function_raw": "Interessenvertreter/in: Vieli Consulting GmbH",
-     "type": "interest_representative",
-     "employer": "Vieli Consulting GmbH",
-     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
-    }
-   ]
-  },
-  {
    "member": "Gianini Simone",
    "faction": "RL",
    "canton": "TI",
@@ -1269,7 +1257,7 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Persönliche/r Mitarbeiter/in",
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
      "type": "personal_staff",
      "employer": null,
      "holder_withheld": "personal staff"
@@ -1883,9 +1871,9 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Pro Familia Schweiz",
+     "function_raw": "Interessenvertreter/in: Direktorin Pro Familia",
      "type": "interest_representative",
-     "employer": "Pro Familia Schweiz",
+     "employer": "Direktorin Pro Familia",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
@@ -1945,27 +1933,6 @@
    ]
   },
   {
-   "member": "Marchesi Piero",
-   "faction": "V",
-   "canton": "TI",
-   "badges": [
-    {
-     "holder": null,
-     "function_raw": "Représentant/e de milieux intéressés: Liberty Global/SUN",
-     "type": "interest_representative",
-     "employer": "Liberty Global/SUN",
-     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
-    },
-    {
-     "holder": null,
-     "function_raw": "Représentant/e de milieux intéressés: Società svizzera degli ufficiali dell'esercito (SSU)",
-     "type": "interest_representative",
-     "employer": "Società svizzera degli ufficiali dell'esercito (SSU)",
-     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
-    }
-   ]
-  },
-  {
    "member": "Marti Min Li",
    "faction": "S",
    "canton": "ZH",
@@ -1979,9 +1946,9 @@
     },
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Familienzeit-Initiative",
+     "function_raw": "Interessenvertreter/in: Stv. Leiter Sozialpolitik Procap",
      "type": "interest_representative",
-     "employer": "Familienzeit-Initiative",
+     "employer": "Stv. Leiter Sozialpolitik Procap",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
@@ -2098,16 +2065,16 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Alliance Sud",
+     "function_raw": "Interessenvertreter/in: Chefökonom und stv. Sekretariatsleiter Schweizerischer Gewerkschaftsbund",
      "type": "interest_representative",
-     "employer": "Alliance Sud",
+     "employer": "Chefökonom und stv. Sekretariatsleiter Schweizerischer Gewerkschaftsbund",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Schweizerischer Gewerkschaftsbund",
+     "function_raw": "Interessenvertreter/in: Alliance Sud",
      "type": "interest_representative",
-     "employer": "Schweizerischer Gewerkschaftsbund",
+     "employer": "Alliance Sud",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
@@ -2123,6 +2090,13 @@
      "type": "other",
      "employer": null,
      "holder_withheld": "guest or support"
+    },
+    {
+     "holder": null,
+     "function_raw": "Représentant/e de milieux intéressés: Directrice de Swissolympic",
+     "type": "interest_representative",
+     "employer": "Directrice de Swissolympic",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
   },
@@ -2217,9 +2191,9 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Représentant/e de milieux intéressés: strasseschweiz / routesuisse",
+     "function_raw": "Représentant/e de milieux intéressés: Avenergy Suisse",
      "type": "interest_representative",
-     "employer": "strasseschweiz / routesuisse",
+     "employer": "Avenergy Suisse",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
@@ -2301,13 +2275,6 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "",
-     "type": "other",
-     "employer": null,
-     "holder_withheld": "guest or support"
-    },
-    {
-     "holder": null,
      "function_raw": "Invité/e:",
      "type": "other",
      "employer": null,
@@ -2336,16 +2303,16 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Représentant/e de milieux intéressés: Biofluels Schweiz",
+     "function_raw": "Représentant/e de milieux intéressés: Waadtländer Unternehmensverband",
      "type": "interest_representative",
-     "employer": "Biofluels Schweiz",
+     "employer": "Waadtländer Unternehmensverband",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
      "holder": null,
-     "function_raw": "Représentant/e de milieux intéressés: Fédération vaudoise des entrepreneurs",
+     "function_raw": "Représentant/e de milieux intéressés: Biofuels Schweiz",
      "type": "interest_representative",
-     "employer": "Fédération vaudoise des entrepreneurs",
+     "employer": "Biofuels Schweiz",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
@@ -2357,16 +2324,16 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: EXPERTsuisse, Direktor",
+     "function_raw": "Interessenvertreter/in: Liberty Global/SUN",
      "type": "interest_representative",
-     "employer": "EXPERTsuisse, Direktor",
+     "employer": "Liberty Global/SUN",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: furrerhugi.ag Svizzera italiana",
+     "function_raw": "Interessenvertreter/in: EXPERTsuisse, Direktor",
      "type": "interest_representative",
-     "employer": "furrerhugi.ag Svizzera italiana",
+     "employer": "EXPERTsuisse, Direktor",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
@@ -2438,7 +2405,15 @@
    "member": "Portmann Barbara",
    "faction": "GL",
    "canton": "AG",
-   "badges": []
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Kinderschutz Schweiz",
+     "type": "interest_representative",
+     "employer": "Kinderschutz Schweiz",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    }
+   ]
   },
   {
    "member": "Portmann Hans-Peter",
@@ -2518,6 +2493,27 @@
    ]
   },
   {
+   "member": "Rathgeb Christian",
+   "faction": "RL",
+   "canton": "GR",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Interessenvertreter/in: Stud. iur. (UZH), wissenschaftlicher Mitarbeiter",
+     "type": "interest_representative",
+     "employer": "Stud. iur. (UZH), wissenschaftlicher Mitarbeiter",
+     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
+    },
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
    "member": "Rechsteiner Thomas",
    "faction": "M-E",
    "canton": "AI",
@@ -2570,20 +2566,6 @@
    "faction": "V",
    "canton": "AG",
    "badges": []
-  },
-  {
-   "member": "Riniker Maja",
-   "faction": "RL",
-   "canton": "AG",
-   "badges": [
-    {
-     "holder": null,
-     "function_raw": "Persönliche/r Mitarbeiter/in",
-     "type": "personal_staff",
-     "employer": null,
-     "holder_withheld": "personal staff"
-    }
-   ]
   },
   {
    "member": "Ritter Markus",
@@ -2676,13 +2658,6 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Représentant/e de milieux intéressés: Die Mitte Frauen Schwiez",
-     "type": "interest_representative",
-     "employer": "Die Mitte Frauen Schwiez",
-     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
-    },
-    {
-     "holder": null,
      "function_raw": "Collaborateur/trice personnel/le",
      "type": "personal_staff",
      "employer": null,
@@ -2725,9 +2700,9 @@
     },
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Energie & Umwelt",
+     "function_raw": "Interessenvertreter/in: Powerloop",
      "type": "interest_representative",
-     "employer": "Energie & Umwelt",
+     "employer": "Powerloop",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
@@ -2906,16 +2881,16 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: CIVIVA",
+     "function_raw": "Interessenvertreter/in: WWF Schweiz",
      "type": "interest_representative",
-     "employer": "CIVIVA",
+     "employer": "WWF Schweiz",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: WWF Schweiz",
+     "function_raw": "Interessenvertreter/in: CIVIVA",
      "type": "interest_representative",
-     "employer": "WWF Schweiz",
+     "employer": "CIVIVA",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     }
    ]
@@ -3004,9 +2979,9 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Politischer Berater",
+     "function_raw": "Interessenvertreter/in: elipsLife",
      "type": "interest_representative",
-     "employer": "Politischer Berater",
+     "employer": "elipsLife",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
@@ -3054,6 +3029,20 @@
    ]
   },
   {
+   "member": "Schoop Adrian",
+   "faction": "RL",
+   "canton": "AG",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Persönliche/r Mitarbeiter/in:",
+     "type": "personal_staff",
+     "employer": null,
+     "holder_withheld": "personal staff"
+    }
+   ]
+  },
+  {
    "member": "Seiler Graf Priska",
    "faction": "S",
    "canton": "ZH",
@@ -3089,6 +3078,20 @@
     {
      "holder": null,
      "function_raw": "Gast",
+     "type": "other",
+     "employer": null,
+     "holder_withheld": "guest or support"
+    }
+   ]
+  },
+  {
+   "member": "Soldati Roberta",
+   "faction": "V",
+   "canton": "TI",
+   "badges": [
+    {
+     "holder": null,
+     "function_raw": "Invité/e:",
      "type": "other",
      "employer": null,
      "holder_withheld": "guest or support"
@@ -3286,15 +3289,7 @@
    "member": "Theiler Heinz",
    "faction": "RL",
    "canton": "SZ",
-   "badges": [
-    {
-     "holder": null,
-     "function_raw": "Interessenvertreter/in: Schwyzer Mundartverein",
-     "type": "interest_representative",
-     "employer": "Schwyzer Mundartverein",
-     "holder_withheld": "interest representative (named in one register only; ADR-0008)"
-    }
-   ]
+   "badges": []
   },
   {
    "member": "Töngi Michael",
@@ -3471,9 +3466,9 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "Interessenvertreter/in: Farner Consulting AG",
+     "function_raw": "Interessenvertreter/in: Skyguide",
      "type": "interest_representative",
-     "employer": "Farner Consulting AG",
+     "employer": "Skyguide",
      "holder_withheld": "interest representative (named in one register only; ADR-0008)"
     },
     {
@@ -3513,7 +3508,7 @@
    "badges": [
     {
      "holder": null,
-     "function_raw": "",
+     "function_raw": "Gast:",
      "type": "other",
      "employer": null,
      "holder_withheld": "guest or support"

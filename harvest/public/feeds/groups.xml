@@ -3,7 +3,70 @@
   <id>tag:swiss-transparency,2026:feed:groups</id>
   <title>Swiss Transparency: Parlamentarische Gruppen</title>
   <subtitle>Änderungen in öffentlichen Registern. Keine Bewertung; eine Änderung ist kein Befund.</subtitle>
-  <updated>1970-01-01T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <link rel="self" href="groups.xml"/>
-
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-326f865e9d8e5b27</id>
+    <title>Neue parlamentarische Gruppe im Register: Frauengesundheit</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_new"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: groups.name (– → Frauengesundheit). Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-3599040ee3a5a3dd</id>
+    <title>Neue parlamentarische Gruppe im Register: Frauengesundheit 360°</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_new"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: groups.name (– → Frauengesundheit 360°). Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-601941430a5aa2d5</id>
+    <title>Neue parlamentarische Gruppe im Register: Fische und Gewässer</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_new"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: groups.name (– → Fische und Gewässer). Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-824fda57d7e33b6e</id>
+    <title>Neue parlamentarische Gruppe im Register: Tourismus</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_new"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: groups.name (– → Tourismus). Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-9d56b50f400121a6</id>
+    <title>Neue parlamentarische Gruppe im Register: Wasserkraft</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_new"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: groups.name (– → Wasserkraft). Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c1d66919a62ba1e7</id>
+    <title>Neue parlamentarische Gruppe im Register: Höhere Fachschulen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_new"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: groups.name (– → Höhere Fachschulen). Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c4a5c59b4e0f7ae8</id>
+    <title>Parlamentarische Gruppe nicht mehr im Register: Tourismus PGT</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_gone"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: groups.name (Tourismus PGT → –). Auflösung oder Umbenennung sind in der Quelle nicht unterscheidbar. Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-fc75700c456f59f6</id>
+    <title>Sekretariat einer parlamentarischen Gruppe gewechselt: Fahrlehrer/innen/Fahrausbildung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="group_secretariat_changed"/>
+    <link rel="related" href="https://www.parlament.ch/centers/documents/de/gruppen-der-bundesversammlung.pdf"/>
+    <summary type="text">Feld: secretariat.host_organisation (Puidoux → L-drive Schweiz Suisse Svizzera). Quelle: parlament.ch/gruppen-der-bundesversammlung. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
 </feed>

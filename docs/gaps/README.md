@@ -9,13 +9,13 @@ Jede Lücke ist eine Aussage über ein Register, nicht über Personen. Basisrate
 | [Wer eine parlamentarische Intervention verfasst hat](#gap_intervention_drafting) | Anteil der ausgewerteten Botschaften, die externe Mitwirkung am Entwurf offenlegen: 7,7 % | 2 von 2 | 1 |
 | [Geschenke, Einladungen und Reisen von Dritten](#gap_gifts_hospitality) | keine Zahl, strukturelle Lücke | 5 von 5 | 7 |
 | [Kapitalbeteiligungen von Ratsmitgliedern](#gap_member_shareholdings) | keine Zahl, strukturelle Lücke | 4 von 4 | 2 |
-| [Einkommen aus Mandaten in Bandbreiten](#gap_mandate_income_bands) | Anteil bezahlt unter diesen Einträgen: 39,6 % | 15 von 15 | 16 |
-| [Versionierte, maschinenlesbare Register](#gap_register_versioning) | Kantone mit maschinenlesbarem Register der Interessenbindungen (Nenner: alle Kantone, siehe unten): 3; Anteil deklarierter Arbeitgeber-Zeilen, die im Interessenregister desselben Mitglieds nicht vorkommen: 66,9 % | 14 von 14 | 3 |
-| [Legislativer Fussabdruck für Entwürfe der Verwaltung](#gap_legislative_footprint) | Vernehmlassungen mit Eröffnung seit dem 1. April 2016: Anteil mit Frist unter dem damals geltenden Minimum (VlG Art. 7 Abs. 3): 11,6 %; Vernehmlassungen mit Eröffnung vom 1. September 2005 bis 31. März 2016: Anteil mit Frist unter drei Monaten (VlG Art. 7 Abs. 2): 51,8 % | 6 von 6 | 4 |
-| [Finanzierung der Sekretariate parlamentarischer Gruppen](#gap_group_secretariat_funding) | Anteil registrierter Gruppen mit Sekretariat durch eine externe Organisation: 82,0 %; Wahrscheinlichkeit, dass zwei zufällig gezogene Ratsmitglieder mindestens eine Gruppe teilen: 81,7 % | 0 von 0 | 0 |
-| [Karenzfristen beim Seitenwechsel](#gap_cooling_off) | Berufsangaben mit Enddatum: 3 | 4 von 4 | 6 |
-| [Vergaben unter CHF 50’000 und auf kantonaler und kommunaler Ebene (OCDS)](#gap_procurement_below_threshold_ocds) | Anteil freihändiger Vergaben nach Anzahl: 57,0 %; Anteil freihändiger Vergaben nach Wert: 19,6 % | 5 von 5 | 1 |
-| [Ebene zwischen den Kantonen (Konferenzen und Konkordate)](#gap_intercantonal_level) | Mittlerer Anteil der Kantone an den ausgewerteten Vernehmlassungen: 24,4 % | 0 von 0 | 1 |
+| [Einkommen aus Mandaten in Bandbreiten](#gap_mandate_income_bands) | Anteil bezahlt unter diesen Einträgen: 39,4 % | 15 von 15 | 16 |
+| [Versionierte, maschinenlesbare Register](#gap_register_versioning) | Kantone mit maschinenlesbarem Register der Interessenbindungen (Nenner: alle Kantone, siehe unten): 3; Anteil deklarierter Arbeitgeber-Zeilen, die im Interessenregister desselben Mitglieds nicht vorkommen: 67,1 % | 14 von 14 | 3 |
+| [Legislativer Fussabdruck für Entwürfe der Verwaltung](#gap_legislative_footprint) | Vernehmlassungen mit Eröffnung seit dem 1. April 2016: Anteil mit Frist unter dem damals geltenden Minimum (VlG Art. 7 Abs. 3): 11,8 %; Vernehmlassungen mit Eröffnung vom 1. September 2005 bis 31. März 2016: Anteil mit Frist unter drei Monaten (VlG Art. 7 Abs. 2): 51,8 % | 6 von 6 | 4 |
+| [Finanzierung der Sekretariate parlamentarischer Gruppen](#gap_group_secretariat_funding) | Anteil registrierter Gruppen mit Sekretariat durch eine externe Organisation: 81,3 %; Wahrscheinlichkeit, dass zwei zufällig gezogene Ratsmitglieder mindestens eine Gruppe teilen: 82,0 % | 0 von 0 | 0 |
+| [Karenzfristen beim Seitenwechsel](#gap_cooling_off) | Berufsangaben mit Enddatum: 7 | 4 von 4 | 6 |
+| [Vergaben unter CHF 50’000 und auf kantonaler und kommunaler Ebene (OCDS)](#gap_procurement_below_threshold_ocds) | Anteil freihändiger Vergaben nach Anzahl: 56,6 %; Anteil freihändiger Vergaben nach Wert: 20,8 % | 5 von 5 | 1 |
+| [Ebene zwischen den Kantonen (Konferenzen und Konkordate)](#gap_intercantonal_level) | Mittlerer Anteil der Kantone an den ausgewerteten Vernehmlassungen: 21,1 % | 0 von 0 | 1 |
 
 ## Nicht verifizierte Rechtsverweise
 
@@ -354,7 +354,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Beteiligung+Parlament, Bet
 
 **Frage.** Welche Angabe zur Höhe der Vergütung enthält das Register der Interessenbindungen?
 
-**Was nicht erfasst ist.** Gemeldet wird nur, ob ein Mandat bezahlt oder ehrenamtlich ist. Eine Betragsangabe oder Bandbreite fehlt. Bei den Gremien der Bundesverwaltung und verwandten Strukturen ist ein erheblicher Teil der Einträge als bezahlt markiert (39,6 %), ohne dass die Höhe erkennbar wäre.
+**Was nicht erfasst ist.** Gemeldet wird nur, ob ein Mandat bezahlt oder ehrenamtlich ist. Eine Betragsangabe oder Bandbreite fehlt. Bei den Gremien der Bundesverwaltung und verwandten Strukturen ist ein erheblicher Teil der Einträge als bezahlt markiert (39,4 %), ohne dass die Höhe erkennbar wäre.
 
 **Rechtsgrundlage.**
 
@@ -363,9 +363,9 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Beteiligung+Parlament, Bet
 
 **Belege** (Datei, Pfad):
 
-- Als bezahlt deklarierte Einträge in Bundesgremien-Strukturen: 44 (`advisory_bodies.json`, `coverage.paid_declarations`; effect)
-- Deklarationen, die einer Bundesgremien-Struktur zugeordnet sind: 111 (`advisory_bodies.json`, `coverage.matching_an_advisory_structure`; effect)
-- Anteil bezahlt unter diesen Einträgen: 39,6 % (`advisory_bodies.json`, `coverage.share_paid`; effect)
+- Als bezahlt deklarierte Einträge in Bundesgremien-Strukturen: 43 (`advisory_bodies.json`, `coverage.paid_declarations`; effect)
+- Deklarationen, die einer Bundesgremien-Struktur zugeordnet sind: 109 (`advisory_bodies.json`, `coverage.matching_an_advisory_structure`; effect)
+- Anteil bezahlt unter diesen Einträgen: 39,4 % (`advisory_bodies.json`, `coverage.share_paid`; effect)
 - Was das Register zu einem Beiratssitz nicht verzeichnet (Befund des Datensatzes): The register does not record what an advisory seat involves: no time commitment, no fee, no minutes. A seat that means one dinner a year and a seat that means monthly influence over an association'... (`advisory_bodies.json`, `caveats[2]`; context)
 
 **Basisrate.** Der Anteil bezahlter Mandate ist die Ausgangslage: Bezahlte Mandate sind im Milizparlament üblich und kein Hinweis auf Fehlverhalten. Er zeigt, wie viele Einträge ohne Betrag bleiben.
@@ -561,7 +561,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Einkünfte+Parlament, Eink
 
 **Frage.** Welche Register sind als historisierte, maschinenlesbare Daten verfügbar?
 
-**Was nicht erfasst ist.** Das Zutrittsregister erscheint als PDF, das sich selbst überschreibt: Der amtliche Bestand zeigt nur den aktuellen Zustand. Die Reihe musste aus Web-Archiv-Schnappschüssen rekonstruiert werden. Kantonale Register der Interessenbindungen sind nur in wenigen Kantonen maschinenlesbar (3 von 26). Angaben zu Beruf und Interessenbindungen stehen in getrennten Registern; 66,9 % der deklarierten Arbeitgeber-Zeilen erscheinen im Interessenregister desselben Mitglieds nicht.
+**Was nicht erfasst ist.** Das Zutrittsregister erscheint als PDF, das sich selbst überschreibt: Der amtliche Bestand zeigt nur den aktuellen Zustand. Die Reihe musste aus Web-Archiv-Schnappschüssen rekonstruiert werden. Kantonale Register der Interessenbindungen sind nur in wenigen Kantonen maschinenlesbar (3 von 26). Angaben zu Beruf und Interessenbindungen stehen in getrennten Registern; 67,1 % der deklarierten Arbeitgeber-Zeilen erscheinen im Interessenregister desselben Mitglieds nicht.
 
 **Rechtsgrundlage.**
 
@@ -570,7 +570,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Einkünfte+Parlament, Eink
 
 **Belege** (Datei, Pfad):
 
-- Aus dem Web-Archiv rekonstruierte Versionen des Zutrittsregisters: 50 (`badge_history.json`, `coverage.archived_versions`; effect)
+- Aus dem Web-Archiv rekonstruierte Versionen des Zutrittsregisters: 53 (`badge_history.json`, `coverage.archived_versions`; effect)
 - Davon lesbar: 48 (`badge_history.json`, `coverage.parsed`; effect)
 - Erste rekonstruierte Version: 2017-02-15 (`badge_history.json`, `coverage.span[0]`; effect)
 - Letzte rekonstruierte Version: 2026-02-16 (`badge_history.json`, `coverage.span[1]`; effect)
@@ -579,9 +579,9 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Einkünfte+Parlament, Eink
 - Begründung im Datensatz: The federal register is republished as a PDF that overwrites its predecessor, so the official record shows only the current state. This series is reconstructed from Internet Archive captures. (`badge_history.json`, `why_this_is_not_otherwise_available`; context)
 - Kantone mit maschinenlesbarem Register der Interessenbindungen (Nenner: alle Kantone, siehe unten): 3 (`lead_extracts.json`, `files["cantonal_findings.json"].values["coverage.cantons_publishing_a_machine_readable_register"]`; effect)
 - Kantone insgesamt: 26 (`lead_extracts.json`, `files["cantonal_findings.json"].values["coverage.of_cantons"]`; effect)
-- Anteil deklarierter Arbeitgeber-Zeilen, die im Interessenregister desselben Mitglieds nicht vorkommen: 66,9 % (`lead_extracts.json`, `files["occupation_findings.json"].values["findings.employer_invisible_in_the_interest_register.share_invisible"]`; effect)
-- Berufsangaben mit Enddatum: 3 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows_carrying_an_end_date"]`; effect)
-- Berufsangaben insgesamt: 235 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows"]`; effect)
+- Anteil deklarierter Arbeitgeber-Zeilen, die im Interessenregister desselben Mitglieds nicht vorkommen: 67,1 % (`lead_extracts.json`, `files["occupation_findings.json"].values["findings.employer_invisible_in_the_interest_register.share_invisible"]`; effect)
+- Berufsangaben mit Enddatum: 7 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows_carrying_an_end_date"]`; effect)
+- Berufsangaben insgesamt: 239 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows"]`; effect)
 
 **Basisrate.** Der Anteil der Arbeitgeber, die im Interessenregister nicht vorkommen, ist kein Verstoss: Beruf und Interessenbindung sind getrennte Pflichten (Datensatz-Hinweis). Er zeigt, wie unvollständig das Dokument ist, das die Öffentlichkeit tatsächlich liest.
 
@@ -728,7 +728,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Lobbyregister, Lobbying, L
 
 **Frage.** Welche Spuren hinterlässt das Mitwirken privater Stellen an Entwürfen der Verwaltung im Verfahren?
 
-**Was nicht erfasst ist.** Es gibt kein Verzeichnis, wer wann an einem Entwurf beteiligt war oder wen die Verwaltung angehört hat. Sichtbar sind nur die Vernehmlassung (bei den seit dem 1. April 2016 eröffneten Verfahren liegt die Frist bei 11,6 % unter dem damals geltenden Minimum, 113 von 971; bei den von 2005 bis März 2016 eröffneten bei 51,8 % unter drei Monaten) und einzelne Sätze in Botschaften (7,7 % offenbaren externe Mitwirkung). Teilnehmerlisten waren nur in 73 von 150 untersuchten Berichten lesbar.
+**Was nicht erfasst ist.** Es gibt kein Verzeichnis, wer wann an einem Entwurf beteiligt war oder wen die Verwaltung angehört hat. Sichtbar sind nur die Vernehmlassung (bei den seit dem 1. April 2016 eröffneten Verfahren liegt die Frist bei 11,8 % unter dem damals geltenden Minimum, 118 von 1’001; bei den von 2005 bis März 2016 eröffneten bei 51,8 % unter drei Monaten) und einzelne Sätze in Botschaften (7,7 % offenbaren externe Mitwirkung). Teilnehmerlisten waren nur in 68 von 150 untersuchten Berichten lesbar.
 
 **Rechtsgrundlage.**
 
@@ -737,16 +737,16 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Lobbyregister, Lobbying, L
 
 **Belege** (Datei, Pfad):
 
-- Vernehmlassungen mit Eröffnung seit dem 1. April 2016: Anteil mit Frist unter dem damals geltenden Minimum (VlG Art. 7 Abs. 3): 11,6 % (`consultation_periods.json`, `results.regimes.vlg_2016.pct_below_minimum`; effect)
-- Vernehmlassungen seit dem 1. April 2016 mit Frist unter dem Minimum: 113 (`consultation_periods.json`, `results.regimes.vlg_2016.below_minimum`; effect)
-- Vernehmlassungen mit Eröffnung seit dem 1. April 2016 und datierter Frist: 971 (`consultation_periods.json`, `results.regimes.vlg_2016.consultations`; effect)
+- Vernehmlassungen mit Eröffnung seit dem 1. April 2016: Anteil mit Frist unter dem damals geltenden Minimum (VlG Art. 7 Abs. 3): 11,8 % (`consultation_periods.json`, `results.regimes.vlg_2016.pct_below_minimum`; effect)
+- Vernehmlassungen seit dem 1. April 2016 mit Frist unter dem Minimum: 118 (`consultation_periods.json`, `results.regimes.vlg_2016.below_minimum`; effect)
+- Vernehmlassungen mit Eröffnung seit dem 1. April 2016 und datierter Frist: 1’001 (`consultation_periods.json`, `results.regimes.vlg_2016.consultations`; effect)
 - Vernehmlassungen mit Eröffnung vom 1. September 2005 bis 31. März 2016: Anteil mit Frist unter drei Monaten (VlG Art. 7 Abs. 2): 51,8 % (`consultation_periods.json`, `results.regimes.vlg_2005.pct_below_minimum`; effect)
 - Vernehmlassungen von 2005 bis März 2016 mit Frist unter drei Monaten: 573 (`consultation_periods.json`, `results.regimes.vlg_2005.below_minimum`; effect)
 - Vernehmlassungen mit Eröffnung vom 1. September 2005 bis 31. März 2016 und datierter Frist: 1’107 (`consultation_periods.json`, `results.regimes.vlg_2005.consultations`; effect)
 - Vernehmlassungen vor dem 1. September 2005 (kein Minimum unterstellt, nicht beurteilt): 430 (`consultation_periods.json`, `results.regimes.before_vlg.consultations`; context)
 - Anteil der ausgewerteten Botschaften, die externe Mitwirkung am Entwurf offenlegen: 7,7 % (`lead_extracts.json`, `files["pre_draft.json"].values["coverage.share"]`; effect)
 - Untersuchte Vernehmlassungsberichte: 150 (`respondents.json`, `coverage.reports_examined`; effect)
-- Berichte mit lesbarer Teilnehmerliste: 73 (`respondents.json`, `coverage.parsed`; effect)
+- Berichte mit lesbarer Teilnehmerliste: 68 (`respondents.json`, `coverage.parsed`; effect)
 
 **Basisrate.** Der Anteil kurzer Fristen wird je nach Regelzeitraum getrennt ausgewiesen, weil das Minimum sich geändert hat: bis 31. März 2016 drei Monate, seither drei Monate plus gesetzliche Verlängerungen. Er ist eine Ausgangslage für Fristenfragen, kein Urteil über einzelne Verfahren; eine Verkürzung ist bei Dringlichkeit zulässig. Vernehmlassungen vor dem 1. September 2005 (430) werden nicht beurteilt.
 
@@ -831,7 +831,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Fussabdruck, Verwaltungslo
 
 **Getestete Aussage.**
 
-- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Der Entwurfsprozess der Verwaltung hinterlässt ausserhalb der Vernehmlassung kaum Register-Spuren; selbst dort ist die Teilnehmerliste oft nicht lesbar (73 von 150).
+- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Der Entwurfsprozess der Verwaltung hinterlässt ausserhalb der Vernehmlassung kaum Register-Spuren; selbst dort ist die Teilnehmerliste oft nicht lesbar (68 von 150).
 
 **Vorbehalte.**
 
@@ -847,7 +847,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Fussabdruck, Verwaltungslo
 
 **Frage.** Welche Angabe zu Träger und Finanzierung des Sekretariats einer parlamentarischen Gruppe enthält das Gruppenregister?
 
-**Was nicht erfasst ist.** Das Register nennt die Gruppe, ihre Mitglieder und eine Kontaktstelle. Wer das Sekretariat führt, steht dort häufig als Adresse, wer es bezahlt und zu welchen Bedingungen, nicht. Für 82,0 % der Gruppen wird das Sekretariat von einer externen Organisation gestellt; dass das die Regel ist, folgt aus dem Milizsystem, macht aber die Finanzierung zur entscheidenden, nicht erfassten Angabe.
+**Was nicht erfasst ist.** Das Register nennt die Gruppe, ihre Mitglieder und eine Kontaktstelle. Wer das Sekretariat führt, steht dort häufig als Adresse, wer es bezahlt und zu welchen Bedingungen, nicht. Für 81,3 % der Gruppen wird das Sekretariat von einer externen Organisation gestellt; dass das die Regel ist, folgt aus dem Milizsystem, macht aber die Finanzierung zur entscheidenden, nicht erfassten Angabe.
 
 **Rechtsgrundlage.**
 
@@ -857,15 +857,15 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Fussabdruck, Verwaltungslo
 
 **Belege** (Datei, Pfad):
 
-- Anteil registrierter Gruppen mit Sekretariat durch eine externe Organisation: 82,0 % (`lead_extracts.json`, `files["refutations.json"].values["refutations[0].base_rate"]`; base_rate)
-- Wahrscheinlichkeit, dass zwei zufällig gezogene Ratsmitglieder mindestens eine Gruppe teilen: 81,7 % (`lead_extracts.json`, `files["refutations.json"].values["refutations[1].base_rate"]`; base_rate)
+- Anteil registrierter Gruppen mit Sekretariat durch eine externe Organisation: 81,3 % (`lead_extracts.json`, `files["refutations.json"].values["refutations[0].base_rate"]`; base_rate)
+- Wahrscheinlichkeit, dass zwei zufällig gezogene Ratsmitglieder mindestens eine Gruppe teilen: 82,0 % (`lead_extracts.json`, `files["refutations.json"].values["refutations[1].base_rate"]`; base_rate)
 - Zurückgezogene Aussage, die diese Rate widerlegt: In all 23 attributed slates the group's secretariat is provided by an outside organisation (`lead_extracts.json`, `files["refutations.json"].values["refutations[0].kills.claimed"]`; refuted_claim) <!-- st-rules: quotes-retraction -->
-- Untersuchte Gruppen: 132 (`lead_extracts.json`, `files["group_findings.json"].values["census.subject_groups"]`; effect)
-- Gruppen mit erkennbarem Sekretariatsträger: 112 (`lead_extracts.json`, `files["group_findings.json"].values["census.groups_with_an_identified_host"]`; effect)
+- Untersuchte Gruppen: 137 (`lead_extracts.json`, `files["group_findings.json"].values["census.subject_groups"]`; effect)
+- Gruppen mit erkennbarem Sekretariatsträger: 115 (`lead_extracts.json`, `files["group_findings.json"].values["census.groups_with_an_identified_host"]`; effect)
 - Unternehmen, die das Sekretariat einer parlamentarischen Gruppe führen: 5 (`lead_extracts.json`, `files["group_findings.json"].values["findings.secretariats_provided_by_a_company.count"]`; effect)
 - Gruppen mit Sekretariat durch ein Unternehmen (Gruppen, nicht Unternehmen): 13 (`lead_extracts.json`, `files["group_findings.json"].values["findings.secretariats_provided_by_a_company.groups|sum_len_groups"]`; effect)
-- Anteil dieser Gruppen an allen untersuchten Gruppen (ohne bilaterale Gruppen): 9,8 % (`lead_extracts.json`, `files["group_findings.json"].values["findings.secretariats_provided_by_a_company.groups|sum_len_groups"]`; effect)
-- Gruppen, deren Träger zugleich eine Zutrittskarte im Haus hält: 22 (`lead_extracts.json`, `files["group_findings.json"].values["findings.host_also_holds_building_access.count"]`; effect)
+- Anteil dieser Gruppen an allen untersuchten Gruppen (ohne bilaterale Gruppen): 9,5 % (`lead_extracts.json`, `files["group_findings.json"].values["findings.secretariats_provided_by_a_company.groups|sum_len_groups"]`; effect)
+- Gruppen, deren Träger zugleich eine Zutrittskarte im Haus hält: 16 (`lead_extracts.json`, `files["group_findings.json"].values["findings.host_also_holds_building_access.count"]`; effect)
 
 **Basisrate.** Externe Sekretariate sind die Ausgangslage: Das Milizparlament stellt den Gruppen weder Budget noch Personal. Die Rate widerlegt den Schluss von «Organisation X führt das Sekretariat» auf besondere Nähe; sie macht die Finanzierungsangabe nicht überflüssig, sondern zeigt, wo sie fehlt.
 - Widerlegte Aussage: In all 23 attributed slates the group's secretariat is provided by an outside organisation <!-- st-rules: quotes-retraction -->
@@ -889,14 +889,14 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Parlamentarische Gruppe, p
 
 **Getestete Aussage.**
 
-- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Das Gruppenregister zeigt, dass externe Sekretariate die Regel sind (82,0 %), nicht, wer sie finanziert; die Einflusskette bleibt an dieser Stelle unsichtbar.
-- «In all 23 attributed slates the group's secretariat is provided by an outside organisation» (retraction ledger: slate-secretariats): **not supported**. Der Schluss von externer Sekretariatsführung auf besondere Nähe scheitert an der Basisrate (82,0 % aller Gruppen). <!-- st-rules: quotes-retraction -->
+- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Das Gruppenregister zeigt, dass externe Sekretariate die Regel sind (81,3 %), nicht, wer sie finanziert; die Einflusskette bleibt an dieser Stelle unsichtbar.
+- «In all 23 attributed slates the group's secretariat is provided by an outside organisation» (retraction ledger: slate-secretariats): **not supported**. Der Schluss von externer Sekretariatsführung auf besondere Nähe scheitert an der Basisrate (81,3 % aller Gruppen). <!-- st-rules: quotes-retraction -->
 
 **Vorbehalte.**
 
 - Rechtsform wird aus dem Namen im Register abgeleitet; ob ein Unternehmen entgeltlich oder als Verbandsfunktion handelt, sagt kein Register.
 - Die Basisrate sagt nichts über die Wirkung von Sekretariaten, nur über deren Normalität.
-- Die Basisrate (82,0 %) gilt für alle registrierten Gruppen. Der Anteil der Gruppen mit erkennbarem Sekretariatsträger (112 von 132 untersuchten Gruppen, ohne bilaterale Gruppen) ist eine andere Grösse und wird nicht als Basisrate verwendet.
+- Die Basisrate (81,3 %) gilt für alle registrierten Gruppen. Der Anteil der Gruppen mit erkennbarem Sekretariatsträger (115 von 137 untersuchten Gruppen, ohne bilaterale Gruppen) ist eine andere Grösse und wird nicht als Basisrate verwendet.
 - Die Reformgeschichte listet kuratierte, einschlägige Geschäfte, nicht jede parlamentarische Erwähnung des Themas.
 - Der Ausgang wird aus dem Statusverlauf in Curia Vista abgeleitet (dieselbe Regel wie bei den früheren Reformversuchen). Curia Vista unterscheidet im Verlauf nicht zwischen Ablehnung, Abschreibung und Rückzug; «nicht angenommen» umfasst alle drei. Abstimmungen im Rat gibt es nur, wo elektronisch abgestimmt wurde.
 - Abstimmungen werden pro Fraktion gezeigt; «Ja» folgt dem Bedeutungstext der Abstimmung, der den Antrag der Mehrheit oder den der Minderheit meinen kann.
@@ -907,7 +907,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Parlamentarische Gruppe, p
 
 **Frage.** Welche Angaben erlauben es, Wechsel zwischen Amt und regulierter Branche nachzuvollziehen?
 
-**Was nicht erfasst ist.** Das Berufsregister verzeichnet aktuelle Tätigkeiten, keine Laufbahnen: Nur wenige Einträge tragen ein Enddatum (3 von 235). Ein Wechsel aus dem Parlament oder der Verwaltung in eine regulierte Branche ist daher nicht messbar. Eine allgemeine Karenzfrist nach Amtsende kennt das Parlamentsrecht nicht; ParlG Art. 14 regelt Unvereinbarkeiten während des Amtes.
+**Was nicht erfasst ist.** Das Berufsregister verzeichnet aktuelle Tätigkeiten, keine Laufbahnen: Nur wenige Einträge tragen ein Enddatum (7 von 239). Ein Wechsel aus dem Parlament oder der Verwaltung in eine regulierte Branche ist daher nicht messbar. Eine allgemeine Karenzfrist nach Amtsende kennt das Parlamentsrecht nicht; ParlG Art. 14 regelt Unvereinbarkeiten während des Amtes.
 
 **Rechtsgrundlage.**
 
@@ -916,8 +916,8 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Parlamentarische Gruppe, p
 
 **Belege** (Datei, Pfad):
 
-- Berufsangaben mit Enddatum: 3 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows_carrying_an_end_date"]`; effect)
-- Berufsangaben insgesamt: 235 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows"]`; effect)
+- Berufsangaben mit Enddatum: 7 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows_carrying_an_end_date"]`; effect)
+- Berufsangaben insgesamt: 239 (`lead_extracts.json`, `files["occupation_findings.json"].values["census.rows"]`; effect)
 - Lässt sich der Seitenwechsel aus dem Register messen: nein (`lead_extracts.json`, `files["occupation_findings.json"].values["findings.revolving_door.answerable"]`; effect)
 
 **Basisrate.** Es gibt keine Ausgangsrate, weil der Datensatz sie nicht hergibt; der Datensatz selbst verzichtet bewusst auf einen Ersatz.
@@ -997,7 +997,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Karenz, Seitenwechsel, Dre
 
 **Getestete Aussage.**
 
-- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Der Wechsel zwischen öffentlichem Amt und Branche ist aus den Registern nicht rekonstruierbar: Das Berufsregister führt nur aktuelle Tätigkeiten (3 Einträge mit Enddatum).
+- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Der Wechsel zwischen öffentlichem Amt und Branche ist aus den Registern nicht rekonstruierbar: Das Berufsregister führt nur aktuelle Tätigkeiten (7 Einträge mit Enddatum).
 
 **Vorbehalte.**
 
@@ -1013,7 +1013,7 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Karenz, Seitenwechsel, Dre
 
 **Frage.** Welche Vergaben sind als strukturierte, einheitliche Daten veröffentlicht?
 
-**Was nicht erfasst ist.** Der Bund veröffentlicht Vergaben ab CHF 50’000 einmal jährlich als Liste; darunter nichts. Für Kantone und Gemeinden gibt es keine einheitliche Datenpublikation. Die vorhandene Bundesliste umfasst 30’624 Verträge; 57,0 % davon sind freihändig vergeben, nach Wert aber nur 19,6 %.
+**Was nicht erfasst ist.** Der Bund veröffentlicht Vergaben ab CHF 50’000 einmal jährlich als Liste; darunter nichts. Für Kantone und Gemeinden gibt es keine einheitliche Datenpublikation. Die vorhandene Bundesliste umfasst 51’929 Verträge; 56,6 % davon sind freihändig vergeben, nach Wert aber nur 20,8 %.
 
 **Rechtsgrundlage.**
 
@@ -1023,13 +1023,13 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Karenz, Seitenwechsel, Dre
 
 **Belege** (Datei, Pfad):
 
-- Verträge der Bundesliste (ab der Schwelle): 30’624 (`procurement.json`, `coverage.contracts`; effect)
-- Anteil freihändiger Vergaben nach Anzahl: 57,0 % (`procurement_direct_awards.json`, `results.federal_pooled.share_count`; base_rate)
-- Anteil freihändiger Vergaben nach Wert: 19,6 % (`procurement_direct_awards.json`, `results.federal_pooled.share_value`; base_rate)
+- Verträge der Bundesliste (ab der Schwelle): 51’929 (`procurement.json`, `coverage.contracts`; effect)
+- Anteil freihändiger Vergaben nach Anzahl: 56,6 % (`procurement_direct_awards.json`, `results.federal_pooled.share_count`; base_rate)
+- Anteil freihändiger Vergaben nach Wert: 20,8 % (`procurement_direct_awards.json`, `results.federal_pooled.share_value`; base_rate)
 - Rechtsgrundlage laut Datensatz: Art. 48 BöB / Art. 27 VöB: the central federal administration publishes every contract above CHF 50,000, once a year. (`procurement.json`, `legal_basis`; context)
-- Verträge ohne veröffentlichten Lieferantennamen (natürliche Personen oder nicht als juristische Person erkennbar): 1’734 (`procurement.json`, `coverage.suppliers_withheld_contracts`; context)
-- Anteil der Verträge ohne veröffentlichten Lieferantennamen: 5,7 % (`procurement.json`, `coverage.suppliers_withheld_contracts`; context)
-- Vertragswert der Verträge ohne veröffentlichten Lieferantennamen (CHF): 492’060’162 (`procurement.json`, `coverage.suppliers_withheld_chf`; context)
+- Verträge ohne veröffentlichten Lieferantennamen (natürliche Personen oder nicht als juristische Person erkennbar): 3’015 (`procurement.json`, `coverage.suppliers_withheld_contracts`; context)
+- Anteil der Verträge ohne veröffentlichten Lieferantennamen: 5,8 % (`procurement.json`, `coverage.suppliers_withheld_contracts`; context)
+- Vertragswert der Verträge ohne veröffentlichten Lieferantennamen (CHF): 906’620’684 (`procurement.json`, `coverage.suppliers_withheld_chf`; context)
 
 **Basisrate.** Freihändige Vergabe ist im Rahmen der Schwellenwerte der rechtliche Normalfall und nach Wert deutlich seltener als nach Anzahl. Die Zahl ist eine Ausgangslage, kein Hinweis auf Einzelfälle.
 
@@ -1076,12 +1076,12 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Beschaffung+Transparenz, B
 
 **Getestete Aussage.**
 
-- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Die veröffentlichten Daten decken nur Vergaben ab der Bundesschwelle ab (30’624 Verträge); Kleinvergaben und die kantonale und kommunale Ebene sind nicht als strukturierte Daten verfügbar, die Frage nach dem Weg von Geld und Einfluss bleibt dort offen.
+- «Die Schweizer Register genügen, um zu sehen, wie private Interessen öffentliche Entscheide erreichen.» (hypothesis (Leitfrage der Registerlücken-Schicht)): **not supported**. Die veröffentlichten Daten decken nur Vergaben ab der Bundesschwelle ab (51’929 Verträge); Kleinvergaben und die kantonale und kommunale Ebene sind nicht als strukturierte Daten verfügbar, die Frage nach dem Weg von Geld und Einfluss bleibt dort offen.
 
 **Vorbehalte.**
 
 - Das Projekt hat Bundesdaten; für Kantone und Gemeinden liegen keine Vergleichsdaten vor, die Lücke ist dort aus der Rechtslage, nicht aus Zahlen belegt.
-- Bei 1’734 von 30’624 Verträgen (5,7 %, Vertragswert CHF 492’060’162) ist der Lieferantenname nicht veröffentlicht, weil der Lieferant eine natürliche Person oder nicht als juristische Person erkennbar ist. Diese Verträge zählen in den Anteilen nach Anzahl und Wert mit.
+- Bei 3’015 von 51’929 Verträgen (5,8 %, Vertragswert CHF 906’620’684) ist der Lieferantenname nicht veröffentlicht, weil der Lieferant eine natürliche Person oder nicht als juristische Person erkennbar ist. Diese Verträge zählen in den Anteilen nach Anzahl und Wert mit.
 - Die Reformgeschichte listet kuratierte, einschlägige Geschäfte, nicht jede parlamentarische Erwähnung des Themas.
 - Der Ausgang wird aus dem Statusverlauf in Curia Vista abgeleitet (dieselbe Regel wie bei den früheren Reformversuchen). Curia Vista unterscheidet im Verlauf nicht zwischen Ablehnung, Abschreibung und Rückzug; «nicht angenommen» umfasst alle drei. Abstimmungen im Rat gibt es nur, wo elektronisch abgestimmt wurde.
 - Abstimmungen werden pro Fraktion gezeigt; «Ja» folgt dem Bedeutungstext der Abstimmung, der den Antrag der Mehrheit oder den der Minderheit meinen kann.
@@ -1110,10 +1110,10 @@ Suchbegriffe (Titel / eingereichter Wortlaut): Titel: Beschaffung+Transparenz, B
 - Konferenzen, bei denen ein Verzeichnis von Interessenbindungen oder Mandaten nicht geprüft wurde: 1 (`intercantonal_publication.json`, `results.per_field.interest_register.unverified`; context)
 - Konferenzen, bei denen eine Rechnung gesucht und nicht gefunden wurde: 1 (`intercantonal_publication.json`, `results.per_field.finances.not_found`; effect)
 - Konferenzen, bei denen die Rechnung nicht geprüft wurde: 5 (`intercantonal_publication.json`, `results.per_field.finances.unverified`; context)
-- Anteil der SODK an den ausgewerteten Vernehmlassungen (exakter Name; höchster Wert der Konferenzen in den heutigen Daten): 5,5 % (`intercantonal_consultations.json`, `results.per_conference.sodk.share_exact_name`; base_rate)
-- Mittlerer Anteil der Kantone an den ausgewerteten Vernehmlassungen: 24,4 % (`intercantonal_consultations.json`, `results.base_rate.cantons_mean_share`; base_rate)
+- Anteil der SODK an den ausgewerteten Vernehmlassungen (exakter Name; höchster Wert der Konferenzen in den heutigen Daten): 4,4 % (`intercantonal_consultations.json`, `results.per_conference.sodk.share_exact_name`; base_rate)
+- Mittlerer Anteil der Kantone an den ausgewerteten Vernehmlassungen: 21,1 % (`intercantonal_consultations.json`, `results.base_rate.cantons_mean_share`; base_rate)
 
-**Basisrate.** Die Kantone erscheinen im Mittel in 24,4 % der ausgewerteten Vernehmlassungen als Eingebende, die SODK als häufigste Konferenz in 5,5 %. Wer Konferenzen daran misst, liest eine Erfassungslücke der Verzeichnisse als Verhalten. Die Rate widerlegt den Schluss «Konferenz fehlt im Verzeichnis, also nimmt sie nicht Stellung»; die Verzeichnisse schneiden Namen teils ab und kennen die Eingeladenen nicht.
+**Basisrate.** Die Kantone erscheinen im Mittel in 21,1 % der ausgewerteten Vernehmlassungen als Eingebende, die SODK als häufigste Konferenz in 4,4 %. Wer Konferenzen daran misst, liest eine Erfassungslücke der Verzeichnisse als Verhalten. Die Rate widerlegt den Schluss «Konferenz fehlt im Verzeichnis, also nimmt sie nicht Stellung»; die Verzeichnisse schneiden Namen teils ab und kennen die Eingeladenen nicht.
 
 **Reformvorschlag.** Register der interkantonalen Konferenzen und Konkordate (Rechtsform, Sitz, Mitglieder, Sekretariatsträger als Organisation, Jahresrechnung), geführt vom Interkantonalen Publikationsorgan oder der KdK, mit Pflichtverzeichnis der externen Mandate des Sekretariats; Geltung eines Öffentlichkeitsgesetzes für die Konferenzen, entweder durch Konkordatsklausel oder durch das Gesetz des Sitzkantons.
 

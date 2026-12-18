@@ -66,8 +66,9 @@ def test_procurement_full_totals_reproduce_file_coverage():
     res = REGISTRY["bkb_procurement"].run(HARVEST_DATA)
     _check_edges(res)
     contracts = [e for e in res.entities if e.node.type is NodeType.PROCUREMENT_CONTRACT]
-    assert not res.skipped
-    assert len(contracts) == cov["contracts"] == 30624
+    # contracts are kept; only a validity window whose end precedes its start is left out (6 in the 2025 list, GS-VBS)
+    assert set(res.skipped) <= {"contract_dates_out_of_order_validity_omitted"}
+    assert len(contracts) == cov["contracts"] > 30000  # 2021–2025 lists as of December 2026
     assert round(sum(float(e.node.attributes["amount_chf"]) for e in contracts)) == cov["total_chf"]
 
 

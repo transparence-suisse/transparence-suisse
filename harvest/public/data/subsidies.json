@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/subsidies@1",
- "generated_at": "2026-12-02T00:06:56.936Z",
+ "generated_at": "2026-12-18T13:40:19.693Z",
  "legal_basis": "Subventionsgesetz (SuG, SR 616.1): Finanzhilfen und Abgeltungen; Finanzhaushaltgesetz (FHG, SR 611.0): Staatsrechnung and Voranschlag are published by the EFV.",
  "granularity": "aggregate: federal expenditure by type (Art) and by task area (Aufgabengebiet); no recipient, no credit level",
  "recipient_level": {
@@ -12,7 +12,7 @@
    "source_id": "efv_subsidies",
    "url": "https://www.efv.admin.ch/dam/de/sd-web/m9aWXSnsRvNO/bundeshaushalt_de.csv",
    "landing_page": "https://www.efv.admin.ch/efv/de/home/finanzberichterstattung/daten/open_gov_data1.html",
-   "retrieved_at": "2026-12-02T00:06:56.936Z",
+   "retrieved_at": "2026-12-18T13:40:19.693Z",
    "sha256": "fb471a63ffcf27a4e5f654f3f22d81f4f86799b069cd55d2f8972d1fbaa9eb62",
    "bytes": 5208418,
    "published_on_page": "20. August 2026",

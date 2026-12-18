@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { unzipSync, strFromU8, gzipSync, strToU8 } from 'fflate';
 import { classifyBillCached, matchParty, committeeDomain as domain } from './lib/metrics.mjs';
+import { layerOf, RETIRED } from './lib/layers.mjs';
 
 // Reviewed bill→sector overrides (covers titles the keyword heuristic misses;
 // refresh with scripts/enrich_classify.mjs). Missing file → heuristic only.
@@ -44,8 +45,10 @@ async function fetchAll(entity, { filter, select } = {}, cap = 30) {
   return out;
 }
 
+// Retired tables (sectors, party finance, interest groups, parties) are still computed for the counts but
+// never written back into public/data: a retired file lives in harvest/retired/ (rule: layers).
 const write = (name, rows) => {
-  writeFileSync(`${OUT}/${name}.json`, JSON.stringify(rows));
+  if (layerOf(`${name}.json`) !== RETIRED) writeFileSync(`${OUT}/${name}.json`, JSON.stringify(rows));
   return rows.length;
 };
 

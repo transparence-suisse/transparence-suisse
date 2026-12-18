@@ -71,11 +71,12 @@ def test_year_table_adds_up_to_the_total_with_a_row_without_year(built, lang):
     """WP33-6b: the rows of the year table (including 'no year') add up to the contracts of the federal list."""
     res = _bundle_json("data/measures/procurement_direct_awards.json")["results"]
     rows = res["federal_pooled_by_year"]
-    assert "no_year" in rows
     assert sum(r["contracts"] for r in rows.values()) == res["federal_pooled"]["contracts"]
-    t = prose(built / _pre(lang) / "messungen.html")
-    assert ("ohne Jahr" if lang == "de" else "sans année") in t
-    assert sb.fint(rows["no_year"]["contracts"]) in t
+    # since the 2025 serial dates are read (December 2026) every contract has a year; the row appears only when some lack one
+    if "no_year" in rows:
+        t = prose(built / _pre(lang) / "messungen.html")
+        assert ("ohne Jahr" if lang == "de" else "sans année") in t
+        assert sb.fint(rows["no_year"]["contracts"]) in t
 
 
 def test_base_of_the_two_unit_counts_is_explained_on_the_measures_page(built):

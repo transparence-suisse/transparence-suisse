@@ -1,11 +1,13 @@
-# Dependency updates as pull requests. Nothing merges automatically: every update runs CI and is reviewed.
-# A cooldown keeps brand-new releases out for a week (supply-chain hygiene).
+# Dependency updates as pull requests, monthly and grouped (one pull request per ecosystem), just before the
+# monthly refresh applies them in the internal repository. Nothing merges automatically: every update runs CI and
+# is reviewed. A cooldown keeps brand-new releases out for a week (supply-chain hygiene). Security fixes are not
+# held back by this schedule.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
     groups:
@@ -14,14 +16,18 @@ updates:
   - package-ecosystem: uv
     directory: /core
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 5
+    groups:
+      python:
+        patterns: ["*"]
   - package-ecosystem: npm
     directory: /harvest
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 5
+    groups:
+      npm:
+        patterns: ["*"]

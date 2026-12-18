@@ -32,9 +32,9 @@ the vote archive is retained as infrastructure rather than as the finding. That 
 
 | Stage | What we measure | Records |
 |---|---|---|
-| **Consultation** | Every federal consultation since 1992 — window length against the VlG Art. 7 minimum, who was invited under Art. 4 Abs. 3, who submitted, and who the administration actually argues with | 2,567 consultations · 36,093 documents |
+| **Consultation** | Every federal consultation since 1992 — window length against the VlG Art. 7 minimum, who was invited under Art. 4 Abs. 3, who submitted, and who the administration actually argues with | 2,591 consultations · 36,945 documents |
 | **Committee** | Which committee took which business, when, how long it stayed, and how dense that room is in paid ties to the subject it was handling | preconsultation records back to 1990 |
-| **Access** | The Art. 69 building-pass register — Switzerland's only formal lobby-access record — including nine years rebuilt from the Internet Archive | 343 passes · 48 archived captures |
+| **Access** | The Art. 69 building-pass register — Switzerland's only formal lobby-access record — including nine years rebuilt from the Internet Archive | 333 passes · 48 archived captures |
 | **Groups** | All 139 Art. 63 parliamentary groups (132 subject groups and 7 bilateral): members, chairs, and the organisation providing each secretariat | 3,364 memberships |
 | **Interests** | The official register of interests, with its statutory Paid flag, plus the occupation register that carries the employer | 1,980 declarations · 239 occupations |
 | **Delegation** | Consolidated federal law that makes a privately written standard binding by reference | 300 acts sampled |

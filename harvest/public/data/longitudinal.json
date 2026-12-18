@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/longitudinal@1",
- "generated_at": "2026-12-04T00:33:01.790Z",
+ "generated_at": "2026-12-18T15:10:55.627Z",
  "reproducibility": "Reproducible from the published data package alone: vote_records_p47..51.csv.gz + vote_records_full.csv.gz + parliamentary_votes_all.csv.gz + person_party_history.json. Deterministic; no random draws.",
  "coverage": {
   "47": {
@@ -37,7 +37,7 @@
  "caveats": [
   "Term 47 coverage is partial (electronic roll-call publication begins late in the term); election-year comparisons exclude terms with under two calendar years of data.",
   "Faction labels are era-correct via MemberParlGroupHistory (BDP split 2008, GLP emergence, Mitte merger 2021 are handled).",
-  "Sector labels come from the keyword classifier over the bill title (scripts/lib/metrics.mjs; no model-assigned labels in this file); 9,634 faction-vote observations classified, 11,566 votes left unclassified and excluded from sector analyses.",
+  "Sector labels come from the keyword classifier over the bill title (scripts/lib/metrics.mjs; no model-assigned labels in this file); 9,723 faction-vote observations classified, 11,498 votes left unclassified and excluded from sector analyses.",
   "Participation counts recorded votes between a member's first and last recorded vote of the term; absence for official reasons (illness, parental leave, council presidency) is not recorded and is not distinguished. Only the distribution is published, never individual members."
  ],
  "sources": {
@@ -216,9 +216,9 @@
      "rice_other_years": 0.8638
     },
     "G": {
-     "votes": 5756,
-     "rice": 0.9844,
-     "rice_election_years": 0.9816,
+     "votes": 5759,
+     "rice": 0.9843,
+     "rice_election_years": 0.981,
      "rice_other_years": 0.9853
     },
     "S": {
@@ -236,115 +236,115 @@
    },
    "52": {
     "RL": {
-     "votes": 898,
-     "rice": 0.9204,
-     "rice_election_years": 0.8957,
-     "rice_other_years": 0.9342
+     "votes": 920,
+     "rice": 0.9125,
+     "rice_election_years": null,
+     "rice_other_years": 0.9125
     },
     "V": {
-     "votes": 898,
-     "rice": 0.9523,
-     "rice_election_years": 0.9468,
-     "rice_other_years": 0.9553
+     "votes": 920,
+     "rice": 0.9647,
+     "rice_election_years": null,
+     "rice_other_years": 0.9647
     },
     "M-E": {
-     "votes": 897,
-     "rice": 0.8953,
-     "rice_election_years": 0.8947,
-     "rice_other_years": 0.8957
-    },
-    "GL": {
-     "votes": 444,
-     "rice": 0.9803,
-     "rice_election_years": 0.9793,
-     "rice_other_years": 0.9808
+     "votes": 921,
+     "rice": 0.895,
+     "rice_election_years": null,
+     "rice_other_years": 0.895
     },
     "G": {
-     "votes": 888,
-     "rice": 0.9887,
-     "rice_election_years": 0.9761,
-     "rice_other_years": 0.9958
+     "votes": 910,
+     "rice": 0.99,
+     "rice_election_years": null,
+     "rice_other_years": 0.99
     },
     "S": {
-     "votes": 892,
-     "rice": 0.9875,
-     "rice_election_years": 0.9852,
-     "rice_other_years": 0.9888
+     "votes": 917,
+     "rice": 0.9902,
+     "rice_election_years": null,
+     "rice_other_years": 0.9902
+    },
+    "GL": {
+     "votes": 256,
+     "rice": 0.9824,
+     "rice_election_years": null,
+     "rice_other_years": 0.9824
     }
    }
   },
   "sector_splits": [
    {
     "sector": "Landwirtschaft",
-    "votes": 436,
+    "votes": 443,
     "mean_faction_rice": 0.8831,
     "split_score": 0.1169
    },
    {
     "sector": "Umwelt",
-    "votes": 517,
-    "mean_faction_rice": 0.8887,
-    "split_score": 0.1113
+    "votes": 522,
+    "mean_faction_rice": 0.8902,
+    "split_score": 0.1098
    },
    {
     "sector": "Kultur",
-    "votes": 338,
-    "mean_faction_rice": 0.9023,
-    "split_score": 0.0977
+    "votes": 375,
+    "mean_faction_rice": 0.907,
+    "split_score": 0.093
    },
    {
     "sector": "Verkehr",
-    "votes": 971,
-    "mean_faction_rice": 0.9067,
-    "split_score": 0.0933
+    "votes": 977,
+    "mean_faction_rice": 0.9071,
+    "split_score": 0.0929
    },
    {
     "sector": "Energie",
-    "votes": 991,
-    "mean_faction_rice": 0.9247,
-    "split_score": 0.0753
+    "votes": 959,
+    "mean_faction_rice": 0.9232,
+    "split_score": 0.0768
    },
    {
     "sector": "Bildung",
-    "votes": 984,
-    "mean_faction_rice": 0.9249,
-    "split_score": 0.0751
-   },
-   {
-    "sector": "Kommunikation",
-    "votes": 373,
-    "mean_faction_rice": 0.9314,
-    "split_score": 0.0686
+    "votes": 1007,
+    "mean_faction_rice": 0.9245,
+    "split_score": 0.0755
    },
    {
     "sector": "Gesundheit",
-    "votes": 777,
-    "mean_faction_rice": 0.9318,
-    "split_score": 0.0682
+    "votes": 786,
+    "mean_faction_rice": 0.9302,
+    "split_score": 0.0698
+   },
+   {
+    "sector": "Kommunikation",
+    "votes": 379,
+    "mean_faction_rice": 0.931,
+    "split_score": 0.069
    },
    {
     "sector": "Wirtschaft",
-    "votes": 1711,
+    "votes": 1741,
     "mean_faction_rice": 0.9367,
     "split_score": 0.0633
    },
    {
     "sector": "Sicherheit",
-    "votes": 1243,
-    "mean_faction_rice": 0.9379,
-    "split_score": 0.0621
+    "votes": 1264,
+    "mean_faction_rice": 0.9378,
+    "split_score": 0.0622
    },
    {
     "sector": "Soziale Sicherheit",
-    "votes": 575,
-    "mean_faction_rice": 0.9484,
-    "split_score": 0.0516
+    "votes": 577,
+    "mean_faction_rice": 0.9492,
+    "split_score": 0.0508
    },
    {
     "sector": "Aussenpolitik",
-    "votes": 650,
-    "mean_faction_rice": 0.956,
-    "split_score": 0.044
+    "votes": 682,
+    "mean_faction_rice": 0.955,
+    "split_score": 0.045
    }
   ],
   "participation": {
@@ -384,11 +384,11 @@
     "quartile_3": 0.98
    },
    "52": {
-    "members": 199,
-    "p10": 0.7401,
-    "quartile_1": 0.8248,
-    "median": 0.8489,
-    "quartile_3": 0.8585
+    "members": 200,
+    "p10": 0.695,
+    "quartile_1": 0.7289,
+    "median": 0.7496,
+    "quartile_3": 0.7579
    }
   },
   "coalition": {
@@ -499,54 +499,54 @@
     "pairs": {
      "RL|V": 0.6199,
      "M-E|RL": 0.7921,
-     "G|RL": 0.4634,
+     "G|RL": 0.4635,
      "RL|S": 0.4791,
      "GL|RL": 0.6693,
      "M-E|V": 0.5639,
-     "G|V": 0.1753,
+     "G|V": 0.1757,
      "S|V": 0.1817,
      "GL|V": 0.348,
-     "G|M-E": 0.5447,
+     "G|M-E": 0.545,
      "M-E|S": 0.5595,
      "GL|M-E": 0.7102,
-     "G|S": 0.9538,
-     "G|GL": 0.7489,
+     "G|S": 0.9535,
+     "G|GL": 0.7486,
      "GL|S": 0.7643
     },
     "winning_side_share": {
      "RL": 0.8234,
      "V": 0.5408,
      "M-E": 0.8953,
-     "G": 0.6261,
+     "G": 0.6262,
      "S": 0.64,
      "GL": 0.7717
     }
    },
    "52": {
     "pairs": {
-     "RL|V": 0.6778,
-     "M-E|RL": 0.75,
-     "GL|RL": 0.6163,
-     "G|RL": 0.3977,
-     "M-E|V": 0.5673,
-     "GL|V": 0.3176,
-     "G|V": 0.1164,
-     "GL|M-E": 0.7014,
-     "G|M-E": 0.4989,
-     "G|GL": 0.7472,
-     "RL|S": 0.4052,
-     "S|V": 0.1167,
-     "M-E|S": 0.5056,
-     "GL|S": 0.7443,
-     "G|S": 0.958
+     "RL|V": 0.5506,
+     "M-E|RL": 0.8341,
+     "G|RL": 0.5039,
+     "RL|S": 0.5098,
+     "M-E|V": 0.4646,
+     "G|V": 0.1022,
+     "S|V": 0.108,
+     "G|M-E": 0.5965,
+     "M-E|S": 0.6116,
+     "G|S": 0.9669,
+     "GL|RL": 0.6328,
+     "GL|V": 0.3516,
+     "GL|M-E": 0.7969,
+     "G|GL": 0.7087,
+     "GL|S": 0.7402
     },
     "winning_side_share": {
-     "RL": 0.6247,
-     "V": 0.51,
-     "M-E": 0.6141,
-     "GL": 0.5631,
-     "G": 0.5305,
-     "S": 0.5247
+     "RL": 0.605,
+     "V": 0.4902,
+     "M-E": 0.6198,
+     "G": 0.5484,
+     "S": 0.5551,
+     "GL": 0.5586
     }
    }
   }

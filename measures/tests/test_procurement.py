@@ -51,7 +51,7 @@ def test_totals_reconcile_with_findings(ms):
     pooled = ms["procurement_direct_awards"].results["federal_pooled"]
     assert pooled["direct_awards"] == cov["procedures"]["Freihändiges Verfahren"]
     assert pooled["direct_chf"] == cov["direct_award_chf"]
-    assert round(pooled["share_count"], 2) == cov["direct_award_share_by_count"]
+    assert round(pooled["share_count"], 3) == cov["direct_award_share_by_count"]  # the file keeps three decimals
     assert round(pooled["share_value"], 3) == cov["direct_award_share_by_value"]
 
 

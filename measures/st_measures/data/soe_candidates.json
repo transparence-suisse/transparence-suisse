@@ -3971,5 +3971,159 @@
   "status": "excluded_not_enterprise",
   "reason": "Bildungs- oder Forschungsinstitution; kein Betrieb im Sinn der Liste",
   "source_url": null
+ },
+ {
+  "organization_id": "97ee9dd9-24d5-4598-847a-1e14a7516b6c",
+  "name": "Stadt Olten; Ville d'Olten",
+  "uid": "CHE-115.090.343",
+  "legal_form": "Staatlich",
+  "canton": "Olten",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "ac82977e-bd94-4a96-83ae-add6c31d79b0",
+  "name": "Gemeinde Aesch (BL)",
+  "uid": "CHE-115.090.768",
+  "legal_form": "Staatlich",
+  "canton": "Aesch BL",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "8b0725e6-cb3c-435b-8916-06d3d173aa30",
+  "name": "Gemeinde Münchenstein",
+  "uid": "CHE-115.090.886",
+  "legal_form": "Staatlich",
+  "canton": "Münchenstein",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "63769c76-95c9-408b-8f88-9cd9b23135fd",
+  "name": "Stadt Thun",
+  "uid": "CHE-115.528.109",
+  "legal_form": "Staatlich",
+  "canton": "Thun",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "c8b197f3-76af-49b6-88dc-87d131230493",
+  "name": "Regionale Verkehrskonferenz Oberland-West",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Thun",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "65ea8bc5-4ca7-4e9e-8d8d-e6f6635bd581",
+  "name": "Charta der Lohngleichheit im öffentlichen Sektor; Charte pour l'égalité salariale dans le secteur public; Carta per la parità salariale nel settore pubblico",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bern",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Verwaltungseinheit, Behörde, Konferenz, Kommission oder Verband; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "65b69dc5-983d-444c-8bf1-1e339cb4bc0a",
+  "name": "Kanton Tessin; Canton du Tessin; Repubblica e Cantone Ticino",
+  "uid": null,
+  "legal_form": "Staatlich",
+  "canton": "Bellinzona",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "5c61c71a-fe4d-4fbc-8092-04d6c36d2589",
+  "name": "Comune di Losone; Comune di Losone",
+  "uid": "CHE-115.085.307",
+  "legal_form": "Staatlich",
+  "canton": "Losone",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Gebietskörperschaft (Kanton, Stadt oder Gemeinde selbst), kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "9146afba-84f9-49dc-8bb9-1b590624ae36",
+  "name": "Parrocchia di Losone",
+  "uid": null,
+  "legal_form": "Oeffentlich-rechtlich",
+  "canton": "Losone",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Oeffentlich-rechtlich"
+  ],
+  "status": "excluded_not_enterprise",
+  "reason": "Kirchliche Körperschaft; kein Betrieb",
+  "source_url": null
+ },
+ {
+  "organization_id": "2dc98ffb-0b68-4aef-8927-dd37eb54e40c",
+  "name": "Regionale Sport- und Erholungsanlagen Kellen",
+  "uid": "CHE-108.658.391",
+  "legal_form": "Staatlich",
+  "canton": "Tübach",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: Zweckverband von Gemeinden, der eine Anlage betreibt; Aufnahme in die Liste offen",
+  "source_url": null
+ },
+ {
+  "organization_id": "565cbf8b-7f28-4e3f-8c7c-3aeeb2e3cb4e",
+  "name": "Abwasserverband Aarau und Umgebung",
+  "uid": "CHE-108.955.469",
+  "legal_form": "Staatlich",
+  "canton": "Aarau",
+  "mandates": 1,
+  "reasons": [
+   "legal_form:Staatlich"
+  ],
+  "status": "unresolved",
+  "reason": "Nicht recherchiert: Zweckverband von Gemeinden, der eine Anlage betreibt; Aufnahme in die Liste offen",
+  "source_url": null
  }
 ]

@@ -1,24 +1,24 @@
 {
  "schema": "evidence-layer/respondents@1",
- "generated_at": "2026-12-04T00:25:05.459Z",
+ "generated_at": "2026-12-18T15:08:47.882Z",
  "question": "Which organisations actually submit positions in federal consultations, and how often?",
  "why_it_matters": "An invitation is a legal entitlement; a submission is an act of influence. This is the first table of the question nobody can currently answer — what a given association has asked the state for, and how consistently.",
  "reproducibility": "Recomputable from public/data/consultation_documents.json; each row links the Ergebnisbericht it was read from.",
  "coverage": {
   "reports_examined": 150,
-  "parsed": 73,
-  "no_respondent_list_found": 77,
+  "parsed": 68,
+  "no_respondent_list_found": 82,
   "failed": 0,
-  "distinct_respondents": 1347,
-  "private_persons_withheld": 58,
-  "private_person_entries_withheld": 58
+  "distinct_respondents": 1254,
+  "private_persons_withheld": 53,
+  "private_person_entries_withheld": 53
  },
  "respondents_by_category": {
-  "cantons": 519,
-  "parties": 211,
-  "economy": 118,
-  "other": 978,
-  "municipal": 150,
+  "cantons": 427,
+  "parties": 157,
+  "other": 836,
+  "municipal": 126,
+  "economy": 104,
   "unclassified": 256
  },
  "caveats": [
@@ -36,39 +36,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 22
-  },
-  {
-   "organisation": "Nidwalden",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 22
-  },
-  {
-   "organisation": "Thurgau",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 22
-  },
-  {
-   "organisation": "Aargau",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 21
-  },
-  {
-   "organisation": "Appenzell Innerrhoden",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 21
+   "consultations_responded": 18
   },
   {
    "organisation": "Graubünden",
@@ -76,15 +44,39 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 21
+   "consultations_responded": 18
   },
   {
-   "organisation": "Obwalden",
+   "organisation": "Nidwalden",
    "categories": [
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 21
+   "consultations_responded": 18
+  },
+  {
+   "organisation": "Thurgau",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 18
+  },
+  {
+   "organisation": "Aargau",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 17
+  },
+  {
+   "organisation": "Appenzell Innerrhoden",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 17
   },
   {
    "organisation": "Appenzell Ausserrhoden",
@@ -92,23 +84,15 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 20
+   "consultations_responded": 17
   },
   {
-   "organisation": "Luzern",
+   "organisation": "Obwalden",
    "categories": [
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 20
-  },
-  {
-   "organisation": "St. Gallen",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 20
+   "consultations_responded": 17
   },
   {
    "organisation": "Solothurn",
@@ -116,15 +100,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 20
-  },
-  {
-   "organisation": "Zürich",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 20
+   "consultations_responded": 17
   },
   {
    "organisation": "Bern",
@@ -132,7 +108,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 19
+   "consultations_responded": 16
   },
   {
    "organisation": "Jura",
@@ -140,7 +116,23 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 19
+   "consultations_responded": 16
+  },
+  {
+   "organisation": "Luzern",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 16
+  },
+  {
+   "organisation": "St. Gallen",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 16
   },
   {
    "organisation": "Schaffhausen",
@@ -148,7 +140,15 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 19
+   "consultations_responded": 16
+  },
+  {
+   "organisation": "Zürich",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 16
   },
   {
    "organisation": "Schwyz",
@@ -156,7 +156,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 19
+   "consultations_responded": 15
   },
   {
    "organisation": "Neuenburg",
@@ -164,7 +164,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 15
+   "consultations_responded": 13
   },
   {
    "organisation": "Tessin",
@@ -172,7 +172,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 15
+   "consultations_responded": 13
   },
   {
    "organisation": "Basel-Landschaft",
@@ -180,7 +180,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 14
+   "consultations_responded": 12
   },
   {
    "organisation": "Basel-Stadt",
@@ -188,7 +188,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 14
+   "consultations_responded": 12
   },
   {
    "organisation": "Waadt",
@@ -196,37 +196,7 @@
     "cantons",
     "unclassified"
    ],
-   "consultations_responded": 14
-  },
-  {
-   "organisation": "FDP. Die Liberalen",
-   "categories": [
-    "parties",
-    "other"
-   ],
-   "consultations_responded": 14
-  },
-  {
-   "organisation": "Freiburg",
-   "categories": [
-    "cantons"
-   ],
-   "consultations_responded": 13
-  },
-  {
-   "organisation": "Genf",
-   "categories": [
-    "cantons"
-   ],
-   "consultations_responded": 13
-  },
-  {
-   "organisation": "Wallis",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 13
+   "consultations_responded": 12
   },
   {
    "organisation": "Schweizerische Volkspartei SVP",
@@ -234,32 +204,45 @@
     "parties",
     "unclassified"
    ],
-   "consultations_responded": 13
+   "consultations_responded": 12
   },
   {
-   "organisation": "Unione svizzera degli imprenditori",
+   "organisation": "Freiburg",
    "categories": [
-    "economy",
-    "other",
-    "municipal"
+    "cantons"
    ],
-   "consultations_responded": 12
+   "consultations_responded": 11
+  },
+  {
+   "organisation": "Genf",
+   "categories": [
+    "cantons"
+   ],
+   "consultations_responded": 11
+  },
+  {
+   "organisation": "Wallis",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 11
+  },
+  {
+   "organisation": "FDP. Die Liberalen",
+   "categories": [
+    "parties",
+    "other"
+   ],
+   "consultations_responded": 11
   },
   {
    "organisation": "Sozialdemokratische Partei der Schweiz SP",
    "categories": [
-    "unclassified",
-    "parties"
+    "parties",
+    "unclassified"
    ],
-   "consultations_responded": 12
-  },
-  {
-   "organisation": "Union patronale suisse",
-   "categories": [
-    "economy",
-    "other"
-   ],
-   "consultations_responded": 11
+   "consultations_responded": 10
   },
   {
    "organisation": "Schweizerischer Arbeitgeberverband",
@@ -268,29 +251,30 @@
     "other",
     "municipal"
    ],
-   "consultations_responded": 10
+   "consultations_responded": 9
+  },
+  {
+   "organisation": "Evangelische Volkspartei der Schweiz EVP",
+   "categories": [
+    "parties"
+   ],
+   "consultations_responded": 8
+  },
+  {
+   "organisation": "Schweizerischer Gewerbeverband",
+   "categories": [
+    "other",
+    "economy"
+   ],
+   "consultations_responded": 8
   },
   {
    "organisation": "Schweizerischer Gewerkschaftsbund",
    "categories": [
-    "economy",
-    "other"
+    "other",
+    "economy"
    ],
-   "consultations_responded": 10
-  },
-  {
-   "organisation": "Sozialdemokratische Partei der Schweiz",
-   "categories": [
-    "parties"
-   ],
-   "consultations_responded": 10
-  },
-  {
-   "organisation": "Parti socialiste suisse",
-   "categories": [
-    "parties"
-   ],
-   "consultations_responded": 10
+   "consultations_responded": 8
   },
   {
    "organisation": "Schweizerische Volkspartei",
@@ -298,91 +282,14 @@
     "parties",
     "other"
    ],
-   "consultations_responded": 10
+   "consultations_responded": 8
   },
   {
-   "organisation": "Schweizerischer Gewerbeverband",
+   "organisation": "Unione svizzera degli imprenditori",
    "categories": [
     "economy",
-    "other"
-   ],
-   "consultations_responded": 10
-  },
-  {
-   "organisation": "Evangelische Volkspartei der Schweiz EVP",
-   "categories": [
-    "parties"
-   ],
-   "consultations_responded": 9
-  },
-  {
-   "organisation": "Union suisse des arts et métiers",
-   "categories": [
-    "economy",
-    "other"
-   ],
-   "consultations_responded": 9
-  },
-  {
-   "organisation": "Cantoni",
-   "categories": [
-    "cantons"
-   ],
-   "consultations_responded": 8
-  },
-  {
-   "organisation": "Fribourg",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 8
-  },
-  {
-   "organisation": "Genève",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 8
-  },
-  {
-   "organisation": "Neuchâtel",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 8
-  },
-  {
-   "organisation": "Vaud",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 8
-  },
-  {
-   "organisation": "Valais",
-   "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 8
-  },
-  {
-   "organisation": "Union syndicale suisse",
-   "categories": [
-    "economy",
-    "other"
-   ],
-   "consultations_responded": 8
-  },
-  {
-   "organisation": "Unione svizzera delle arti e mestieri",
-   "categories": [
-    "economy",
-    "other"
+    "other",
+    "municipal"
    ],
    "consultations_responded": 8
   },
@@ -395,26 +302,16 @@
    "consultations_responded": 7
   },
   {
-   "organisation": "Basel Landschaft",
+   "organisation": "Sozialdemokratische Partei der Schweiz",
    "categories": [
-    "cantons",
-    "unclassified"
+    "parties"
    ],
    "consultations_responded": 7
   },
   {
-   "organisation": "Basel Stadt",
+   "organisation": "Parti socialiste suisse",
    "categories": [
-    "cantons",
-    "unclassified"
-   ],
-   "consultations_responded": 7
-  },
-  {
-   "organisation": "Ticino",
-   "categories": [
-    "cantons",
-    "unclassified"
+    "parties"
    ],
    "consultations_responded": 7
   },
@@ -427,57 +324,124 @@
    "consultations_responded": 7
   },
   {
-   "organisation": "Unione sindacale svizzera",
+   "organisation": "Union patronale suisse",
    "categories": [
     "economy",
     "other"
    ],
    "consultations_responded": 7
+  },
+  {
+   "organisation": "Fribourg",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 6
+  },
+  {
+   "organisation": "Genève",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 6
+  },
+  {
+   "organisation": "Neuchâtel",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 6
+  },
+  {
+   "organisation": "Vaud",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 6
+  },
+  {
+   "organisation": "Valais",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 6
+  },
+  {
+   "organisation": "Union suisse des arts et métiers",
+   "categories": [
+    "economy",
+    "other"
+   ],
+   "consultations_responded": 6
   },
   {
    "organisation": "Associazione dei Comuni Svizzeri",
    "categories": [
     "municipal"
    ],
-   "consultations_responded": 7
+   "consultations_responded": 6
   },
   {
    "organisation": "Fédération des Entreprises Romandes",
    "categories": [
     "other"
    ],
-   "consultations_responded": 7
+   "consultations_responded": 5
   },
   {
-   "organisation": "Konferenz der kantonalen Ausgleichskassen",
+   "organisation": "Travail.Suisse",
    "categories": [
+    "municipal",
+    "economy",
     "other"
    ],
-   "consultations_responded": 6
+   "consultations_responded": 5
   },
   {
-   "organisation": "Partito socialista svizzero",
-   "categories": [
-    "parties"
-   ],
-   "consultations_responded": 6
-  },
-  {
-   "organisation": "Grünliberale Partei Schweiz glp",
+   "organisation": "Le Centre",
    "categories": [
     "parties"
    ],
    "consultations_responded": 5
   },
   {
-   "organisation": "Handelskammer beider Basel",
+   "organisation": "Cantoni",
    "categories": [
-    "other"
+    "cantons"
    ],
    "consultations_responded": 5
   },
   {
-   "organisation": "Associazioni dell'economia",
+   "organisation": "Basel Landschaft",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 5
+  },
+  {
+   "organisation": "Basel Stadt",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 5
+  },
+  {
+   "organisation": "Ticino",
+   "categories": [
+    "cantons",
+    "unclassified"
+   ],
+   "consultations_responded": 5
+  },
+  {
+   "organisation": "Union syndicale suisse",
    "categories": [
     "economy",
     "other"
@@ -485,21 +449,631 @@
    "consultations_responded": 5
   },
   {
-   "organisation": "Conférence des caisses cantonales de compensation",
+   "organisation": "Unione svizzera delle arti e mestieri",
    "categories": [
+    "economy",
     "other"
    ],
    "consultations_responded": 5
   },
   {
-   "organisation": "Partiti",
+   "organisation": "Grünliberale Partei Schweiz glp",
    "categories": [
     "parties"
    ],
-   "consultations_responded": 5
+   "consultations_responded": 4
+  },
+  {
+   "organisation": "Schweizerischer Versicherungsverband",
+   "categories": [
+    "municipal",
+    "other"
+   ],
+   "consultations_responded": 4
+  },
+  {
+   "organisation": "Les VERT-E-S suisses",
+   "categories": [
+    "parties",
+    "unclassified"
+   ],
+   "consultations_responded": 4
+  },
+  {
+   "organisation": "Partito socialista svizzero",
+   "categories": [
+    "parties"
+   ],
+   "consultations_responded": 4
+  },
+  {
+   "organisation": "Unione sindacale svizzera",
+   "categories": [
+    "economy",
+    "other"
+   ],
+   "consultations_responded": 4
+  },
+  {
+   "organisation": "Hintergrund",
+   "categories": [
+    "other"
+   ],
+   "consultations_responded": 4
   }
  ],
  "per_consultation": [
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/116/cons_1",
+   "start": "2026-04-02",
+   "title": "Indirekter Gegenvorschlag (Bundesgesetz über die nachhaltige Unternehmensführung) zur Volksinitiative «Für verantwortung",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/116/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-116-cons_1-doc_8-de-pdf-a.pdf",
+   "respondents": 111,
+   "names": [
+    {
+     "category": "cantons",
+     "name": "Aargau",
+     "abbreviation": "AG"
+    },
+    {
+     "category": "cantons",
+     "name": "Appenzell Innerrhoden",
+     "abbreviation": "AI"
+    },
+    {
+     "category": "cantons",
+     "name": "Appenzell Ausserrhoden",
+     "abbreviation": "AR"
+    },
+    {
+     "category": "cantons",
+     "name": "Bern",
+     "abbreviation": "BE"
+    },
+    {
+     "category": "cantons",
+     "name": "Basel-Landschaft",
+     "abbreviation": "BL"
+    },
+    {
+     "category": "cantons",
+     "name": "Basel-Stadt",
+     "abbreviation": "BS"
+    },
+    {
+     "category": "cantons",
+     "name": "Freiburg",
+     "abbreviation": "FR"
+    },
+    {
+     "category": "cantons",
+     "name": "Genf",
+     "abbreviation": "GE"
+    },
+    {
+     "category": "cantons",
+     "name": "Glarus",
+     "abbreviation": "GL"
+    },
+    {
+     "category": "cantons",
+     "name": "Graubünden",
+     "abbreviation": "GR"
+    },
+    {
+     "category": "cantons",
+     "name": "Jura",
+     "abbreviation": "JU"
+    },
+    {
+     "category": "cantons",
+     "name": "Luzern",
+     "abbreviation": "LU"
+    },
+    {
+     "category": "cantons",
+     "name": "Neuenburg",
+     "abbreviation": "NE"
+    },
+    {
+     "category": "cantons",
+     "name": "Nidwalden",
+     "abbreviation": "NW"
+    },
+    {
+     "category": "cantons",
+     "name": "Obwalden",
+     "abbreviation": "OW"
+    },
+    {
+     "category": "cantons",
+     "name": "St. Gallen",
+     "abbreviation": "SG"
+    },
+    {
+     "category": "cantons",
+     "name": "Schaffhausen",
+     "abbreviation": "SH"
+    },
+    {
+     "category": "cantons",
+     "name": "Solothurn",
+     "abbreviation": "SO"
+    },
+    {
+     "category": "cantons",
+     "name": "Schwyz",
+     "abbreviation": "SZ"
+    },
+    {
+     "category": "cantons",
+     "name": "Thurgau",
+     "abbreviation": "TG"
+    },
+    {
+     "category": "cantons",
+     "name": "Tessin",
+     "abbreviation": "TI"
+    },
+    {
+     "category": "cantons",
+     "name": "Waadt",
+     "abbreviation": "VD"
+    },
+    {
+     "category": "cantons",
+     "name": "Wallis",
+     "abbreviation": "VS"
+    },
+    {
+     "category": "cantons",
+     "name": "Zürich",
+     "abbreviation": "ZH"
+    },
+    {
+     "category": "parties",
+     "name": "Evangelische Volkspartei der Schweiz EVP",
+     "abbreviation": "EVP"
+    },
+    {
+     "category": "parties",
+     "name": "Junge Evangelische Volkspartei der Schweiz",
+     "abbreviation": "JEVP"
+    },
+    {
+     "category": "parties",
+     "name": "FDP. Die Liberalen",
+     "abbreviation": "FDP"
+    },
+    {
+     "category": "parties",
+     "name": "Grüne Partei der Schweiz GPS",
+     "abbreviation": "GPS"
+    },
+    {
+     "category": "parties",
+     "name": "Grünliberale Partei Schweiz glp",
+     "abbreviation": "glp"
+    },
+    {
+     "category": "parties",
+     "name": "Junge Mitte Schweiz",
+     "abbreviation": "Junge Mitte"
+    },
+    {
+     "category": "parties",
+     "name": "Sozialdemokratische Partei der Schweiz SP",
+     "abbreviation": "SP"
+    },
+    {
+     "category": "parties",
+     "name": "Schweizerische Volkspartei SVP",
+     "abbreviation": "SVP"
+    },
+    {
+     "category": "other",
+     "name": "Aargauische Industrie- und Handelskammer",
+     "abbreviation": "AIHK"
+    },
+    {
+     "category": "other",
+     "name": "Arbeitgeberverband See-Gaster",
+     "abbreviation": "AGVSG"
+    },
+    {
+     "category": "other",
+     "name": "ALDI SUISSE AG",
+     "abbreviation": "Aldi"
+    },
+    {
+     "category": "other",
+     "name": "Amnesty International",
+     "abbreviation": "Amnesty"
+    },
+    {
+     "category": "other",
+     "name": "Arbeitgeberverband Rheintal",
+     "abbreviation": "AGV"
+    },
+    {
+     "category": "other",
+     "name": "Asset Management Association Switzerland",
+     "abbreviation": "AMAS"
+    },
+    {
+     "category": "other",
+     "name": "Associazione consumatrici e consumatori della Svizzera italiana",
+     "abbreviation": "ACSI"
+    },
+    {
+     "category": "other",
+     "name": "Association Romande des Magasins du Monde",
+     "abbreviation": "ASRO"
+    },
+    {
+     "category": "other",
+     "name": "Association suisse métaux précieux",
+     "abbreviation": "ASMP"
+    },
+    {
+     "category": "other",
+     "name": "Better Cotton Initiative",
+     "abbreviation": "BCI"
+    },
+    {
+     "category": "other",
+     "name": "Chambre de commerce, d’industrie et des services de Genève",
+     "abbreviation": "CCIG"
+    },
+    {
+     "category": "other",
+     "name": "Chambre Valaisanne de Commerce et d’Industrie",
+     "abbreviation": "CCI Valais / IHK"
+    },
+    {
+     "category": "other",
+     "name": "Chambre du commerce et de l’industrie du Canton de Fribourg",
+     "abbreviation": "CCIF"
+    },
+    {
+     "category": "other",
+     "name": "Commission fédérale de la Consommation",
+     "abbreviation": "CFC / EKK / CFC"
+    },
+    {
+     "category": "other",
+     "name": "Chambre vaudoise du commerce et de l’industrie",
+     "abbreviation": "CVCI"
+    },
+    {
+     "category": "other",
+     "name": "Centre patronal",
+     "abbreviation": "CP"
+    },
+    {
+     "category": "other",
+     "name": "Competence Centre for Human Rights Due Diligence",
+     "abbreviation": "HRDD"
+    },
+    {
+     "category": "other",
+     "name": "Demokratische Juristinnen und Juristen der Schweiz DJS",
+     "abbreviation": "DJS"
+    },
+    {
+     "category": "other",
+     "name": "Evangelisch-reformierte Kirche Schweiz",
+     "abbreviation": "EKS"
+    },
+    {
+     "category": "other",
+     "name": "Fédération des Entreprises Romandes",
+     "abbreviation": "FER"
+    },
+    {
+     "category": "other",
+     "name": "Fédération horlogère suisse",
+     "abbreviation": "FH"
+    },
+    {
+     "category": "other",
+     "name": "Fédération romande des consommateurs",
+     "abbreviation": "FRC"
+    },
+    {
+     "category": "other",
+     "name": "Good Chocolate Hub",
+     "abbreviation": "GCH"
+    },
+    {
+     "category": "other",
+     "name": "Handelskammer beider Basel",
+     "abbreviation": "HKBB"
+    },
+    {
+     "category": "other",
+     "name": "Handels- und Industrieverein des Kantons Bern, Berner",
+     "abbreviation": "HIV"
+    },
+    {
+     "category": "other",
+     "name": "Hilfswerk der Evangelischen Kirchen Schweiz",
+     "abbreviation": "HEKS"
+    },
+    {
+     "category": "other",
+     "name": "Hirslanden AG",
+     "abbreviation": "Hirslanden"
+    },
+    {
+     "category": "other",
+     "name": "Groupement des Entreprises Multinationales",
+     "abbreviation": "GEM"
+    },
+    {
+     "category": "other",
+     "name": "IG Detailhandel Schweiz",
+     "abbreviation": "IG Detailhandel"
+    },
+    {
+     "category": "other",
+     "name": "Industrie- und Handelskammer St.Gallen-Appenzell",
+     "abbreviation": "IHK St.Gallen-Ap-"
+    },
+    {
+     "category": "other",
+     "name": "Industrie- und Handelskammer Thurgau",
+     "abbreviation": "IHK TG"
+    },
+    {
+     "category": "other",
+     "name": "International Cocoa Initiative (ICI), Sarah Dekkiche",
+     "abbreviation": "ICI"
+    },
+    {
+     "category": "other",
+     "name": "Industrie- und Gewerbeverein St.Gallen-West",
+     "abbreviation": "IVW"
+    },
+    {
+     "category": "other",
+     "name": "Lidl Schweiz AG",
+     "abbreviation": "Lidl"
+    },
+    {
+     "category": "other",
+     "name": "Netzwerk Kinderrechte Schweiz",
+     "abbreviation": "NKS"
+    },
+    {
+     "category": "other",
+     "name": "Norges Bank Investment Management",
+     "abbreviation": "NBIM"
+    },
+    {
+     "category": "other",
+     "name": "Centre for Business, Human Rights and Environment",
+     "abbreviation": "NOVA BHRE / Be-"
+    },
+    {
+     "category": "other",
+     "name": "Human Rights Compliance",
+     "abbreviation": "yond"
+    },
+    {
+     "category": "other",
+     "name": "Office of the United Nations High Commissioner for Human Rights",
+     "abbreviation": "OHCHR"
+    },
+    {
+     "category": "other",
+     "name": "Partnership for Carbon Accounting Financials",
+     "abbreviation": "PCAF"
+    },
+    {
+     "category": "other",
+     "name": "Peace Watch Switzerland",
+     "abbreviation": "PWS"
+    },
+    {
+     "category": "other",
+     "name": "Principles for Responsible Investment",
+     "abbreviation": "PRI"
+    },
+    {
+     "category": "other",
+     "name": "Responsable Business Alliance",
+     "abbreviation": "RBA"
+    },
+    {
+     "category": "other",
+     "name": "Schweizer Bauernverband",
+     "abbreviation": "SBV"
+    },
+    {
+     "category": "other",
+     "name": "Schweizer Brauerei-Verband",
+     "abbreviation": "SBV"
+    },
+    {
+     "category": "other",
+     "name": "Schweizerische Evangelische Allianz",
+     "abbreviation": "SEA"
+    },
+    {
+     "category": "other",
+     "name": "Schweizerisch-liechtensteinischer Gebäudetechnikverband",
+     "abbreviation": "suissetec"
+    },
+    {
+     "category": "other",
+     "name": "Schweizerischer Baumeisterverband",
+     "abbreviation": "SBV"
+    },
+    {
+     "category": "other",
+     "name": "Schweizerischer Gewerbeverband",
+     "abbreviation": "Schweizerischer"
+    },
+    {
+     "category": "other",
+     "name": "Gewerbeverband",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Schweizerischer Gewerkschaftsbund",
+     "abbreviation": "SGB"
+    },
+    {
+     "category": "other",
+     "name": "SWIPRA Services AG",
+     "abbreviation": "SWIPRA"
+    },
+    {
+     "category": "other",
+     "name": "Swiss Sustainable Finance",
+     "abbreviation": "SSF"
+    },
+    {
+     "category": "municipal",
+     "name": "Union des villes suisses UVS",
+     "abbreviation": "SSV"
+    },
+    {
+     "category": "municipal",
+     "name": "Schweizerische Vereinigung für Qualitäts- und Management-Systeme",
+     "abbreviation": "SQS"
+    },
+    {
+     "category": "municipal",
+     "name": "Schweizerischer Versicherungsverband",
+     "abbreviation": "SVV / ASA"
+    },
+    {
+     "category": "municipal",
+     "name": "SEXUELLE GESUNDHEIT SCHWEIZ",
+     "abbreviation": "SGCH"
+    },
+    {
+     "category": "municipal",
+     "name": "Swiss Banking, Schweizerische Bankiervereinigung",
+     "abbreviation": "SBVg"
+    },
+    {
+     "category": "municipal",
+     "name": "Swiss International Air Lines AG",
+     "abbreviation": "Swiss"
+    },
+    {
+     "category": "municipal",
+     "name": "Transparency International Schweiz",
+     "abbreviation": "Transparency"
+    },
+    {
+     "category": "municipal",
+     "name": "Travail.Suisse",
+     "abbreviation": "TS"
+    },
+    {
+     "category": "municipal",
+     "name": "TRIAL International",
+     "abbreviation": "TRIAL"
+    },
+    {
+     "category": "municipal",
+     "name": "UNICEF Schweiz und Liechtenstein",
+     "abbreviation": "UNICEF"
+    },
+    {
+     "category": "municipal",
+     "name": "United Nations Development Programme",
+     "abbreviation": "UNDP"
+    },
+    {
+     "category": "municipal",
+     "name": "Universität Bern Centre for Development and Environment",
+     "abbreviation": "CDE"
+    },
+    {
+     "category": "municipal",
+     "name": "Universität Freiburg, Prof. Stöckli",
+     "abbreviation": "UNI FR"
+    },
+    {
+     "category": "municipal",
+     "name": "Universität Zürich, Lehrstuhl Prof. Atamer",
+     "abbreviation": "UZH"
+    },
+    {
+     "category": "municipal",
+     "name": "Universität Zürich, Lehrstuhl Prof. Loacker",
+     "abbreviation": "UZH"
+    },
+    {
+     "category": "municipal",
+     "name": "Verband für nachhaltiges Wirtschaften",
+     "abbreviation": "öbu"
+    },
+    {
+     "category": "municipal",
+     "name": "Verband Schweizerischer Zigarrenfabrikanten",
+     "abbreviation": "VSZ"
+    },
+    {
+     "category": "municipal",
+     "name": "Vereinigung Schweizerischer Assetmanagement- und",
+     "abbreviation": "VAV"
+    },
+    {
+     "category": "municipal",
+     "name": "Verein XBRL Schweiz",
+     "abbreviation": "XBRL"
+    },
+    {
+     "category": "municipal",
+     "name": "Verband Schweizerischer Kantonalbanken",
+     "abbreviation": "VSKB"
+    },
+    {
+     "category": "municipal",
+     "name": "Verkehrs-Club Schweiz",
+     "abbreviation": "VCS"
+    },
+    {
+     "category": "municipal",
+     "name": "Wirtschaft Region St. Gallen",
+     "abbreviation": "WISG"
+    },
+    {
+     "category": "municipal",
+     "name": "WWF Schweiz",
+     "abbreviation": "WWF"
+    },
+    {
+     "category": "municipal",
+     "name": "Zug Commodity Association",
+     "abbreviation": "ZCA"
+    },
+    {
+     "category": "municipal",
+     "name": "Zürcher Hochschule für angewandte Wissenschaften",
+     "abbreviation": "ZHAW"
+    },
+    {
+     "category": "municipal",
+     "name": "Zürcher Handelskammer",
+     "abbreviation": "ZHK"
+    }
+   ],
+   "by_category": {
+    "cantons": 24,
+    "parties": 8,
+    "other": 53,
+    "municipal": 26
+   },
+   "private_persons_withheld": 1
+  },
   {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2026/23/cons_1",
    "start": "2026-03-06",
@@ -757,6 +1331,52 @@
    "private_persons_withheld": 0
   },
   {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/49/cons_1",
+   "start": "2026-02-18",
+   "title": "Teilrevision der Bundesverfassung und Änderung des Bundesgesetzes über die polizeilichen Informationssysteme des Bundes",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/49/cons_1/doc_11/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-49-cons_1-doc_11-de-pdf-a.pdf",
+   "respondents": 3,
+   "names": [
+    {
+     "category": null,
+     "name": "Zugriffsberechtigung der Transportpolizei (Art. 354 Abs. 2 Bst. i",
+     "abbreviation": "4.2.11"
+    },
+    {
+     "category": null,
+     "name": "Mittel und Massnahmen zur Fahndung (Art. 211a StPO) ......9",
+     "abbreviation": "4.2.12"
+    },
+    {
+     "category": null,
+     "name": "Nationalrats, dass im Bereich des polizeilichen Datenaustauschs eine Bundeskompetenz ge-",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 3
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/102/cons_1",
+   "start": "2026-02-18",
+   "title": "Neue nationale Eurodac Verordnung aufgrund der Übernahme und Umsetzung des EU-Migrationspaktes",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/102/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-102-cons_1-doc_8-de-pdf-a.pdf",
+   "respondents": 1,
+   "names": [
+    {
+     "category": "other",
+     "name": "Neuerungen des Eurodac-Systems berücksichtigt. Die massgebenden Bestimmungen zu den",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "other": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2026/2/cons_1",
    "start": "2026-02-02",
    "title": "Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die gegenseitige An",
@@ -790,6 +1410,316 @@
    "private_persons_withheld": 0
   },
   {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/90/cons_1",
+   "start": "2026-01-28",
+   "title": "Verordnung über die Aufsicht und Transparenz in den Energiegrosshandelsmärkten (VATE)",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/90/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-90-cons_1-doc_8-de-pdf-a.pdf",
+   "respondents": 4,
+   "names": [
+    {
+     "category": "other",
+     "name": "BFE-D-A3263501",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Prozesse,",
+     "abbreviation": "interner"
+    },
+    {
+     "category": "other",
+     "name": "Risikopositionen durch die Gasunternehmen sowie die Erhöhung bestimmter Schwellenwerte,",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Schwellenwert von 600 GWh",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "other": 4
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/122/cons_1",
+   "start": "2025-12-19",
+   "title": "Teilrevision von fünf Verordnungen des Strassenverkehrsrechts zur Umsetzung der Motionen 16.3066 und 17.3924 Nantermod s",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/122/cons_1/doc_14/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-122-cons_1-doc_14-de-pdf-a.pdf",
+   "respondents": 1,
+   "names": [
+    {
+     "category": null,
+     "name": "ASTRA-D-17253501",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/41/cons_1",
+   "start": "2025-12-05",
+   "title": "Änderung des Bundesgesetzes über die Mehrwertsteuer (MWSTG)",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/41/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-41-cons_1-doc_8-de-pdf-a.pdf",
+   "respondents": 49,
+   "names": [
+    {
+     "category": "other",
+     "name": "Umsetzung Motion 18.3235 Engler «Mehrwertsteuer-Vereinfachung bei",
+     "abbreviation": "2.1"
+    },
+    {
+     "category": "other",
+     "name": "Packages»",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Umsetzung Motion 23.3012 WAK-S «Mehrwertsteuerpflicht für Online-",
+     "abbreviation": "2.2"
+    },
+    {
+     "category": "other",
+     "name": "Plattformen bei elektronischen Dienstleistungen»",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Plattformbesteuerung für Versandhandelslieferungen auf elektronische Dienstleistungen aus­",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Einführung von Netzsperren",
+     "abbreviation": "2.3"
+    },
+    {
+     "category": "other",
+     "name": "Kommen Anbietende von elektronischen Dienstleistungen ihren Mehrwertsteuerpflichten",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "WAK-S gefordert, sondern vom Bundesrat zum besseren Vollzug vorgeschlagen. Netzsper­",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Aufhebung Geschäftsjahr als Steuerperiode",
+     "abbreviation": "2.4"
+    },
+    {
+     "category": "other",
+     "name": "Anpassungen aus Gesetzes- und Verordnungsänderungen",
+     "abbreviation": "2.5"
+    },
+    {
+     "category": "other",
+     "name": "Übertragung von Emissionsrechten und ähnlichen Rechten sowie die Präzisierung,",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Geprüfte und nicht umgesetzte Massnahmen zur Bekämpfung von Miss­",
+     "abbreviation": "2.6"
+    },
+    {
+     "category": "other",
+     "name": "VS, ZG, ZH",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "SUISSE, UniGE, WWAG",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Überblick",
+     "abbreviation": "5.1.1"
+    },
+    {
+     "category": "other",
+     "name": "Zustimmung",
+     "abbreviation": "Kategorie"
+    },
+    {
+     "category": "cantons",
+     "name": "SSV, SAB",
+     "abbreviation": "rische Dachver­"
+    },
+    {
+     "category": "other",
+     "name": "GastroSuisse, Ho­",
+     "abbreviation": "und übrige Inte­"
+    },
+    {
+     "category": "other",
+     "name": "Ablehnung",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Beratung würden dadurch benachteiligt, da komplexe grenzüberschreitende Sachverhalte",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "UR schlägt vor, die heute geltende 70",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "UniGE regt an, die Leistungskombinationsregelung mit einer qualitativen Schutzklausel zu",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "UniGE, CP, EXPERT­",
+     "abbreviation": "rige Interessierte"
+    },
+    {
+     "category": "other",
+     "name": "Wertschöpfung im digitalen Raum stattfindet. Die Plattformbesteuerung bei elektronischen",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Umfeld, die Reduktion von Wettbewerbsverzerrungen sowie die Vereinfachung und Zentrali­",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Vorbehalte zum Kosten-Nutzen-Verhältnis. SZ beurteilt die Massnahme als überschiessend",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "KMU-Forum,",
+     "abbreviation": "und übrige Inter­"
+    },
+    {
+     "category": "other",
+     "name": "SwissAccounting,",
+     "abbreviation": "essierte"
+    },
+    {
+     "category": "other",
+     "name": "EXPERTsuisse, economiesuisse [mit Verweis auf die Stellungnahme von EXPERTsuisse]",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "EXPERTsuisse und economiesuisse [mit Verweis auf die Stellungnahme von EXPERT-",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Bezugsteuer bei der Übertragung von Emissionsrechten",
+     "abbreviation": "5.5"
+    },
+    {
+     "category": "other",
+     "name": "Bezugsteuer bei der Übertragung von Emissionsrechten im Allgemeinen",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "EXPERTsuisse, economiesuisse (mit Verweis auf die Stellungnahme EXPERTsuisse), kf",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Gegenstand und Grundsätze (Art. 1 Abs. 2 Bst. b VE-MWSTG)",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "EXPERTsuisse, economiesuisse (mit Verweis auf die Stellungnahme von EXPERTsuisse)",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Emissionsrechten grundsätzlich ablehnen (vgl. oben). Aus steuersystematischen Gründen",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Ausschluss des Anspruchs auf Vorsteuerabzug (Art. 29 Abs. 1quater VE-MWSTG)",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Mehraufwand für die Leistungsempfängerin, weshalb die Bestimmung ersatzlos aufgehoben",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Bezugsteuerpflicht (Art. 45 Abs. 1 Bst. e VE-MWSTG)",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Emissionsrechten grundsätzlich ablehnen (vgl. oben). Die Einfügung erfolge jedoch systema­",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Anpassung Umsatzlimite bei Steuersatzänderungen",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "EXPERTsuisse, economiesuisse (mit Verweis auf Stellungnahme von EXPERTsuisse) und",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "EXPERTsuisse, economiesuisse (Verweis auf Stellungnahme von EXPERTsuisse) und KG",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Ausbau und gegen jede Attraktivierung der Saldosteuersatzmethode. Die Möglichkeit, jedes",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Anpassung der Steuerausnahme für Pflegeleistungen an die Änderungen",
+     "abbreviation": "5.8"
+    },
+    {
+     "category": "other",
+     "name": "Aufhebung der Steuerbefreiung von Leistungen von Reisebüros",
+     "abbreviation": "5.9"
+    },
+    {
+     "category": "other",
+     "name": "Zolltarifs in den Anhängen 1 und 2 zum Zolltarifgesetz8",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "EXPERTsuisse, KG und SwissAccounting begrüssen die Anpassung in ihren Stellungnah­",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Wechselfristen bei der Saldosteuersatzmethode in Artikel 37 Absatz 4 VE-MWSTG",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "other": 48,
+    "cantons": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/108/cons_1",
    "start": "2025-12-01",
    "title": "Revision der Energieförderungsverordnung (Bewirtschaftungsentgelt für KEV-Anlagen in der Direktvermarktung)",
@@ -815,6 +1745,75 @@
    "by_category": {
     "other": 2,
     "cantons": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/114/cons_1",
+   "start": "2025-11-26",
+   "title": "Beteiligung des Bundes an den Kosten der Kantone Graubünden, Tessin und Wallis in Zusammenhang mit den Unwetterschäden i",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/114/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-114-cons_1-doc_8-de-pdf-a.pdf",
+   "respondents": 11,
+   "names": [
+    {
+     "category": "municipal",
+     "name": "Weitergehende Stellungnahmen (über das vorliegende Unwetterbewältigungsgesetz",
+     "abbreviation": "4.4"
+    },
+    {
+     "category": "municipal",
+     "name": "Unterstützung nach aussergewöhnlichen Unwetterereignissen durch den Bund erar-",
+     "abbreviation": null
+    },
+    {
+     "category": "municipal",
+     "name": "Nationale Plattform Naturgefahren (PLANAT) und Vereinigung Kantonaler Gebäude-",
+     "abbreviation": null
+    },
+    {
+     "category": "municipal",
+     "name": "Anzahl Rückmeldungen",
+     "abbreviation": null
+    },
+    {
+     "category": "municipal",
+     "name": "Vorlage generell",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Beitragsmodell",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Mehrere Stellungnehmende begrüssen das der Vorlage zu Grunde liegende Beitrags-",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Belastung nicht nachvollziehbar seien. Die Kantone Basel-Stadt und Bern fordern,",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Umsetzung der Vorlage",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Trotz positiver Rückmeldungen zur Vorlage, fordern mehrere Stellungnehmende eine",
+     "abbreviation": null
+    },
+    {
+     "category": "municipal",
+     "name": "Elementarereignissen und Naturkatastrophen wie Bergrutsche, Erdbeben oder Sturm-",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "municipal": 6,
+    "other": 5
    },
    "private_persons_withheld": 0
   },
@@ -1172,6 +2171,271 @@
     "municipal": 3,
     "economy": 6,
     "other": 26
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/92/cons_1",
+   "start": "2025-11-26",
+   "title": "Totalrevision des Bundesgesetzes über Rüstungsunternehmen des Bundes (BGRB) und Überführung der RUAG MRO in eine spezial",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/92/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-92-cons_1-doc_7-de-pdf-a.pdf",
+   "respondents": 44,
+   "names": [
+    {
+     "category": "cantons",
+     "name": "Aargau",
+     "abbreviation": "AG"
+    },
+    {
+     "category": "cantons",
+     "name": "Appenzell Innerrhoden",
+     "abbreviation": "AI"
+    },
+    {
+     "category": "cantons",
+     "name": "Appenzell Ausserrhoden",
+     "abbreviation": "AR"
+    },
+    {
+     "category": "cantons",
+     "name": "Basel-Landschaft",
+     "abbreviation": "BL"
+    },
+    {
+     "category": "cantons",
+     "name": "Basel-Stadt",
+     "abbreviation": "BS"
+    },
+    {
+     "category": "cantons",
+     "name": "Bern",
+     "abbreviation": "BE"
+    },
+    {
+     "category": "cantons",
+     "name": "Freiburg",
+     "abbreviation": "FR"
+    },
+    {
+     "category": "cantons",
+     "name": "Genf",
+     "abbreviation": "GE"
+    },
+    {
+     "category": "cantons",
+     "name": "Glarus",
+     "abbreviation": "GL"
+    },
+    {
+     "category": "cantons",
+     "name": "Graubünden",
+     "abbreviation": "GR"
+    },
+    {
+     "category": "cantons",
+     "name": "Jura",
+     "abbreviation": "JU"
+    },
+    {
+     "category": "cantons",
+     "name": "Luzern",
+     "abbreviation": "LU"
+    },
+    {
+     "category": "cantons",
+     "name": "Neuenburg",
+     "abbreviation": "NE"
+    },
+    {
+     "category": "cantons",
+     "name": "Nidwalden",
+     "abbreviation": "NW"
+    },
+    {
+     "category": "cantons",
+     "name": "Obwalden",
+     "abbreviation": "OW"
+    },
+    {
+     "category": "cantons",
+     "name": "St. Gallen",
+     "abbreviation": "SG"
+    },
+    {
+     "category": "cantons",
+     "name": "Schaffhausen",
+     "abbreviation": "SH"
+    },
+    {
+     "category": "cantons",
+     "name": "Schwyz",
+     "abbreviation": "SZ"
+    },
+    {
+     "category": "cantons",
+     "name": "Solothurn",
+     "abbreviation": "SO"
+    },
+    {
+     "category": "cantons",
+     "name": "Thurgau",
+     "abbreviation": "TG"
+    },
+    {
+     "category": "cantons",
+     "name": "Tessin",
+     "abbreviation": "TI"
+    },
+    {
+     "category": "cantons",
+     "name": "Waadt",
+     "abbreviation": "VD"
+    },
+    {
+     "category": "cantons",
+     "name": "Wallis",
+     "abbreviation": "VS"
+    },
+    {
+     "category": "cantons",
+     "name": "Zürich",
+     "abbreviation": "ZH"
+    },
+    {
+     "category": "parties",
+     "name": "Le Centre",
+     "abbreviation": "Mitte"
+    },
+    {
+     "category": "parties",
+     "name": "GRÜNE Schweiz",
+     "abbreviation": "GRÜNE"
+    },
+    {
+     "category": "parties",
+     "name": "Sozialdemokratische Partei der Schweiz SPS Parti socialiste suisse PSS",
+     "abbreviation": "SP"
+    },
+    {
+     "category": "parties",
+     "name": "Schweizerische Volkspartei SVP",
+     "abbreviation": "SVP"
+    },
+    {
+     "category": "economy",
+     "name": "Schweizerischer Arbeitgeberverband",
+     "abbreviation": "SAV"
+    },
+    {
+     "category": "economy",
+     "name": "Schweiz Gewerkschaftsbund (SGB)",
+     "abbreviation": "SGB"
+    },
+    {
+     "category": "economy",
+     "name": "Gerichte des Bundes",
+     "abbreviation": null
+    },
+    {
+     "category": "economy",
+     "name": "Bundesverwaltungsgericht",
+     "abbreviation": "BVGer"
+    },
+    {
+     "category": "other",
+     "name": "Atelier-Verein Thun",
+     "abbreviation": "Atelierhaus"
+    },
+    {
+     "category": "other",
+     "name": "Thun",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Chance Schweiz Arbeitskreis für Sicherheitsfragen",
+     "abbreviation": "Chance"
+    },
+    {
+     "category": "other",
+     "name": "Cercle de travail pour les questions de sécurité",
+     "abbreviation": "Schweiz"
+    },
+    {
+     "category": "other",
+     "name": "Rothenbühler & Partner AG",
+     "abbreviation": "Rothenbühler"
+    },
+    {
+     "category": "other",
+     "name": "I Partner",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "RUAG MRO Holding AG",
+     "abbreviation": "RUAG MRO"
+    },
+    {
+     "category": "other",
+     "name": "Schweizerische Offiziersgesellschaft",
+     "abbreviation": "SOG"
+    },
+    {
+     "category": "other",
+     "name": "Swiss Persona Personalverband",
+     "abbreviation": "Swiss"
+    },
+    {
+     "category": "other",
+     "name": "Swiss Persona Association du personnel",
+     "abbreviation": "Persona"
+    },
+    {
+     "category": "other",
+     "name": "Vereinigung der Kader des Bundes",
+     "abbreviation": "VKB"
+    },
+    {
+     "category": "other",
+     "name": "Association des cadres de la Confédération",
+     "abbreviation": "ACC"
+    }
+   ],
+   "by_category": {
+    "cantons": 24,
+    "parties": 4,
+    "economy": 4,
+    "other": 12
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/77/cons_1",
+   "start": "2025-11-26",
+   "title": "Änderung der Verordnung über die Krankenversicherung (Massnahmen Kostendämpfungspaket 2 – Leistungen Krankenversicherung",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/77/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-77-cons_1-doc_9-de-pdf-a.pdf",
+   "respondents": 3,
+   "names": [
+    {
+     "category": null,
+     "name": "Handlungsbedarf und Ziele",
+     "abbreviation": "1.1"
+    },
+    {
+     "category": "other",
+     "name": "Verband, BEKAG, Berufskonferenz Hebamme der Fachkonferenz Gesundheit der Fachhochschulen",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Schweiz, SVBG)",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 1,
+    "other": 2
    },
    "private_persons_withheld": 0
   },
@@ -1858,6 +3122,35 @@
    "private_persons_withheld": 0
   },
   {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/89/cons_1",
+   "start": "2025-10-29",
+   "title": "Anpassung der Klimaschutz-Verordnung",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/89/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-89-cons_1-doc_8-de-pdf-a.pdf",
+   "respondents": 3,
+   "names": [
+    {
+     "category": null,
+     "name": "Übersicht über die eingegangenen Stellungnahmen",
+     "abbreviation": "1.2"
+    },
+    {
+     "category": "municipal",
+     "name": "Biel und Zürich7,",
+     "abbreviation": null
+    },
+    {
+     "category": "municipal",
+     "name": "Kantonalbank (ZKB)",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 1,
+    "municipal": 2
+   },
+   "private_persons_withheld": 0
+  },
+  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/39/cons_1",
    "start": "2025-10-22",
    "title": "Änderungsprotokoll zum Abkommen zwischen der Schweiz und der Europäischen Union über den automatischen Informationsausta",
@@ -1926,6 +3219,24 @@
    "private_persons_withheld": 0
   },
   {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/82/cons_1",
+   "start": "2025-10-22",
+   "title": "Änderung des Ausländer- und Integrationsgesetzes (Sonderregelung für Reisen ins Ausland für Personen aus der Ukraine mit",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/82/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-82-cons_1-doc_8-de-pdf-a.pdf",
+   "respondents": 1,
+   "names": [
+    {
+     "category": null,
+     "name": "Staatssekretariat für Migration (SEM) vorläufig aufgenommenen oder schutzbedürftigen Per-",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/97/cons_1",
    "start": "2025-10-15",
    "title": "Verordnung über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen",
@@ -1940,6 +3251,35 @@
    ],
    "by_category": {
     "other": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/59/cons_1",
+   "start": "2025-09-16",
+   "title": "Verordnungsänderungen im Bereich des Bundesamts für Energie (BFE) mit Inkrafttreten am 1. Juli 2026",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/59/cons_1/doc_19/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-59-cons_1-doc_19-de-pdf-a.pdf",
+   "respondents": 3,
+   "names": [
+    {
+     "category": "other",
+     "name": "BFE-D-32B43401",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Revision der Kernenergieverordnung",
+     "abbreviation": "4.1."
+    },
+    {
+     "category": "municipal",
+     "name": "Revision der Energieeffizienzverordnung",
+     "abbreviation": "4.2."
+    }
+   ],
+   "by_category": {
+    "other": 2,
+    "municipal": 1
    },
    "private_persons_withheld": 0
   },
@@ -2242,35 +3582,6 @@
     "municipal": 1,
     "economy": 5,
     "other": 22
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/59/cons_1",
-   "start": "2025-09-16",
-   "title": "Verordnungsänderungen im Bereich des Bundesamts für Energie (BFE) mit Inkrafttreten am 1. Juli 2026",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/59/cons_1/doc_19/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-59-cons_1-doc_19-de-pdf-a.pdf",
-   "respondents": 3,
-   "names": [
-    {
-     "category": "other",
-     "name": "BFE-D-32B43401",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Revision der Kernenergieverordnung",
-     "abbreviation": "4.1."
-    },
-    {
-     "category": "municipal",
-     "name": "Revision der Energieeffizienzverordnung",
-     "abbreviation": "4.2."
-    }
-   ],
-   "by_category": {
-    "other": 2,
-    "municipal": 1
    },
    "private_persons_withheld": 0
   },
@@ -3101,6 +4412,30 @@
    "private_persons_withheld": 15
   },
   {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/66/cons_1",
+   "start": "2025-08-13",
+   "title": "Genehmigung des Bundesbeschlusses über die Einführung des automatischen Informationsaustauschs über Finanzkonten mit wei",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/66/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-66-cons_1-doc_7-de-pdf-a.pdf",
+   "respondents": 2,
+   "names": [
+    {
+     "category": null,
+     "name": "Anwendbarkeit des Prüfmechanismus für die standardkonforme Umsetzung",
+     "abbreviation": "4.4"
+    },
+    {
+     "category": "other",
+     "name": "Hintergrund",
+     "abbreviation": "2.1"
+    }
+   ],
+   "by_category": {
+    "unclassified": 1,
+    "other": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/104/cons_1",
    "start": "2025-06-25",
    "title": "Volksinitiative «Für die Gleichstellung von Menschen mit Behinderungen (Inklusions-Initiative)» und indirekter Gegenvors",
@@ -3115,6 +4450,24 @@
    ],
    "by_category": {
     "unclassified": 1
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2025/32/cons_1",
+   "start": "2025-06-25",
+   "title": "Änderung des Wasserrechtsgesetzes (Umsetzung Motion 23.3498)",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2025/32/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2025-32-cons_1-doc_7-de-pdf-a.pdf",
+   "respondents": 1,
+   "names": [
+    {
+     "category": "other",
+     "name": "BFE-D-02003501",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "other": 1
    },
    "private_persons_withheld": 0
   },
@@ -5775,29 +7128,6 @@
    "private_persons_withheld": 0
   },
   {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/80/cons_1",
-   "start": "2025-01-29",
-   "title": "Änderung der Verordnung über die Krankenversicherung (Kosten- und Qualitätsziele)",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/80/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-80-cons_1-doc_9-de-pdf-a.pdf",
-   "respondents": 2,
-   "names": [
-    {
-     "category": null,
-     "name": "Handlungsbedarf und Ziele",
-     "abbreviation": "1.1"
-    },
-    {
-     "category": null,
-     "name": "SR 832.10",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "unclassified": 2
-   },
-   "private_persons_withheld": 0
-  },
-  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/49/cons_1",
    "start": "2025-01-29",
    "title": "Genehmigung der multilateralen Vereinbarung der zuständigen Behörden über den Austausch von Global Anti-Base Erosion (Gl",
@@ -5833,6 +7163,29 @@
    "by_category": {
     "unclassified": 3,
     "other": 2
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/80/cons_1",
+   "start": "2025-01-29",
+   "title": "Änderung der Verordnung über die Krankenversicherung (Kosten- und Qualitätsziele)",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/80/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-80-cons_1-doc_9-de-pdf-a.pdf",
+   "respondents": 2,
+   "names": [
+    {
+     "category": null,
+     "name": "Handlungsbedarf und Ziele",
+     "abbreviation": "1.1"
+    },
+    {
+     "category": null,
+     "name": "SR 832.10",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 2
    },
    "private_persons_withheld": 0
   },
@@ -9030,34 +10383,6 @@
    "private_persons_withheld": 0
   },
   {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/43/cons_1",
-   "start": "2024-09-20",
-   "title": "Änderung der Bestimmungen des Finanzmarktaufsichtsgesetzes (FINMAG) sowie weiterer Erlasse im Hinblick auf die Zusammena",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/43/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-43-cons_1-doc_9-de-pdf-a.pdf",
-   "respondents": 3,
-   "names": [
-    {
-     "category": "other",
-     "name": "Hinblick auf die Zusammenarbeit mit ausländischen Stellen",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Eidgenössischen Finanzmarktaufsichtsbehörde (FINMA) und der Schweizerischen National-",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Zusammenarbeit und zum Informationsaustausch zwischen Aufsichtsbehörden weiter verfes-",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "other": 3
-   },
-   "private_persons_withheld": 0
-  },
-  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2023/64/cons_1",
    "start": "2024-09-20",
    "title": "Änderung des Stockwerkeigentumsrechts (Art. 712a ff. ZGB)",
@@ -9339,6 +10664,34 @@
    "private_persons_withheld": 1
   },
   {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/43/cons_1",
+   "start": "2024-09-20",
+   "title": "Änderung der Bestimmungen des Finanzmarktaufsichtsgesetzes (FINMAG) sowie weiterer Erlasse im Hinblick auf die Zusammena",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/43/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-43-cons_1-doc_9-de-pdf-a.pdf",
+   "respondents": 3,
+   "names": [
+    {
+     "category": "other",
+     "name": "Hinblick auf die Zusammenarbeit mit ausländischen Stellen",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Eidgenössischen Finanzmarktaufsichtsbehörde (FINMA) und der Schweizerischen National-",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Zusammenarbeit und zum Informationsaustausch zwischen Aufsichtsbehörden weiter verfes-",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "other": 3
+   },
+   "private_persons_withheld": 0
+  },
+  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/71/cons_1",
    "start": "2024-09-09",
    "title": "Solidarbürgschaften zugunsten des Autoverlads",
@@ -9455,6 +10808,88 @@
    "private_persons_withheld": 0
   },
   {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/40/cons_1",
+   "start": "2024-08-14",
+   "title": "Totalrevision der Verordnung des EFD über die Entschädigung der kantonalen Behörden für ihren Aufwand im Zusammenhang mi",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/40/cons_1/doc_6/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-40-cons_1-doc_6-de-pdf-a.pdf",
+   "respondents": 9,
+   "names": [
+    {
+     "category": null,
+     "name": "Übersicht über die eingegangenen Stellungnahmen",
+     "abbreviation": "4.1"
+    },
+    {
+     "category": null,
+     "name": "Generelle Einschätzung",
+     "abbreviation": "4.2"
+    },
+    {
+     "category": null,
+     "name": "Detaillierte Übersicht über die Stellungnahmen",
+     "abbreviation": "4.3"
+    },
+    {
+     "category": null,
+     "name": "Zustimmende Stellungnahmen",
+     "abbreviation": "4.3.1"
+    },
+    {
+     "category": null,
+     "name": "Ablehnende Stellungnahmen",
+     "abbreviation": "4.3.2"
+    },
+    {
+     "category": null,
+     "name": "Kantone",
+     "abbreviation": "5.1"
+    },
+    {
+     "category": "other",
+     "name": "Abgabenklassierung (abgabenbefreit, LSVA- oder PSVA-pflichtig), die Erhebung der PSVA",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "LSVA-Rechnungen. Die Entzugsverfahren sind auf kantonaler Ebene gebührenfinanziert und",
+     "abbreviation": null
+    },
+    {
+     "category": "other",
+     "name": "Vollzugsbehörden gegenüber heute hingegen entlastet. Verschiedene Aufgaben fallen nach",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 6,
+    "other": 3
+   },
+   "private_persons_withheld": 0
+  },
+  {
+   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/46/cons_1",
+   "start": "2024-08-14",
+   "title": "Übernahme und Umsetzung der Rechtsgrundlagen zum EU-Migrations- und Asylpakt (Weiterentwicklungen des Schengen-/Dublin-B",
+   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/46/cons_1/doc_21/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-46-cons_1-doc_21-de-pdf-a.pdf",
+   "respondents": 2,
+   "names": [
+    {
+     "category": null,
+     "name": "Schengen-",
+     "abbreviation": null
+    },
+    {
+     "category": null,
+     "name": "Nr. 604",
+     "abbreviation": null
+    }
+   ],
+   "by_category": {
+    "unclassified": 2
+   },
+   "private_persons_withheld": 0
+  },
+  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/6/cons_1",
    "start": "2024-08-14",
    "title": "Neues Zulassungsregime Fahrzeuge – Teilrevision von fünf Verordnungen des Strassenverkehrsrechts",
@@ -9549,65 +10984,6 @@
    "private_persons_withheld": 0
   },
   {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/40/cons_1",
-   "start": "2024-08-14",
-   "title": "Totalrevision der Verordnung des EFD über die Entschädigung der kantonalen Behörden für ihren Aufwand im Zusammenhang mi",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/40/cons_1/doc_6/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-40-cons_1-doc_6-de-pdf-a.pdf",
-   "respondents": 9,
-   "names": [
-    {
-     "category": null,
-     "name": "Übersicht über die eingegangenen Stellungnahmen",
-     "abbreviation": "4.1"
-    },
-    {
-     "category": null,
-     "name": "Generelle Einschätzung",
-     "abbreviation": "4.2"
-    },
-    {
-     "category": null,
-     "name": "Detaillierte Übersicht über die Stellungnahmen",
-     "abbreviation": "4.3"
-    },
-    {
-     "category": null,
-     "name": "Zustimmende Stellungnahmen",
-     "abbreviation": "4.3.1"
-    },
-    {
-     "category": null,
-     "name": "Ablehnende Stellungnahmen",
-     "abbreviation": "4.3.2"
-    },
-    {
-     "category": null,
-     "name": "Kantone",
-     "abbreviation": "5.1"
-    },
-    {
-     "category": "other",
-     "name": "Abgabenklassierung (abgabenbefreit, LSVA- oder PSVA-pflichtig), die Erhebung der PSVA",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "LSVA-Rechnungen. Die Entzugsverfahren sind auf kantonaler Ebene gebührenfinanziert und",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Vollzugsbehörden gegenüber heute hingegen entlastet. Verschiedene Aufgaben fallen nach",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "unclassified": 6,
-    "other": 3
-   },
-   "private_persons_withheld": 0
-  },
-  {
    "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/7/cons_1",
    "start": "2024-08-14",
    "title": "Genehmigung der Bundesbeschlüsse über die Einführung des internationalen automatischen Informationsaustauschs über Krypt",
@@ -9633,3086 +11009,6 @@
    "by_category": {
     "unclassified": 2,
     "other": 1
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/46/cons_1",
-   "start": "2024-08-14",
-   "title": "Übernahme und Umsetzung der Rechtsgrundlagen zum EU-Migrations- und Asylpakt (Weiterentwicklungen des Schengen-/Dublin-B",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/46/cons_1/doc_21/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-46-cons_1-doc_21-de-pdf-a.pdf",
-   "respondents": 2,
-   "names": [
-    {
-     "category": null,
-     "name": "Schengen-",
-     "abbreviation": null
-    },
-    {
-     "category": null,
-     "name": "Nr. 604",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "unclassified": 2
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/63/cons_1",
-   "start": "2024-07-05",
-   "title": "18.455 n Pa. Iv. Grossen Jürg. Selbstständigkeit ermöglichen, Parteiwillen berücksichtigen",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/63/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-63-cons_1-doc_8-de-pdf-a.pdf",
-   "respondents": 77,
-   "names": [
-    {
-     "category": "cantons",
-     "name": "Cantoni",
-     "abbreviation": null
-    },
-    {
-     "category": "cantons",
-     "name": "Aargau",
-     "abbreviation": "AG"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Innerrhoden",
-     "abbreviation": "AI"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Ausserrhoden",
-     "abbreviation": "AR"
-    },
-    {
-     "category": "cantons",
-     "name": "Bern",
-     "abbreviation": "BE"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel Landschaft",
-     "abbreviation": "BL"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel Stadt",
-     "abbreviation": "BS"
-    },
-    {
-     "category": "cantons",
-     "name": "Fribourg",
-     "abbreviation": "FR"
-    },
-    {
-     "category": "cantons",
-     "name": "Genève",
-     "abbreviation": "GE"
-    },
-    {
-     "category": "cantons",
-     "name": "Glarus",
-     "abbreviation": "GL"
-    },
-    {
-     "category": "cantons",
-     "name": "Jura",
-     "abbreviation": "JU"
-    },
-    {
-     "category": "cantons",
-     "name": "Luzern",
-     "abbreviation": "LU"
-    },
-    {
-     "category": "cantons",
-     "name": "Neuchâtel",
-     "abbreviation": "NE"
-    },
-    {
-     "category": "cantons",
-     "name": "Nidwalden",
-     "abbreviation": "NW"
-    },
-    {
-     "category": "cantons",
-     "name": "Obwalden",
-     "abbreviation": "OW"
-    },
-    {
-     "category": "cantons",
-     "name": "St. Gallen",
-     "abbreviation": "SG"
-    },
-    {
-     "category": "cantons",
-     "name": "Schaffhausen",
-     "abbreviation": "SH"
-    },
-    {
-     "category": "cantons",
-     "name": "Solothurn",
-     "abbreviation": "SO"
-    },
-    {
-     "category": "cantons",
-     "name": "Schwyz",
-     "abbreviation": "SZ"
-    },
-    {
-     "category": "cantons",
-     "name": "Thurgau",
-     "abbreviation": "TG"
-    },
-    {
-     "category": "cantons",
-     "name": "Ticino",
-     "abbreviation": "TI"
-    },
-    {
-     "category": "cantons",
-     "name": "Vaud",
-     "abbreviation": "VD"
-    },
-    {
-     "category": "cantons",
-     "name": "Valais",
-     "abbreviation": "VS"
-    },
-    {
-     "category": "cantons",
-     "name": "Zürich",
-     "abbreviation": "ZH"
-    },
-    {
-     "category": "parties",
-     "name": "Partiti",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "FDP. Die Liberalen",
-     "abbreviation": "FDP"
-    },
-    {
-     "category": "parties",
-     "name": "PLR. Les Libéraux-Radicaux",
-     "abbreviation": "PLR"
-    },
-    {
-     "category": "parties",
-     "name": "GRÜNE Schweiz",
-     "abbreviation": "GRÜNE"
-    },
-    {
-     "category": "parties",
-     "name": "Les VERT-E-S suisses",
-     "abbreviation": "VERT-E-S"
-    },
-    {
-     "category": "parties",
-     "name": "I VERDI svizzera",
-     "abbreviation": "VERDI"
-    },
-    {
-     "category": "parties",
-     "name": "Grünliberale Partei Schweiz",
-     "abbreviation": "glp"
-    },
-    {
-     "category": "parties",
-     "name": "Parti vert’libéral Suisse",
-     "abbreviation": "PVL"
-    },
-    {
-     "category": "parties",
-     "name": "Partito verde liberale svizzero",
-     "abbreviation": "PVL"
-    },
-    {
-     "category": "parties",
-     "name": "Sozialdemokratische Partei der Schweiz",
-     "abbreviation": "SPS"
-    },
-    {
-     "category": "parties",
-     "name": "Parti socialiste suisse",
-     "abbreviation": "PSS"
-    },
-    {
-     "category": "parties",
-     "name": "Partito socialista svizzero",
-     "abbreviation": "PSS"
-    },
-    {
-     "category": "parties",
-     "name": "Unione Democratica di Centro",
-     "abbreviation": "UDC"
-    },
-    {
-     "category": "parties",
-     "name": "GLRT",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "Junge SVP",
-     "abbreviation": "JSVP"
-    },
-    {
-     "category": "parties",
-     "name": "Jeunes UDC",
-     "abbreviation": "JUDC"
-    },
-    {
-     "category": "other",
-     "name": "Associations de l’économie",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Associazioni dell'economia",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Gewerbeverband",
-     "abbreviation": "SGV"
-    },
-    {
-     "category": "other",
-     "name": "Union suisse des arts et métiers",
-     "abbreviation": "USAM"
-    },
-    {
-     "category": "other",
-     "name": "Unione svizzera delle arti e mestieri",
-     "abbreviation": "USAM"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Arbeitgeberverband",
-     "abbreviation": "SAV"
-    },
-    {
-     "category": "other",
-     "name": "Union patronale suisse",
-     "abbreviation": "UPS"
-    },
-    {
-     "category": "other",
-     "name": "Unione svizzera degli imprenditori",
-     "abbreviation": "USI"
-    },
-    {
-     "category": "other",
-     "name": "Schweizer Bauernverband",
-     "abbreviation": "sbv"
-    },
-    {
-     "category": "other",
-     "name": "Union Suisse des Paysans",
-     "abbreviation": "usp"
-    },
-    {
-     "category": "other",
-     "name": "Unione Svizzera del Contadini",
-     "abbreviation": "usc"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Gewerkschaftsbund",
-     "abbreviation": "SGB"
-    },
-    {
-     "category": "other",
-     "name": "Union syndicale suisse",
-     "abbreviation": "USS"
-    },
-    {
-     "category": "other",
-     "name": "Unione sindacale svizzera",
-     "abbreviation": "USS"
-    },
-    {
-     "category": "other",
-     "name": "Kaufmännischer Verband Schweiz",
-     "abbreviation": "KFMV"
-    },
-    {
-     "category": "other",
-     "name": "Société suisse des employés de commerce",
-     "abbreviation": "SEC"
-    },
-    {
-     "category": "other",
-     "name": "Società svizzera degli impiegati di commercio",
-     "abbreviation": "SIC"
-    },
-    {
-     "category": "other",
-     "name": "Autres organisations",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Altre organisations",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Konferenz der kantonalen Ausgleichskassen",
-     "abbreviation": "KKAK"
-    },
-    {
-     "category": "other",
-     "name": "Conférence des caisses cantonales de compensation",
-     "abbreviation": "CCCC"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerische Vereinigung der Verbandsausgleichskassen",
-     "abbreviation": "VVAK"
-    },
-    {
-     "category": "other",
-     "name": "Association suisse des caisses de compensation professionnelles",
-     "abbreviation": "ACCP"
-    },
-    {
-     "category": "other",
-     "name": "Suva",
-     "abbreviation": "SUVA"
-    },
-    {
-     "category": "other",
-     "name": "Autres organisations, entreprises ou personnes individuelles intéressées",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Altre organizzazioni, società o persone individuale interessate",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Allpura - Arbeitgeberverband Gebäudedienstleistungen",
-     "abbreviation": "Allpura"
-    },
-    {
-     "category": "other",
-     "name": "Handelskammer beider Basel",
-     "abbreviation": "HKBB"
-    },
-    {
-     "category": "other",
-     "name": "Fédération des entreprises romandes",
-     "abbreviation": "FER"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Baumeisterverband",
-     "abbreviation": "SBV"
-    },
-    {
-     "category": "other",
-     "name": "Société Suisse des Entrepreneurs",
-     "abbreviation": "SSE"
-    },
-    {
-     "category": "other",
-     "name": "Società Svizzera degli Impresari-Costruttori",
-     "abbreviation": "SSIC"
-    },
-    {
-     "category": "other",
-     "name": "Solothurner Handelskammer",
-     "abbreviation": "SOHK"
-    },
-    {
-     "category": "other",
-     "name": "Swico - Association professionnelle pour le secteur des technologies de",
-     "abbreviation": "Swico"
-    },
-    {
-     "category": "other",
-     "name": "Arbeitgeber Zürich",
-     "abbreviation": "VZH"
-    },
-    {
-     "category": "other",
-     "name": "Zürcher Handelskammer",
-     "abbreviation": "ZHK"
-    },
-    {
-     "category": "other",
-     "name": "Uber",
-     "abbreviation": "U."
-    }
-   ],
-   "by_category": {
-    "cantons": 24,
-    "parties": 16,
-    "other": 37
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/45/cons_1",
-   "start": "2024-06-26",
-   "title": "Übernahme und Umsetzung der Verordnung (EU) 2024/1717 zur Änderung der Verordnung (EU) 2016/399 über einen Unionskodex f",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/45/cons_1/doc_12/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-45-cons_1-doc_12-de-pdf-a.pdf",
-   "respondents": 2,
-   "names": [
-    {
-     "category": "other",
-     "name": "Corona-Pandemie verbindliche Regeln für den Umgang mit Bedrohungen der öffentli-",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Bekämpfung der Sekundärmigration innerhalb des Schengen-Raums eingeführt. Die",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "other": 2
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/47/cons_1",
-   "start": "2024-06-26",
-   "title": "Änderung des ZGB – Erleichterte Stiefkindadoption",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/47/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-47-cons_1-doc_8-de-pdf-a.pdf",
-   "respondents": 59,
-   "names": [
-    {
-     "category": "cantons",
-     "name": "Aargau",
-     "abbreviation": "AG"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Innerrhoden",
-     "abbreviation": "AI"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Ausserrhoden",
-     "abbreviation": "AR"
-    },
-    {
-     "category": "cantons",
-     "name": "Bern",
-     "abbreviation": "BE"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Landschaft",
-     "abbreviation": "BL"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Stadt",
-     "abbreviation": "BS"
-    },
-    {
-     "category": "cantons",
-     "name": "Freiburg",
-     "abbreviation": "FR"
-    },
-    {
-     "category": "cantons",
-     "name": "Genf",
-     "abbreviation": "GE"
-    },
-    {
-     "category": "cantons",
-     "name": "Glarus",
-     "abbreviation": "GL"
-    },
-    {
-     "category": "cantons",
-     "name": "Graubünden",
-     "abbreviation": "GR"
-    },
-    {
-     "category": "cantons",
-     "name": "Jura",
-     "abbreviation": "JU"
-    },
-    {
-     "category": "cantons",
-     "name": "Luzern",
-     "abbreviation": "LU"
-    },
-    {
-     "category": "cantons",
-     "name": "Neuenburg",
-     "abbreviation": "NE"
-    },
-    {
-     "category": "cantons",
-     "name": "Nidwalden",
-     "abbreviation": "NW"
-    },
-    {
-     "category": "cantons",
-     "name": "Obwalden",
-     "abbreviation": "OW"
-    },
-    {
-     "category": "cantons",
-     "name": "St. Gallen",
-     "abbreviation": "SG"
-    },
-    {
-     "category": "cantons",
-     "name": "Solothurn",
-     "abbreviation": "SO"
-    },
-    {
-     "category": "cantons",
-     "name": "Schwyz",
-     "abbreviation": "SZ"
-    },
-    {
-     "category": "cantons",
-     "name": "Thurgau",
-     "abbreviation": "TG"
-    },
-    {
-     "category": "cantons",
-     "name": "Tessin",
-     "abbreviation": "TI"
-    },
-    {
-     "category": "cantons",
-     "name": "Waadt",
-     "abbreviation": "VD"
-    },
-    {
-     "category": "cantons",
-     "name": "Wallis",
-     "abbreviation": "VS"
-    },
-    {
-     "category": "cantons",
-     "name": "Zürich",
-     "abbreviation": "ZH"
-    },
-    {
-     "category": "parties",
-     "name": "Eidgenössisch-Demokratische Union EDU",
-     "abbreviation": "EDU"
-    },
-    {
-     "category": "parties",
-     "name": "Evangelische Volkspartei der Schweiz EVP",
-     "abbreviation": "EVP"
-    },
-    {
-     "category": "parties",
-     "name": "FDP. Die Liberalen",
-     "abbreviation": "FDP"
-    },
-    {
-     "category": "parties",
-     "name": "Grüne Schweiz (Grüne)",
-     "abbreviation": "Grüne"
-    },
-    {
-     "category": "parties",
-     "name": "Grünliberale Partei Schweiz glp",
-     "abbreviation": "Grünliberale"
-    },
-    {
-     "category": "parties",
-     "name": "Sozialdemokratische Partei der Schweiz SP",
-     "abbreviation": "SP"
-    },
-    {
-     "category": "parties",
-     "name": "Schweizerische Volkspartei SVP",
-     "abbreviation": "SVP"
-    },
-    {
-     "category": "other",
-     "name": "Child identity protection",
-     "abbreviation": "CHIP"
-    },
-    {
-     "category": "other",
-     "name": "Dachverband Freikirchen & christliche Gemeinschaften Schweiz",
-     "abbreviation": "Freikirchen"
-    },
-    {
-     "category": "other",
-     "name": "Eidgenössische Kommission für Familienfragen EKFF",
-     "abbreviation": "EKFF"
-    },
-    {
-     "category": "other",
-     "name": "Espace A",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -",
-     "abbreviation": "KKJPD"
-    },
-    {
-     "category": "other",
-     "name": "Konferenz für Kindes- und Erwachsenenschutz KOKES",
-     "abbreviation": "KOKES"
-    },
-    {
-     "category": "other",
-     "name": "Les Klamydia's, Association pour la santé sexuelle des femmes",
-     "abbreviation": "Klamydia's"
-    },
-    {
-     "category": "other",
-     "name": "Lesbenorganisation Schweiz",
-     "abbreviation": "LOS"
-    },
-    {
-     "category": "other",
-     "name": "Ombudsstelle Kinderrechte Schweiz",
-     "abbreviation": "Kinderombuds-"
-    },
-    {
-     "category": "other",
-     "name": "Office de l’Ombudsman des droits de l’enfant Suisse",
-     "abbreviation": "stelle"
-    },
-    {
-     "category": "other",
-     "name": "Ordre des Avocats Genève",
-     "abbreviation": "ODAGE"
-    },
-    {
-     "category": "other",
-     "name": "PACH Pflege- und Adoptivkinder Schweiz",
-     "abbreviation": "PACH"
-    },
-    {
-     "category": "other",
-     "name": "Partei für Rationale Politik, Allgemeine Menschenrechte und Teilhabe",
-     "abbreviation": "PARAT"
-    },
-    {
-     "category": "other",
-     "name": "Schweizer Dachverband der schwulen und bi Männer",
-     "abbreviation": "Pink Cross"
-    },
-    {
-     "category": "other",
-     "name": "Schweizer Fachorganisation für Kinder und Jugendliche",
-     "abbreviation": "Pro Juventute"
-    },
-    {
-     "category": "other",
-     "name": "LGBTQIA+-Verein der Region Biel, Seeland und Umgebung",
-     "abbreviation": "QueerBienne"
-    },
-    {
-     "category": "other",
-     "name": "LGBTQIA+ en Valais",
-     "abbreviation": "QueerVS"
-    },
-    {
-     "category": "other",
-     "name": "Dachverband Regenbogenfamilien Schweiz",
-     "abbreviation": "Regenbogenfami-"
-    },
-    {
-     "category": "other",
-     "name": "Association faîtière Familles arc-en-ciel Suisse",
-     "abbreviation": "lien"
-    },
-    {
-     "category": "other",
-     "name": "Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren",
-     "abbreviation": "SODK"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Verband für Zivilstandswesen SVZ",
-     "abbreviation": "SVZ"
-    },
-    {
-     "category": "other",
-     "name": "Universität Genf",
-     "abbreviation": "UNIGE"
-    },
-    {
-     "category": "other",
-     "name": "Association vaudoise pour la diversité sexuelle et de genre",
-     "abbreviation": "Vogay"
-    },
-    {
-     "category": "other",
-     "name": "Verband der Kantonalen Zentralbehörden Adoption VZBA",
-     "abbreviation": "VZBA"
-    },
-    {
-     "category": "other",
-     "name": "Association suissse des Magistrats de l’ordre judiciaire ASM",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Associazione svizzera dei magistrati ASM",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Associaziun svizra dals derschaders ASD",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Union patronale suisse",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Unione svizzera degli imprenditori",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "cantons": 23,
-    "parties": 7,
-    "other": 29
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/58/cons_1",
-   "start": "2024-06-26",
-   "title": "Transparenz über Nachhaltigkeitsaspekte: Änderung des Obligationenrechts (OR), des Revisionsaufsichtsgesetzes (RAG) und ",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/58/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-58-cons_1-doc_9-de-pdf-a.pdf",
-   "respondents": 153,
-   "names": [
-    {
-     "category": "cantons",
-     "name": "Aargau",
-     "abbreviation": "AG"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Innerrhoden",
-     "abbreviation": "AI"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Ausserrhoden",
-     "abbreviation": "AR"
-    },
-    {
-     "category": "cantons",
-     "name": "Bern",
-     "abbreviation": "BE"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Landschaft",
-     "abbreviation": "BL"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Stadt",
-     "abbreviation": "BS"
-    },
-    {
-     "category": "cantons",
-     "name": "Freiburg",
-     "abbreviation": "FR"
-    },
-    {
-     "category": "cantons",
-     "name": "Genf",
-     "abbreviation": "GE"
-    },
-    {
-     "category": "cantons",
-     "name": "Glarus",
-     "abbreviation": "GL"
-    },
-    {
-     "category": "cantons",
-     "name": "Graubünden",
-     "abbreviation": "GR"
-    },
-    {
-     "category": "cantons",
-     "name": "Jura",
-     "abbreviation": "JU"
-    },
-    {
-     "category": "cantons",
-     "name": "Luzern",
-     "abbreviation": "LU"
-    },
-    {
-     "category": "cantons",
-     "name": "Neuenburg",
-     "abbreviation": "NE"
-    },
-    {
-     "category": "cantons",
-     "name": "Nidwalden",
-     "abbreviation": "NW"
-    },
-    {
-     "category": "cantons",
-     "name": "Obwalden",
-     "abbreviation": "OW"
-    },
-    {
-     "category": "cantons",
-     "name": "St. Gallen",
-     "abbreviation": "SG"
-    },
-    {
-     "category": "cantons",
-     "name": "Schaffhausen",
-     "abbreviation": "SH"
-    },
-    {
-     "category": "cantons",
-     "name": "Solothurn",
-     "abbreviation": "SO"
-    },
-    {
-     "category": "cantons",
-     "name": "Schwyz",
-     "abbreviation": "SZ"
-    },
-    {
-     "category": "cantons",
-     "name": "Thurgau",
-     "abbreviation": "TG"
-    },
-    {
-     "category": "cantons",
-     "name": "Tessin",
-     "abbreviation": "TI"
-    },
-    {
-     "category": "cantons",
-     "name": "Waadt",
-     "abbreviation": "VD"
-    },
-    {
-     "category": "cantons",
-     "name": "Wallis",
-     "abbreviation": "VS"
-    },
-    {
-     "category": "cantons",
-     "name": "Zürich",
-     "abbreviation": "ZH"
-    },
-    {
-     "category": "parties",
-     "name": "Evangelische Volkspartei der Schweiz EVP",
-     "abbreviation": "EVP"
-    },
-    {
-     "category": "parties",
-     "name": "FDP. Die Liberalen",
-     "abbreviation": "FDP"
-    },
-    {
-     "category": "parties",
-     "name": "Grüne Partei der Schweiz GPS",
-     "abbreviation": "GPS"
-    },
-    {
-     "category": "parties",
-     "name": "Grünliberale Partei Schweiz glp",
-     "abbreviation": "glp"
-    },
-    {
-     "category": "parties",
-     "name": "Sozialdemokratische Partei der Schweiz SP",
-     "abbreviation": "SP"
-    },
-    {
-     "category": "parties",
-     "name": "Schweizerische Volkspartei SVP",
-     "abbreviation": "SVP"
-    },
-    {
-     "category": "other",
-     "name": "Aargauische Industrie- und Handelskammer",
-     "abbreviation": "AIHK"
-    },
-    {
-     "category": "other",
-     "name": "AktionärInnen für nachhaltiges Wirtschaften",
-     "abbreviation": "Actares"
-    },
-    {
-     "category": "other",
-     "name": "Dachverband der schweizerischen Luft- und Raumfahrt",
-     "abbreviation": "AEROSUISSE"
-    },
-    {
-     "category": "other",
-     "name": "Association of Foreign Banks in Switzerland",
-     "abbreviation": "AFBS"
-    },
-    {
-     "category": "other",
-     "name": "Alliance Sud",
-     "abbreviation": "Alliance Sud"
-    },
-    {
-     "category": "other",
-     "name": "Amnesty International",
-     "abbreviation": "Amnesty"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Versicherungsverband",
-     "abbreviation": "ASA / SVV"
-    },
-    {
-     "category": "other",
-     "name": "Verein ASUCO (Association for Sustainable Companies, Verein",
-     "abbreviation": "ASUCO"
-    },
-    {
-     "category": "other",
-     "name": "Asset Management Association Switzerland",
-     "abbreviation": "AMAS"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Verband der Telekommunikation",
-     "abbreviation": "asut"
-    },
-    {
-     "category": "other",
-     "name": "Association de Banques Privées Suisses",
-     "abbreviation": "ABPS"
-    },
-    {
-     "category": "other",
-     "name": "B Lab Schweiz, Stiftung für Gemeinnützigkeit",
-     "abbreviation": "B Lab Schweiz"
-    },
-    {
-     "category": "other",
-     "name": "Dachverband der Schweizer Bauwirtschaft",
-     "abbreviation": "Bauenschweiz"
-    },
-    {
-     "category": "other",
-     "name": "BirdLife Schweiz",
-     "abbreviation": "BirdLife Schweiz"
-    },
-    {
-     "category": "other",
-     "name": "BISCOSUISSE",
-     "abbreviation": "BISCOSUISSE"
-    },
-    {
-     "category": "other",
-     "name": "Verein Brücke - Le pont",
-     "abbreviation": "Brücke Le Pont"
-    },
-    {
-     "category": "other",
-     "name": "Caritas Schweiz Suisse Sivzzera Svizra",
-     "abbreviation": "Caritas"
-    },
-    {
-     "category": "other",
-     "name": "Fondation Caux Initiatives et Changement",
-     "abbreviation": "Caux"
-    },
-    {
-     "category": "other",
-     "name": "Chambre de commerce et d'industrie du canton de Fribourg (CCIF)",
-     "abbreviation": "CCIF / HIKF"
-    },
-    {
-     "category": "other",
-     "name": "Chambre de commerce, d’industrie et des services de Genève",
-     "abbreviation": "CCIG"
-    },
-    {
-     "category": "other",
-     "name": "Verband Schweizerischer Schokoladefabrikanten",
-     "abbreviation": "CHOCOSUISSE"
-    },
-    {
-     "category": "other",
-     "name": "Centre Patronal, Paudex",
-     "abbreviation": "CP"
-    },
-    {
-     "category": "other",
-     "name": "Demokratische Juristinnen und Juristen Schweiz DJS",
-     "abbreviation": "DJS"
-    },
-    {
-     "category": "other",
-     "name": "Verband der Schweizer Unternehmen",
-     "abbreviation": "economiesuisse"
-    },
-    {
-     "category": "other",
-     "name": "Ethos Stiftung",
-     "abbreviation": "Ethos"
-    },
-    {
-     "category": "other",
-     "name": "Femmes protestantes",
-     "abbreviation": "femmesprotestantes"
-    },
-    {
-     "category": "other",
-     "name": "Fédération des Entreprises Romandes",
-     "abbreviation": "FER"
-    },
-    {
-     "category": "other",
-     "name": "Fédération romande des consommateurs",
-     "abbreviation": "FRC"
-    },
-    {
-     "category": "other",
-     "name": "Frieda - die feministische Friedensorganisation",
-     "abbreviation": "FRIEDA"
-    },
-    {
-     "category": "other",
-     "name": "GastroSuisse für Hotellerie und Restauration",
-     "abbreviation": "GastroSuisse"
-    },
-    {
-     "category": "other",
-     "name": "Groupement des Entreprises Multinationales",
-     "abbreviation": "GEM"
-    },
-    {
-     "category": "other",
-     "name": "Greenpeace Schweiz",
-     "abbreviation": "GREENPEACE"
-    },
-    {
-     "category": "other",
-     "name": "Handel Schweiz",
-     "abbreviation": "HANDELSchweiz"
-    },
-    {
-     "category": "other",
-     "name": "Hilfswerk der Evangelischen Kirchen Schweiz HEKS",
-     "abbreviation": "HEKS"
-    },
-    {
-     "category": "other",
-     "name": "Handelskammer beider Basel",
-     "abbreviation": "HKBB"
-    },
-    {
-     "category": "other",
-     "name": "Schweizer Hotelier-Verein (SHV)",
-     "abbreviation": "HotellerieSuisse"
-    },
-    {
-     "category": "other",
-     "name": "IGGN International Corporate Governance Network, London UK",
-     "abbreviation": "ICGN"
-    },
-    {
-     "category": "other",
-     "name": "Geschäftsstelle IG Detailhandel Schweiz",
-     "abbreviation": "IG Detailhandel"
-    },
-    {
-     "category": "other",
-     "name": "Schweiz",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Koalition für Konzernverantwortung",
-     "abbreviation": "KFK"
-    },
-    {
-     "category": "other",
-     "name": "Klima-Allianz Schweiz c",
-     "abbreviation": "Klima-Allianz"
-    },
-    {
-     "category": "other",
-     "name": "KUNSTSTOFF.swiss",
-     "abbreviation": "KUNSTSTOFF.swiss"
-    },
-    {
-     "category": "other",
-     "name": "Verein Netzwerk der kantonalen Nachhaltigkeitsfachstellen Nachhal-",
-     "abbreviation": "NKNF / RCDD"
-    },
-    {
-     "category": "other",
-     "name": "PCAF Partnership for Carbon Accounting Financials",
-     "abbreviation": "PCAF"
-    },
-    {
-     "category": "other",
-     "name": "Forum PME",
-     "abbreviation": "PME"
-    },
-    {
-     "category": "other",
-     "name": "Principles for Responsible Investment (PRI)",
-     "abbreviation": "PRI"
-    },
-    {
-     "category": "other",
-     "name": "Public Eye",
-     "abbreviation": "Public Eye"
-    },
-    {
-     "category": "other",
-     "name": "PUSCH Praktischer Umweltschutz",
-     "abbreviation": "PUSCH"
-    },
-    {
-     "category": "other",
-     "name": "Réseau des Expert.e.s Engagé.e.s",
-     "abbreviation": "Réseau des Ex-"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizerischer Baumeisterverband (SBV)",
-     "abbreviation": "SBV"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizerische Normen-Vereinigung (SNV)",
-     "abbreviation": "SNV"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizer Fleisch-Fachverband (SFF)",
-     "abbreviation": "SFF"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweiz. Gewerkschaftsbund (SGB)",
-     "abbreviation": "SGB"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizerischer Gewerbeverband SGV",
-     "abbreviation": "SGV"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizerischer Katholischer Frauenbund SKF",
-     "abbreviation": "SKF"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizerischer Stahl- und Haustechnikhandelsverband SSHV",
-     "abbreviation": "SSHV"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizerische Vereinigung für Qualitäts- und Management-",
-     "abbreviation": "SQS"
-    },
-    {
-     "category": "municipal",
-     "name": "StopArmut",
-     "abbreviation": "StopArmut"
-    },
-    {
-     "category": "municipal",
-     "name": "SUISSENÉGOCE",
-     "abbreviation": "SUISSENÉGOCE"
-    },
-    {
-     "category": "municipal",
-     "name": "SVGW Fachverband für Wasser, Gas und Wärme",
-     "abbreviation": "SVGW"
-    },
-    {
-     "category": "municipal",
-     "name": "SwissAccounting",
-     "abbreviation": "SwissAccounting"
-    },
-    {
-     "category": "municipal",
-     "name": "Schweizerische Bankiervereinigung (SBVg)",
-     "abbreviation": "Swiss Banking"
-    },
-    {
-     "category": "municipal",
-     "name": "Verband des Schweizerischen Früchte-, Gemüse- und Kartoffelhan-",
-     "abbreviation": "SWISSCOFEL"
-    },
-    {
-     "category": "municipal",
-     "name": "Stiftung für Fachempfehlung zur Rechnungslegung",
-     "abbreviation": "SWISS GAAP FER"
-    },
-    {
-     "category": "municipal",
-     "name": "SwissHoldings",
-     "abbreviation": "SwissHoldings"
-    },
-    {
-     "category": "municipal",
-     "name": "Swiss Medtech",
-     "abbreviation": "Swiss Medtech"
-    },
-    {
-     "category": "municipal",
-     "name": "Swissmem",
-     "abbreviation": "Swissmem"
-    },
-    {
-     "category": "municipal",
-     "name": "Swiss Retail Federation",
-     "abbreviation": "Swiss Retail"
-    },
-    {
-     "category": "municipal",
-     "name": "Swiss Sustainable Finance",
-     "abbreviation": "Swiss Sustainable"
-    },
-    {
-     "category": "municipal",
-     "name": "Finance",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Textilverband Schweiz",
-     "abbreviation": "SWISS TEXTILES"
-    },
-    {
-     "category": "municipal",
-     "name": "Swiss Venture Club",
-     "abbreviation": "SVC"
-    },
-    {
-     "category": "municipal",
-     "name": "Snya – le syndicat",
-     "abbreviation": "Syna"
-    },
-    {
-     "category": "municipal",
-     "name": "Travail.Suisse",
-     "abbreviation": "TS"
-    },
-    {
-     "category": "municipal",
-     "name": "UN Global Compact Network Switzerland & Liechtenstein",
-     "abbreviation": "UN Global Compact"
-    },
-    {
-     "category": "municipal",
-     "name": "Network",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Komitee für UNICEF Schweiz und Liechtenstein",
-     "abbreviation": "UNICEF"
-    },
-    {
-     "category": "municipal",
-     "name": "UNIVERSITY PENSION PLAN ONTARIO, Toronto",
-     "abbreviation": "UPP"
-    },
-    {
-     "category": "municipal",
-     "name": "VCS Verkehrs-Club der Schweiz",
-     "abbreviation": "VCS ATE ATA"
-    },
-    {
-     "category": "municipal",
-     "name": "Kantonalbanken",
-     "abbreviation": "Verband Schweizer"
-    },
-    {
-     "category": "municipal",
-     "name": "Banques Cantonales",
-     "abbreviation": "Kantonalbanken"
-    },
-    {
-     "category": "municipal",
-     "name": "Verband der Schweizerischen Lack- und Farbenindustrie (VSLF)",
-     "abbreviation": "VSLF / USVP"
-    },
-    {
-     "category": "municipal",
-     "name": "Verband Schweizer Regionalbanken (VSRB)",
-     "abbreviation": "VSRB / ABRS"
-    },
-    {
-     "category": "municipal",
-     "name": "Verband der Schweizerischen Schmierstoffindustrie (VSS)",
-     "abbreviation": "VSS"
-    },
-    {
-     "category": "municipal",
-     "name": "WWF Schweiz",
-     "abbreviation": "WWF"
-    },
-    {
-     "category": "municipal",
-     "name": "Verein XBRL Schweiz",
-     "abbreviation": "XBRL SCHWEIZ"
-    },
-    {
-     "category": "municipal",
-     "name": "Zürcher Handelskammer",
-     "abbreviation": "ZHK"
-    },
-    {
-     "category": "other",
-     "name": "Advestra AG",
-     "abbreviation": "Advestra"
-    },
-    {
-     "category": "other",
-     "name": "Akademien der Wissenschaften Schweiz a+",
-     "abbreviation": "Akademien der Wis-"
-    },
-    {
-     "category": "other",
-     "name": "Schweiz a+",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Bär & Karrer AG Rechtsanwälte",
-     "abbreviation": "Bär & Karrer"
-    },
-    {
-     "category": "other",
-     "name": "BKW Energie AG",
-     "abbreviation": "BKW"
-    },
-    {
-     "category": "other",
-     "name": "Boston Trust Walden Company",
-     "abbreviation": "Boston Trust Wal-"
-    },
-    {
-     "category": "other",
-     "name": "Capital Group (CG), Los Angeles USA",
-     "abbreviation": "CG"
-    },
-    {
-     "category": "other",
-     "name": "Coop Genossenschaft",
-     "abbreviation": "Coop"
-    },
-    {
-     "category": "other",
-     "name": "Energie Wasser Bern",
-     "abbreviation": "Ewb"
-    },
-    {
-     "category": "other",
-     "name": "ESU-SERVICES GmbH",
-     "abbreviation": "ESU-Services"
-    },
-    {
-     "category": "other",
-     "name": "EXPERTsuisse AG",
-     "abbreviation": "EXPERTsuisse"
-    },
-    {
-     "category": "other",
-     "name": "Aéroport International de Genève",
-     "abbreviation": "GENÈVE AÉRO-"
-    },
-    {
-     "category": "other",
-     "name": "PORT",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Homburger AG, Zürich",
-     "abbreviation": "Homburger"
-    },
-    {
-     "category": "other",
-     "name": "Intently Sàrl, Genève",
-     "abbreviation": "intently."
-    },
-    {
-     "category": "other",
-     "name": "Kellerhals Carrard Bern KlG",
-     "abbreviation": "Kellerhals Carrard"
-    },
-    {
-     "category": "other",
-     "name": "Lidl Schweiz DL AG",
-     "abbreviation": "Lidl Schweiz"
-    },
-    {
-     "category": "other",
-     "name": "LUKS Gruppe, Luzerner Kantonsspital AG",
-     "abbreviation": "LUKS Gruppe"
-    },
-    {
-     "category": "other",
-     "name": "Migros-Genossenschafts-Bund",
-     "abbreviation": "MIGROS"
-    },
-    {
-     "category": "other",
-     "name": "PFANDBRIEFBANK SCHWEIZERISCHER HYPOTHEKARINSTI-",
-     "abbreviation": "PFANDBRIEFBANK"
-    },
-    {
-     "category": "other",
-     "name": "Pfandbriefzentrale der schweizerischen Kantonalbanken AG (PBZ)",
-     "abbreviation": "PBZ"
-    },
-    {
-     "category": "other",
-     "name": "Philip Morris Switzerland Sàrl, Lausanne",
-     "abbreviation": "Philip Morris"
-    },
-    {
-     "category": "other",
-     "name": "ProCert AG",
-     "abbreviation": "ProCert"
-    },
-    {
-     "category": "other",
-     "name": "SIX Group AG",
-     "abbreviation": "SIX"
-    },
-    {
-     "category": "other",
-     "name": "Sustainserv GmbH, Zürich",
-     "abbreviation": "sustainserv"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerische Unfallversicherung Suva",
-     "abbreviation": "Suva"
-    },
-    {
-     "category": "other",
-     "name": "SWIPRA Services AG",
-     "abbreviation": "SWIPRA"
-    },
-    {
-     "category": "other",
-     "name": "Universität Zürich, Rechtswissenschaftliches Institut",
-     "abbreviation": "UZH"
-    },
-    {
-     "category": "other",
-     "name": "Université de Genève, Faculté de droit",
-     "abbreviation": "Université Genève"
-    },
-    {
-     "category": "other",
-     "name": "Université de Lausanne, Centre de droit privé",
-     "abbreviation": "UNIL"
-    },
-    {
-     "category": "other",
-     "name": "Wellington Management Company LLP, Boston USA",
-     "abbreviation": "Wellington Manage-"
-    },
-    {
-     "category": "other",
-     "name": "Zürcher Kantonalbank, Zürich",
-     "abbreviation": "ZHKB"
-    },
-    {
-     "category": "other",
-     "name": "Privatpersonen",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Union patronale suisse",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Unione svizzera degli imprenditori",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Associazione dei Comuni Svizzeri",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "cantons": 24,
-    "parties": 6,
-    "other": 84,
-    "municipal": 39
-   },
-   "private_persons_withheld": 3
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/59/cons_1",
-   "start": "2024-06-26",
-   "title": "Änderung des Elektrizitätsgesetzes (Beschleunigung beim Aus- und Umbau der Stromnetze)",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/59/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-59-cons_1-doc_8-de-pdf-a.pdf",
-   "respondents": 3,
-   "names": [
-    {
-     "category": "other",
-     "name": "Energien und Energieeffizienz",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "BFE-D-7EDA3401",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Während einzelne Massnahmen wie der Freileitungsgrundsatz von der Mehrheit der",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "other": 3
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/61/cons_1",
-   "start": "2024-06-26",
-   "title": "Verpflichtungskredit für die Abgeltung von Leistungen des regionalen Personenverkehrs (RPV) für die Jahre 2026–2028",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/61/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-61-cons_1-doc_7-de-pdf-a.pdf",
-   "respondents": 3,
-   "names": [
-    {
-     "category": null,
-     "name": "Adressaten",
-     "abbreviation": "Gruppen"
-    },
-    {
-     "category": "other",
-     "name": "Wirtschaft",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "BAV-D-3BDB3401",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "unclassified": 1,
-    "other": 1,
-    "municipal": 1
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/21/cons_1",
-   "start": "2024-06-14",
-   "title": "Änderung des Berufsbildungsgesetzes (BBG) sowie der Berufsbildungsverordnung (BBV). Massnahmenpaket zur Stärkung der höh",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/21/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-21-cons_1-doc_9-de-pdf-a.pdf",
-   "respondents": 3,
-   "names": [
-    {
-     "category": null,
-     "name": "Bezeichnungsrecht",
-     "abbreviation": "4.1.2"
-    },
-    {
-     "category": null,
-     "name": "Titelzusätze «Professional Bachelor» und «Professional Master» (Art. 44a BBG) ...7",
-     "abbreviation": "4.1.3"
-    },
-    {
-     "category": null,
-     "name": "Englisch als zusätzliche mögliche Prüfungssprache bei eidgenössischen",
-     "abbreviation": "4.1.4"
-    }
-   ],
-   "by_category": {
-    "unclassified": 3
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/50/cons_1",
-   "start": "2024-06-07",
-   "title": "Teilrevision der Signalisationsverordnung zur Übernahme der wichtigsten Inhalte bestimmter technischer Normen in das Sig",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/50/cons_1/doc_21/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-50-cons_1-doc_21-de-pdf-a.pdf",
-   "respondents": 1,
-   "names": [
-    {
-     "category": null,
-     "name": "Übernahme der Symbole der touristischen Signalisation und des Langsamverkehrs",
-     "abbreviation": "3.1.3"
-    }
-   ],
-   "by_category": {
-    "unclassified": 1
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/22/cons_1",
-   "start": "2024-06-07",
-   "title": "Bundesgesetz über den internationalen automatischen Informationsaustausch betreffend Lohndaten (AIALG)",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/22/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-22-cons_1-doc_7-de-pdf-a.pdf",
-   "respondents": 11,
-   "names": [
-    {
-     "category": "municipal",
-     "name": "Informationsaustausch betreffend Lohndaten vor. Diese beiden Abkommen enthalten die",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Umsetzung des automatischen Informationsaustauschs betreffend Lohndaten in der Schweiz",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Bereich erfüllen kann. Der Entwurf des Bundesgesetzes über den automatischen",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Informationsaustausch betreffend Lohndaten regelt demnach die Umsetzung dieses",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Informationsaustauschs in der Schweiz, wenn ein völkerrechtlicher Vertrag einen solchen",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Austausch im Steuerbereich vorsieht. Er regelt insbesondere die Übermittlung der",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Informationen zwischen den kantonalen Steuerbehörden und der Eidgenössischen",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Vorgehensweise bei deren Auswertung",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Finanzdirektoren (FDK)",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "EXPERTsuisse, Genève Aéroport, Scuola universitaria professionale della Svizzera italiana",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Stellungnahmen",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "municipal": 11
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/28/cons_1",
-   "start": "2024-05-22",
-   "title": "Umsetzung und Finanzierung der Initiative für eine 13. AHV-Rente; Änderung des Bundesgesetzes über die Alters- und Hinte",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/28/cons_1/doc_10/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-28-cons_1-doc_10-de-pdf-a.pdf",
-   "respondents": 107,
-   "names": [
-    {
-     "category": "cantons",
-     "name": "Cantoni",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "Partiti politici e sezioni di partito",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "FDP.Die Liberalen",
-     "abbreviation": "FDP"
-    },
-    {
-     "category": "parties",
-     "name": "PLR.Les Libéraux-Radicaux",
-     "abbreviation": "PLR"
-    },
-    {
-     "category": "parties",
-     "name": "PLR.I Liberali Radicali",
-     "abbreviation": "PLR"
-    },
-    {
-     "category": "parties",
-     "name": "Sozialdemokratische Partei der Schweiz",
-     "abbreviation": "SP"
-    },
-    {
-     "category": "parties",
-     "name": "Parti socialiste suisse",
-     "abbreviation": "PS"
-    },
-    {
-     "category": "parties",
-     "name": "Partito socialista svizzero",
-     "abbreviation": "PSS"
-    },
-    {
-     "category": "parties",
-     "name": "Sozialdemokratische Partei der Schweiz 60+",
-     "abbreviation": "SP60+"
-    },
-    {
-     "category": "parties",
-     "name": "Parti socialiste suisse 60+",
-     "abbreviation": "PS60+"
-    },
-    {
-     "category": "parties",
-     "name": "Partito socialista svizzero 60+",
-     "abbreviation": "PS60+"
-    },
-    {
-     "category": "parties",
-     "name": "Schweizerische Volkspartei",
-     "abbreviation": "SVP"
-    },
-    {
-     "category": "parties",
-     "name": "Union démocratique du centre",
-     "abbreviation": "UDC"
-    },
-    {
-     "category": "parties",
-     "name": "Unione democratica di centro",
-     "abbreviation": "UDC"
-    },
-    {
-     "category": "parties",
-     "name": "Grüne Schweiz",
-     "abbreviation": "GRÜNE"
-    },
-    {
-     "category": "parties",
-     "name": "Les VERTS-E-S Suisses",
-     "abbreviation": "VERTS"
-    },
-    {
-     "category": "parties",
-     "name": "VERDI svizzeri",
-     "abbreviation": "I VERDI"
-    },
-    {
-     "category": "parties",
-     "name": "Evangelische Volkspartei der Schweiz",
-     "abbreviation": "EVP"
-    },
-    {
-     "category": "parties",
-     "name": "Parti évangélique suisse",
-     "abbreviation": "PEV"
-    },
-    {
-     "category": "parties",
-     "name": "Partito evangelisco svizzero",
-     "abbreviation": "PEV"
-    },
-    {
-     "category": "parties",
-     "name": "Grünliberale Partei Schweiz",
-     "abbreviation": "GLP"
-    },
-    {
-     "category": "parties",
-     "name": "Parti vert’libéral Suisse",
-     "abbreviation": "PVL"
-    },
-    {
-     "category": "parties",
-     "name": "Partito verde liberale svizzero",
-     "abbreviation": "pvl"
-    },
-    {
-     "category": "municipal",
-     "name": "Union des villes suisses",
-     "abbreviation": "UVS"
-    },
-    {
-     "category": "municipal",
-     "name": "Unione delle città svizzere",
-     "abbreviation": "UCS"
-    },
-    {
-     "category": "economy",
-     "name": "Associations faîtières nationales de l’économie",
-     "abbreviation": null
-    },
-    {
-     "category": "economy",
-     "name": "Associazioni mantello nazionali dell’economia",
-     "abbreviation": null
-    },
-    {
-     "category": "economy",
-     "name": "Schweizerischer Gewerbeverband",
-     "abbreviation": "sgv"
-    },
-    {
-     "category": "economy",
-     "name": "Union suisse des arts et métiers",
-     "abbreviation": "usam"
-    },
-    {
-     "category": "economy",
-     "name": "Unione svizzera delle arti e mestieri",
-     "abbreviation": "usam"
-    },
-    {
-     "category": "economy",
-     "name": "Schweizerischer Arbeitgeberverband",
-     "abbreviation": "SAV"
-    },
-    {
-     "category": "economy",
-     "name": "Union patronale suisse",
-     "abbreviation": "UPS"
-    },
-    {
-     "category": "economy",
-     "name": "Unione svizzera degli imprenditori",
-     "abbreviation": "USI"
-    },
-    {
-     "category": "economy",
-     "name": "Schweiz. Bauernverband",
-     "abbreviation": "SBV"
-    },
-    {
-     "category": "economy",
-     "name": "Union suisse des paysans",
-     "abbreviation": "USP"
-    },
-    {
-     "category": "economy",
-     "name": "Unione svizzera dei contadini",
-     "abbreviation": "USC"
-    },
-    {
-     "category": "economy",
-     "name": "Schweiz. Gewerkschaftsbund",
-     "abbreviation": "SGB"
-    },
-    {
-     "category": "economy",
-     "name": "Union syndicale suisse",
-     "abbreviation": "USS"
-    },
-    {
-     "category": "economy",
-     "name": "Unione sindacale svizzera",
-     "abbreviation": "USS"
-    },
-    {
-     "category": "economy",
-     "name": "Kaufmännischer Verband Schweiz",
-     "abbreviation": "KFMV"
-    },
-    {
-     "category": "economy",
-     "name": "Société suisse des employés de commerce",
-     "abbreviation": "SEC"
-    },
-    {
-     "category": "economy",
-     "name": "Società svizzera degli impiegati del commercio",
-     "abbreviation": "SIC"
-    },
-    {
-     "category": "other",
-     "name": "Autres organisations et organes d’exécution",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Altre organizzazioni et organi esecutivi",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Konferenz der kantonalen Ausgleichskassen",
-     "abbreviation": "KKAK/VVAK"
-    },
-    {
-     "category": "other",
-     "name": "Vereinigung der Verbandsausgleichskassen",
-     "abbreviation": "CCCC/ACCP"
-    },
-    {
-     "category": "other",
-     "name": "Conférence des caisses cantonales de compensation",
-     "abbreviation": "CCCC/ACCP"
-    },
-    {
-     "category": "other",
-     "name": "IV-Stellen-Konferenz",
-     "abbreviation": "IVSK"
-    },
-    {
-     "category": "other",
-     "name": "Conférence des offices AI",
-     "abbreviation": "COAI"
-    },
-    {
-     "category": "other",
-     "name": "Conferenza degli uffici AI",
-     "abbreviation": "CUAI"
-    },
-    {
-     "category": "other",
-     "name": "Schweiz Vereinigung zu Verteidigung und Lebensgestaltung der Rentner",
-     "abbreviation": "AVIVO"
-    },
-    {
-     "category": "other",
-     "name": "Pro Senectute Pro Senectute Schweiz",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Seniorenrat",
-     "abbreviation": "SSR"
-    },
-    {
-     "category": "other",
-     "name": "Conseil suisse des aînés",
-     "abbreviation": "CSA"
-    },
-    {
-     "category": "other",
-     "name": "Consiglio svizzero degli anziani",
-     "abbreviation": "CSA"
-    },
-    {
-     "category": "other",
-     "name": "Fédération des Associations des retraités et de l’entraide en Suisse",
-     "abbreviation": "FARES"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Verband für Seniorenfragen",
-     "abbreviation": "SVS"
-    },
-    {
-     "category": "other",
-     "name": "Association Suisses des Aînés",
-     "abbreviation": "ASA/SVS"
-    },
-    {
-     "category": "other",
-     "name": "Associazione Svizzera degli Anziani",
-     "abbreviation": "ASA/SVS"
-    },
-    {
-     "category": "other",
-     "name": "AGILE.CH die Organisation von Menschen mit Behinderung",
-     "abbreviation": "Agile"
-    },
-    {
-     "category": "other",
-     "name": "Procap Schweiz",
-     "abbreviation": "Procap"
-    },
-    {
-     "category": "other",
-     "name": "Eidg. Kommission für Frauenfragen",
-     "abbreviation": "EKF"
-    },
-    {
-     "category": "other",
-     "name": "Commission fédérale pour les questions féminines",
-     "abbreviation": "CFQF"
-    },
-    {
-     "category": "other",
-     "name": "Commissione federale per le questioni femminili",
-     "abbreviation": "CFQF"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Bäuerinnen- und Landfrauenverband",
-     "abbreviation": "SBLV"
-    },
-    {
-     "category": "other",
-     "name": "Union Suisse des Paysannes et des Femmes rurales",
-     "abbreviation": "USPF"
-    },
-    {
-     "category": "other",
-     "name": "Unione Svizzera delle donne contadine e rurali",
-     "abbreviation": "USDCR"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Pensionskassenverband",
-     "abbreviation": "ASIP"
-    },
-    {
-     "category": "other",
-     "name": "Fédération des Entreprises Romandes",
-     "abbreviation": "FER"
-    },
-    {
-     "category": "other",
-     "name": "Autres avis",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Altri partecipanti",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Arbeitgeberverband Rheintal",
-     "abbreviation": "AGV"
-    },
-    {
-     "category": "other",
-     "name": "Arbeitgebervereinigung Region Toggenburg",
-     "abbreviation": "ART"
-    },
-    {
-     "category": "other",
-     "name": "Arbeitgeber Zürich",
-     "abbreviation": "VZH"
-    },
-    {
-     "category": "other",
-     "name": "Centre patronal",
-     "abbreviation": "CP"
-    },
-    {
-     "category": "other",
-     "name": "Fédération Suisse des Entreprises",
-     "abbreviation": "FSE"
-    },
-    {
-     "category": "other",
-     "name": "Arbeitgebervereinigung Ebnat AG",
-     "abbreviation": "Ebnat"
-    },
-    {
-     "category": "other",
-     "name": "Fragile Suisse",
-     "abbreviation": "Fragile"
-    },
-    {
-     "category": "other",
-     "name": "Handelskammer beider Basel",
-     "abbreviation": "Handelskammer"
-    },
-    {
-     "category": "other",
-     "name": "Industrie- und Handelskammer St.Gallen-Appenzell",
-     "abbreviation": "IHK"
-    },
-    {
-     "category": "other",
-     "name": "Insieme Suisse",
-     "abbreviation": "insieme"
-    },
-    {
-     "category": "other",
-     "name": "Les Chambres latines de commerce et d’industrie",
-     "abbreviation": "CLCI"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Baumeisterverband",
-     "abbreviation": "SBV"
-    },
-    {
-     "category": "other",
-     "name": "Société suisse des Entrepreneurs",
-     "abbreviation": "SSE"
-    },
-    {
-     "category": "other",
-     "name": "Società Svizzera degli Impresari-Costruttori",
-     "abbreviation": "SSIC"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Blinden- und Sehbehindertenverband",
-     "abbreviation": "SBV"
-    },
-    {
-     "category": "other",
-     "name": "Fédération suisse des aveugles et malvoyants",
-     "abbreviation": "FSA"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Drogistenverband",
-     "abbreviation": "SDV"
-    },
-    {
-     "category": "other",
-     "name": "Association suisse des droguistes",
-     "abbreviation": "ASD"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Gehörlosenbund",
-     "abbreviation": "SGB"
-    },
-    {
-     "category": "other",
-     "name": "Fédération Suisse des Sourds",
-     "abbreviation": "FSS"
-    },
-    {
-     "category": "other",
-     "name": "Federazione Svizzera dei Sordi",
-     "abbreviation": "FSS"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerische Multiple Sklerose Gesellschaft",
-     "abbreviation": "MS"
-    },
-    {
-     "category": "other",
-     "name": "Schweizer Paraplegiker-Vereinigung",
-     "abbreviation": "SPV"
-    },
-    {
-     "category": "other",
-     "name": "Association suisse des paraplégiques",
-     "abbreviation": "ASP"
-    },
-    {
-     "category": "other",
-     "name": "Associazione svizzera dei paraplegici",
-     "abbreviation": "ASP"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Versicherungsverband",
-     "abbreviation": "SVV"
-    },
-    {
-     "category": "other",
-     "name": "Association Suisse d'Assurances",
-     "abbreviation": "ASA/SVV"
-    },
-    {
-     "category": "other",
-     "name": "Associazione Svizzera d'Assicurazioni",
-     "abbreviation": "ASA"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Zentralverein für das Blindenwesen",
-     "abbreviation": "SZBLIND"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerisch-Liechtensteinischer Gebäudetechnikverband",
-     "abbreviation": "suissetec"
-    },
-    {
-     "category": "other",
-     "name": "SwissHoldings",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Swissmem",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Swiss Retail Federation",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Swiss Textiles",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Wirtschaft Region Wil",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Zürcher Handelskammer",
-     "abbreviation": "ZHK"
-    }
-   ],
-   "by_category": {
-    "cantons": 1,
-    "parties": 22,
-    "municipal": 2,
-    "economy": 17,
-    "other": 65
-   },
-   "private_persons_withheld": 3
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/35/cons_1",
-   "start": "2024-05-22",
-   "title": "Erlass der Cybersicherheitsverordnung (CSV)",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/35/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-35-cons_1-doc_7-de-pdf-a.pdf",
-   "respondents": 2,
-   "names": [
-    {
-     "category": null,
-     "name": "Kantonsregierungen",
-     "abbreviation": "23"
-    },
-    {
-     "category": "other",
-     "name": "Betroffene Unternehmen",
-     "abbreviation": "12"
-    }
-   ],
-   "by_category": {
-    "unclassified": 1,
-    "other": 1
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2023/105/cons_1",
-   "start": "2024-05-15",
-   "title": "Änderung der Verordnung über die Alters- und Hinterlassenenversicherung (Erhebung von AHV-Beiträgen – geringfügiges Eink",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2023/105/cons_1/doc_8/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2023-105-cons_1-doc_8-de-pdf-a.pdf",
-   "respondents": 59,
-   "names": [
-    {
-     "category": "cantons",
-     "name": "Cantoni",
-     "abbreviation": null
-    },
-    {
-     "category": "cantons",
-     "name": "Aargau",
-     "abbreviation": "AG"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Innerrhoden",
-     "abbreviation": "AI"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Ausserrhoden",
-     "abbreviation": "AR"
-    },
-    {
-     "category": "cantons",
-     "name": "Bern",
-     "abbreviation": "BE"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel Landschaft",
-     "abbreviation": "BL"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel Stadt",
-     "abbreviation": "BS"
-    },
-    {
-     "category": "cantons",
-     "name": "Fribourg",
-     "abbreviation": "FR"
-    },
-    {
-     "category": "cantons",
-     "name": "Genève",
-     "abbreviation": "GE"
-    },
-    {
-     "category": "cantons",
-     "name": "Glarus",
-     "abbreviation": "GL"
-    },
-    {
-     "category": "cantons",
-     "name": "Graubünden",
-     "abbreviation": "GR"
-    },
-    {
-     "category": "cantons",
-     "name": "Jura",
-     "abbreviation": "JU"
-    },
-    {
-     "category": "cantons",
-     "name": "Luzern",
-     "abbreviation": "LU"
-    },
-    {
-     "category": "cantons",
-     "name": "Neuchâtel",
-     "abbreviation": "NE"
-    },
-    {
-     "category": "cantons",
-     "name": "Nidwalden",
-     "abbreviation": "NW"
-    },
-    {
-     "category": "cantons",
-     "name": "Obwalden",
-     "abbreviation": "OW"
-    },
-    {
-     "category": "cantons",
-     "name": "St. Gallen",
-     "abbreviation": "SG"
-    },
-    {
-     "category": "cantons",
-     "name": "Schaffhausen",
-     "abbreviation": "SH"
-    },
-    {
-     "category": "cantons",
-     "name": "Solothurn",
-     "abbreviation": "SO"
-    },
-    {
-     "category": "cantons",
-     "name": "Schwyz",
-     "abbreviation": "SZ"
-    },
-    {
-     "category": "cantons",
-     "name": "Thurgau",
-     "abbreviation": "TG"
-    },
-    {
-     "category": "cantons",
-     "name": "Ticino",
-     "abbreviation": "TI"
-    },
-    {
-     "category": "cantons",
-     "name": "Vaud",
-     "abbreviation": "VD"
-    },
-    {
-     "category": "cantons",
-     "name": "Valais",
-     "abbreviation": "VS"
-    },
-    {
-     "category": "cantons",
-     "name": "Zürich",
-     "abbreviation": "ZH"
-    },
-    {
-     "category": "parties",
-     "name": "Partiti",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "Schweizerische Volkspartei",
-     "abbreviation": "SVP"
-    },
-    {
-     "category": "parties",
-     "name": "Union Démocratique du Centre",
-     "abbreviation": "UDC"
-    },
-    {
-     "category": "parties",
-     "name": "Unione Democratica di Centro",
-     "abbreviation": "UDC"
-    },
-    {
-     "category": "parties",
-     "name": "Sozialdemokratische Partei der Schweiz",
-     "abbreviation": "SPS"
-    },
-    {
-     "category": "parties",
-     "name": "Parti socialiste suisse",
-     "abbreviation": "PSS"
-    },
-    {
-     "category": "municipal",
-     "name": "Associazioni dei Comuni delle città e delle regioni di montagna",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Union des villes suisses",
-     "abbreviation": "UVS"
-    },
-    {
-     "category": "municipal",
-     "name": "Unione delle città svizzere",
-     "abbreviation": "UCS"
-    },
-    {
-     "category": "other",
-     "name": "Associations de l’économie",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Associazioni dell'economia",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Gewerbeverband",
-     "abbreviation": "SGV"
-    },
-    {
-     "category": "other",
-     "name": "Union suisse des arts et métiers",
-     "abbreviation": "USAM"
-    },
-    {
-     "category": "other",
-     "name": "Unione svizzera delle arti e mestieri",
-     "abbreviation": "USAM"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Gewerkschaftsbund",
-     "abbreviation": "SGB"
-    },
-    {
-     "category": "other",
-     "name": "Union syndicale suisse",
-     "abbreviation": "USS"
-    },
-    {
-     "category": "other",
-     "name": "Unione sindacale svizzera",
-     "abbreviation": "USS"
-    },
-    {
-     "category": "other",
-     "name": "Autres organisations",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Altre organizzazioni",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Swiss Design Association",
-     "abbreviation": "SDA"
-    },
-    {
-     "category": "other",
-     "name": "Konferenz der kantonalen Ausgleichskassen",
-     "abbreviation": "KKAK"
-    },
-    {
-     "category": "other",
-     "name": "Conférence des caisses cantonales de compensation",
-     "abbreviation": "CCCC"
-    },
-    {
-     "category": "other",
-     "name": "Conferenza delle casse cantonali di compensazione",
-     "abbreviation": "CCCC"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerische Vereinigung der Verbandsausgleichskassen",
-     "abbreviation": "VVAK"
-    },
-    {
-     "category": "other",
-     "name": "Association suisse des caisses de compensation professionnelles",
-     "abbreviation": "ACCP"
-    },
-    {
-     "category": "other",
-     "name": "Associazione svizzera delle casse di compensazione professionali",
-     "abbreviation": "ACCP"
-    },
-    {
-     "category": "other",
-     "name": "Autres organisations intéressées ou personnes individuelles",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Altre organizzazioni interessate o privati",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Autorinnen und Autoren der Schweiz",
-     "abbreviation": "A*dS"
-    },
-    {
-     "category": "other",
-     "name": "Pro Senectute Schweiz",
-     "abbreviation": "Pro Senectute"
-    },
-    {
-     "category": "other",
-     "name": "Fédération des Entreprises Romandes",
-     "abbreviation": "FER"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Baüerinnen- und Landfrauenverband",
-     "abbreviation": "SBLV"
-    },
-    {
-     "category": "other",
-     "name": "Union suisse des paysannes et des femmes rurales",
-     "abbreviation": "USPF"
-    },
-    {
-     "category": "other",
-     "name": "Unione svizzera delle donne contadine et rurali",
-     "abbreviation": "USDCR"
-    }
-   ],
-   "by_category": {
-    "cantons": 25,
-    "parties": 6,
-    "municipal": 3,
-    "other": 25
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/27/cons_1",
-   "start": "2024-04-16",
-   "title": "Verordnung über die Anschubfinanzierung zur Förderung von Digitalisierungsprojekten von hohem öffentlichem Interesse",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/27/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-27-cons_1-doc_7-de-pdf-a.pdf",
-   "respondents": 39,
-   "names": [
-    {
-     "category": "cantons",
-     "name": "Aargau",
-     "abbreviation": "AG"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Innerrhoden",
-     "abbreviation": "AI"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Landschaft",
-     "abbreviation": "BL"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Stadt",
-     "abbreviation": "BS"
-    },
-    {
-     "category": "cantons",
-     "name": "Freiburg",
-     "abbreviation": "FR"
-    },
-    {
-     "category": "cantons",
-     "name": "Genf",
-     "abbreviation": "GE"
-    },
-    {
-     "category": "cantons",
-     "name": "Glarus",
-     "abbreviation": "GL"
-    },
-    {
-     "category": "cantons",
-     "name": "Graubünden",
-     "abbreviation": "GR"
-    },
-    {
-     "category": "cantons",
-     "name": "Luzern",
-     "abbreviation": "LU"
-    },
-    {
-     "category": "cantons",
-     "name": "Neuenburg",
-     "abbreviation": "NE"
-    },
-    {
-     "category": "cantons",
-     "name": "Nidwalden",
-     "abbreviation": "NW"
-    },
-    {
-     "category": "cantons",
-     "name": "Obwalden",
-     "abbreviation": "OW"
-    },
-    {
-     "category": "cantons",
-     "name": "Schaffhausen",
-     "abbreviation": "SH"
-    },
-    {
-     "category": "cantons",
-     "name": "Schwyz",
-     "abbreviation": "SZ"
-    },
-    {
-     "category": "cantons",
-     "name": "Solothurn",
-     "abbreviation": "SO"
-    },
-    {
-     "category": "cantons",
-     "name": "St. Gallen",
-     "abbreviation": "SG"
-    },
-    {
-     "category": "cantons",
-     "name": "Tessin",
-     "abbreviation": "TI"
-    },
-    {
-     "category": "cantons",
-     "name": "Thurgau",
-     "abbreviation": "TG"
-    },
-    {
-     "category": "cantons",
-     "name": "Waadt",
-     "abbreviation": "VD"
-    },
-    {
-     "category": "cantons",
-     "name": "Wallis",
-     "abbreviation": "VS"
-    },
-    {
-     "category": "cantons",
-     "name": "Zürich",
-     "abbreviation": "ZH"
-    },
-    {
-     "category": "parties",
-     "name": "Generalsekretariat",
-     "abbreviation": "FDP. Die Liberalen"
-    },
-    {
-     "category": "parties",
-     "name": "Partito ecologista svizzero PES",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "Digitalisierungsprojekten von hohem öffentlichem Interesse (Artikel 17 EMBAG)",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "Partipirate",
-     "abbreviation": null
-    },
-    {
-     "category": "parties",
-     "name": "Partitopirata",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Federazione Svizzera dei Parlamenti dei Giovani FSPG",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Heinrichstrasse 216",
-     "abbreviation": "digitalswizerland"
-    },
-    {
-     "category": "other",
-     "name": "Amthausgasse 18",
-     "abbreviation": "IG eHealth"
-    },
-    {
-     "category": "other",
-     "name": "Weinbergstr. 54",
-     "abbreviation": "intersections"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Blinden- und Sehbehindertenverband Könizstrasse 23",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Postfach",
-     "abbreviation": "(SBV)"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Zentralverein für das Blindenwesen Jan Rhyner",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Schützengasse 4",
-     "abbreviation": "(SZBLIND)"
-    },
-    {
-     "category": "other",
-     "name": "Lagerstrasse 33",
-     "abbreviation": "Swico"
-    },
-    {
-     "category": "other",
-     "name": "Fluhmattstr. 1",
-     "abbreviation": "Swissdec"
-    },
-    {
-     "category": "other",
-     "name": "Sattelgasse 4",
-     "abbreviation": "Verein CH++"
-    },
-    {
-     "category": "other",
-     "name": "Einzelpersonen",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Kongoweg 9",
-     "abbreviation": "Beat Lehmann"
-    }
-   ],
-   "by_category": {
-    "cantons": 21,
-    "parties": 5,
-    "other": 13
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/11/cons_1",
-   "start": "2024-04-10",
-   "title": "Übernahme und Umsetzung der Verordnung (EU) 2022/1190 zur Änderung der Verordnung (EU) 2018/1862 in Bezug auf die Eingab",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/11/cons_1/doc_10/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-11-cons_1-doc_10-de-pdf-a.pdf",
-   "respondents": 3,
-   "names": [
-    {
-     "category": "other",
-     "name": "Ergebnisse",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "ZH, KKPKS und SP begrüssen und",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Mechanismus der automatischen Übernahme von EU-Recht im Rahmen der Schengen-Asso-",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "other": 3
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2023/78/cons_1",
-   "start": "2024-04-10",
-   "title": "Bundesgesetz über Finanzhilfen für das Institut für Föderalismus",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2023/78/cons_1/doc_7/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2023-78-cons_1-doc_7-de-pdf-a.pdf",
-   "respondents": 33,
-   "names": [
-    {
-     "category": "cantons",
-     "name": "Aargau",
-     "abbreviation": "AG"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Innerrhoden",
-     "abbreviation": "AI"
-    },
-    {
-     "category": "cantons",
-     "name": "Appenzell Ausserrhoden",
-     "abbreviation": "AR"
-    },
-    {
-     "category": "cantons",
-     "name": "Bern",
-     "abbreviation": "BE"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Landschaft",
-     "abbreviation": "BL"
-    },
-    {
-     "category": "cantons",
-     "name": "Basel-Stadt",
-     "abbreviation": "BS"
-    },
-    {
-     "category": "cantons",
-     "name": "Freiburg",
-     "abbreviation": "FR"
-    },
-    {
-     "category": "cantons",
-     "name": "Genf",
-     "abbreviation": "GE"
-    },
-    {
-     "category": "cantons",
-     "name": "Glarus",
-     "abbreviation": "GL"
-    },
-    {
-     "category": "cantons",
-     "name": "Graubünden",
-     "abbreviation": "GR"
-    },
-    {
-     "category": "cantons",
-     "name": "Jura",
-     "abbreviation": "JU"
-    },
-    {
-     "category": "cantons",
-     "name": "Luzern",
-     "abbreviation": "LU"
-    },
-    {
-     "category": "cantons",
-     "name": "Neuenburg",
-     "abbreviation": "NE"
-    },
-    {
-     "category": "cantons",
-     "name": "Nidwalden",
-     "abbreviation": "NW"
-    },
-    {
-     "category": "cantons",
-     "name": "Obwalden",
-     "abbreviation": "OW"
-    },
-    {
-     "category": "cantons",
-     "name": "St. Gallen",
-     "abbreviation": "SG"
-    },
-    {
-     "category": "cantons",
-     "name": "Schaffhausen",
-     "abbreviation": "SH"
-    },
-    {
-     "category": "cantons",
-     "name": "Schwyz",
-     "abbreviation": "SZ"
-    },
-    {
-     "category": "cantons",
-     "name": "Thurgau",
-     "abbreviation": "TG"
-    },
-    {
-     "category": "cantons",
-     "name": "Tessin",
-     "abbreviation": "TI"
-    },
-    {
-     "category": "cantons",
-     "name": "Waadt",
-     "abbreviation": "VD"
-    },
-    {
-     "category": "cantons",
-     "name": "Wallis",
-     "abbreviation": "VS"
-    },
-    {
-     "category": "cantons",
-     "name": "Zürich",
-     "abbreviation": "ZH"
-    },
-    {
-     "category": "parties",
-     "name": "FDP. Die Liberalen",
-     "abbreviation": "FDP"
-    },
-    {
-     "category": "parties",
-     "name": "Grüne Partei der Schweiz GPS",
-     "abbreviation": "GPS"
-    },
-    {
-     "category": "parties",
-     "name": "Sozialdemokratische Partei der Schweiz SP",
-     "abbreviation": "SP"
-    },
-    {
-     "category": "parties",
-     "name": "Schweizerische Volkspartei SVP",
-     "abbreviation": "SVP"
-    },
-    {
-     "category": "economy",
-     "name": "Schweizerischer Gewerkschaftsbund",
-     "abbreviation": "SGB"
-    },
-    {
-     "category": "other",
-     "name": "Schweizerischer Wissenschaftsrat SWR",
-     "abbreviation": "SWR"
-    },
-    {
-     "category": "other",
-     "name": "Union patronale suisse (UPS)",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Unione svizzera degli imprenditori (USI)",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Union des villes suisses (UVS)",
-     "abbreviation": null
-    },
-    {
-     "category": "municipal",
-     "name": "Unione delle città svizzere (UCS)",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "cantons": 23,
-    "parties": 4,
-    "economy": 1,
-    "other": 3,
-    "municipal": 2
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/23/cons_1",
-   "start": "2024-03-27",
-   "title": "Teilrevision der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/23/cons_1/doc_9/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-23-cons_1-doc_9-de-pdf-a.pdf",
-   "respondents": 2,
-   "names": [
-    {
-     "category": null,
-     "name": "BAFU-D-DCD83401",
-     "abbreviation": null
-    },
-    {
-     "category": null,
-     "name": "Kurzfassung",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "unclassified": 2
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2024/16/cons_1",
-   "start": "2024-03-25",
-   "title": "Totalrevision der Verordnung des SBFI über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2024/16/cons_1/doc_10/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2024-16-cons_1-doc_10-de-pdf-a.pdf",
-   "respondents": 1,
-   "names": [
-    {
-     "category": "other",
-     "name": "Kantone",
-     "abbreviation": "3.1"
-    }
-   ],
-   "by_category": {
-    "other": 1
-   },
-   "private_persons_withheld": 0
-  },
-  {
-   "consultation": "https://fedlex.data.admin.ch/eli/dl/proj/2023/97/cons_1",
-   "start": "2024-03-15",
-   "title": "Wirksamkeitsbericht 2020–2025 des Finanzausgleichs zwischen Bund und Kantone",
-   "report_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/dl/proj/2023/97/cons_1/doc_6/de/pdf-a/fedlex-data-admin-ch-eli-dl-proj-2023-97-cons_1-doc_6-de-pdf-a.pdf",
-   "respondents": 2,
-   "names": [
-    {
-     "category": "other",
-     "name": "Alle Kantone und KdK",
-     "abbreviation": null
-    },
-    {
-     "category": "other",
-     "name": "Centre patronal, NFA-Geberkantone, Solidaritätsfond Luzerner Bergbevölkerung (Arbeits-",
-     "abbreviation": null
-    }
-   ],
-   "by_category": {
-    "other": 2
    },
    "private_persons_withheld": 0
   }

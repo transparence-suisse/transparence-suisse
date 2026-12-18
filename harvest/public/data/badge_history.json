@@ -1,6 +1,6 @@
 {
  "schema": "evidence-layer/badge-history@1",
- "generated_at": "2026-12-01T16:06:42.785Z",
+ "generated_at": "2026-12-18T13:17:50.226Z",
  "question": "Who has held access to the non-public parts of the parliament building, sponsored by whom, and for how long?",
  "legal_basis": "Art. 69 Abs. 2 ParlG — two passes per member; holders and their functions must be entered in a publicly inspectable register.",
  "why_this_is_not_otherwise_available": "The federal register is republished as a PDF that overwrites its predecessor, so the official record shows only the current state. This series is reconstructed from Internet Archive captures.",
@@ -9,9 +9,9 @@
   "archive": "http://web.archive.org/cdx/search/cdx"
  },
  "coverage": {
-  "archived_versions": 50,
+  "archived_versions": 53,
   "parsed": 48,
-  "unusable": 2,
+  "unusable": 5,
   "span": [
    "2017-02-15",
    "2026-02-16"
@@ -40,6 +40,26 @@
    "years": 1.9
   },
   {
+   "member": "Aebi Andreas",
+   "faction": "SVP",
+   "employer": "aaremilch AG",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Heer Alfred",
+   "faction": "V",
+   "employer": "Addfluence GmbH",
+   "first": "2024-10-09",
+   "last": "2025-09-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.9
+  },
+  {
    "member": "Badertscher Christine",
    "faction": "GRÜNE",
    "employer": "AEE Suisse",
@@ -60,106 +80,6 @@
    "years": 6.2
   },
   {
-   "member": "Sommaruga Carlo",
-   "faction": "PSS",
-   "employer": "AGILE.CH",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Badran Jacqueline",
-   "faction": "SP",
-   "employer": "ASLOCA",
-   "first": "2019-12-16",
-   "last": "2022-06-15",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 2.5
-  },
-  {
-   "member": "Dandrès Christian",
-   "faction": "PSS",
-   "employer": "ASLOCA",
-   "first": "2022-04-04",
-   "last": "2026-02-16",
-   "snapshots": 16,
-   "holders_count": 2,
-   "years": 3.9
-  },
-  {
-   "member": "Hurni Baptiste",
-   "faction": "PSS",
-   "employer": "ASLOCA Suisse",
-   "first": "2020-04-29",
-   "last": "2022-04-04",
-   "snapshots": 13,
-   "holders_count": 1,
-   "years": 1.9
-  },
-  {
-   "member": "Nicolet Jacques",
-   "faction": "UDC",
-   "employer": "ASSAF / SALS",
-   "first": "2020-01-23",
-   "last": "2026-02-16",
-   "snapshots": 32,
-   "holders_count": 2,
-   "years": 6.1
-  },
-  {
-   "member": "Giezendanner Ulrich",
-   "faction": "SVP",
-   "employer": "ASTAG",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Heimgartner Stefanie",
-   "faction": "SVP",
-   "employer": "ASTAG Schweiz",
-   "first": "2019-12-16",
-   "last": "2026-02-16",
-   "snapshots": 42,
-   "holders_count": 2,
-   "years": 6.2
-  },
-  {
-   "member": "Amstutz Adrian",
-   "faction": "SVP",
-   "employer": "ASTAG Schweizerischer Nutzfahrzeugverband",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Reimann Lukas",
-   "faction": "SVP",
-   "employer": "AUNS Aktion für eine unabhängige und neutrale Schweiz",
-   "first": "2019-12-16",
-   "last": "2022-04-04",
-   "snapshots": 18,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Heer Alfred",
-   "faction": "V",
-   "employer": "Addfluence GmbH",
-   "first": "2024-10-09",
-   "last": "2025-09-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.9
-  },
-  {
    "member": "Hurter Thomas",
    "faction": "SVP",
    "employer": "Aerosuisse und centrepatronal",
@@ -178,6 +98,16 @@
    "snapshots": 7,
    "holders_count": 1,
    "years": 0.8
+  },
+  {
+   "member": "Sommaruga Carlo",
+   "faction": "PSS",
+   "employer": "AGILE.CH",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
   },
   {
    "member": "Semadeni Silva",
@@ -210,6 +140,16 @@
    "years": 0.5
   },
   {
+   "member": "Bertschy Kathrin",
+   "faction": "glp",
+   "employer": "alliance F",
+   "first": "2019-01-11",
+   "last": "2023-01-08",
+   "snapshots": 28,
+   "holders_count": 2,
+   "years": 4
+  },
+  {
    "member": "Glättli Balthasar",
    "faction": "G",
    "employer": "Alliance F",
@@ -228,6 +168,16 @@
    "snapshots": 5,
    "holders_count": 1,
    "years": 0.8
+  },
+  {
+   "member": "Friedl Claudia",
+   "faction": "SP",
+   "employer": "Alliance sud",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
   },
   {
    "member": "Friedl Claudia",
@@ -268,16 +218,6 @@
    "snapshots": 26,
    "holders_count": 2,
    "years": 3.9
-  },
-  {
-   "member": "Friedl Claudia",
-   "faction": "SP",
-   "employer": "Alliance sud",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
   },
   {
    "member": "Molina Fabian",
@@ -340,6 +280,16 @@
    "years": 0.8
   },
   {
+   "member": "Weibel Thomas",
+   "faction": "glp",
+   "employer": "aqua viva",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
    "member": "Schneider-Schneiter Elisabeth",
    "faction": "CVP",
    "employer": "Arbeitgeberverband",
@@ -350,14 +300,44 @@
    "years": 6.2
   },
   {
-   "member": "Bühler Manfred",
-   "faction": "UDC",
-   "employer": "Association Spitex privée Suisse (ASPS)",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
+   "member": "Badran Jacqueline",
+   "faction": "SP",
+   "employer": "ASLOCA",
+   "first": "2019-12-16",
+   "last": "2022-06-15",
+   "snapshots": 19,
    "holders_count": 1,
-   "years": 0.8
+   "years": 2.5
+  },
+  {
+   "member": "Dandrès Christian",
+   "faction": "PSS",
+   "employer": "ASLOCA",
+   "first": "2022-04-04",
+   "last": "2026-02-16",
+   "snapshots": 16,
+   "holders_count": 2,
+   "years": 3.9
+  },
+  {
+   "member": "Hurni Baptiste",
+   "faction": "PSS",
+   "employer": "ASLOCA Suisse",
+   "first": "2020-04-29",
+   "last": "2022-04-04",
+   "snapshots": 13,
+   "holders_count": 1,
+   "years": 1.9
+  },
+  {
+   "member": "Nicolet Jacques",
+   "faction": "UDC",
+   "employer": "ASSAF / SALS",
+   "first": "2020-01-23",
+   "last": "2026-02-16",
+   "snapshots": 32,
+   "holders_count": 2,
+   "years": 6.1
   },
   {
    "member": "Bläsi Thomas",
@@ -400,6 +380,16 @@
    "years": 6.3
   },
   {
+   "member": "Bühler Manfred",
+   "faction": "UDC",
+   "employer": "Association Spitex privée Suisse (ASPS)",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
    "member": "Rumy Farah",
    "faction": "S",
    "employer": "Association suisse des infirmières et des infirmiers SBK - ASI",
@@ -430,6 +420,36 @@
    "years": 2.8
   },
   {
+   "member": "Giezendanner Ulrich",
+   "faction": "SVP",
+   "employer": "ASTAG",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Heimgartner Stefanie",
+   "faction": "SVP",
+   "employer": "ASTAG Schweiz",
+   "first": "2019-12-16",
+   "last": "2026-02-16",
+   "snapshots": 42,
+   "holders_count": 2,
+   "years": 6.2
+  },
+  {
+   "member": "Amstutz Adrian",
+   "faction": "SVP",
+   "employer": "ASTAG Schweizerischer Nutzfahrzeugverband",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
    "member": "Vontobel Erich",
    "faction": "V",
    "employer": "Aufrecht Zürich",
@@ -438,6 +458,26 @@
    "snapshots": 5,
    "holders_count": 1,
    "years": 0.4
+  },
+  {
+   "member": "Reimann Lukas",
+   "faction": "SVP",
+   "employer": "AUNS Aktion für eine unabhängige und neutrale Schweiz",
+   "first": "2019-12-16",
+   "last": "2022-04-04",
+   "snapshots": 18,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Wobmann Walter",
+   "faction": "SVP",
+   "employer": "auto-schweiz",
+   "first": "2017-02-15",
+   "last": "2023-10-22",
+   "snapshots": 39,
+   "holders_count": 3,
+   "years": 6.7
   },
   {
    "member": "Molina Fabian",
@@ -480,36 +520,6 @@
    "years": 1.5
   },
   {
-   "member": "Wyss Sarah",
-   "faction": "S",
-   "employer": "BCW",
-   "first": "2023-12-12",
-   "last": "2026-02-16",
-   "snapshots": 13,
-   "holders_count": 1,
-   "years": 2.2
-  },
-  {
-   "member": "Quadranti Rosmarie",
-   "faction": "BDP",
-   "employer": "BDP Luzern",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Chevalley Isabelle",
-   "faction": "pvl",
-   "employer": "BIOMASSE Schweiz",
-   "first": "2019-12-16",
-   "last": "2021-11-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 1.9
-  },
-  {
    "member": "Binder-Keller Marianne",
    "faction": "CVP",
    "employer": "Bank Julius Bär & Co. AG",
@@ -528,6 +538,26 @@
    "snapshots": 17,
    "holders_count": 2,
    "years": 2.7
+  },
+  {
+   "member": "Wyss Sarah",
+   "faction": "S",
+   "employer": "BCW",
+   "first": "2023-12-12",
+   "last": "2026-02-16",
+   "snapshots": 13,
+   "holders_count": 1,
+   "years": 2.2
+  },
+  {
+   "member": "Quadranti Rosmarie",
+   "faction": "BDP",
+   "employer": "BDP Luzern",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
   },
   {
    "member": "Feri Yvonne",
@@ -640,6 +670,16 @@
    "years": 0.8
   },
   {
+   "member": "Chevalley Isabelle",
+   "faction": "pvl",
+   "employer": "BIOMASSE Schweiz",
+   "first": "2019-12-16",
+   "last": "2021-11-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 1.9
+  },
+  {
    "member": "Schaffner Barbara",
    "faction": "glp",
    "employer": "Biomasse Suisse",
@@ -682,62 +722,22 @@
   {
    "member": "Walliser Bruno",
    "faction": "SVP",
+   "employer": "burson cohn & wolfe - bcw",
+   "first": "2019-12-16",
+   "last": "2020-10-02",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Walliser Bruno",
+   "faction": "SVP",
    "employer": "Burson Marsteller",
    "first": "2019-01-11",
    "last": "2019-10-29",
    "snapshots": 3,
    "holders_count": 1,
    "years": 0.8
-  },
-  {
-   "member": "Page Pierre-André",
-   "faction": "UDC",
-   "employer": "CCIF du canton de Fribourg",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 31,
-   "holders_count": 2,
-   "years": 4.4
-  },
-  {
-   "member": "Moser Tiana Angelina",
-   "faction": "glp",
-   "employer": "CEMSUISSE",
-   "first": "2021-04-14",
-   "last": "2023-10-22",
-   "snapshots": 19,
-   "holders_count": 2,
-   "years": 2.5
-  },
-  {
-   "member": "Nause Reto",
-   "faction": "M-E",
-   "employer": "CEMSUISSE",
-   "first": "2024-09-03",
-   "last": "2026-02-16",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.5
-  },
-  {
-   "member": "Christ Katja",
-   "faction": "glp",
-   "employer": "CEO Swisspower AG",
-   "first": "2021-10-06",
-   "last": "2023-10-22",
-   "snapshots": 16,
-   "holders_count": 2,
-   "years": 2
-  },
-  {
-   "member": "Schlatter Marionna",
-   "faction": "GRÜNE",
-   "employer": "CIVIVA",
-   "first": "2023-05-26",
-   "last": "2026-02-16",
-   "snapshots": 17,
-   "holders_count": 2,
-   "years": 2.7
   },
   {
    "member": "Bendahan Samuel",
@@ -800,6 +800,16 @@
    "years": 6.2
   },
   {
+   "member": "Page Pierre-André",
+   "faction": "UDC",
+   "employer": "CCIF du canton de Fribourg",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 31,
+   "holders_count": 2,
+   "years": 4.4
+  },
+  {
    "member": "Meier Andreas",
    "faction": "M-E",
    "employer": "Cemsuisse",
@@ -808,6 +818,26 @@
    "snapshots": 3,
    "holders_count": 1,
    "years": 0.1
+  },
+  {
+   "member": "Moser Tiana Angelina",
+   "faction": "glp",
+   "employer": "CEMSUISSE",
+   "first": "2021-04-14",
+   "last": "2023-10-22",
+   "snapshots": 19,
+   "holders_count": 2,
+   "years": 2.5
+  },
+  {
+   "member": "Nause Reto",
+   "faction": "M-E",
+   "employer": "CEMSUISSE",
+   "first": "2024-09-03",
+   "last": "2026-02-16",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.5
   },
   {
    "member": "Amaudruz Céline",
@@ -828,6 +858,26 @@
    "snapshots": 33,
    "holders_count": 2,
    "years": 6.2
+  },
+  {
+   "member": "Christ Katja",
+   "faction": "glp",
+   "employer": "CEO Swisspower AG",
+   "first": "2021-10-06",
+   "last": "2023-10-22",
+   "snapshots": 16,
+   "holders_count": 2,
+   "years": 2
+  },
+  {
+   "member": "Schlatter Marionna",
+   "faction": "GRÜNE",
+   "employer": "CIVIVA",
+   "first": "2023-05-26",
+   "last": "2026-02-16",
+   "snapshots": 17,
+   "holders_count": 2,
+   "years": 2.7
   },
   {
    "member": "Widmer Céline",
@@ -890,6 +940,16 @@
    "years": 2.7
   },
   {
+   "member": "Bircher Martina",
+   "faction": "SVP",
+   "employer": "comparis.ch",
+   "first": "2020-03-31",
+   "last": "2023-12-12",
+   "snapshots": 27,
+   "holders_count": 2,
+   "years": 3.7
+  },
+  {
    "member": "Ruch Daniel",
    "faction": "PLR",
    "employer": "Conseiller du CIO",
@@ -940,6 +1000,16 @@
    "years": 0.8
   },
   {
+   "member": "Chevalley Isabelle",
+   "faction": "pvl",
+   "employer": "cR Kommunikation AG",
+   "first": "2021-04-14",
+   "last": "2021-11-26",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
    "member": "Piller Carrard Valérie",
    "faction": "PSS",
    "employer": "Croix-Rouge Suisse",
@@ -968,6 +1038,16 @@
    "snapshots": 25,
    "holders_count": 1,
    "years": 3.3
+  },
+  {
+   "member": "Stettler Thomas",
+   "faction": "V",
+   "employer": "députée UDC au Parlement Jurassien",
+   "first": "2025-12-28",
+   "last": "2026-02-16",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.1
   },
   {
    "member": "Bircher Martina",
@@ -1130,34 +1210,44 @@
    "years": 0.6
   },
   {
-   "member": "Grossen Jürg",
-   "faction": "glp",
-   "employer": "EIT.swiss",
-   "first": "2019-12-16",
-   "last": "2024-10-09",
-   "snapshots": 14,
+   "member": "Cottier Damien",
+   "faction": "PLR",
+   "employer": "economiesuisse",
+   "first": "2023-01-08",
+   "last": "2026-02-16",
+   "snapshots": 9,
    "holders_count": 2,
-   "years": 4.8
+   "years": 3.1
   },
   {
-   "member": "Pamini Paolo",
-   "faction": "V",
-   "employer": "EXPERTsuisse, Direktor",
-   "first": "2025-04-13",
+   "member": "Portmann Hans-Peter",
+   "faction": "RL",
+   "employer": "economiesuisse",
+   "first": "2023-08-30",
    "last": "2026-02-16",
-   "snapshots": 7,
+   "snapshots": 16,
    "holders_count": 1,
-   "years": 0.8
+   "years": 2.5
   },
   {
-   "member": "Wettstein Felix",
-   "faction": "GPS",
-   "employer": "EXPO EVENT LiveCom Association",
-   "first": "2021-04-14",
+   "member": "Walliser Bruno",
+   "faction": "SVP",
+   "employer": "economiesuisse",
+   "first": "2022-06-15",
+   "last": "2023-05-26",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 0.9
+  },
+  {
+   "member": "Walti Beat",
+   "faction": "RL",
+   "employer": "economiesuisse",
+   "first": "2023-08-30",
    "last": "2026-02-16",
-   "snapshots": 32,
-   "holders_count": 2,
-   "years": 4.8
+   "snapshots": 16,
+   "holders_count": 1,
+   "years": 2.5
   },
   {
    "member": "Derder Fathi",
@@ -1190,6 +1280,16 @@
    "years": 1.3
   },
   {
+   "member": "Jans Beat",
+   "faction": "SP",
+   "employer": "ecos AG",
+   "first": "2019-01-11",
+   "last": "2020-10-02",
+   "snapshots": 15,
+   "holders_count": 2,
+   "years": 1.7
+  },
+  {
    "member": "Schneider Schüttel Ursula",
    "faction": "S",
    "employer": "Eidg. Jugendsession Co- Präsidentin",
@@ -1198,6 +1298,46 @@
    "snapshots": 3,
    "holders_count": 1,
    "years": 0.1
+  },
+  {
+   "member": "Grossen Jürg",
+   "faction": "glp",
+   "employer": "EIT.swiss",
+   "first": "2019-12-16",
+   "last": "2024-10-09",
+   "snapshots": 14,
+   "holders_count": 2,
+   "years": 4.8
+  },
+  {
+   "member": "Fridez Pierre-Alain",
+   "faction": "S",
+   "employer": "ellips public affairs",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Fehlmann Rielle Laurence",
+   "faction": "PSS",
+   "employer": "ellips public affairs & consulting",
+   "first": "2019-12-16",
+   "last": "2026-02-16",
+   "snapshots": 33,
+   "holders_count": 2,
+   "years": 6.2
+  },
+  {
+   "member": "Pult Jon",
+   "faction": "SP",
+   "employer": "ellips public affairs & consulting GmbH",
+   "first": "2022-04-04",
+   "last": "2023-12-12",
+   "snapshots": 13,
+   "holders_count": 2,
+   "years": 1.7
   },
   {
    "member": "Rüegger Monika",
@@ -1210,9 +1350,29 @@
    "years": 1.5
   },
   {
-   "member": "Gobet Nadine",
-   "faction": "RL",
-   "employer": "FER",
+   "member": "Graf-Litscher Edith",
+   "faction": "SP",
+   "employer": "ewz",
+   "first": "2017-02-15",
+   "last": "2023-10-22",
+   "snapshots": 35,
+   "holders_count": 2,
+   "years": 6.7
+  },
+  {
+   "member": "Seiler Graf Priska",
+   "faction": "S",
+   "employer": "ewz",
+   "first": "2024-09-03",
+   "last": "2026-02-16",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.5
+  },
+  {
+   "member": "Pamini Paolo",
+   "faction": "V",
+   "employer": "EXPERTsuisse, Direktor",
    "first": "2025-04-13",
    "last": "2026-02-16",
    "snapshots": 7,
@@ -1220,24 +1380,14 @@
    "years": 0.8
   },
   {
-   "member": "Matter Michel",
-   "faction": "pvl",
-   "employer": "FMH",
-   "first": "2019-12-16",
-   "last": "2020-10-02",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "De Ventura Linda",
-   "faction": "S",
-   "employer": "FSP, Föderation der Schweizer Psycholog:innen",
-   "first": "2025-09-16",
+   "member": "Wettstein Felix",
+   "faction": "GPS",
+   "employer": "EXPO EVENT LiveCom Association",
+   "first": "2021-04-14",
    "last": "2026-02-16",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.4
+   "snapshots": 32,
+   "holders_count": 2,
+   "years": 4.8
   },
   {
    "member": "Seiler Graf Priska",
@@ -1360,6 +1510,66 @@
    "years": 9
   },
   {
+   "member": "Meyer Mattea",
+   "faction": "SP",
+   "employer": "Fédération romande des consommateurs (FRC)",
+   "first": "2021-07-31",
+   "last": "2022-06-15",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.9
+  },
+  {
+   "member": "Michaud Gigon Sophie",
+   "faction": "PES",
+   "employer": "Fédération romande des consommateurs (FRC)",
+   "first": "2020-03-31",
+   "last": "2021-05-18",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.1
+  },
+  {
+   "member": "Addor Jean-Luc",
+   "faction": "V",
+   "employer": "Fédération Suisse des Fonctionnaires de Police FSFP",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Crottaz Brigitte",
+   "faction": "PSS",
+   "employer": "Fédération suisse des patients+Les Tailleurs",
+   "first": "2022-12-26",
+   "last": "2023-05-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.4
+  },
+  {
+   "member": "Pahud Yvan",
+   "faction": "V",
+   "employer": "Fédération vaudoise des entrepreneurs",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Gobet Nadine",
+   "faction": "RL",
+   "employer": "FER",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
    "member": "Zryd Andrea",
    "faction": "S",
    "employer": "Fischzentrum Schweiz",
@@ -1368,6 +1578,16 @@
    "snapshots": 13,
    "holders_count": 1,
    "years": 2.2
+  },
+  {
+   "member": "Matter Michel",
+   "faction": "pvl",
+   "employer": "FMH",
+   "first": "2019-12-16",
+   "last": "2020-10-02",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 0.8
   },
   {
    "member": "Arnold Beat",
@@ -1430,16 +1650,6 @@
    "years": 0.4
   },
   {
-   "member": "Brenzikofer Florence",
-   "faction": "GPS",
-   "employer": "Fonction",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 22,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
    "member": "Brélaz Daniel",
    "faction": "PES",
    "employer": "Fonction",
@@ -1448,6 +1658,16 @@
    "snapshots": 5,
    "holders_count": 1,
    "years": 0.8
+  },
+  {
+   "member": "Brenzikofer Florence",
+   "faction": "GPS",
+   "employer": "Fonction",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 22,
+   "holders_count": 1,
+   "years": 3.4
   },
   {
    "member": "Campell Duri",
@@ -1482,6 +1702,46 @@
   {
    "member": "Christ Katja",
    "faction": "glp",
+   "employer": "Fonction",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "de Buman Dominique",
+   "faction": "PDC",
+   "employer": "Fonction",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "de la Reussille Denis",
+   "faction": "PdT",
+   "employer": "Fonction",
+   "first": "2021-07-31",
+   "last": "2021-11-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.3
+  },
+  {
+   "member": "de Montmollin Simone",
+   "faction": "PLR",
+   "employer": "Fonction",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "de Quattro Jacqueline",
+   "faction": "PLR",
    "employer": "Fonction",
    "first": "2022-03-25",
    "last": "2023-01-08",
@@ -1690,6 +1950,16 @@
    "years": 0.6
   },
   {
+   "member": "Kälin Irène",
+   "faction": "GRÜNE",
+   "employer": "Fonction",
+   "first": "2021-07-31",
+   "last": "2023-05-26",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 1.8
+  },
+  {
    "member": "Kamerzin Sidney",
    "faction": "PDC",
    "employer": "Fonction",
@@ -1720,16 +1990,6 @@
    "years": 0.6
   },
   {
-   "member": "Kälin Irène",
-   "faction": "GRÜNE",
-   "employer": "Fonction",
-   "first": "2021-07-31",
-   "last": "2023-05-26",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 1.8
-  },
-  {
    "member": "Lohr Christian",
    "faction": "CVP",
    "employer": "Fonction",
@@ -1748,6 +2008,16 @@
    "snapshots": 15,
    "holders_count": 1,
    "years": 2.9
+  },
+  {
+   "member": "Mäder Jörg",
+   "faction": "glp",
+   "employer": "Fonction",
+   "first": "2021-04-14",
+   "last": "2022-04-04",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 1
   },
   {
    "member": "Marchand-Balet Géraldine",
@@ -1838,16 +2108,6 @@
    "snapshots": 3,
    "holders_count": 1,
    "years": 0.7
-  },
-  {
-   "member": "Mäder Jörg",
-   "faction": "glp",
-   "employer": "Fonction",
-   "first": "2021-04-14",
-   "last": "2022-04-04",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 1
   },
   {
    "member": "Müller Thomas",
@@ -1970,6 +2230,16 @@
    "years": 3.4
   },
   {
+   "member": "Rösti Albert",
+   "faction": "SVP",
+   "employer": "Fonction",
+   "first": "2020-03-31",
+   "last": "2022-12-26",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
    "member": "Roth Franziska",
    "faction": "SP",
    "employer": "Fonction",
@@ -1998,16 +2268,6 @@
    "snapshots": 9,
    "holders_count": 1,
    "years": 0.8
-  },
-  {
-   "member": "Rösti Albert",
-   "faction": "SVP",
-   "employer": "Fonction",
-   "first": "2020-03-31",
-   "last": "2022-12-26",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 2.7
   },
   {
    "member": "Schaffner Barbara",
@@ -2130,6 +2390,16 @@
    "years": 1.7
   },
   {
+   "member": "von Falkenstein Patricia",
+   "faction": "LDP",
+   "employer": "Fonction",
+   "first": "2021-12-15",
+   "last": "2023-05-26",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
    "member": "Walliser Bruno",
    "faction": "SVP",
    "employer": "Fonction",
@@ -2160,54 +2430,14 @@
    "years": 4.4
   },
   {
-   "member": "de Buman Dominique",
-   "faction": "PDC",
-   "employer": "Fonction",
-   "first": "2019-03-24",
+   "member": "Landolt Martin",
+   "faction": "BDP",
+   "employer": "foraus",
+   "first": "2019-01-11",
    "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "de Montmollin Simone",
-   "faction": "PLR",
-   "employer": "Fonction",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "de Quattro Jacqueline",
-   "faction": "PLR",
-   "employer": "Fonction",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 9,
+   "snapshots": 5,
    "holders_count": 1,
    "years": 0.8
-  },
-  {
-   "member": "de la Reussille Denis",
-   "faction": "PdT",
-   "employer": "Fonction",
-   "first": "2021-07-31",
-   "last": "2021-11-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.3
-  },
-  {
-   "member": "von Falkenstein Patricia",
-   "faction": "LDP",
-   "employer": "Fonction",
-   "first": "2021-12-15",
-   "last": "2023-05-26",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1.4
   },
   {
    "member": "Amoos Emmanuel",
@@ -2240,1739 +2470,1719 @@
    "years": 0.1
   },
   {
-   "member": "Arnold Beat",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Arslan Sibel",
-   "faction": "BastA",
-   "employer": "Funktion",
-   "first": "2021-07-31",
-   "last": "2023-05-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 1.8
-  },
-  {
-   "member": "Atici Mustafa",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Bendahan Samuel",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "Bertschy Kathrin",
-   "faction": "glp",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Bregy Philipp Matthias",
-   "faction": "M-E",
-   "employer": "Funktion",
-   "first": "2021-07-31",
-   "last": "2021-12-15",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.4
-  },
-  {
-   "member": "Brenzikofer Florence",
-   "faction": "GPS",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 22,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Brélaz Daniel",
-   "faction": "PES",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Campell Duri",
-   "faction": "BDP",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Candinas Martin",
-   "faction": "CVP",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "Chevalley Isabelle",
-   "faction": "pvl",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Christ Katja",
-   "faction": "glp",
-   "employer": "Funktion",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Egloff Hans",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Eymann Christoph",
-   "faction": "LDP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2021-11-26",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 1.9
-  },
-  {
-   "member": "Feller Olivier",
-   "faction": "PLR",
-   "employer": "Funktion",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Feri Yvonne",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2019-04-07",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 2.1
-  },
-  {
-   "member": "Flach Beat",
-   "faction": "glp",
-   "employer": "Funktion",
-   "first": "2019-09-15",
-   "last": "2023-05-26",
-   "snapshots": 18,
-   "holders_count": 1,
-   "years": 3.7
-  },
-  {
-   "member": "Fridez Pierre-Alain",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2021-12-15",
-   "last": "2023-01-08",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
-   "member": "Geissbühler Andrea Martina",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2021-11-26",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Giezendanner Benjamin",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2023-05-26",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 3.2
-  },
-  {
-   "member": "Girod Bastien",
-   "faction": "GRÜNE",
-   "employer": "Funktion",
-   "first": "2021-12-15",
-   "last": "2023-01-08",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
-   "member": "Graber Michael",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2021-07-31",
-   "last": "2021-11-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.3
-  },
-  {
-   "member": "Graf-Litscher Edith",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Gredig Corina",
-   "faction": "glp",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2023-01-08",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 2.8
-  },
-  {
-   "member": "Guggisberg Lars",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2021-07-31",
-   "last": "2021-11-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.3
-  },
-  {
-   "member": "Gutjahr Diana",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Gysi Barbara",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2023-01-08",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 2.8
-  },
-  {
-   "member": "Hardegger Thomas",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Hess Erich",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2021-11-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 4.8
-  },
-  {
-   "member": "Hess Lorenz",
-   "faction": "BDP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Huber Alois",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2023-01-08",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 2.8
-  },
-  {
-   "member": "Humbel Ruth",
-   "faction": "CVP",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Kamerzin Sidney",
-   "faction": "PDC",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2022-11-10",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 2.9
-  },
-  {
-   "member": "Keller Peter",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2021-04-14",
-   "last": "2022-04-04",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 1
-  },
-  {
-   "member": "Kiener Nellen Margret",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Kälin Irène",
-   "faction": "GRÜNE",
-   "employer": "Funktion",
-   "first": "2021-07-31",
-   "last": "2023-05-26",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 1.8
-  },
-  {
-   "member": "Lohr Christian",
-   "faction": "CVP",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2023-05-26",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 6.3
-  },
-  {
-   "member": "Lüscher Christian",
-   "faction": "PLR",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2022-11-10",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 2.9
-  },
-  {
-   "member": "Marchand-Balet Géraldine",
-   "faction": "PDC",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Marra Ada",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "Marti Min Li",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2021-07-31",
-   "last": "2022-11-10",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 1.3
-  },
-  {
-   "member": "Marti Samira",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2022-04-04",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Martullo-Blocher Magdalena",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2021-04-14",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.7
-  },
-  {
-   "member": "Mazzone Lisa",
-   "faction": "PES",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Meyer Mattea",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2023-01-08",
-   "snapshots": 11,
-   "holders_count": 1,
-   "years": 4
-  },
-  {
-   "member": "Molina Fabian",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2022-04-04",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Moret Isabelle",
-   "faction": "PLR",
-   "employer": "Funktion",
-   "first": "2021-04-14",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.7
-  },
-  {
-   "member": "Mäder Jörg",
-   "faction": "glp",
-   "employer": "Funktion",
-   "first": "2021-04-14",
-   "last": "2022-04-04",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 1
-  },
-  {
-   "member": "Müller Thomas",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Nicolet Jacques",
-   "faction": "UDC",
-   "employer": "Funktion",
-   "first": "2020-01-23",
-   "last": "2023-01-08",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 3
-  },
-  {
-   "member": "Nidegger Yves",
-   "faction": "UDC",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2022-11-10",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 5.7
-  },
-  {
-   "member": "Nordmann Roger",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2021-12-15",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Pieren Nadja",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2020-01-23",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.9
-  },
-  {
-   "member": "Piller Carrard Valérie",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 4
-  },
-  {
-   "member": "Pointet François",
-   "faction": "pvl",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2022-11-10",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 2.6
-  },
-  {
-   "member": "Quadri Lorenzo",
-   "faction": "Lega",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2023-01-08",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 3.1
-  },
-  {
-   "member": "Rechsteiner Thomas",
-   "faction": "CVP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2022-11-10",
-   "snapshots": 13,
-   "holders_count": 1,
-   "years": 2.6
-  },
-  {
-   "member": "Regazzi Fabio",
-   "faction": "M",
-   "employer": "Funktion",
-   "first": "2021-04-14",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.7
-  },
-  {
-   "member": "Reynard Mathias",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Romano Marco",
-   "faction": "CVP",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Roth Franziska",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2021-04-14",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Ruppen Franz",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Rytz Regula",
-   "faction": "GPS",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2020-10-02",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Rösti Albert",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2022-12-26",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Schaffner Barbara",
-   "faction": "glp",
-   "employer": "Funktion",
-   "first": "2021-04-14",
-   "last": "2023-05-26",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 2.1
-  },
-  {
-   "member": "Schläpfer Therese",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2019-09-15",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Schneider-Schneiter Elisabeth",
-   "faction": "CVP",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2020-10-02",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Schwander Pirmin",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2023-05-26",
-   "snapshots": 13,
-   "holders_count": 1,
-   "years": 3.2
-  },
-  {
-   "member": "Seiler Graf Priska",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Sommaruga Carlo",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Storni Bruno",
-   "faction": "PSS",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2020-10-02",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Streiff-Feller Marianne",
-   "faction": "EVP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2021-11-26",
-   "snapshots": 11,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Strupler Manuel",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2022-03-25",
-   "last": "2023-05-26",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 1.2
-  },
-  {
-   "member": "Trede Aline",
-   "faction": "GPS",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2020-01-23",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Tuena Mauro",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2020-02-14",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
-   "member": "Umbricht Pieren Nadja",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2020-03-31",
-   "last": "2021-11-26",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Walliser Bruno",
-   "faction": "SVP",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2020-01-23",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Wasserfallen Flavia",
-   "faction": "SP",
-   "employer": "Funktion",
-   "first": "2019-09-15",
-   "last": "2020-10-02",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1
-  },
-  {
-   "member": "Wehrli Laurent",
-   "faction": "PLR",
-   "employer": "Funktion",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 17,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "de Buman Dominique",
-   "faction": "PDC",
-   "employer": "Funktion",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "de Montmollin Simone",
-   "faction": "PLR",
-   "employer": "Funktion",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "de Quattro Jacqueline",
-   "faction": "PLR",
-   "employer": "Funktion",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "de la Reussille Denis",
-   "faction": "PdT",
-   "employer": "Funktion",
-   "first": "2021-07-31",
-   "last": "2021-11-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.3
-  },
-  {
-   "member": "von Falkenstein Patricia",
-   "faction": "LDP",
-   "employer": "Funktion",
-   "first": "2021-12-15",
-   "last": "2023-05-26",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Arnold Beat",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Arslan Sibel",
-   "faction": "BastA",
-   "employer": "Funzione",
-   "first": "2021-07-31",
-   "last": "2023-05-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 1.8
-  },
-  {
-   "member": "Atici Mustafa",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Bendahan Samuel",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "Bertschy Kathrin",
-   "faction": "glp",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Bregy Philipp Matthias",
-   "faction": "M-E",
-   "employer": "Funzione",
-   "first": "2021-07-31",
-   "last": "2021-12-15",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.4
-  },
-  {
-   "member": "Brenzikofer Florence",
-   "faction": "GPS",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 22,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Brélaz Daniel",
-   "faction": "PES",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Campell Duri",
-   "faction": "BDP",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Candinas Martin",
-   "faction": "CVP",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "Chevalley Isabelle",
-   "faction": "pvl",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Christ Katja",
-   "faction": "glp",
-   "employer": "Funzione",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Egloff Hans",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Eymann Christoph",
-   "faction": "LDP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2021-11-26",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 1.9
-  },
-  {
-   "member": "Feller Olivier",
-   "faction": "PLR",
-   "employer": "Funzione",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Feri Yvonne",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2019-04-07",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 2.1
-  },
-  {
-   "member": "Flach Beat",
-   "faction": "glp",
-   "employer": "Funzione",
-   "first": "2019-09-15",
-   "last": "2023-05-26",
-   "snapshots": 18,
-   "holders_count": 1,
-   "years": 3.7
-  },
-  {
-   "member": "Fridez Pierre-Alain",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2021-12-15",
-   "last": "2023-01-08",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
-   "member": "Geissbühler Andrea Martina",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2021-11-26",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Giezendanner Benjamin",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2023-05-26",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 3.2
-  },
-  {
-   "member": "Girod Bastien",
-   "faction": "GRÜNE",
-   "employer": "Funzione",
-   "first": "2021-12-15",
-   "last": "2023-01-08",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
-   "member": "Graber Michael",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2021-07-31",
-   "last": "2021-11-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.3
-  },
-  {
-   "member": "Graf-Litscher Edith",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Gredig Corina",
-   "faction": "glp",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2023-01-08",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 2.8
-  },
-  {
-   "member": "Guggisberg Lars",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2021-07-31",
-   "last": "2021-11-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.3
-  },
-  {
-   "member": "Gutjahr Diana",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Gysi Barbara",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2023-01-08",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 2.8
-  },
-  {
-   "member": "Hardegger Thomas",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Hess Erich",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2021-11-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 4.8
-  },
-  {
-   "member": "Hess Lorenz",
-   "faction": "BDP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Huber Alois",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2023-01-08",
-   "snapshots": 19,
-   "holders_count": 1,
-   "years": 2.8
-  },
-  {
-   "member": "Humbel Ruth",
-   "faction": "CVP",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Kamerzin Sidney",
-   "faction": "PDC",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2022-11-10",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 2.9
-  },
-  {
-   "member": "Keller Peter",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2021-04-14",
-   "last": "2022-04-04",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 1
-  },
-  {
-   "member": "Kiener Nellen Margret",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Kälin Irène",
-   "faction": "GRÜNE",
-   "employer": "Funzione",
-   "first": "2021-07-31",
-   "last": "2023-05-26",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 1.8
-  },
-  {
-   "member": "Lohr Christian",
-   "faction": "CVP",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2023-05-26",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 6.3
-  },
-  {
-   "member": "Lüscher Christian",
-   "faction": "PLR",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2022-11-10",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 2.9
-  },
-  {
-   "member": "Marchand-Balet Géraldine",
-   "faction": "PDC",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Marra Ada",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "Marti Min Li",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2021-07-31",
-   "last": "2022-11-10",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 1.3
-  },
-  {
-   "member": "Marti Samira",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2022-04-04",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Martullo-Blocher Magdalena",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2021-04-14",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.7
-  },
-  {
-   "member": "Mazzone Lisa",
-   "faction": "PES",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Meyer Mattea",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2023-01-08",
-   "snapshots": 11,
-   "holders_count": 1,
-   "years": 4
-  },
-  {
-   "member": "Molina Fabian",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2022-04-04",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Moret Isabelle",
-   "faction": "PLR",
-   "employer": "Funzione",
-   "first": "2021-04-14",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.7
-  },
-  {
-   "member": "Mäder Jörg",
-   "faction": "glp",
-   "employer": "Funzione",
-   "first": "2021-04-14",
-   "last": "2022-04-04",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 1
-  },
-  {
-   "member": "Müller Thomas",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Nicolet Jacques",
-   "faction": "UDC",
-   "employer": "Funzione",
-   "first": "2020-01-23",
-   "last": "2023-01-08",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 3
-  },
-  {
-   "member": "Nidegger Yves",
-   "faction": "UDC",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2022-11-10",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 5.7
-  },
-  {
-   "member": "Nordmann Roger",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2021-12-15",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Pieren Nadja",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2020-01-23",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.9
-  },
-  {
-   "member": "Piller Carrard Valérie",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 4
-  },
-  {
-   "member": "Pointet François",
-   "faction": "pvl",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2022-11-10",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 2.6
-  },
-  {
-   "member": "Quadri Lorenzo",
-   "faction": "Lega",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2023-01-08",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 3.1
-  },
-  {
-   "member": "Rechsteiner Thomas",
-   "faction": "CVP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2022-11-10",
-   "snapshots": 13,
-   "holders_count": 1,
-   "years": 2.6
-  },
-  {
-   "member": "Regazzi Fabio",
-   "faction": "M",
-   "employer": "Funzione",
-   "first": "2021-04-14",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.7
-  },
-  {
-   "member": "Reynard Mathias",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Romano Marco",
-   "faction": "CVP",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Roth Franziska",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2021-04-14",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Ruppen Franz",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Rytz Regula",
-   "faction": "GPS",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2020-10-02",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Rösti Albert",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2022-12-26",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Schaffner Barbara",
-   "faction": "glp",
-   "employer": "Funzione",
-   "first": "2021-04-14",
-   "last": "2023-05-26",
-   "snapshots": 15,
-   "holders_count": 1,
-   "years": 2.1
-  },
-  {
-   "member": "Schläpfer Therese",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2019-09-15",
-   "last": "2021-12-15",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Schneider-Schneiter Elisabeth",
-   "faction": "CVP",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2020-10-02",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Schwander Pirmin",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2023-05-26",
-   "snapshots": 13,
-   "holders_count": 1,
-   "years": 3.2
-  },
-  {
-   "member": "Seiler Graf Priska",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Sommaruga Carlo",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Storni Bruno",
-   "faction": "PSS",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2020-10-02",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Streiff-Feller Marianne",
-   "faction": "EVP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2021-11-26",
-   "snapshots": 11,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Strupler Manuel",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2022-03-25",
-   "last": "2023-05-26",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 1.2
-  },
-  {
-   "member": "Trede Aline",
-   "faction": "GPS",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2020-01-23",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Tuena Mauro",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2020-02-14",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
-   "member": "Umbricht Pieren Nadja",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2020-03-31",
-   "last": "2021-11-26",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.7
-  },
-  {
-   "member": "Walliser Bruno",
-   "faction": "SVP",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2020-01-23",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Wasserfallen Flavia",
-   "faction": "SP",
-   "employer": "Funzione",
-   "first": "2019-09-15",
-   "last": "2020-10-02",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1
-  },
-  {
-   "member": "Wehrli Laurent",
-   "faction": "PLR",
-   "employer": "Funzione",
-   "first": "2019-01-11",
-   "last": "2023-05-26",
-   "snapshots": 17,
-   "holders_count": 1,
-   "years": 4.4
-  },
-  {
-   "member": "de Buman Dominique",
-   "faction": "PDC",
-   "employer": "Funzione",
-   "first": "2019-03-24",
-   "last": "2019-10-29",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "de Montmollin Simone",
-   "faction": "PLR",
-   "employer": "Funzione",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "de Quattro Jacqueline",
-   "faction": "PLR",
-   "employer": "Funzione",
-   "first": "2022-03-25",
-   "last": "2023-01-08",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "de la Reussille Denis",
-   "faction": "PdT",
-   "employer": "Funzione",
-   "first": "2021-07-31",
-   "last": "2021-11-26",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.3
-  },
-  {
-   "member": "von Falkenstein Patricia",
-   "faction": "LDP",
-   "employer": "Funzione",
-   "first": "2021-12-15",
-   "last": "2023-05-26",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Addor Jean-Luc",
-   "faction": "V",
-   "employer": "Fédération Suisse des Fonctionnaires de Police FSFP",
-   "first": "2025-04-13",
+   "member": "De Ventura Linda",
+   "faction": "S",
+   "employer": "FSP, Föderation der Schweizer Psycholog:innen",
+   "first": "2025-09-16",
    "last": "2026-02-16",
-   "snapshots": 7,
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.4
+  },
+  {
+   "member": "Arnold Beat",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
    "holders_count": 1,
    "years": 0.8
   },
   {
-   "member": "Meyer Mattea",
-   "faction": "SP",
-   "employer": "Fédération romande des consommateurs (FRC)",
+   "member": "Arslan Sibel",
+   "faction": "BastA",
+   "employer": "Funktion",
    "first": "2021-07-31",
-   "last": "2022-06-15",
-   "snapshots": 7,
+   "last": "2023-05-26",
+   "snapshots": 14,
    "holders_count": 1,
-   "years": 0.9
+   "years": 1.8
   },
   {
-   "member": "Michaud Gigon Sophie",
-   "faction": "PES",
-   "employer": "Fédération romande des consommateurs (FRC)",
-   "first": "2020-03-31",
+   "member": "Atici Mustafa",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
    "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Bendahan Samuel",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 4.4
+  },
+  {
+   "member": "Bertschy Kathrin",
+   "faction": "glp",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Bregy Philipp Matthias",
+   "faction": "M-E",
+   "employer": "Funktion",
+   "first": "2021-07-31",
+   "last": "2021-12-15",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.4
+  },
+  {
+   "member": "Brélaz Daniel",
+   "faction": "PES",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Brenzikofer Florence",
+   "faction": "GPS",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 22,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Campell Duri",
+   "faction": "BDP",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Candinas Martin",
+   "faction": "CVP",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 4.4
+  },
+  {
+   "member": "Chevalley Isabelle",
+   "faction": "pvl",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Christ Katja",
+   "faction": "glp",
+   "employer": "Funktion",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
    "snapshots": 9,
    "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "de Buman Dominique",
+   "faction": "PDC",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "de la Reussille Denis",
+   "faction": "PdT",
+   "employer": "Funktion",
+   "first": "2021-07-31",
+   "last": "2021-11-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.3
+  },
+  {
+   "member": "de Montmollin Simone",
+   "faction": "PLR",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "de Quattro Jacqueline",
+   "faction": "PLR",
+   "employer": "Funktion",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Egloff Hans",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Eymann Christoph",
+   "faction": "LDP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2021-11-26",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 1.9
+  },
+  {
+   "member": "Feller Olivier",
+   "faction": "PLR",
+   "employer": "Funktion",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Feri Yvonne",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2019-04-07",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 2.1
+  },
+  {
+   "member": "Flach Beat",
+   "faction": "glp",
+   "employer": "Funktion",
+   "first": "2019-09-15",
+   "last": "2023-05-26",
+   "snapshots": 18,
+   "holders_count": 1,
+   "years": 3.7
+  },
+  {
+   "member": "Fridez Pierre-Alain",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2021-12-15",
+   "last": "2023-01-08",
+   "snapshots": 10,
+   "holders_count": 1,
    "years": 1.1
+  },
+  {
+   "member": "Geissbühler Andrea Martina",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2021-11-26",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Giezendanner Benjamin",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2023-05-26",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 3.2
+  },
+  {
+   "member": "Girod Bastien",
+   "faction": "GRÜNE",
+   "employer": "Funktion",
+   "first": "2021-12-15",
+   "last": "2023-01-08",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1.1
+  },
+  {
+   "member": "Graber Michael",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2021-07-31",
+   "last": "2021-11-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.3
+  },
+  {
+   "member": "Graf-Litscher Edith",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Gredig Corina",
+   "faction": "glp",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2023-01-08",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 2.8
+  },
+  {
+   "member": "Guggisberg Lars",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2021-07-31",
+   "last": "2021-11-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.3
+  },
+  {
+   "member": "Gutjahr Diana",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Gysi Barbara",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2023-01-08",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 2.8
+  },
+  {
+   "member": "Hardegger Thomas",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Hess Erich",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2021-11-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 4.8
+  },
+  {
+   "member": "Hess Lorenz",
+   "faction": "BDP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Huber Alois",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2023-01-08",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 2.8
+  },
+  {
+   "member": "Humbel Ruth",
+   "faction": "CVP",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Kälin Irène",
+   "faction": "GRÜNE",
+   "employer": "Funktion",
+   "first": "2021-07-31",
+   "last": "2023-05-26",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 1.8
+  },
+  {
+   "member": "Kamerzin Sidney",
+   "faction": "PDC",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2022-11-10",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 2.9
+  },
+  {
+   "member": "Keller Peter",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2021-04-14",
+   "last": "2022-04-04",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 1
+  },
+  {
+   "member": "Kiener Nellen Margret",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Lohr Christian",
+   "faction": "CVP",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2023-05-26",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 6.3
+  },
+  {
+   "member": "Lüscher Christian",
+   "faction": "PLR",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2022-11-10",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 2.9
+  },
+  {
+   "member": "Mäder Jörg",
+   "faction": "glp",
+   "employer": "Funktion",
+   "first": "2021-04-14",
+   "last": "2022-04-04",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 1
+  },
+  {
+   "member": "Marchand-Balet Géraldine",
+   "faction": "PDC",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Marra Ada",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 4.4
+  },
+  {
+   "member": "Marti Min Li",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2021-07-31",
+   "last": "2022-11-10",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 1.3
+  },
+  {
+   "member": "Marti Samira",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2022-04-04",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Martullo-Blocher Magdalena",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2021-04-14",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.7
+  },
+  {
+   "member": "Mazzone Lisa",
+   "faction": "PES",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Meyer Mattea",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2023-01-08",
+   "snapshots": 11,
+   "holders_count": 1,
+   "years": 4
+  },
+  {
+   "member": "Molina Fabian",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2022-04-04",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Moret Isabelle",
+   "faction": "PLR",
+   "employer": "Funktion",
+   "first": "2021-04-14",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.7
+  },
+  {
+   "member": "Müller Thomas",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Nicolet Jacques",
+   "faction": "UDC",
+   "employer": "Funktion",
+   "first": "2020-01-23",
+   "last": "2023-01-08",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 3
+  },
+  {
+   "member": "Nidegger Yves",
+   "faction": "UDC",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2022-11-10",
+   "snapshots": 16,
+   "holders_count": 1,
+   "years": 5.7
+  },
+  {
+   "member": "Nordmann Roger",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2021-12-15",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Pieren Nadja",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2020-01-23",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.9
+  },
+  {
+   "member": "Piller Carrard Valérie",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 4
+  },
+  {
+   "member": "Pointet François",
+   "faction": "pvl",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2022-11-10",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 2.6
+  },
+  {
+   "member": "Quadri Lorenzo",
+   "faction": "Lega",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2023-01-08",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 3.1
+  },
+  {
+   "member": "Rechsteiner Thomas",
+   "faction": "CVP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2022-11-10",
+   "snapshots": 13,
+   "holders_count": 1,
+   "years": 2.6
+  },
+  {
+   "member": "Regazzi Fabio",
+   "faction": "M",
+   "employer": "Funktion",
+   "first": "2021-04-14",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.7
+  },
+  {
+   "member": "Reynard Mathias",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Romano Marco",
+   "faction": "CVP",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Rösti Albert",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2022-12-26",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Roth Franziska",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2021-04-14",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "Ruppen Franz",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Rytz Regula",
+   "faction": "GPS",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2020-10-02",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Schaffner Barbara",
+   "faction": "glp",
+   "employer": "Funktion",
+   "first": "2021-04-14",
+   "last": "2023-05-26",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 2.1
+  },
+  {
+   "member": "Schläpfer Therese",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2019-09-15",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Schneider-Schneiter Elisabeth",
+   "faction": "CVP",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2020-10-02",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "Schwander Pirmin",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2023-05-26",
+   "snapshots": 13,
+   "holders_count": 1,
+   "years": 3.2
+  },
+  {
+   "member": "Seiler Graf Priska",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Sommaruga Carlo",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Storni Bruno",
+   "faction": "PSS",
+   "employer": "Funktion",
+   "first": "2019-12-16",
+   "last": "2020-10-02",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Streiff-Feller Marianne",
+   "faction": "EVP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2021-11-26",
+   "snapshots": 11,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "Strupler Manuel",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2022-03-25",
+   "last": "2023-05-26",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.2
+  },
+  {
+   "member": "Trede Aline",
+   "faction": "GPS",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2020-01-23",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Tuena Mauro",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2020-02-14",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 1.1
+  },
+  {
+   "member": "Umbricht Pieren Nadja",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2020-03-31",
+   "last": "2021-11-26",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "von Falkenstein Patricia",
+   "faction": "LDP",
+   "employer": "Funktion",
+   "first": "2021-12-15",
+   "last": "2023-05-26",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Walliser Bruno",
+   "faction": "SVP",
+   "employer": "Funktion",
+   "first": "2019-03-24",
+   "last": "2020-01-23",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Wasserfallen Flavia",
+   "faction": "SP",
+   "employer": "Funktion",
+   "first": "2019-09-15",
+   "last": "2020-10-02",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1
+  },
+  {
+   "member": "Wehrli Laurent",
+   "faction": "PLR",
+   "employer": "Funktion",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 17,
+   "holders_count": 1,
+   "years": 4.4
+  },
+  {
+   "member": "Arnold Beat",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Arslan Sibel",
+   "faction": "BastA",
+   "employer": "Funzione",
+   "first": "2021-07-31",
+   "last": "2023-05-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 1.8
+  },
+  {
+   "member": "Atici Mustafa",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Bendahan Samuel",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 4.4
+  },
+  {
+   "member": "Bertschy Kathrin",
+   "faction": "glp",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Bregy Philipp Matthias",
+   "faction": "M-E",
+   "employer": "Funzione",
+   "first": "2021-07-31",
+   "last": "2021-12-15",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.4
+  },
+  {
+   "member": "Brélaz Daniel",
+   "faction": "PES",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Brenzikofer Florence",
+   "faction": "GPS",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 22,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Campell Duri",
+   "faction": "BDP",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Candinas Martin",
+   "faction": "CVP",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 4.4
+  },
+  {
+   "member": "Chevalley Isabelle",
+   "faction": "pvl",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Christ Katja",
+   "faction": "glp",
+   "employer": "Funzione",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "de Buman Dominique",
+   "faction": "PDC",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "de la Reussille Denis",
+   "faction": "PdT",
+   "employer": "Funzione",
+   "first": "2021-07-31",
+   "last": "2021-11-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.3
+  },
+  {
+   "member": "de Montmollin Simone",
+   "faction": "PLR",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "de Quattro Jacqueline",
+   "faction": "PLR",
+   "employer": "Funzione",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Egloff Hans",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Eymann Christoph",
+   "faction": "LDP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2021-11-26",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 1.9
+  },
+  {
+   "member": "Feller Olivier",
+   "faction": "PLR",
+   "employer": "Funzione",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Feri Yvonne",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2019-04-07",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 2.1
+  },
+  {
+   "member": "Flach Beat",
+   "faction": "glp",
+   "employer": "Funzione",
+   "first": "2019-09-15",
+   "last": "2023-05-26",
+   "snapshots": 18,
+   "holders_count": 1,
+   "years": 3.7
+  },
+  {
+   "member": "Fridez Pierre-Alain",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2021-12-15",
+   "last": "2023-01-08",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1.1
+  },
+  {
+   "member": "Geissbühler Andrea Martina",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2021-11-26",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Giezendanner Benjamin",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2023-05-26",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 3.2
+  },
+  {
+   "member": "Girod Bastien",
+   "faction": "GRÜNE",
+   "employer": "Funzione",
+   "first": "2021-12-15",
+   "last": "2023-01-08",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1.1
+  },
+  {
+   "member": "Graber Michael",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2021-07-31",
+   "last": "2021-11-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.3
+  },
+  {
+   "member": "Graf-Litscher Edith",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Gredig Corina",
+   "faction": "glp",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2023-01-08",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 2.8
+  },
+  {
+   "member": "Guggisberg Lars",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2021-07-31",
+   "last": "2021-11-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.3
+  },
+  {
+   "member": "Gutjahr Diana",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Gysi Barbara",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2023-01-08",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 2.8
+  },
+  {
+   "member": "Hardegger Thomas",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Hess Erich",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2021-11-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 4.8
+  },
+  {
+   "member": "Hess Lorenz",
+   "faction": "BDP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Huber Alois",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2023-01-08",
+   "snapshots": 19,
+   "holders_count": 1,
+   "years": 2.8
+  },
+  {
+   "member": "Humbel Ruth",
+   "faction": "CVP",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Kälin Irène",
+   "faction": "GRÜNE",
+   "employer": "Funzione",
+   "first": "2021-07-31",
+   "last": "2023-05-26",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 1.8
+  },
+  {
+   "member": "Kamerzin Sidney",
+   "faction": "PDC",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2022-11-10",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 2.9
+  },
+  {
+   "member": "Keller Peter",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2021-04-14",
+   "last": "2022-04-04",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 1
+  },
+  {
+   "member": "Kiener Nellen Margret",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Lohr Christian",
+   "faction": "CVP",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2023-05-26",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 6.3
+  },
+  {
+   "member": "Lüscher Christian",
+   "faction": "PLR",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2022-11-10",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 2.9
+  },
+  {
+   "member": "Mäder Jörg",
+   "faction": "glp",
+   "employer": "Funzione",
+   "first": "2021-04-14",
+   "last": "2022-04-04",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 1
+  },
+  {
+   "member": "Marchand-Balet Géraldine",
+   "faction": "PDC",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Marra Ada",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 4.4
+  },
+  {
+   "member": "Marti Min Li",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2021-07-31",
+   "last": "2022-11-10",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 1.3
+  },
+  {
+   "member": "Marti Samira",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2022-04-04",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Martullo-Blocher Magdalena",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2021-04-14",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.7
+  },
+  {
+   "member": "Mazzone Lisa",
+   "faction": "PES",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Meyer Mattea",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2023-01-08",
+   "snapshots": 11,
+   "holders_count": 1,
+   "years": 4
+  },
+  {
+   "member": "Molina Fabian",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2022-04-04",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Moret Isabelle",
+   "faction": "PLR",
+   "employer": "Funzione",
+   "first": "2021-04-14",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.7
+  },
+  {
+   "member": "Müller Thomas",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Nicolet Jacques",
+   "faction": "UDC",
+   "employer": "Funzione",
+   "first": "2020-01-23",
+   "last": "2023-01-08",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 3
+  },
+  {
+   "member": "Nidegger Yves",
+   "faction": "UDC",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2022-11-10",
+   "snapshots": 16,
+   "holders_count": 1,
+   "years": 5.7
+  },
+  {
+   "member": "Nordmann Roger",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2021-12-15",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Pieren Nadja",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2020-01-23",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.9
+  },
+  {
+   "member": "Piller Carrard Valérie",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 4
+  },
+  {
+   "member": "Pointet François",
+   "faction": "pvl",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2022-11-10",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 2.6
+  },
+  {
+   "member": "Quadri Lorenzo",
+   "faction": "Lega",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2023-01-08",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 3.1
+  },
+  {
+   "member": "Rechsteiner Thomas",
+   "faction": "CVP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2022-11-10",
+   "snapshots": 13,
+   "holders_count": 1,
+   "years": 2.6
+  },
+  {
+   "member": "Regazzi Fabio",
+   "faction": "M",
+   "employer": "Funzione",
+   "first": "2021-04-14",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.7
+  },
+  {
+   "member": "Reynard Mathias",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Romano Marco",
+   "faction": "CVP",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Rösti Albert",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2022-12-26",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Roth Franziska",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2021-04-14",
+   "last": "2023-01-08",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "Ruppen Franz",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Rytz Regula",
+   "faction": "GPS",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2020-10-02",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Schaffner Barbara",
+   "faction": "glp",
+   "employer": "Funzione",
+   "first": "2021-04-14",
+   "last": "2023-05-26",
+   "snapshots": 15,
+   "holders_count": 1,
+   "years": 2.1
+  },
+  {
+   "member": "Schläpfer Therese",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2019-09-15",
+   "last": "2021-12-15",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Schneider-Schneiter Elisabeth",
+   "faction": "CVP",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2020-10-02",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "Schwander Pirmin",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2023-05-26",
+   "snapshots": 13,
+   "holders_count": 1,
+   "years": 3.2
+  },
+  {
+   "member": "Seiler Graf Priska",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2022-03-25",
+   "last": "2023-01-08",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Sommaruga Carlo",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2019-10-29",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 0.6
+  },
+  {
+   "member": "Storni Bruno",
+   "faction": "PSS",
+   "employer": "Funzione",
+   "first": "2019-12-16",
+   "last": "2020-10-02",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Streiff-Feller Marianne",
+   "faction": "EVP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2021-11-26",
+   "snapshots": 11,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "Strupler Manuel",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2022-03-25",
+   "last": "2023-05-26",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.2
+  },
+  {
+   "member": "Trede Aline",
+   "faction": "GPS",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2020-01-23",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Tuena Mauro",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2020-02-14",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 1.1
+  },
+  {
+   "member": "Umbricht Pieren Nadja",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2020-03-31",
+   "last": "2021-11-26",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.7
+  },
+  {
+   "member": "von Falkenstein Patricia",
+   "faction": "LDP",
+   "employer": "Funzione",
+   "first": "2021-12-15",
+   "last": "2023-05-26",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Walliser Bruno",
+   "faction": "SVP",
+   "employer": "Funzione",
+   "first": "2019-03-24",
+   "last": "2020-01-23",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Wasserfallen Flavia",
+   "faction": "SP",
+   "employer": "Funzione",
+   "first": "2019-09-15",
+   "last": "2020-10-02",
+   "snapshots": 10,
+   "holders_count": 1,
+   "years": 1
+  },
+  {
+   "member": "Wehrli Laurent",
+   "faction": "PLR",
+   "employer": "Funzione",
+   "first": "2019-01-11",
+   "last": "2023-05-26",
+   "snapshots": 17,
+   "holders_count": 1,
+   "years": 4.4
   },
   {
    "member": "Crottaz Brigitte",
    "faction": "PSS",
-   "employer": "Fédération suisse des patients+Les Tailleurs",
-   "first": "2022-12-26",
-   "last": "2023-05-26",
-   "snapshots": 3,
+   "employer": "furrerhugi AG et Fédération suisse des patients",
+   "first": "2019-12-16",
+   "last": "2022-11-10",
+   "snapshots": 18,
    "holders_count": 1,
-   "years": 0.4
+   "years": 2.9
   },
   {
-   "member": "Pahud Yvan",
+   "member": "Hess Lorenz",
+   "faction": "BDP",
+   "employer": "furrerhugi.ag",
+   "first": "2017-02-15",
+   "last": "2022-11-10",
+   "snapshots": 29,
+   "holders_count": 2,
+   "years": 5.7
+  },
+  {
+   "member": "Pamini Paolo",
    "faction": "V",
-   "employer": "Fédération vaudoise des entrepreneurs",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Bally Maya",
-   "faction": "M-E",
-   "employer": "GECOBI der Schweizerischen Vereinigung für gemeinsame Elternschaft",
+   "employer": "furrerhugi.ag Svizzera italiana",
    "first": "2024-09-03",
    "last": "2026-02-16",
    "snapshots": 12,
@@ -3980,34 +4190,14 @@
    "years": 1.5
   },
   {
-   "member": "Seiler Graf Priska",
-   "faction": "SP",
-   "employer": "GF Fachstelle Frauenhandel und Frauenmigration",
-   "first": "2019-12-16",
-   "last": "2023-12-12",
-   "snapshots": 30,
-   "holders_count": 2,
-   "years": 4
-  },
-  {
-   "member": "Fehlmann Rielle Laurence",
-   "faction": "PSS",
-   "employer": "GREA-Groupement Romand d'Etudes des Addictions",
+   "member": "Regazzi Fabio",
+   "faction": "CVP",
+   "employer": "furrerhugi.ag Svizzera italiana",
    "first": "2017-02-15",
-   "last": "2023-05-26",
-   "snapshots": 31,
+   "last": "2023-10-22",
+   "snapshots": 34,
    "holders_count": 2,
-   "years": 6.3
-  },
-  {
-   "member": "Seiler Graf Priska",
-   "faction": "SP",
-   "employer": "GS Verband Schweizerischer Polizei-Beamter",
-   "first": "2019-12-16",
-   "last": "2026-02-16",
-   "snapshots": 42,
-   "holders_count": 2,
-   "years": 6.2
+   "years": 6.7
   },
   {
    "member": "Landolt Martin",
@@ -4040,6 +4230,16 @@
    "years": 4.6
   },
   {
+   "member": "Marchesi Piero",
+   "faction": "UDC",
+   "employer": "Gastrosuisse",
+   "first": "2021-10-06",
+   "last": "2025-04-13",
+   "snapshots": 14,
+   "holders_count": 2,
+   "years": 3.5
+  },
+  {
    "member": "Gmür Alois",
    "faction": "CVP",
    "employer": "GastroSuisse",
@@ -4060,14 +4260,14 @@
    "years": 2.2
   },
   {
-   "member": "Marchesi Piero",
-   "faction": "UDC",
-   "employer": "Gastrosuisse",
-   "first": "2021-10-06",
-   "last": "2025-04-13",
-   "snapshots": 14,
-   "holders_count": 2,
-   "years": 3.5
+   "member": "Bally Maya",
+   "faction": "M-E",
+   "employer": "GECOBI der Schweizerischen Vereinigung für gemeinsame Elternschaft",
+   "first": "2024-09-03",
+   "last": "2026-02-16",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.5
   },
   {
    "member": "Bäumle Martin",
@@ -4200,6 +4400,16 @@
    "years": 0.8
   },
   {
+   "member": "Seiler Graf Priska",
+   "faction": "SP",
+   "employer": "GF Fachstelle Frauenhandel und Frauenmigration",
+   "first": "2019-12-16",
+   "last": "2023-12-12",
+   "snapshots": 30,
+   "holders_count": 2,
+   "years": 4
+  },
+  {
    "member": "Wyss Sarah",
    "faction": "SP",
    "employer": "Global Infrastructure Basel",
@@ -4208,6 +4418,16 @@
    "snapshots": 19,
    "holders_count": 2,
    "years": 2.5
+  },
+  {
+   "member": "Fehlmann Rielle Laurence",
+   "faction": "PSS",
+   "employer": "GREA-Groupement Romand d'Etudes des Addictions",
+   "first": "2017-02-15",
+   "last": "2023-05-26",
+   "snapshots": 31,
+   "holders_count": 2,
+   "years": 6.3
   },
   {
    "member": "Page Pierre-André",
@@ -4240,39 +4460,19 @@
    "years": 0.8
   },
   {
+   "member": "Seiler Graf Priska",
+   "faction": "SP",
+   "employer": "GS Verband Schweizerischer Polizei-Beamter",
+   "first": "2019-12-16",
+   "last": "2026-02-16",
+   "snapshots": 42,
+   "holders_count": 2,
+   "years": 6.2
+  },
+  {
    "member": "Schenker Silvia",
    "faction": "SP",
    "employer": "H+ Die Spitäler der Schweiz",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Müller Thomas",
-   "faction": "SVP",
-   "employer": "HEV Schweiz",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Sollberger Sandra",
-   "faction": "SVP",
-   "employer": "HEV Schweiz",
-   "first": "2022-04-04",
-   "last": "2026-02-16",
-   "snapshots": 25,
-   "holders_count": 2,
-   "years": 3.9
-  },
-  {
-   "member": "Egloff Hans",
-   "faction": "SVP",
-   "employer": "HEV Zürich",
    "first": "2017-02-15",
    "last": "2019-10-29",
    "snapshots": 6,
@@ -4330,6 +4530,56 @@
    "years": 0.7
   },
   {
+   "member": "Müller Thomas",
+   "faction": "SVP",
+   "employer": "HEV Schweiz",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Sollberger Sandra",
+   "faction": "SVP",
+   "employer": "HEV Schweiz",
+   "first": "2022-04-04",
+   "last": "2026-02-16",
+   "snapshots": 25,
+   "holders_count": 2,
+   "years": 3.9
+  },
+  {
+   "member": "Egloff Hans",
+   "faction": "SVP",
+   "employer": "HEV Zürich",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Candinas Martin",
+   "faction": "CVP",
+   "employer": "hotelleriesuisse",
+   "first": "2017-02-15",
+   "last": "2023-10-22",
+   "snapshots": 35,
+   "holders_count": 2,
+   "years": 6.7
+  },
+  {
+   "member": "Nause Reto",
+   "faction": "M-E",
+   "employer": "hotelleriesuisse",
+   "first": "2024-10-09",
+   "last": "2026-02-16",
+   "snapshots": 11,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
    "member": "Kolly Nicolas",
    "faction": "V",
    "employer": "IG Bauern Unternehmen",
@@ -4338,16 +4588,6 @@
    "snapshots": 7,
    "holders_count": 1,
    "years": 0.8
-  },
-  {
-   "member": "Streiff-Feller Marianne",
-   "faction": "EVP",
-   "employer": "INSOS Schweiz",
-   "first": "2017-02-15",
-   "last": "2022-11-10",
-   "snapshots": 23,
-   "holders_count": 2,
-   "years": 5.7
   },
   {
    "member": "Clivaz Christophe",
@@ -4390,6 +4630,16 @@
    "years": 1.2
   },
   {
+   "member": "Streiff-Feller Marianne",
+   "faction": "EVP",
+   "employer": "INSOS Schweiz",
+   "first": "2017-02-15",
+   "last": "2022-11-10",
+   "snapshots": 23,
+   "holders_count": 2,
+   "years": 5.7
+  },
+  {
    "member": "Nidegger Yves",
    "faction": "UDC",
    "employer": "Institute for Security Analysis and Strategic Networking",
@@ -4410,14 +4660,24 @@
    "years": 6.2
   },
   {
-   "member": "Siegenthaler Heinz",
-   "faction": "BDP",
-   "employer": "JBDP Kanton Bern",
+   "member": "Stamm Luzi",
+   "faction": "SVP",
+   "employer": "interpharma",
    "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
+   "last": "2019-04-07",
+   "snapshots": 3,
    "holders_count": 1,
-   "years": 0.8
+   "years": 0.2
+  },
+  {
+   "member": "Flach Beat",
+   "faction": "glp",
+   "employer": "interpharma iph",
+   "first": "2019-12-16",
+   "last": "2026-02-16",
+   "snapshots": 42,
+   "holders_count": 2,
+   "years": 6.2
   },
   {
    "member": "Schnyder Markus",
@@ -4436,6 +4696,16 @@
    "first": "2025-04-13",
    "last": "2026-02-16",
    "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Siegenthaler Heinz",
+   "faction": "BDP",
+   "employer": "JBDP Kanton Bern",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
    "holders_count": 1,
    "years": 0.8
   },
@@ -4470,46 +4740,6 @@
    "years": 2.1
   },
   {
-   "member": "Piller Carrard Valérie",
-   "faction": "PSS",
-   "employer": "KPMG",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Pointet François",
-   "faction": "pvl",
-   "employer": "KPMG",
-   "first": "2021-07-31",
-   "last": "2023-05-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 1.8
-  },
-  {
-   "member": "Porchet Léonore",
-   "faction": "PES",
-   "employer": "KPMG",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Portmann Hans-Peter",
-   "faction": "RL",
-   "employer": "KPMG",
-   "first": "2023-08-30",
-   "last": "2026-02-16",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 2.5
-  },
-  {
    "member": "Marti Samira",
    "faction": "SP",
    "employer": "Kinderlobby",
@@ -4540,16 +4770,6 @@
    "years": 0.7
   },
   {
-   "member": "Schneider Meret",
-   "faction": "G",
-   "employer": "Koalition Konzernverantwortung",
-   "first": "2024-12-17",
-   "last": "2026-02-16",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 1.2
-  },
-  {
    "member": "Marti Min Li",
    "faction": "S",
    "employer": "Koalition für Konzernverantwortung",
@@ -4568,6 +4788,26 @@
    "snapshots": 8,
    "holders_count": 1,
    "years": 1
+  },
+  {
+   "member": "Schneider Meret",
+   "faction": "G",
+   "employer": "Koalition Konzernverantwortung",
+   "first": "2024-12-17",
+   "last": "2026-02-16",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.2
+  },
+  {
+   "member": "Graf-Litscher Edith",
+   "faction": "SP",
+   "employer": "Köhler, Stüdeli & Partner GmbH",
+   "first": "2017-02-15",
+   "last": "2023-10-22",
+   "snapshots": 18,
+   "holders_count": 2,
+   "years": 6.7
   },
   {
    "member": "Wüthrich Adrian",
@@ -4622,52 +4862,52 @@
   {
    "member": "Piller Carrard Valérie",
    "faction": "PSS",
+   "employer": "KPMG",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Pointet François",
+   "faction": "pvl",
+   "employer": "KPMG",
+   "first": "2021-07-31",
+   "last": "2023-05-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 1.8
+  },
+  {
+   "member": "Porchet Léonore",
+   "faction": "PES",
+   "employer": "KPMG",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
+   "member": "Portmann Hans-Peter",
+   "faction": "RL",
+   "employer": "KPMG",
+   "first": "2023-08-30",
+   "last": "2026-02-16",
+   "snapshots": 16,
+   "holders_count": 1,
+   "years": 2.5
+  },
+  {
+   "member": "Piller Carrard Valérie",
+   "faction": "PSS",
    "employer": "Krebsliga",
    "first": "2019-01-11",
    "last": "2022-11-10",
    "snapshots": 28,
    "holders_count": 2,
    "years": 3.8
-  },
-  {
-   "member": "Graf-Litscher Edith",
-   "faction": "SP",
-   "employer": "Köhler, Stüdeli & Partner GmbH",
-   "first": "2017-02-15",
-   "last": "2023-10-22",
-   "snapshots": 18,
-   "holders_count": 2,
-   "years": 6.7
-  },
-  {
-   "member": "Candinas Martin",
-   "faction": "CVP",
-   "employer": "LITRA",
-   "first": "2017-02-15",
-   "last": "2020-05-10",
-   "snapshots": 8,
-   "holders_count": 2,
-   "years": 3.2
-  },
-  {
-   "member": "Funiciello Tamara",
-   "faction": "SP",
-   "employer": "LOS - Lesbenorganisation Schweiz",
-   "first": "2020-01-23",
-   "last": "2023-12-12",
-   "snapshots": 29,
-   "holders_count": 2,
-   "years": 3.9
-  },
-  {
-   "member": "Rosenwasser Anna",
-   "faction": "S",
-   "employer": "LOS - Lesbenorganisation Schweiz",
-   "first": "2024-09-03",
-   "last": "2026-02-16",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.5
   },
   {
    "member": "Baumann Kilian",
@@ -4790,6 +5030,36 @@
    "years": 0.6
   },
   {
+   "member": "Candinas Martin",
+   "faction": "CVP",
+   "employer": "LITRA",
+   "first": "2017-02-15",
+   "last": "2020-05-10",
+   "snapshots": 8,
+   "holders_count": 2,
+   "years": 3.2
+  },
+  {
+   "member": "Funiciello Tamara",
+   "faction": "SP",
+   "employer": "LOS - Lesbenorganisation Schweiz",
+   "first": "2020-01-23",
+   "last": "2023-12-12",
+   "snapshots": 29,
+   "holders_count": 2,
+   "years": 3.9
+  },
+  {
+   "member": "Rosenwasser Anna",
+   "faction": "S",
+   "employer": "LOS - Lesbenorganisation Schweiz",
+   "first": "2024-09-03",
+   "last": "2026-02-16",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.5
+  },
+  {
    "member": "Müller Leo",
    "faction": "M-E",
    "employer": "MC&P",
@@ -4798,6 +5068,16 @@
    "snapshots": 12,
    "holders_count": 1,
    "years": 1.5
+  },
+  {
+   "member": "Fridez Pierre-Alain",
+   "faction": "PSS",
+   "employer": "Médecins de famille suisse",
+   "first": "2017-02-15",
+   "last": "2026-02-16",
+   "snapshots": 39,
+   "holders_count": 2,
+   "years": 9
   },
   {
    "member": "Wyss Sarah",
@@ -4880,16 +5160,6 @@
    "years": 2.2
   },
   {
-   "member": "Fridez Pierre-Alain",
-   "faction": "PSS",
-   "employer": "Médecins de famille suisse",
-   "first": "2017-02-15",
-   "last": "2026-02-16",
-   "snapshots": 39,
-   "holders_count": 2,
-   "years": 9
-  },
-  {
    "member": "Marti Min Li",
    "faction": "SP",
    "employer": "NEBS",
@@ -4898,16 +5168,6 @@
    "snapshots": 17,
    "holders_count": 2,
    "years": 4.2
-  },
-  {
-   "member": "Wermuth Cédric",
-   "faction": "S",
-   "employer": "NGO Brava",
-   "first": "2024-09-03",
-   "last": "2026-02-16",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.5
   },
   {
    "member": "Molina Fabian",
@@ -4928,6 +5188,16 @@
    "snapshots": 31,
    "holders_count": 2,
    "years": 4.8
+  },
+  {
+   "member": "Wermuth Cédric",
+   "faction": "S",
+   "employer": "NGO Brava",
+   "first": "2024-09-03",
+   "last": "2026-02-16",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.5
   },
   {
    "member": "Molina Fabian",
@@ -4960,6 +5230,16 @@
    "years": 4
   },
   {
+   "member": "Badertscher Christine",
+   "faction": "GPS",
+   "employer": "Ökostrom Schweiz",
+   "first": "2020-01-23",
+   "last": "2021-11-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 1.8
+  },
+  {
    "member": "Moser Tiana Angelina",
    "faction": "glp",
    "employer": "Operation Libero",
@@ -4990,66 +5270,6 @@
    "years": 5.2
   },
   {
-   "member": "Meier Andreas",
-   "faction": "M-E",
-   "employer": "PG Genuss und Verantwortung",
-   "first": "2024-09-03",
-   "last": "2025-10-17",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
-   "member": "Vontobel Erich",
-   "faction": "V",
-   "employer": "PG Schweiz-Israel",
-   "first": "2024-09-03",
-   "last": "2026-02-16",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.5
-  },
-  {
-   "member": "Vogt Hans-Ueli",
-   "faction": "SVP",
-   "employer": "PGLR (Parlamentarische Gruppe Luft- und Raumfahrt)",
-   "first": "2017-02-15",
-   "last": "2021-12-15",
-   "snapshots": 22,
-   "holders_count": 2,
-   "years": 4.8
-  },
-  {
-   "member": "Gianini Simone",
-   "faction": "RL",
-   "employer": "PLR Ticino",
-   "first": "2025-09-16",
-   "last": "2026-02-16",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.4
-  },
-  {
-   "member": "Keller Peter",
-   "faction": "SVP",
-   "employer": "POLITIKWERKSTATT, Erlachstrasse 23, 3012",
-   "first": "2020-10-02",
-   "last": "2023-05-26",
-   "snapshots": 17,
-   "holders_count": 1,
-   "years": 2.6
-  },
-  {
-   "member": "Klopfenstein Broggini Delphine",
-   "faction": "G",
-   "employer": "POLITIKWERKSTATT, Erlachstrasse 23, 3012",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
    "member": "von Siebenthal Erich",
    "faction": "SVP",
    "employer": "Parl. Gruppe Schweiz-Israel",
@@ -5078,6 +5298,36 @@
    "snapshots": 21,
    "holders_count": 2,
    "years": 5.9
+  },
+  {
+   "member": "Meier Andreas",
+   "faction": "M-E",
+   "employer": "PG Genuss und Verantwortung",
+   "first": "2024-09-03",
+   "last": "2025-10-17",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.1
+  },
+  {
+   "member": "Vontobel Erich",
+   "faction": "V",
+   "employer": "PG Schweiz-Israel",
+   "first": "2024-09-03",
+   "last": "2026-02-16",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.5
+  },
+  {
+   "member": "Vogt Hans-Ueli",
+   "faction": "SVP",
+   "employer": "PGLR (Parlamentarische Gruppe Luft- und Raumfahrt)",
+   "first": "2017-02-15",
+   "last": "2021-12-15",
+   "snapshots": 22,
+   "holders_count": 2,
+   "years": 4.8
   },
   {
    "member": "Bläsi Thomas",
@@ -5180,6 +5430,46 @@
    "years": 4.9
   },
   {
+   "member": "Gianini Simone",
+   "faction": "RL",
+   "employer": "PLR Ticino",
+   "first": "2025-09-16",
+   "last": "2026-02-16",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.4
+  },
+  {
+   "member": "Keller Peter",
+   "faction": "SVP",
+   "employer": "POLITIKWERKSTATT, Erlachstrasse 23, 3012",
+   "first": "2020-10-02",
+   "last": "2023-05-26",
+   "snapshots": 17,
+   "holders_count": 1,
+   "years": 2.6
+  },
+  {
+   "member": "Klopfenstein Broggini Delphine",
+   "faction": "G",
+   "employer": "POLITIKWERKSTATT, Erlachstrasse 23, 3012",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Ryser Franziska",
+   "faction": "GRÜNE",
+   "employer": "politimpuls GmbH, Bern",
+   "first": "2021-07-31",
+   "last": "2026-02-16",
+   "snapshots": 30,
+   "holders_count": 2,
+   "years": 4.5
+  },
+  {
    "member": "Alijaj Islam",
    "faction": "S",
    "employer": "Politische Berater",
@@ -5220,6 +5510,96 @@
    "years": 0.4
   },
   {
+   "member": "Marchesi Piero",
+   "faction": "UDC",
+   "employer": "polsan AG / FDP Stadt Bern",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 26,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Markwalder Christa",
+   "faction": "RL",
+   "employer": "polsan AG / FDP Stadt Bern",
+   "first": "2023-08-30",
+   "last": "2023-10-22",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.1
+  },
+  {
+   "member": "Marchand-Balet Géraldine",
+   "faction": "PDC",
+   "employer": "polsan AG / Jungfreisinnige",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Bürgin Yvonne",
+   "faction": "M-E",
+   "employer": "Präsident Junge Mitte Schweiz",
+   "first": "2025-12-28",
+   "last": "2026-02-16",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.1
+  },
+  {
+   "member": "Glarner Andreas",
+   "faction": "SVP",
+   "employer": "Präsident Junge SVP Schweiz",
+   "first": "2021-07-31",
+   "last": "2023-12-12",
+   "snapshots": 18,
+   "holders_count": 2,
+   "years": 2.4
+  },
+  {
+   "member": "Sauter Regine",
+   "faction": "RL",
+   "employer": "Präsident Schweizerischer Arbeitgeberverband",
+   "first": "2023-12-12",
+   "last": "2026-02-16",
+   "snapshots": 13,
+   "holders_count": 1,
+   "years": 2.2
+  },
+  {
+   "member": "Barandun Nicole",
+   "faction": "M-E",
+   "employer": "Präsidium Mitte Frauen Schweiz",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Brenzikofer Florence",
+   "faction": "GPS",
+   "employer": "Président SER",
+   "first": "2021-04-14",
+   "last": "2023-10-22",
+   "snapshots": 12,
+   "holders_count": 2,
+   "years": 2.5
+  },
+  {
+   "member": "Clivaz Christophe",
+   "faction": "G",
+   "employer": "Président SER",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
    "member": "Kutter Philipp",
    "faction": "CVP",
    "employer": "Pro Familia Schweiz",
@@ -5238,6 +5618,16 @@
    "snapshots": 3,
    "holders_count": 1,
    "years": 0.3
+  },
+  {
+   "member": "Schneider Schüttel Ursula",
+   "faction": "SP",
+   "employer": "pro natura",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
   },
   {
    "member": "Brenzikofer Florence",
@@ -5370,66 +5760,6 @@
    "years": 1.3
   },
   {
-   "member": "Bürgin Yvonne",
-   "faction": "M-E",
-   "employer": "Präsident Junge Mitte Schweiz",
-   "first": "2025-12-28",
-   "last": "2026-02-16",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.1
-  },
-  {
-   "member": "Glarner Andreas",
-   "faction": "SVP",
-   "employer": "Präsident Junge SVP Schweiz",
-   "first": "2021-07-31",
-   "last": "2023-12-12",
-   "snapshots": 18,
-   "holders_count": 2,
-   "years": 2.4
-  },
-  {
-   "member": "Sauter Regine",
-   "faction": "RL",
-   "employer": "Präsident Schweizerischer Arbeitgeberverband",
-   "first": "2023-12-12",
-   "last": "2026-02-16",
-   "snapshots": 13,
-   "holders_count": 1,
-   "years": 2.2
-  },
-  {
-   "member": "Barandun Nicole",
-   "faction": "M-E",
-   "employer": "Präsidium Mitte Frauen Schweiz",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Brenzikofer Florence",
-   "faction": "GPS",
-   "employer": "Président SER",
-   "first": "2021-04-14",
-   "last": "2023-10-22",
-   "snapshots": 12,
-   "holders_count": 2,
-   "years": 2.5
-  },
-  {
-   "member": "Clivaz Christophe",
-   "faction": "G",
-   "employer": "Président SER",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
    "member": "Hurter Thomas",
    "faction": "SVP",
    "employer": "Public Affairs Swisscom",
@@ -5448,6 +5778,16 @@
    "snapshots": 9,
    "holders_count": 2,
    "years": 3
+  },
+  {
+   "member": "Fridez Pierre-Alain",
+   "faction": "PSS",
+   "employer": "Réflexion Santé Suisse",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
   },
   {
    "member": "Glanzmann-Hunkeler Ida",
@@ -5510,16 +5850,6 @@
    "years": 0.6
   },
   {
-   "member": "Fridez Pierre-Alain",
-   "faction": "PSS",
-   "employer": "Réflexion Santé Suisse",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
    "member": "Reynard Mathias",
    "faction": "PSS",
    "employer": "Réseau FUTURE ±\u0003science et politique",
@@ -5550,76 +5880,6 @@
    "years": 3.6
   },
   {
-   "member": "Marti Samira",
-   "faction": "SP",
-   "employer": "SBAA",
-   "first": "2020-01-23",
-   "last": "2022-10-06",
-   "snapshots": 21,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Prelicz-Huber Katharina",
-   "faction": "G",
-   "employer": "SGB Zentralsekretärin Gleichstellung",
-   "first": "2025-02-07",
-   "last": "2026-02-16",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 1
-  },
-  {
-   "member": "Bertschy Kathrin",
-   "faction": "glp",
-   "employer": "SONART - Musikschaffende Schweiz",
-   "first": "2020-01-23",
-   "last": "2023-10-22",
-   "snapshots": 23,
-   "holders_count": 2,
-   "years": 3.7
-  },
-  {
-   "member": "Walder Nicolas",
-   "faction": "PES",
-   "employer": "SOS Méditerranée",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "von Siebenthal Erich",
-   "faction": "SVP",
-   "employer": "SOS Méditerranée",
-   "first": "2021-07-31",
-   "last": "2023-05-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 1.8
-  },
-  {
-   "member": "Rüegger Monika",
-   "faction": "V",
-   "employer": "SVP Obwalden | Schw. Bauernverband",
-   "first": "2025-09-16",
-   "last": "2026-02-16",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.4
-  },
-  {
-   "member": "Tuena Mauro",
-   "faction": "SVP",
-   "employer": "SVP des Kt. Zürich",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
    "member": "Pointet François",
    "faction": "pvl",
    "employer": "Santé Sexuelle Suisse",
@@ -5638,6 +5898,46 @@
    "snapshots": 7,
    "holders_count": 1,
    "years": 0.8
+  },
+  {
+   "member": "Brand Heinz",
+   "faction": "SVP",
+   "employer": "santésuisse",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Landolt Martin",
+   "faction": "M-E",
+   "employer": "santésuisse",
+   "first": "2022-06-15",
+   "last": "2023-10-22",
+   "snapshots": 11,
+   "holders_count": 2,
+   "years": 1.4
+  },
+  {
+   "member": "Marti Samira",
+   "faction": "SP",
+   "employer": "SBAA",
+   "first": "2020-01-23",
+   "last": "2022-10-06",
+   "snapshots": 21,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Hess Lorenz",
+   "faction": "M-E",
+   "employer": "Schweizer Bäcker-Confiseure",
+   "first": "2023-08-30",
+   "last": "2026-02-16",
+   "snapshots": 16,
+   "holders_count": 1,
+   "years": 2.5
   },
   {
    "member": "Ritter Markus",
@@ -5680,16 +5980,6 @@
    "years": 2.2
   },
   {
-   "member": "Hess Lorenz",
-   "faction": "M-E",
-   "employer": "Schweizer Bäcker-Confiseure",
-   "first": "2023-08-30",
-   "last": "2026-02-16",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 2.5
-  },
-  {
    "member": "Egger Kurt",
    "faction": "GPS",
    "employer": "Schweizer Heimatschutz",
@@ -5710,16 +6000,6 @@
    "years": 5.5
   },
   {
-   "member": "Paganini Nicolo",
-   "faction": "CVP",
-   "employer": "Schweizer Tourismus-Verband",
-   "first": "2020-03-31",
-   "last": "2021-05-18",
-   "snapshots": 9,
-   "holders_count": 1,
-   "years": 1.1
-  },
-  {
    "member": "de Buman Dominique",
    "faction": "PDC",
    "employer": "Schweizer Tourismus-Verband",
@@ -5728,6 +6008,16 @@
    "snapshots": 6,
    "holders_count": 1,
    "years": 2.7
+  },
+  {
+   "member": "Paganini Nicolo",
+   "faction": "CVP",
+   "employer": "Schweizer Tourismus-Verband",
+   "first": "2020-03-31",
+   "last": "2021-05-18",
+   "snapshots": 9,
+   "holders_count": 1,
+   "years": 1.1
   },
   {
    "member": "Andrey Gerhard",
@@ -5990,16 +6280,6 @@
    "years": 0.1
   },
   {
-   "member": "Kiener Nellen Margret",
-   "faction": "SP",
-   "employer": "Schweizerischer Gewerkschaftsbund",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
    "member": "Kälin Irène",
    "faction": "GPS",
    "employer": "Schweizerischer Gewerkschaftsbund",
@@ -6008,6 +6288,16 @@
    "snapshots": 42,
    "holders_count": 2,
    "years": 6.2
+  },
+  {
+   "member": "Kiener Nellen Margret",
+   "faction": "SP",
+   "employer": "Schweizerischer Gewerkschaftsbund",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
   },
   {
    "member": "Meyer Mattea",
@@ -6090,16 +6380,6 @@
    "years": 0.7
   },
   {
-   "member": "Mahaim Raphaël",
-   "faction": "G",
-   "employer": "Schweizerischer Israelitischer Gemeindebund SIG",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
    "member": "Mäder Jörg",
    "faction": "glp",
    "employer": "Schweizerischer Israelitischer Gemeindebund SIG",
@@ -6108,6 +6388,16 @@
    "snapshots": 5,
    "holders_count": 1,
    "years": 0.6
+  },
+  {
+   "member": "Mahaim Raphaël",
+   "faction": "G",
+   "employer": "Schweizerischer Israelitischer Gemeindebund SIG",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
   },
   {
    "member": "Glättli Balthasar",
@@ -6130,16 +6420,6 @@
    "years": 3.4
   },
   {
-   "member": "Fluri Kurt",
-   "faction": "RL",
-   "employer": "Schweizerischer Städteverband",
-   "first": "2023-08-30",
-   "last": "2023-10-22",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.1
-  },
-  {
    "member": "Flückiger-Bäni Sylvia",
    "faction": "SVP",
    "employer": "Schweizerischer Städteverband",
@@ -6148,6 +6428,16 @@
    "snapshots": 5,
    "holders_count": 1,
    "years": 0.8
+  },
+  {
+   "member": "Fluri Kurt",
+   "faction": "RL",
+   "employer": "Schweizerischer Städteverband",
+   "first": "2023-08-30",
+   "last": "2023-10-22",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.1
   },
   {
    "member": "Widmer Céline",
@@ -6170,6 +6460,36 @@
    "years": 3
   },
   {
+   "member": "Pieren Nadja",
+   "faction": "SVP",
+   "employer": "scienceindustries",
+   "first": "2019-12-16",
+   "last": "2020-02-14",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.2
+  },
+  {
+   "member": "Rickli Natalie",
+   "faction": "SVP",
+   "employer": "scienceindustries",
+   "first": "2017-02-15",
+   "last": "2019-04-07",
+   "snapshots": 4,
+   "holders_count": 1,
+   "years": 2.1
+  },
+  {
+   "member": "Umbricht Pieren Nadja",
+   "faction": "SVP",
+   "employer": "scienceindustries",
+   "first": "2020-03-31",
+   "last": "2022-06-15",
+   "snapshots": 16,
+   "holders_count": 1,
+   "years": 2.2
+  },
+  {
    "member": "Roduit Benjamin",
    "faction": "PDC",
    "employer": "Seilbahnen Schweiz",
@@ -6178,6 +6498,16 @@
    "snapshots": 19,
    "holders_count": 3,
    "years": 4
+  },
+  {
+   "member": "Prelicz-Huber Katharina",
+   "faction": "G",
+   "employer": "SGB Zentralsekretärin Gleichstellung",
+   "first": "2025-02-07",
+   "last": "2026-02-16",
+   "snapshots": 8,
+   "holders_count": 1,
+   "years": 1
   },
   {
    "member": "Marchesi Piero",
@@ -6220,6 +6550,36 @@
    "years": 1.1
   },
   {
+   "member": "Bertschy Kathrin",
+   "faction": "glp",
+   "employer": "SONART - Musikschaffende Schweiz",
+   "first": "2020-01-23",
+   "last": "2023-10-22",
+   "snapshots": 23,
+   "holders_count": 2,
+   "years": 3.7
+  },
+  {
+   "member": "von Siebenthal Erich",
+   "faction": "SVP",
+   "employer": "SOS Méditerranée",
+   "first": "2021-07-31",
+   "last": "2023-05-26",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 1.8
+  },
+  {
+   "member": "Walder Nicolas",
+   "faction": "PES",
+   "employer": "SOS Méditerranée",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
+  },
+  {
    "member": "Zybach Ursula",
    "faction": "S",
    "employer": "Spitex Schweiz",
@@ -6228,6 +6588,26 @@
    "snapshots": 11,
    "holders_count": 1,
    "years": 1.5
+  },
+  {
+   "member": "Alijaj Islam",
+   "faction": "S",
+   "employer": "Stiftung für direkte Demokratie",
+   "first": "2024-09-03",
+   "last": "2026-02-16",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.5
+  },
+  {
+   "member": "Birrer-Heimo Prisca",
+   "faction": "SP",
+   "employer": "Stiftung für Konsumentenschutz",
+   "first": "2017-02-15",
+   "last": "2023-10-22",
+   "snapshots": 35,
+   "holders_count": 2,
+   "years": 6.7
   },
   {
    "member": "Imboden Natalie",
@@ -6260,24 +6640,24 @@
    "years": 5.1
   },
   {
-   "member": "Birrer-Heimo Prisca",
-   "faction": "SP",
-   "employer": "Stiftung für Konsumentenschutz",
-   "first": "2017-02-15",
-   "last": "2023-10-22",
-   "snapshots": 35,
-   "holders_count": 2,
-   "years": 6.7
+   "member": "Nantermod Philippe",
+   "faction": "RL",
+   "employer": "strasseschweiz / routesuisse",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
   },
   {
-   "member": "Alijaj Islam",
-   "faction": "S",
-   "employer": "Stiftung für direkte Demokratie",
-   "first": "2024-09-03",
-   "last": "2026-02-16",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.5
+   "member": "Wobmann Walter",
+   "faction": "SVP",
+   "employer": "strasseschweiz / routesuisse",
+   "first": "2019-09-15",
+   "last": "2023-10-22",
+   "snapshots": 30,
+   "holders_count": 2,
+   "years": 4.1
   },
   {
    "member": "Pfister Gerhard",
@@ -6288,16 +6668,6 @@
    "snapshots": 6,
    "holders_count": 1,
    "years": 2.7
-  },
-  {
-   "member": "Kälin Irène",
-   "faction": "GPS",
-   "employer": "SuisseCulture",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
   },
   {
    "member": "Prezioso Batou Stefania",
@@ -6320,6 +6690,16 @@
    "years": 1.5
   },
   {
+   "member": "Kälin Irène",
+   "faction": "GPS",
+   "employer": "SuisseCulture",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
    "member": "Ryser Franziska",
    "faction": "GPS",
    "employer": "Suisseculture Sociale",
@@ -6340,6 +6720,16 @@
    "years": 0.4
   },
   {
+   "member": "Schenker Silvia",
+   "faction": "SP",
+   "employer": "suissetec",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
    "member": "Bauer Philippe",
    "faction": "PLR",
    "employer": "Suissetec",
@@ -6348,6 +6738,46 @@
    "snapshots": 5,
    "holders_count": 1,
    "years": 0.8
+  },
+  {
+   "member": "Schaffner Barbara",
+   "faction": "glp",
+   "employer": "suissetec - Gebäudetechnikverband CH",
+   "first": "2021-04-14",
+   "last": "2023-05-26",
+   "snapshots": 16,
+   "holders_count": 1,
+   "years": 2.1
+  },
+  {
+   "member": "Schilliger Peter",
+   "faction": "RL",
+   "employer": "suissetec - Gebäudetechnikverband CH",
+   "first": "2023-08-30",
+   "last": "2025-12-28",
+   "snapshots": 14,
+   "holders_count": 1,
+   "years": 2.3
+  },
+  {
+   "member": "Tuena Mauro",
+   "faction": "SVP",
+   "employer": "SVP des Kt. Zürich",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
+  },
+  {
+   "member": "Rüegger Monika",
+   "faction": "V",
+   "employer": "SVP Obwalden | Schw. Bauernverband",
+   "first": "2025-09-16",
+   "last": "2026-02-16",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.4
   },
   {
    "member": "Quadri Lorenzo",
@@ -6397,6 +6827,36 @@
    "last": "2026-02-16",
    "snapshots": 8,
    "holders_count": 2,
+   "years": 2.7
+  },
+  {
+   "member": "de Montmollin Simone",
+   "faction": "RL",
+   "employer": "swisscleantech",
+   "first": "2025-04-13",
+   "last": "2026-02-16",
+   "snapshots": 7,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Hausammann Markus",
+   "faction": "SVP",
+   "employer": "swisscleantech",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Weibel Thomas",
+   "faction": "glp",
+   "employer": "swisscleantech",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
    "years": 2.7
   },
   {
@@ -6520,14 +6980,14 @@
    "years": 2.5
   },
   {
-   "member": "Walder Nicolas",
-   "faction": "PES",
-   "employer": "TGNS",
-   "first": "2019-12-16",
-   "last": "2025-10-17",
-   "snapshots": 16,
+   "member": "Wermuth Cédric",
+   "faction": "SP",
+   "employer": "Terre des Femmes",
+   "first": "2019-01-11",
+   "last": "2023-12-12",
+   "snapshots": 35,
    "holders_count": 2,
-   "years": 5.8
+   "years": 4.9
   },
   {
    "member": "von Siebenthal Erich",
@@ -6540,14 +7000,14 @@
    "years": 1.8
   },
   {
-   "member": "Wermuth Cédric",
-   "faction": "SP",
-   "employer": "Terre des Femmes",
-   "first": "2019-01-11",
-   "last": "2023-12-12",
-   "snapshots": 35,
+   "member": "Walder Nicolas",
+   "faction": "PES",
+   "employer": "TGNS",
+   "first": "2019-12-16",
+   "last": "2025-10-17",
+   "snapshots": 16,
    "holders_count": 2,
-   "years": 4.9
+   "years": 5.8
   },
   {
    "member": "Munz Martina",
@@ -6568,6 +7028,16 @@
    "snapshots": 4,
    "holders_count": 1,
    "years": 0.6
+  },
+  {
+   "member": "Gysin Greta",
+   "faction": "GPS",
+   "employer": "transfair, associazione del personale",
+   "first": "2021-04-14",
+   "last": "2026-02-16",
+   "snapshots": 32,
+   "holders_count": 2,
+   "years": 4.8
   },
   {
    "member": "Fonio Giorgio",
@@ -6700,24 +7170,24 @@
    "years": 9
   },
   {
-   "member": "De Ventura Linda",
-   "faction": "S",
-   "employer": "UNICEF Schweiz und Liechtenstein",
-   "first": "2025-09-16",
-   "last": "2026-02-16",
-   "snapshots": 5,
+   "member": "Pointet François",
+   "faction": "pvl",
+   "employer": "umverkehR / actif-trafiC",
+   "first": "2021-07-31",
+   "last": "2022-06-15",
+   "snapshots": 7,
    "holders_count": 1,
-   "years": 0.4
+   "years": 0.9
   },
   {
-   "member": "Quadri Lorenzo",
-   "faction": "Lega",
-   "employer": "UPC",
-   "first": "2017-02-15",
-   "last": "2023-01-08",
-   "snapshots": 31,
-   "holders_count": 2,
-   "years": 5.9
+   "member": "Porchet Léonore",
+   "faction": "PES",
+   "employer": "umverkehR / actif-trafiC",
+   "first": "2019-12-16",
+   "last": "2021-05-18",
+   "snapshots": 12,
+   "holders_count": 1,
+   "years": 1.4
   },
   {
    "member": "Piller Carrard Valérie",
@@ -6730,14 +7200,14 @@
    "years": 2.7
   },
   {
-   "member": "Rytz Regula",
-   "faction": "GPS",
-   "employer": "Union Syndicale Suisse USS",
-   "first": "2019-01-11",
-   "last": "2021-05-18",
-   "snapshots": 17,
-   "holders_count": 2,
-   "years": 2.3
+   "member": "De Ventura Linda",
+   "faction": "S",
+   "employer": "UNICEF Schweiz und Liechtenstein",
+   "first": "2025-09-16",
+   "last": "2026-02-16",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.4
   },
   {
    "member": "Gschwind Jean-Paul",
@@ -6760,6 +7230,16 @@
    "years": 3.3
   },
   {
+   "member": "Rytz Regula",
+   "faction": "GPS",
+   "employer": "Union Syndicale Suisse USS",
+   "first": "2019-01-11",
+   "last": "2021-05-18",
+   "snapshots": 17,
+   "holders_count": 2,
+   "years": 2.3
+  },
+  {
    "member": "Pult Jon",
    "faction": "SP",
    "employer": "Uniterre",
@@ -6768,6 +7248,26 @@
    "snapshots": 5,
    "holders_count": 1,
    "years": 0.6
+  },
+  {
+   "member": "Quadri Lorenzo",
+   "faction": "Lega",
+   "employer": "UPC",
+   "first": "2017-02-15",
+   "last": "2023-01-08",
+   "snapshots": 31,
+   "holders_count": 2,
+   "years": 5.9
+  },
+  {
+   "member": "Rime Jean-François",
+   "faction": "UDC",
+   "employer": "usam",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
   },
   {
    "member": "Girod Bastien",
@@ -6800,14 +7300,54 @@
    "years": 4
   },
   {
-   "member": "Walliser Bruno",
+   "member": "Flach Beat",
+   "faction": "glp",
+   "employer": "Verband der Schweizerischen Gasindustrie",
+   "first": "2019-12-16",
+   "last": "2023-05-26",
+   "snapshots": 26,
+   "holders_count": 1,
+   "years": 3.4
+  },
+  {
+   "member": "Flückiger-Bäni Sylvia",
    "faction": "SVP",
-   "employer": "VFAS - Verband freier Autohandel",
-   "first": "2019-09-15",
+   "employer": "Verband der Schweizerischen Gasindustrie",
+   "first": "2019-01-11",
+   "last": "2019-10-29",
+   "snapshots": 5,
+   "holders_count": 1,
+   "years": 0.8
+  },
+  {
+   "member": "Fluri Kurt",
+   "faction": "RL",
+   "employer": "Verband der Schweizerischen Gasindustrie",
+   "first": "2023-08-30",
+   "last": "2023-10-22",
+   "snapshots": 3,
+   "holders_count": 1,
+   "years": 0.1
+  },
+  {
+   "member": "Trede Aline",
+   "faction": "GPS",
+   "employer": "Verband öffentlicher Verkehr VöV",
+   "first": "2020-03-31",
    "last": "2026-02-16",
-   "snapshots": 44,
+   "snapshots": 39,
    "holders_count": 2,
-   "years": 6.4
+   "years": 5.9
+  },
+  {
+   "member": "Vogler Karl",
+   "faction": "csp-ow",
+   "employer": "Verband öffentlicher Verkehr, Seilbahnen Schweiz",
+   "first": "2017-02-15",
+   "last": "2019-10-29",
+   "snapshots": 6,
+   "holders_count": 1,
+   "years": 2.7
   },
   {
    "member": "Grossen Jürg",
@@ -6848,56 +7388,6 @@
    "snapshots": 33,
    "holders_count": 2,
    "years": 6.7
-  },
-  {
-   "member": "Flach Beat",
-   "faction": "glp",
-   "employer": "Verband der Schweizerischen Gasindustrie",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 26,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Fluri Kurt",
-   "faction": "RL",
-   "employer": "Verband der Schweizerischen Gasindustrie",
-   "first": "2023-08-30",
-   "last": "2023-10-22",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.1
-  },
-  {
-   "member": "Flückiger-Bäni Sylvia",
-   "faction": "SVP",
-   "employer": "Verband der Schweizerischen Gasindustrie",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Trede Aline",
-   "faction": "GPS",
-   "employer": "Verband öffentlicher Verkehr VöV",
-   "first": "2020-03-31",
-   "last": "2026-02-16",
-   "snapshots": 39,
-   "holders_count": 2,
-   "years": 5.9
-  },
-  {
-   "member": "Vogler Karl",
-   "faction": "csp-ow",
-   "employer": "Verband öffentlicher Verkehr, Seilbahnen Schweiz",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
   },
   {
    "member": "Marti Min Li",
@@ -6950,6 +7440,16 @@
    "years": 1
   },
   {
+   "member": "Walliser Bruno",
+   "faction": "SVP",
+   "employer": "VFAS - Verband freier Autohandel",
+   "first": "2019-09-15",
+   "last": "2026-02-16",
+   "snapshots": 44,
+   "holders_count": 2,
+   "years": 6.4
+  },
+  {
    "member": "Giacometti Anna",
    "faction": "RL",
    "employer": "Vieli Consulting GmbH",
@@ -6978,6 +7478,16 @@
    "snapshots": 23,
    "holders_count": 2,
    "years": 3.5
+  },
+  {
+   "member": "Badran Jacqueline",
+   "faction": "SP",
+   "employer": "Wohnbaugenosschenschaften Schweiz",
+   "first": "2017-02-15",
+   "last": "2026-02-16",
+   "snapshots": 48,
+   "holders_count": 2,
+   "years": 9
   },
   {
    "member": "Mettler Melanie",
@@ -7070,16 +7580,6 @@
    "years": 2.7
   },
   {
-   "member": "Badran Jacqueline",
-   "faction": "SP",
-   "employer": "Wohnbaugenosschenschaften Schweiz",
-   "first": "2017-02-15",
-   "last": "2026-02-16",
-   "snapshots": 48,
-   "holders_count": 2,
-   "years": 9
-  },
-  {
    "member": "Bäumle Martin",
    "faction": "glp",
    "employer": "Zenhäusern & Partner AG",
@@ -7098,506 +7598,6 @@
    "snapshots": 3,
    "holders_count": 1,
    "years": 0.1
-  },
-  {
-   "member": "Aebi Andreas",
-   "faction": "SVP",
-   "employer": "aaremilch AG",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Bertschy Kathrin",
-   "faction": "glp",
-   "employer": "alliance F",
-   "first": "2019-01-11",
-   "last": "2023-01-08",
-   "snapshots": 28,
-   "holders_count": 2,
-   "years": 4
-  },
-  {
-   "member": "Weibel Thomas",
-   "faction": "glp",
-   "employer": "aqua viva",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Wobmann Walter",
-   "faction": "SVP",
-   "employer": "auto-schweiz",
-   "first": "2017-02-15",
-   "last": "2023-10-22",
-   "snapshots": 39,
-   "holders_count": 3,
-   "years": 6.7
-  },
-  {
-   "member": "Walliser Bruno",
-   "faction": "SVP",
-   "employer": "burson cohn & wolfe - bcw",
-   "first": "2019-12-16",
-   "last": "2020-10-02",
-   "snapshots": 10,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Chevalley Isabelle",
-   "faction": "pvl",
-   "employer": "cR Kommunikation AG",
-   "first": "2021-04-14",
-   "last": "2021-11-26",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.6
-  },
-  {
-   "member": "Bircher Martina",
-   "faction": "SVP",
-   "employer": "comparis.ch",
-   "first": "2020-03-31",
-   "last": "2023-12-12",
-   "snapshots": 27,
-   "holders_count": 2,
-   "years": 3.7
-  },
-  {
-   "member": "Stettler Thomas",
-   "faction": "V",
-   "employer": "députée UDC au Parlement Jurassien",
-   "first": "2025-12-28",
-   "last": "2026-02-16",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.1
-  },
-  {
-   "member": "Cottier Damien",
-   "faction": "PLR",
-   "employer": "economiesuisse",
-   "first": "2023-01-08",
-   "last": "2026-02-16",
-   "snapshots": 9,
-   "holders_count": 2,
-   "years": 3.1
-  },
-  {
-   "member": "Portmann Hans-Peter",
-   "faction": "RL",
-   "employer": "economiesuisse",
-   "first": "2023-08-30",
-   "last": "2026-02-16",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 2.5
-  },
-  {
-   "member": "Walliser Bruno",
-   "faction": "SVP",
-   "employer": "economiesuisse",
-   "first": "2022-06-15",
-   "last": "2023-05-26",
-   "snapshots": 8,
-   "holders_count": 1,
-   "years": 0.9
-  },
-  {
-   "member": "Walti Beat",
-   "faction": "RL",
-   "employer": "economiesuisse",
-   "first": "2023-08-30",
-   "last": "2026-02-16",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 2.5
-  },
-  {
-   "member": "Jans Beat",
-   "faction": "SP",
-   "employer": "ecos AG",
-   "first": "2019-01-11",
-   "last": "2020-10-02",
-   "snapshots": 15,
-   "holders_count": 2,
-   "years": 1.7
-  },
-  {
-   "member": "Fridez Pierre-Alain",
-   "faction": "S",
-   "employer": "ellips public affairs",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Fehlmann Rielle Laurence",
-   "faction": "PSS",
-   "employer": "ellips public affairs & consulting",
-   "first": "2019-12-16",
-   "last": "2026-02-16",
-   "snapshots": 33,
-   "holders_count": 2,
-   "years": 6.2
-  },
-  {
-   "member": "Pult Jon",
-   "faction": "SP",
-   "employer": "ellips public affairs & consulting GmbH",
-   "first": "2022-04-04",
-   "last": "2023-12-12",
-   "snapshots": 13,
-   "holders_count": 2,
-   "years": 1.7
-  },
-  {
-   "member": "Graf-Litscher Edith",
-   "faction": "SP",
-   "employer": "ewz",
-   "first": "2017-02-15",
-   "last": "2023-10-22",
-   "snapshots": 35,
-   "holders_count": 2,
-   "years": 6.7
-  },
-  {
-   "member": "Seiler Graf Priska",
-   "faction": "S",
-   "employer": "ewz",
-   "first": "2024-09-03",
-   "last": "2026-02-16",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.5
-  },
-  {
-   "member": "Landolt Martin",
-   "faction": "BDP",
-   "employer": "foraus",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Crottaz Brigitte",
-   "faction": "PSS",
-   "employer": "furrerhugi AG et Fédération suisse des patients",
-   "first": "2019-12-16",
-   "last": "2022-11-10",
-   "snapshots": 18,
-   "holders_count": 1,
-   "years": 2.9
-  },
-  {
-   "member": "Hess Lorenz",
-   "faction": "BDP",
-   "employer": "furrerhugi.ag",
-   "first": "2017-02-15",
-   "last": "2022-11-10",
-   "snapshots": 29,
-   "holders_count": 2,
-   "years": 5.7
-  },
-  {
-   "member": "Pamini Paolo",
-   "faction": "V",
-   "employer": "furrerhugi.ag Svizzera italiana",
-   "first": "2024-09-03",
-   "last": "2026-02-16",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.5
-  },
-  {
-   "member": "Regazzi Fabio",
-   "faction": "CVP",
-   "employer": "furrerhugi.ag Svizzera italiana",
-   "first": "2017-02-15",
-   "last": "2023-10-22",
-   "snapshots": 34,
-   "holders_count": 2,
-   "years": 6.7
-  },
-  {
-   "member": "Candinas Martin",
-   "faction": "CVP",
-   "employer": "hotelleriesuisse",
-   "first": "2017-02-15",
-   "last": "2023-10-22",
-   "snapshots": 35,
-   "holders_count": 2,
-   "years": 6.7
-  },
-  {
-   "member": "Nause Reto",
-   "faction": "M-E",
-   "employer": "hotelleriesuisse",
-   "first": "2024-10-09",
-   "last": "2026-02-16",
-   "snapshots": 11,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Stamm Luzi",
-   "faction": "SVP",
-   "employer": "interpharma",
-   "first": "2019-01-11",
-   "last": "2019-04-07",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.2
-  },
-  {
-   "member": "Flach Beat",
-   "faction": "glp",
-   "employer": "interpharma iph",
-   "first": "2019-12-16",
-   "last": "2026-02-16",
-   "snapshots": 42,
-   "holders_count": 2,
-   "years": 6.2
-  },
-  {
-   "member": "Ryser Franziska",
-   "faction": "GRÜNE",
-   "employer": "politimpuls GmbH, Bern",
-   "first": "2021-07-31",
-   "last": "2026-02-16",
-   "snapshots": 30,
-   "holders_count": 2,
-   "years": 4.5
-  },
-  {
-   "member": "Marchesi Piero",
-   "faction": "UDC",
-   "employer": "polsan AG / FDP Stadt Bern",
-   "first": "2019-12-16",
-   "last": "2023-05-26",
-   "snapshots": 26,
-   "holders_count": 1,
-   "years": 3.4
-  },
-  {
-   "member": "Markwalder Christa",
-   "faction": "RL",
-   "employer": "polsan AG / FDP Stadt Bern",
-   "first": "2023-08-30",
-   "last": "2023-10-22",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.1
-  },
-  {
-   "member": "Marchand-Balet Géraldine",
-   "faction": "PDC",
-   "employer": "polsan AG / Jungfreisinnige",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Schneider Schüttel Ursula",
-   "faction": "SP",
-   "employer": "pro natura",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Brand Heinz",
-   "faction": "SVP",
-   "employer": "santésuisse",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Landolt Martin",
-   "faction": "M-E",
-   "employer": "santésuisse",
-   "first": "2022-06-15",
-   "last": "2023-10-22",
-   "snapshots": 11,
-   "holders_count": 2,
-   "years": 1.4
-  },
-  {
-   "member": "Pieren Nadja",
-   "faction": "SVP",
-   "employer": "scienceindustries",
-   "first": "2019-12-16",
-   "last": "2020-02-14",
-   "snapshots": 3,
-   "holders_count": 1,
-   "years": 0.2
-  },
-  {
-   "member": "Rickli Natalie",
-   "faction": "SVP",
-   "employer": "scienceindustries",
-   "first": "2017-02-15",
-   "last": "2019-04-07",
-   "snapshots": 4,
-   "holders_count": 1,
-   "years": 2.1
-  },
-  {
-   "member": "Umbricht Pieren Nadja",
-   "faction": "SVP",
-   "employer": "scienceindustries",
-   "first": "2020-03-31",
-   "last": "2022-06-15",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 2.2
-  },
-  {
-   "member": "Nantermod Philippe",
-   "faction": "RL",
-   "employer": "strasseschweiz / routesuisse",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Wobmann Walter",
-   "faction": "SVP",
-   "employer": "strasseschweiz / routesuisse",
-   "first": "2019-09-15",
-   "last": "2023-10-22",
-   "snapshots": 30,
-   "holders_count": 2,
-   "years": 4.1
-  },
-  {
-   "member": "Schenker Silvia",
-   "faction": "SP",
-   "employer": "suissetec",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Schaffner Barbara",
-   "faction": "glp",
-   "employer": "suissetec - Gebäudetechnikverband CH",
-   "first": "2021-04-14",
-   "last": "2023-05-26",
-   "snapshots": 16,
-   "holders_count": 1,
-   "years": 2.1
-  },
-  {
-   "member": "Schilliger Peter",
-   "faction": "RL",
-   "employer": "suissetec - Gebäudetechnikverband CH",
-   "first": "2023-08-30",
-   "last": "2025-12-28",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 2.3
-  },
-  {
-   "member": "Hausammann Markus",
-   "faction": "SVP",
-   "employer": "swisscleantech",
-   "first": "2019-01-11",
-   "last": "2019-10-29",
-   "snapshots": 5,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Weibel Thomas",
-   "faction": "glp",
-   "employer": "swisscleantech",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "de Montmollin Simone",
-   "faction": "RL",
-   "employer": "swisscleantech",
-   "first": "2025-04-13",
-   "last": "2026-02-16",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.8
-  },
-  {
-   "member": "Gysin Greta",
-   "faction": "GPS",
-   "employer": "transfair, associazione del personale",
-   "first": "2021-04-14",
-   "last": "2026-02-16",
-   "snapshots": 32,
-   "holders_count": 2,
-   "years": 4.8
-  },
-  {
-   "member": "Pointet François",
-   "faction": "pvl",
-   "employer": "umverkehR / actif-trafiC",
-   "first": "2021-07-31",
-   "last": "2022-06-15",
-   "snapshots": 7,
-   "holders_count": 1,
-   "years": 0.9
-  },
-  {
-   "member": "Porchet Léonore",
-   "faction": "PES",
-   "employer": "umverkehR / actif-trafiC",
-   "first": "2019-12-16",
-   "last": "2021-05-18",
-   "snapshots": 12,
-   "holders_count": 1,
-   "years": 1.4
-  },
-  {
-   "member": "Rime Jean-François",
-   "faction": "UDC",
-   "employer": "usam",
-   "first": "2017-02-15",
-   "last": "2019-10-29",
-   "snapshots": 6,
-   "holders_count": 1,
-   "years": 2.7
-  },
-  {
-   "member": "Badertscher Christine",
-   "faction": "GPS",
-   "employer": "Ökostrom Schweiz",
-   "first": "2020-01-23",
-   "last": "2021-11-26",
-   "snapshots": 14,
-   "holders_count": 1,
-   "years": 1.8
   }
  ],
  "snapshots": [

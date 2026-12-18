@@ -9,7 +9,9 @@
 // from ~20 to ~27, and function text from ~44 to ~51, because each column is
 // sized to its longest entry on that page. So segments are split on runs of
 // two or more spaces and assigned by where they start, never by fixed offsets.
-export const FACTION = /^[A-Za-zÀ-ÿ-]{1,4}\s*\/\s*[A-Z]{2}$/;
+// "V / SG"; the register sometimes leaves the group blank ("/ VD", Buffat Michaël in the 14.12.2026 edition):
+// the canton still confirms the entry, and the group is then null rather than the member being dropped.
+export const FACTION = /^[A-Za-zÀ-ÿ-]{0,4}\s*\/\s*[A-Z]{2}$/;
 const INTEREST = /(Interessenvertret|Représentant\/e de milieux intéressés|Rappresentante di cerchie interessate)/i;
 const STAFF = /(Persönliche\/r Mitarbeiter|Collaborateur\/trice personnel|Collaboratore\/trice personale)/i;
 
@@ -53,7 +55,7 @@ function parseLegacy(text) {
     const first = segs[0];
     const m = first.col < 40 ? LEGACY_MEMBER.exec(first.text) : null;
     if (m) {
-      member = { member: m[1].trim(), faction: m[2].trim(), canton: m[3].trim(), badges: [] };
+      member = { member: m[1].trim(), faction: m[2].trim() || null, canton: m[3].trim(), badges: [] };
       members.push(member);
       badge = null;
       const rest = segs.slice(1);
@@ -85,7 +87,7 @@ function parseLegacy(text) {
     }
   }
   const stand = (text.match(/Stand:\s*([\d.]+)/) || [])[1] || null;
-  return { register_date: stand, members: members.filter((x) => x.faction) };
+  return { register_date: stand, members: members.filter((x) => x.canton) };
 }
 
 // Nobody is named on a building pass in our data.
@@ -175,7 +177,7 @@ export function parseBadgeText(text) {
     } else if (continuation.has(i)) {
       // the forename line: its own columns still belong to the current member
     } else if (c1 && FACTION.test(c1) && member) {
-      [member.faction, member.canton] = c1.split('/').map((x) => x.trim());
+      [member.faction, member.canton] = c1.split('/').map((x) => x.trim() || null);
       // no continue: a faction line can also carry that member's first badge
     }
     if (c2 && member) {
@@ -201,7 +203,7 @@ export function parseBadgeText(text) {
     }
   }
 
-  const confirmed = members.filter((m) => m.faction);
+  const confirmed = members.filter((m) => m.canton);
   for (const m of confirmed) {
     for (const b of m.badges) {
       b.type = INTEREST.test(b.function_raw) ? 'interest_representative'

@@ -78,3 +78,16 @@ export function readWorkbook(buf) {
   if (!sheets.length) throw new Error('no worksheets found — the workbook format is not the one this reader handles');
   return sheets;
 }
+
+// A date cell as ISO yyyy-mm-dd. The federal procurement lists wrote "24.06.2024" as text up to 2024 and
+// Excel serial numbers (46006 = 2025-12-15, days since 1899-12-30) from 2025 on; both are read.
+export function cellDate(v) {
+  const t = String(v ?? '').trim();
+  const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(t);
+  if (m) return `${m[3]}-${m[2]}-${m[1]}`;
+  if (/^\d{5}(\.\d+)?$/.test(t)) {
+    const n = Math.floor(Number(t));
+    if (n >= 20000 && n <= 80000) return new Date(Date.UTC(1899, 11, 30) + n * 86400000).toISOString().slice(0, 10);
+  }
+  return null;
+}

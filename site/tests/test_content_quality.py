@@ -331,8 +331,10 @@ def test_gap_pages_with_no_reform_history_say_so(built):
 
 def test_cooling_off_numbers_agree(built):
     t = text_of(built / "luecken/gap_cooling_off.html")
-    assert "239" not in t  # the dataset sentence that said 239 is stale; the count is the census field
-    assert re.search(r"\b3 von 235\b", t)
+    # the sentence states the census of the occupation register (3 von 235 in September, 7 von 239 in December 2026)
+    lx = json.loads((Path(__file__).resolve().parents[2] / "measures/st_measures/data/lead_extracts.json").read_text(encoding="utf-8"))
+    vals = lx["files"]["occupation_findings.json"]["values"]
+    assert re.search(rf"\b{vals['census.rows_carrying_an_end_date']} von {sb.fint(vals['census.rows'])}\b", t)
 
 
 def test_translation_coverage_is_at_least_99_percent():

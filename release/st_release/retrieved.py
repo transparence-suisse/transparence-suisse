@@ -39,10 +39,29 @@ def changed_files(data: Path = DATA) -> set[str]:
     return {Path(line[3:].strip().strip('"')).name for line in out.splitlines() if line.strip()}
 
 
-def update(table: dict, changed: set[str], inputs: set[str], today: date, note: str = "downloaded") -> list[str]:
-    """Give every changed adapter input today's date. Returns the names updated."""
+# Files written by harvest/scripts/build_local_data.mjs from one download of the Parliament's OData service.
+# Their date is that download's time, recorded in _meta.json; other steps patch some of them later
+# (fetch_wikidata_spine.mjs adds ids to politicians.json), which is not a download.
+FROM_META = ("politicians.json", "committees.json", "committee_memberships.json", "mandates.json")
+
+
+def meta_date(data: Path = DATA) -> str | None:
+    f = data / "_meta.json"
+    if not f.exists():
+        return None
+    return str(json.loads(f.read_text(encoding="utf-8")).get("generated_at") or "")[:10] or None
+
+
+def update(table: dict, changed: set[str], inputs: set[str], today: date, note: str = "downloaded",
+           meta: str | None = None) -> list[str]:
+    """Give every changed adapter input today's date; the Parliament dump files get the dump's date
+    (`meta`, from _meta.json). Returns the names updated."""
     done = []
-    for name in sorted(changed & inputs):
+    for name in sorted(inputs & set(FROM_META)):
+        if meta and table["files"].get(name, {}).get("date") != meta:
+            table["files"][name] = {"date": meta, "evidence": "parliament dump, generated_at in _meta.json"}
+            done.append(name)
+    for name in sorted((changed & inputs) - set(FROM_META)):
         table["files"][name] = {"date": today.isoformat(), "evidence": f"{note} by the refresh of {today.isoformat()}"}
         done.append(name)
     return done
@@ -62,7 +81,7 @@ def main(argv: list[str] | None = None) -> int:
     table = json.loads(TABLE.read_text(encoding="utf-8"))
     inputs = adapter_inputs()
     if a.update:
-        done = update(table, changed_files(), inputs, date.today(), a.note)
+        done = update(table, changed_files(), inputs, date.today(), a.note, meta_date())
         TABLE.write_text(json.dumps(table, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"download dates updated: {', '.join(done) or 'none'}")
     gaps = missing(table, inputs)

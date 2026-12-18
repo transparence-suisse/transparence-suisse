@@ -1,5 +1,21 @@
 [
  {
+  "person_number": 4230,
+  "occupation": "Verwaltungsratspräsident/in",
+  "employer": "RBZ Recht Advokatur AG",
+  "job_title": "Partner/in",
+  "start": "2026-11-18",
+  "end": null
+ },
+ {
+  "person_number": 4090,
+  "occupation": "Gérante de fortune",
+  "employer": "VISION ASSET MANAGEMENT SA",
+  "job_title": "Mitglied der Geschäftsleitung",
+  "start": "2026-10-01",
+  "end": null
+ },
+ {
   "person_number": 10839,
   "occupation": "Verwaltungsratspräsident/in",
   "employer": "Association suisse des assurés",
@@ -17,7 +33,7 @@
  },
  {
   "person_number": 17101,
-  "occupation": "Berater/in",
+  "occupation": "Geograf/in",
   "employer": "Kanton Zürich",
   "job_title": null,
   "start": "2026-07-01",
@@ -36,6 +52,14 @@
   "occupation": "Beratung, Mandate",
   "employer": "H.P. Portmann Consulting",
   "job_title": "Inhaber/in",
+  "start": "2026-01-01",
+  "end": null
+ },
+ {
+  "person_number": 4213,
+  "occupation": "Direktor/in",
+  "employer": "Société Coopérative de Construction et d'Habitation Le Bled",
+  "job_title": null,
   "start": "2026-01-01",
   "end": null
  },
@@ -61,6 +85,14 @@
   "employer": "First Step Forum",
   "job_title": null,
   "start": "2026-01-01",
+  "end": null
+ },
+ {
+  "person_number": 10812,
+  "occupation": "Mitglied der Geschäftsleitung",
+  "employer": "Luminex Holding AG",
+  "job_title": null,
+  "start": "2025-11-01",
   "end": null
  },
  {
@@ -120,14 +152,6 @@
   "end": null
  },
  {
-  "person_number": 4311,
-  "occupation": "Unternehmer/in",
-  "employer": "Elettro-Mastai SA",
-  "job_title": null,
-  "start": "2025-01-01",
-  "end": "2026-09-30"
- },
- {
   "person_number": 4204,
   "occupation": "Vorstandsmitglied",
   "employer": "Schweizerischer Notarenverband",
@@ -152,27 +176,27 @@
   "end": null
  },
  {
+  "person_number": 18118,
+  "occupation": "Lehrbauftragte/r",
+  "employer": "Universität Zürich",
+  "job_title": null,
+  "start": "2024-09-01",
+  "end": null
+ },
+ {
   "person_number": 10812,
-  "occupation": "Verwaltungsratspräsident/in",
+  "occupation": "CEO",
   "employer": "Monitoris AG",
-  "job_title": "Mitglied der Geschäftsleitung",
+  "job_title": "Mitgründer/in",
   "start": "2024-08-27",
   "end": null
  },
  {
-  "person_number": 4213,
-  "occupation": "Direktor/in",
-  "employer": "Société Coopérative de Construction et d'Habitation Le Bled",
+  "person_number": 10839,
+  "occupation": "Membre du Conseil d’administration",
+  "employer": "Hôpital du Valais",
   "job_title": null,
-  "start": "2024-06-01",
-  "end": null
- },
- {
-  "person_number": 4159,
-  "occupation": "Berater/in",
-  "employer": "Città di Lugano",
-  "job_title": null,
-  "start": "2024-04-15",
+  "start": "2024-01-01",
   "end": null
  },
  {
@@ -236,6 +260,14 @@
   "occupation": "Gemeinderätin",
   "employer": "Gemeinde Bäriswil",
   "job_title": "Andere",
+  "start": "2023-01-01",
+  "end": null
+ },
+ {
+  "person_number": 18118,
+  "occupation": "Rechtsanwalt/anwältin",
+  "employer": "Advokatur Rathgeb",
+  "job_title": null,
   "start": "2023-01-01",
   "end": null
  },
@@ -317,14 +349,6 @@
   "employer": "Swiss Life",
   "job_title": null,
   "start": "2022-04-20",
-  "end": null
- },
- {
-  "person_number": 4090,
-  "occupation": "Gestionnaire de fortune",
-  "employer": "Reyl & Cie SA",
-  "job_title": "Andere",
-  "start": "2022-04-01",
   "end": null
  },
  {
@@ -565,7 +589,7 @@
   "employer": null,
   "job_title": null,
   "start": "2019-11-06",
-  "end": null
+  "end": "2026-12-31"
  },
  {
   "person_number": 4256,
@@ -730,7 +754,7 @@
  {
   "person_number": 4213,
   "occupation": "Maître d'Enseignement et de Recherche HEC - UNIL",
-  "employer": "Université de Lausanne / EPFL",
+  "employer": "Université de Lausanne (détaché à l'EPFL)",
   "job_title": null,
   "start": "2017-06-15",
   "end": null
@@ -853,7 +877,7 @@
   "employer": "Addor Künzi Fournier avocats SA",
   "job_title": null,
   "start": "2015-11-30",
-  "end": null
+  "end": "2027-02-28"
  },
  {
   "person_number": 4163,
@@ -909,7 +933,7 @@
   "employer": null,
   "job_title": null,
   "start": "2015-11-30",
-  "end": null
+  "end": "2027-02-28"
  },
  {
   "person_number": 4174,
@@ -1045,7 +1069,7 @@
   "employer": null,
   "job_title": null,
   "start": "2015-02-26",
-  "end": null
+  "end": "2026-12-31"
  },
  {
   "person_number": 4253,
@@ -1509,7 +1533,7 @@
   "employer": "rieder . pfammatter . bregy -Rechtsanwalts- und Notariatskanzlei",
   "job_title": null,
   "start": "2004-09-13",
-  "end": null
+  "end": "2026-12-31"
  },
  {
   "person_number": 10849,
@@ -1573,6 +1597,14 @@
   "employer": "Jost Wohlen AG",
   "job_title": "Inhaber/in",
   "start": "2000-02-02",
+  "end": null
+ },
+ {
+  "person_number": 18110,
+  "occupation": "Fürsprecher/in und Notar/in",
+  "employer": "LVA VELO SA",
+  "job_title": null,
+  "start": "2000-01-01",
   "end": null
  },
  {
@@ -1688,14 +1720,6 @@
   "end": null
  },
  {
-  "person_number": 10839,
-  "occupation": "Membre du Conseil d’administration",
-  "employer": "Hôpital du Valais",
-  "job_title": null,
-  "start": "1970-01-01",
-  "end": null
- },
- {
   "person_number": 10848,
   "occupation": "Geschäftsinhaber/in",
   "employer": "Hartmann Elektrik AG",
@@ -1708,6 +1732,14 @@
   "occupation": "Präsident/in Verband",
   "employer": "HEV AR",
   "job_title": null,
+  "start": "1970-01-01",
+  "end": null
+ },
+ {
+  "person_number": 18115,
+  "occupation": "Landwirt/in",
+  "employer": "Christoph Hagenbuch",
+  "job_title": "Betriebsleiter/in",
   "start": "1970-01-01",
   "end": null
  },
@@ -1788,6 +1820,14 @@
   "occupation": "Chef d'entreprise",
   "employer": "Stettler famille",
   "job_title": "Inhaber/in",
+  "start": "1970-01-01",
+  "end": null
+ },
+ {
+  "person_number": 18120,
+  "occupation": "Delegierte/r",
+  "employer": "Schoop + Co AG",
+  "job_title": null,
   "start": "1970-01-01",
   "end": null
  },

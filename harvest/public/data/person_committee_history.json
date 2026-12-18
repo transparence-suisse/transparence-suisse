@@ -216,6 +216,14 @@
   "to": "1857-08-05"
  },
  {
+  "person_number": 4159,
+  "committee": "Büro Ständerat",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": "2026-12-09"
+ },
+ {
   "person_number": 3315,
   "committee": "Büro NR",
   "abbr": "Bü-NR",
@@ -952,6 +960,14 @@
   "to": "1999-12-05"
  },
  {
+  "person_number": 4319,
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-10-01",
+  "to": null
+ },
+ {
   "person_number": 4323,
   "committee": "Geschäftsprüfungskommission Nationalrat Subkommission EDA/VBS",
   "abbr": null,
@@ -1176,6 +1192,14 @@
   "to": "2004-06-16"
  },
  {
+  "person_number": 4240,
+  "committee": "Büro Ständerat",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 1256,
   "committee": "Finanzdelegation",
   "abbr": "FinDel-V",
@@ -1270,6 +1294,14 @@
   "council": "Nationalrat",
   "from": "1995-12-04",
   "to": "1999-12-05"
+ },
+ {
+  "person_number": 10840,
+  "committee": "Staatspolitische Kommission Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2027-01-01",
+  "to": null
  },
  {
   "person_number": 2397,
@@ -1376,12 +1408,28 @@
   "to": "1961-12-04"
  },
  {
+  "person_number": 10839,
+  "committee": "Aussenpolitische Kommission Ständerat",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-12-10",
+  "to": "2026-12-10"
+ },
+ {
   "person_number": 83,
   "committee": "Aussenpolitische Kommission NR",
   "abbr": "APK-NR",
   "council": "Nationalrat",
   "from": "1995-12-04",
   "to": "1999-12-05"
+ },
+ {
+  "person_number": 1120,
+  "committee": "Koordinationsgruppe der Geschäftsprüfungskommissionen",
+  "abbr": "GPK-NS KoG-V",
+  "council": "Ständerat",
+  "from": "2024-01-08",
+  "to": null
  },
  {
   "person_number": 471,
@@ -1633,11 +1681,11 @@
  },
  {
   "person_number": 4053,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-01-09",
-  "to": null
+  "to": "2026-09-30"
  },
  {
   "person_number": 457,
@@ -2376,6 +2424,14 @@
   "to": "2007-12-02"
  },
  {
+  "person_number": 4189,
+  "committee": "Büro Ständerat",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 1117,
   "committee": "Verwaltungsdelegation",
   "abbr": "VD",
@@ -2697,7 +2753,7 @@
  },
  {
   "person_number": 4250,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2024-01-22",
@@ -3038,6 +3094,14 @@
   "council": "Nationalrat",
   "from": "2003-12-01",
   "to": "2006-12-03"
+ },
+ {
+  "person_number": 4159,
+  "committee": "Koordinationskonferenz",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": "2026-12-09"
  },
  {
   "person_number": 173,
@@ -3829,7 +3893,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 350,
@@ -3949,7 +4013,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-16",
-  "to": null
+  "to": "2026-12-09"
  },
  {
   "person_number": 534,
@@ -4029,7 +4093,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-12-16",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 1147,
@@ -4061,7 +4125,7 @@
   "abbr": "Bü-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 275,
@@ -4238,6 +4302,14 @@
   "council": "Nationalrat",
   "from": "2007-12-03",
   "to": "2011-12-04"
+ },
+ {
+  "person_number": 11506,
+  "committee": "Büro Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 499,
@@ -4593,7 +4665,7 @@
  },
  {
   "person_number": 10849,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2024-01-22",
@@ -4669,7 +4741,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-03"
  },
  {
   "person_number": 4001,
@@ -6013,7 +6085,7 @@
   "abbr": "SiK-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 459,
@@ -6033,7 +6105,7 @@
  },
  {
   "person_number": 4318,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2024-01-22",
@@ -6085,7 +6157,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2026-10-01",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 4220,
@@ -6325,7 +6397,7 @@
   "abbr": "UREK-SR",
   "council": "Ständerat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2026-12-09"
  },
  {
   "person_number": 132,
@@ -6774,6 +6846,14 @@
   "council": "Nationalrat",
   "from": "2023-04-19",
   "to": "2023-12-03"
+ },
+ {
+  "person_number": 4169,
+  "committee": "Kommission für soziale Sicherheit und Gesundheit Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2027-01-01",
+  "to": null
  },
  {
   "person_number": 78,
@@ -7981,7 +8061,7 @@
   "abbr": "Del I-V",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-09-24"
  },
  {
   "person_number": 76,
@@ -8472,6 +8552,14 @@
   "to": null
  },
  {
+  "person_number": 16804,
+  "committee": "Redaktionskommission",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-06-01",
+  "to": null
+ },
+ {
   "person_number": 4199,
   "committee": "Geschäftsprüfungskommission-NR / Subkommission EDI/UVEK",
   "abbr": "GPK/EDI/UVEK-NR",
@@ -8741,7 +8829,7 @@
   "abbr": "Del I-V",
   "council": "Ständerat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-09"
  },
  {
   "person_number": 201,
@@ -9509,7 +9597,7 @@
   "abbr": "SGK-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 1337,
@@ -11088,6 +11176,14 @@
   "to": "2003-11-30"
  },
  {
+  "person_number": 10842,
+  "committee": "Delegation für die Beziehungen zum Italienischen Parlament",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-09-28",
+  "to": null
+ },
+ {
   "person_number": 30,
   "committee": "Staatspolitische Kommission SR",
   "abbr": "SPK-SR",
@@ -11725,7 +11821,7 @@
   "abbr": "PIT-V",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 322,
@@ -12237,7 +12333,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-01",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 313,
@@ -12752,6 +12848,14 @@
   "to": "2008-10-03"
  },
  {
+  "person_number": 825,
+  "committee": "Kommission für Umwelt, Raumplanung und Energie Ständerat",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-12-10",
+  "to": "2026-12-10"
+ },
+ {
   "person_number": 531,
   "committee": "Kommission für Wissenschaft, Bildung und Kultur SR",
   "abbr": "WBK-SR",
@@ -13161,7 +13265,7 @@
  },
  {
   "person_number": 4121,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
@@ -13709,7 +13813,7 @@
   "abbr": "VD",
   "council": "Ständerat",
   "from": "2025-12-09",
-  "to": null
+  "to": "2026-11-30"
  },
  {
   "person_number": 499,
@@ -14685,7 +14789,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2026-10-01",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 1116,
@@ -17365,7 +17469,7 @@
   "abbr": "Finanzkommission-NR S3",
   "council": "Nationalrat",
   "from": "2023-12-19",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 321,
@@ -18101,7 +18205,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-01",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 1120,
@@ -18278,6 +18382,14 @@
   "council": "Ständerat",
   "from": "2005-12-16",
   "to": "2007-12-02"
+ },
+ {
+  "person_number": 10835,
+  "committee": "Koordinationskonferenz",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 3319,
@@ -18525,7 +18637,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-12-02",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 465,
@@ -18725,7 +18837,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-09"
  },
  {
   "person_number": 1163,
@@ -19184,6 +19296,14 @@
   "to": "2007-03-04"
  },
  {
+  "person_number": 10807,
+  "committee": "Delegation für die Beziehungen zum Italienischen Parlament",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 332,
   "committee": "Geschäftsprüfungskommission NR",
   "abbr": "GPK-NR",
@@ -19550,6 +19670,14 @@
   "council": "Nationalrat",
   "from": "2004-10-05",
   "to": "2004-12-17"
+ },
+ {
+  "person_number": 4121,
+  "committee": "Redaktionskommission",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-07-01",
+  "to": null
  },
  {
   "person_number": 246,
@@ -20013,7 +20141,7 @@
   "abbr": "WAK-NR",
   "council": "Nationalrat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 472,
@@ -21520,6 +21648,14 @@
   "to": "2007-12-02"
  },
  {
+  "person_number": 4053,
+  "committee": "Kommission für soziale Sicherheit und Gesundheit Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2027-01-01",
+  "to": null
+ },
+ {
   "person_number": 527,
   "committee": "Geschäftsprüfungskommission-NR / Subkommission EDA/VBS",
   "abbr": "GPK/EDA/VBS-NR",
@@ -21677,7 +21813,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-09-24"
  },
  {
   "person_number": 246,
@@ -21821,7 +21957,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 3882,
@@ -22352,6 +22488,14 @@
   "to": "2007-12-02"
  },
  {
+  "person_number": 18120,
+  "committee": "Staatspolitische Kommission Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-12-07",
+  "to": null
+ },
+ {
   "person_number": 10838,
   "committee": "Aussenpolitische Kommission NR",
   "abbr": "APK-NR",
@@ -22413,6 +22557,14 @@
   "abbr": "Bü-VBV-V",
   "council": "Ständerat",
   "from": "2024-12-02",
+  "to": null
+ },
+ {
+  "person_number": 4332,
+  "committee": "Büro Ständerat",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
   "to": null
  },
  {
@@ -23765,7 +23917,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-12-09",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 1118,
@@ -23941,7 +24093,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 4317,
@@ -24025,7 +24177,7 @@
  },
  {
   "person_number": 4224,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Ständerat",
   "from": "2023-12-04",
@@ -24277,7 +24429,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2026-01-01",
-  "to": null
+  "to": "2026-09-24"
  },
  {
   "person_number": 373,
@@ -24574,6 +24726,14 @@
   "council": "Ständerat",
   "from": "2023-07-06",
   "to": "2023-12-03"
+ },
+ {
+  "person_number": 18118,
+  "committee": "Finanzkommission Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 277,
@@ -25813,7 +25973,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-12-16",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 374,
@@ -25902,6 +26062,14 @@
   "council": "Nationalrat",
   "from": "1995-12-04",
   "to": "1999-12-05"
+ },
+ {
+  "person_number": 4189,
+  "committee": "Präsidium des Ständerates",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 3892,
@@ -26358,6 +26526,14 @@
   "council": "Nationalrat",
   "from": "2007-12-03",
   "to": "2011-12-04"
+ },
+ {
+  "person_number": 18110,
+  "committee": "Redaktionskommission",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-09-28",
+  "to": null
  },
  {
   "person_number": 63,
@@ -27181,7 +27357,7 @@
   "abbr": "APK-NR",
   "council": "Nationalrat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 4246,
@@ -27813,7 +27989,7 @@
   "abbr": "FK-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 1126,
@@ -28224,6 +28400,14 @@
   "to": "2007-12-02"
  },
  {
+  "person_number": 10839,
+  "committee": "Delegation für die Beziehungen zum Italienischen Parlament",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-12-10",
+  "to": "2026-12-10"
+ },
+ {
   "person_number": 404,
   "committee": "Kommission für Wirtschaft und Abgaben NR",
   "abbr": "WAK-NR",
@@ -28486,6 +28670,14 @@
   "council": "Nationalrat",
   "from": "2007-12-03",
   "to": "2009-12-31"
+ },
+ {
+  "person_number": 4025,
+  "committee": "Verwaltungsdelegation",
+  "abbr": "VD",
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 4218,
@@ -28904,6 +29096,14 @@
   "to": "2011-12-04"
  },
  {
+  "person_number": 4025,
+  "committee": "Büro Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 614,
   "committee": "Büro SR",
   "abbr": "Bü-SR",
@@ -28965,6 +29165,14 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-01",
+  "to": "2026-12-09"
+ },
+ {
+  "person_number": 4025,
+  "committee": "Büro Vereinigte Bundesversammlung",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
   "to": null
  },
  {
@@ -29173,7 +29381,7 @@
   "abbr": "SiK-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 3910,
@@ -30449,7 +30657,7 @@
  },
  {
   "person_number": 4090,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
@@ -30997,7 +31205,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-12-01",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 1,
@@ -31397,7 +31605,7 @@
   "abbr": "SPK-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-09-24"
  },
  {
   "person_number": 1138,
@@ -31581,7 +31789,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 59,
@@ -31685,7 +31893,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-14",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 3891,
@@ -39976,6 +40184,14 @@
   "to": "2015-11-29"
  },
  {
+  "person_number": 4252,
+  "committee": "Büro Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 373,
   "committee": "Kommission 96.091-SR",
   "abbr": "96.091-SR",
@@ -40558,6 +40774,14 @@
   "council": "Nationalrat",
   "from": "2013-04-12",
   "to": "2015-11-29"
+ },
+ {
+  "person_number": 4172,
+  "committee": "Büro Ständerat",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 4303,
@@ -43269,7 +43493,7 @@
   "abbr": "SPK-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 4197,
@@ -54525,7 +54749,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 3882,
@@ -55549,7 +55773,7 @@
   "abbr": "Bü-VBV-V",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 377,
@@ -67217,72 +67441,72 @@
  },
  {
   "person_number": 4280,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4274,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4051,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4129,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4094,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4090,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4121,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4290,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
  },
  {
   "person_number": 4224,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
-  "abbr": "Kommission für soziale Sicherheit und Gesundheit-NR SGK-N 20.473",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
+  "abbr": null,
   "council": "Nationalrat",
   "from": "2022-06-14",
   "to": "2023-12-03"
@@ -68888,6 +69112,14 @@
   "to": "2010-11-28"
  },
  {
+  "person_number": 4189,
+  "committee": "Verwaltungsdelegation",
+  "abbr": "VD",
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 368,
   "committee": "Delegation EFTA / Europäisches Parlament",
   "abbr": "EFTA/EP",
@@ -69221,7 +69453,7 @@
   "abbr": "RedK-V",
   "council": "Nationalrat",
   "from": "2024-12-02",
-  "to": "9999-12-02"
+  "to": "2026-08-10"
  },
  {
   "person_number": 10802,
@@ -69742,6 +69974,14 @@
   "council": "Nationalrat",
   "from": "2003-12-01",
   "to": "2006-06-14"
+ },
+ {
+  "person_number": 1120,
+  "committee": "Delegation für die Beziehungen zum Italienischen Parlament",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2025-12-02",
+  "to": null
  },
  {
   "person_number": 273,
@@ -70461,7 +70701,7 @@
   "abbr": "VD",
   "council": "Nationalrat",
   "from": "2025-12-09",
-  "to": null
+  "to": "2026-11-30"
  },
  {
   "person_number": 1140,
@@ -70848,6 +71088,14 @@
   "to": "2023-12-18"
  },
  {
+  "person_number": 18110,
+  "committee": "Redaktionskommission Subkommission der italienischen Sprache",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-09-28",
+  "to": null
+ },
+ {
   "person_number": 2641,
   "committee": "Büro SR",
   "abbr": "Bü-SR",
@@ -71120,6 +71368,14 @@
   "to": "2025-12-02"
  },
  {
+  "person_number": 4124,
+  "committee": "Sicherheitspolitische Kommission Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 267,
   "committee": "Kommission für Wirtschaft und Abgaben SR",
   "abbr": "WAK-SR",
@@ -71189,7 +71445,7 @@
   "abbr": "WBK-NR",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 345,
@@ -71310,6 +71566,14 @@
   "council": "Nationalrat",
   "from": "2005-11-28",
   "to": "2006-12-03"
+ },
+ {
+  "person_number": 10835,
+  "committee": "Büro Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 76,
@@ -71454,6 +71718,14 @@
   "council": "Ständerat",
   "from": "1906-12-03",
   "to": "1907-12-02"
+ },
+ {
+  "person_number": 10839,
+  "committee": "Delegation bei der parlamentarischen Versammlung der Frankophonie",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-12-10",
+  "to": null
  },
  {
   "person_number": 464,
@@ -72592,6 +72864,14 @@
   "to": "2010-11-28"
  },
  {
+  "person_number": 18110,
+  "committee": "Staatspolitische Kommission Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-09-28",
+  "to": null
+ },
+ {
   "person_number": 15304,
   "committee": "Immunitätskommission Nationalrat",
   "abbr": null,
@@ -73093,7 +73373,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2024-06-28",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 4326,
@@ -74040,6 +74320,14 @@
   "to": "2003-11-30"
  },
  {
+  "person_number": 11507,
+  "committee": "Gerichtskommission Subkommission Vereinigte Bundesversammlung",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-09-14",
+  "to": null
+ },
+ {
   "person_number": 825,
   "committee": "Redaktionskommission",
   "abbr": "RedK-V",
@@ -74360,6 +74648,14 @@
   "to": "1999-12-05"
  },
  {
+  "person_number": 4025,
+  "committee": "Präsidium des Nationalrates",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 2447,
   "committee": "Büro SR",
   "abbr": "Bü-SR",
@@ -74601,7 +74897,7 @@
  },
  {
   "person_number": 4202,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2024-11-28",
@@ -74949,7 +75245,7 @@
   "abbr": "RedK-V",
   "council": "Nationalrat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-09-24"
  },
  {
   "person_number": 4230,
@@ -75030,6 +75326,14 @@
   "council": "Nationalrat",
   "from": "2003-12-01",
   "to": "2007-12-02"
+ },
+ {
+  "person_number": 4172,
+  "committee": "Delegation bei der Parlamentarischen Versammlung der OSZE",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-12-10",
+  "to": "2026-12-10"
  },
  {
   "person_number": 346,
@@ -75333,7 +75637,7 @@
   "abbr": "SPK-NR",
   "council": "Nationalrat",
   "from": "2024-12-16",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 71,
@@ -75462,6 +75766,14 @@
   "council": "Nationalrat",
   "from": "1996-12-13",
   "to": "1999-02-28"
+ },
+ {
+  "person_number": 10850,
+  "committee": "Aussenpolitische Kommission Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2027-01-01",
+  "to": null
  },
  {
   "person_number": 370,
@@ -76421,7 +76733,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-12-01",
-  "to": "2026-12-01"
+  "to": "2026-11-29"
  },
  {
   "person_number": 1279,
@@ -76541,7 +76853,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-01",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 532,
@@ -76734,6 +77046,14 @@
   "council": "Nationalrat",
   "from": "2007-12-03",
   "to": "2008-10-03"
+ },
+ {
+  "person_number": 10848,
+  "committee": "Delegation bei der Parlamentarischen Versammlung der OSZE",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2027-01-01",
+  "to": null
  },
  {
   "person_number": 1106,
@@ -77157,7 +77477,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-01",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 70,
@@ -77536,6 +77856,14 @@
   "to": null
  },
  {
+  "person_number": 4255,
+  "committee": "Redaktionskommission",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-04-27",
+  "to": null
+ },
+ {
   "person_number": 3931,
   "committee": "Geschäftsprüfungskommission/EFD/EVDNR",
   "abbr": "GPK/EFD/EVD-NR",
@@ -77808,6 +78136,14 @@
   "to": "1944-12-04"
  },
  {
+  "person_number": 4189,
+  "committee": "Büro Vereinigte Bundesversammlung",
+  "abbr": null,
+  "council": "Ständerat",
+  "from": "2026-11-30",
+  "to": null
+ },
+ {
   "person_number": 312,
   "committee": "Staatspolitische Kommission NR",
   "abbr": "SPK-NR",
@@ -77993,7 +78329,7 @@
  },
  {
   "person_number": 4094,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
@@ -78801,7 +79137,7 @@
  },
  {
   "person_number": 4280,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
@@ -78993,7 +79329,7 @@
  },
  {
   "person_number": 4290,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
@@ -79349,7 +79685,7 @@
   "abbr": "RedK-V",
   "council": "Ständerat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-09"
  },
  {
   "person_number": 1123,
@@ -79845,7 +80181,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-01",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 353,
@@ -79877,7 +80213,7 @@
   "abbr": "Bü-VBV-V",
   "council": "Ständerat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 500,
@@ -80109,7 +80445,7 @@
   "abbr": "KVF-NR",
   "council": "Nationalrat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 4252,
@@ -80541,7 +80877,7 @@
   "abbr": "SPK-NR",
   "council": "Nationalrat",
   "from": "2023-12-15",
-  "to": null
+  "to": "2026-12-06"
  },
  {
   "person_number": 374,
@@ -81149,7 +81485,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 3883,
@@ -81357,7 +81693,7 @@
   "abbr": null,
   "council": "Nationalrat",
   "from": "2025-12-01",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 195,
@@ -81853,7 +82189,7 @@
   "abbr": "GK/GK SUBKO-V",
   "council": "Nationalrat",
   "from": "2023-12-21",
-  "to": null
+  "to": "2026-09-13"
  },
  {
   "person_number": 2929,
@@ -82321,7 +82657,7 @@
  },
  {
   "person_number": 4051,
-  "committee": "Kommission für soziale Sicherheit und Gesundheit-NR Cannabisregulierung",
+  "committee": "SGK-N Subkommission Cannabisregulierung",
   "abbr": null,
   "council": "Nationalrat",
   "from": "2023-12-04",
@@ -82766,6 +83102,14 @@
   "council": "Nationalrat",
   "from": "2023-12-15",
   "to": "2023-12-17"
+ },
+ {
+  "person_number": 10841,
+  "committee": "Sicherheitspolitische Kommission Nationalrat",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-09-28",
+  "to": null
  },
  {
   "person_number": 525,
@@ -83712,6 +84056,14 @@
   "to": "2005-11-27"
  },
  {
+  "person_number": 18118,
+  "committee": "Finanzkommission Nationalrat Subkommission 3 (EDI/UVEK)",
+  "abbr": null,
+  "council": "Nationalrat",
+  "from": "2026-12-10",
+  "to": null
+ },
+ {
   "person_number": 173,
   "committee": "Geschäftsprüfungskommission-SR / Subkommission  EDA/VBS",
   "abbr": "Geschäftsprüfungskommission-SR EDA/VBS",
@@ -84149,7 +84501,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 538,
@@ -84965,7 +85317,7 @@
   "abbr": null,
   "council": "Ständerat",
   "from": "2025-12-17",
-  "to": null
+  "to": "2026-12-09"
  },
  {
   "person_number": 405,

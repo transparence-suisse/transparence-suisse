@@ -12,7 +12,7 @@
 // lobbying registers.
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { readWorkbook } from './lib/xlsx.mjs';
+import { readWorkbook, cellDate } from './lib/xlsx.mjs';
 import { withholdNaturalPersons, PRIVACY_NOTE } from './lib/procurement_privacy.mjs';
 
 const CKAN = 'https://ckan.opendata.swiss/api/3/action/package_search';
@@ -37,7 +37,7 @@ for (const r of search?.result?.results || []) {
 console.log(`catalogue: ${urls.size} distinct spreadsheets`);
 
 const num = (v) => { const n = Number(String(v).replace(/[^\d.-]/g, '')); return Number.isFinite(n) ? n : null; };
-const date = (v) => { const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(String(v).trim()); return m ? `${m[3]}-${m[2]}-${m[1]}` : null; };
+const date = cellDate;
 
 const contracts = [];
 const seen = new Set();
@@ -73,10 +73,11 @@ for (const url of urls) {
         const supplier = String(r[iSup] || '').trim();
         const value = num(r[iVal]);
         if (!supplier || value === null) continue;
-        const key = `${supplier}|${r[iUnit]}|${r[iFrom]}|${value}`;
-        if (seen.has(key)) continue;          // the same contract appears in several published files
-        seen.add(key);
         const from = date(r[iFrom]);
+        // the same contract appears in several published files, its date as text in one and as a serial in another
+        const key = `${supplier}|${r[iUnit]}|${from ?? r[iFrom]}|${value}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
         contracts.push({
           year: sheetYear ? +sheetYear : (from ? +from.slice(0, 4) : null),
           department: String(r[iDep] || '').trim() || null,

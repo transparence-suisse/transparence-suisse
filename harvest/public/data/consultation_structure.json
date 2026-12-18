@@ -1,34 +1,34 @@
 {
  "schema": "evidence-layer/consultation-structure@1",
- "generated_at": "2026-12-04T00:26:03.898Z",
+ "generated_at": "2026-12-18T15:10:50.963Z",
  "question": "How open is the phase in which Swiss policy is actually decided?",
  "reproducibility": "Recomputable from public/data/consultations.json, harvested from the Fedlex SPARQL endpoint by scripts/fetch_consultations.mjs. No sampling, no seed, no model in the loop.",
  "legal_frame": "VlG Art. 7: consultation periods are normally at least three months; shortening is permitted where a matter is urgent, and periods spanning holidays must be extended appropriately.",
  "coverage": {
-  "consultations_total": 2567,
-  "with_dated_window": 2508,
-  "linked_to_a_resulting_act": 1472,
+  "consultations_total": 2591,
+  "with_dated_window": 2538,
+  "linked_to_a_resulting_act": 1493,
   "span": [
    "1992-01-17",
-   "2026-09-02"
+   "2026-12-18"
   ]
  },
  "findings": {
   "median_window_days": 97,
   "below_statutory_minimum": {
-   "n": 811,
-   "pct": 32.3
+   "n": 813,
+   "pct": 32
   },
   "under_60_days": {
-   "n": 417,
-   "pct": 16.6
+   "n": 418,
+   "pct": 16.5
   },
   "under_30_days": {
    "n": 124,
    "pct": 4.9
   },
   "below_minimum_after_holiday_adjustment": {
-   "n": 1813,
+   "n": 1834,
    "pct": 72.3
   },
   "trend_by_era": [
@@ -58,7 +58,7 @@
    },
    {
     "era": "2020–2026",
-    "consultations": 651,
+    "consultations": 681,
     "median_days": 106,
     "below_statutory_minimum_pct": 6.9
    },
@@ -78,9 +78,9 @@
    },
    {
     "institution": "Departement oder Bundeskanzlei",
-    "consultations": 519,
+    "consultations": 523,
     "median_days": 84,
-    "below_statutory_minimum_pct": 56.6
+    "below_statutory_minimum_pct": 56.2
    },
    {
     "institution": "Bundesversammlung",
@@ -90,58 +90,58 @@
    },
    {
     "institution": "Bundesrat",
-    "consultations": 1496,
+    "consultations": 1521,
     "median_days": 104,
-    "below_statutory_minimum_pct": 14.9
+    "below_statutory_minimum_pct": 14.7
    },
    {
     "institution": "Parlamentarische Kommissionen",
-    "consultations": 101,
+    "consultations": 102,
     "median_days": 105,
-    "below_statutory_minimum_pct": 4
+    "below_statutory_minimum_pct": 4.9
    }
   ],
   "ordinance_vs_statute": [
    {
     "kind": "other",
-    "consultations": 1173,
+    "consultations": 1185,
     "median_days": 98,
-    "below_statutory_minimum_pct": 29.8,
+    "below_statutory_minimum_pct": 29.6,
     "below_after_holiday_adjustment_pct": 71.2
    },
    {
     "kind": "ordinance",
-    "consultations": 818,
+    "consultations": 831,
     "median_days": 91,
-    "below_statutory_minimum_pct": 46.1,
-    "below_after_holiday_adjustment_pct": 79.7
+    "below_statutory_minimum_pct": 45.4,
+    "below_after_holiday_adjustment_pct": 79.4
    },
    {
     "kind": "statute",
-    "consultations": 517,
+    "consultations": 522,
     "median_days": 103,
-    "below_statutory_minimum_pct": 16.4,
-    "below_after_holiday_adjustment_pct": 63.1
+    "below_statutory_minimum_pct": 16.3,
+    "below_after_holiday_adjustment_pct": 63.2
    }
   ],
   "ordinance_vs_statute_since_2015": [
    {
     "kind": "other",
-    "consultations": 494,
+    "consultations": 506,
     "median_days": 106,
-    "below_statutory_minimum_pct": 10.3
+    "below_statutory_minimum_pct": 10.5
    },
    {
     "kind": "ordinance",
-    "consultations": 392,
+    "consultations": 405,
     "median_days": 104,
-    "below_statutory_minimum_pct": 16.1
+    "below_statutory_minimum_pct": 15.6
    },
    {
     "kind": "statute",
-    "consultations": 225,
+    "consultations": 230,
     "median_days": 105,
-    "below_statutory_minimum_pct": 7.1
+    "below_statutory_minimum_pct": 7
    }
   ]
  },

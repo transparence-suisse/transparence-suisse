@@ -361,7 +361,7 @@
   "group": "RL",
   "group_name": "FDP-Liberale Fraktion",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-03"
  },
  {
   "person_number": 2675,
@@ -494,7 +494,7 @@
   "group": "V",
   "group_name": "Fraktion der Schweizerischen Volkspartei",
   "from": "2023-12-04",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 472,
@@ -2319,7 +2319,7 @@
  {
   "person_number": 4249,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -3343,7 +3343,7 @@
   "group": "V",
   "group_name": "Fraktion der Schweizerischen Volkspartei",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 3432,
@@ -4904,7 +4904,7 @@
   "group": "RL",
   "group_name": "FDP-Liberale Fraktion",
   "from": "2023-12-04",
-  "to": null
+  "to": "2027-02-28"
  },
  {
   "person_number": 3170,
@@ -6633,7 +6633,7 @@
   "group": "V",
   "group_name": "Fraktion der Schweizerischen Volkspartei",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 3715,
@@ -6704,6 +6704,13 @@
   "group_name": "Fraktion des Landesrings",
   "from": "1947-12-01",
   "to": "1951-12-02"
+ },
+ {
+  "person_number": 18110,
+  "group": "V",
+  "group_name": "Fraktion der Schweizerischen Volkspartei",
+  "from": "2026-09-28",
+  "to": null
  },
  {
   "person_number": 1588,
@@ -9937,7 +9944,7 @@
   "group": "M-E",
   "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-09-30"
  },
  {
   "person_number": 1361,
@@ -13958,6 +13965,13 @@
   "to": "1855-12-01"
  },
  {
+  "person_number": 10839,
+  "group": "FRAKTIONSLOS",
+  "group_name": "Fraktionslos",
+  "from": "2023-12-04",
+  "to": "2023-12-04"
+ },
+ {
   "person_number": 2765,
   "group": "RL",
   "group_name": "Radikal-demokratische Fraktion",
@@ -14236,6 +14250,13 @@
   "group_name": "Freisinnig-demokratische Fraktion",
   "from": "1995-12-04",
   "to": "2003-11-30"
+ },
+ {
+  "person_number": 18118,
+  "group": "RL",
+  "group_name": "FDP-Liberale Fraktion",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 3619,
@@ -16265,7 +16286,7 @@
   "group": "V",
   "group_name": "Fraktion der Schweizerischen Volkspartei",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-09"
  },
  {
   "person_number": 1573,
@@ -16854,6 +16875,13 @@
   "group_name": "Sozialdemokratische Fraktion",
   "from": "2007-12-03",
   "to": "2011-12-04"
+ },
+ {
+  "person_number": 18120,
+  "group": "RL",
+  "group_name": "FDP-Liberale Fraktion",
+  "from": "2026-12-07",
+  "to": null
  },
  {
   "person_number": 1700,
@@ -19177,7 +19205,7 @@
   "group": "V",
   "group_name": "Fraktion der Schweizerischen Volkspartei",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-09-24"
  },
  {
   "person_number": 3249,
@@ -19338,6 +19366,13 @@
   "group": "GL",
   "group_name": "Grünliberale Fraktion",
   "from": "2023-12-04",
+  "to": null
+ },
+ {
+  "person_number": 4260,
+  "group": "G",
+  "group_name": "Grüne Fraktion",
+  "from": "2025-06-02",
   "to": null
  },
  {
@@ -19978,6 +20013,13 @@
   "to": "1947-11-30"
  },
  {
+  "person_number": 4222,
+  "group": "M-E",
+  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "from": "2026-10-01",
+  "to": null
+ },
+ {
   "person_number": 2743,
   "group": "M-E",
   "group_name": "Katholisch-Konservative Fraktion",
@@ -20080,7 +20122,7 @@
   "group": "RL",
   "group_name": "FDP-Liberale Fraktion",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-11-29"
  },
  {
   "person_number": 4317,
@@ -20550,6 +20592,13 @@
   "group_name": "Radikal-demokratische Fraktion",
   "from": "1962-12-03",
   "to": "1963-12-01"
+ },
+ {
+  "person_number": 10816,
+  "group": "M-E",
+  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "from": "2026-10-01",
+  "to": null
  },
  {
   "person_number": 4213,
@@ -21676,7 +21725,7 @@
   "group": "M-E",
   "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
   "from": "2025-09-16",
-  "to": null
+  "to": "2026-09-30"
  },
  {
   "person_number": 313,
@@ -27104,6 +27153,13 @@
   "to": "2011-12-04"
  },
  {
+  "person_number": 4289,
+  "group": "G",
+  "group_name": "Grüne Fraktion",
+  "from": "2019-12-02",
+  "to": "2023-12-03"
+ },
+ {
   "person_number": 542,
   "group": "V",
   "group_name": "Fraktion der Schweizerischen Volkspartei",
@@ -29887,7 +29943,7 @@
   "group": "G",
   "group_name": "Grüne Fraktion",
   "from": "2023-12-04",
-  "to": null
+  "to": "2025-06-01"
  },
  {
   "person_number": 4227,
@@ -30000,13 +30056,6 @@
   "group_name": "CVP-Fraktion",
   "from": "2019-02-22",
   "to": "2019-12-01"
- },
- {
-  "person_number": 10839,
-  "group": "FRAKTIONSLOS",
-  "group_name": "Fraktionslos",
-  "from": "2011-12-05",
-  "to": "2013-11-29"
  },
  {
   "person_number": 2725,
@@ -30221,7 +30270,7 @@
  {
   "person_number": 4181,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2020-01-16"
  },
@@ -30277,7 +30326,7 @@
  {
   "person_number": 4292,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30340,7 +30389,7 @@
  {
   "person_number": 4220,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30368,7 +30417,7 @@
  {
   "person_number": 1106,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30424,7 +30473,7 @@
  {
   "person_number": 4120,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30452,7 +30501,7 @@
  {
   "person_number": 4222,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30473,7 +30522,7 @@
  {
   "person_number": 4052,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30522,7 +30571,7 @@
  {
   "person_number": 4063,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30536,7 +30585,7 @@
  {
   "person_number": 4240,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30585,7 +30634,7 @@
  {
   "person_number": 4294,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30606,7 +30655,7 @@
  {
   "person_number": 4243,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30620,7 +30669,7 @@
  {
   "person_number": 4282,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30641,7 +30690,7 @@
  {
   "person_number": 4230,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30662,14 +30711,14 @@
  {
   "person_number": 4055,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
  {
   "person_number": 4303,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30739,7 +30788,7 @@
  {
   "person_number": 4305,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30753,7 +30802,7 @@
  {
   "person_number": 4284,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30802,7 +30851,7 @@
  {
   "person_number": 4271,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30823,7 +30872,7 @@
  {
   "person_number": 4008,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30844,7 +30893,7 @@
  {
   "person_number": 4040,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -30872,7 +30921,7 @@
  {
   "person_number": 1337,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31012,7 +31061,7 @@
  {
   "person_number": 4118,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31110,7 +31159,7 @@
  {
   "person_number": 4096,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31131,7 +31180,7 @@
  {
   "person_number": 4087,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31145,7 +31194,7 @@
  {
   "person_number": 4275,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31208,7 +31257,7 @@
  {
   "person_number": 4097,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2020-01-16"
  },
@@ -31278,7 +31327,7 @@
  {
   "person_number": 4101,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31397,7 +31446,7 @@
  {
   "person_number": 4214,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31425,14 +31474,14 @@
  {
   "person_number": 4094,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
  {
   "person_number": 1071,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-02-26"
  },
@@ -31474,7 +31523,7 @@
  {
   "person_number": 4225,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31530,7 +31579,7 @@
  {
   "person_number": 4146,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31551,7 +31600,7 @@
  {
   "person_number": 1109,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31572,7 +31621,7 @@
  {
   "person_number": 4072,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31649,7 +31698,7 @@
  {
   "person_number": 4036,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2022-11-27"
  },
@@ -31698,14 +31747,14 @@
  {
   "person_number": 3871,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
  {
   "person_number": 4153,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31726,7 +31775,7 @@
  {
   "person_number": 4204,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31803,7 +31852,7 @@
  {
   "person_number": 4237,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31845,7 +31894,7 @@
  {
   "person_number": 4316,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-04",
   "to": "2023-12-03"
  },
@@ -31873,14 +31922,14 @@
  {
   "person_number": 4056,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
  {
   "person_number": 4206,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31894,7 +31943,7 @@
  {
   "person_number": 4070,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2019-12-02",
   "to": "2023-12-03"
  },
@@ -31929,14 +31978,14 @@
  {
   "person_number": 4181,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2020-01-17",
   "to": "2023-12-03"
  },
  {
   "person_number": 4097,
   "group": "M-E",
-  "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
+  "group_name": "Die Mitte-Fraktion. CVP-EVP-BDP.",
   "from": "2020-01-17",
   "to": "2023-12-03"
  },
@@ -33152,13 +33201,6 @@
   "to": "1869-12-05"
  },
  {
-  "person_number": 4260,
-  "group": "G",
-  "group_name": "Grüne Fraktion",
-  "from": "2025-06-02",
-  "to": null
- },
- {
   "person_number": 138,
   "group": "M-E",
   "group_name": "Christlichdemokratische Fraktion",
@@ -33395,13 +33437,6 @@
   "group_name": "Fraktion CVP/EVP/glp",
   "from": "2007-12-03",
   "to": "2011-12-04"
- },
- {
-  "person_number": 3136,
-  "group": "RL",
-  "group_name": "Radikal-demokratische Fraktion",
-  "from": "1919-11-10",
-  "to": "1925-12-06"
  },
  {
   "person_number": 3721,
@@ -34913,7 +34948,7 @@
   "group": "M-E",
   "group_name": "Die Mitte-Fraktion. Die Mitte. EVP.",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 2310,
@@ -35761,6 +35796,13 @@
   "group_name": "Sozialdemokratische Fraktion",
   "from": "1995-12-04",
   "to": "2003-11-30"
+ },
+ {
+  "person_number": 4156,
+  "group": "FRAKTIONSLOS",
+  "group_name": "Fraktionslos",
+  "from": "2026-11-30",
+  "to": null
  },
  {
   "person_number": 3446,
@@ -43208,7 +43250,7 @@
   "group": "V",
   "group_name": "Fraktion der Schweizerischen Volkspartei",
   "from": "2023-12-04",
-  "to": null
+  "to": "2026-12-31"
  },
  {
   "person_number": 4060,

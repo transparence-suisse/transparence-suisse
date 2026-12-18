@@ -882,6 +882,16 @@
       "constraints": {
        "required": true
       }
+     },
+     {
+      "name": "wikidata_qid",
+      "type": "string",
+      "description": "Wikidata item of the member (CC0), added by harvest/scripts/fetch_wikidata_spine.mjs; null when not matched"
+     },
+     {
+      "name": "lobbywatch_id",
+      "type": "string",
+      "description": "Lobbywatch id of the member, read from Wikidata; null when unknown"
      }
     ],
     "primaryKey": [

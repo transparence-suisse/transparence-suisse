@@ -38,7 +38,7 @@
     {
       "path": "politicians.json",
       "format": "json",
-      "rowCount": 254,
+      "rowCount": 253,
       "description": "Current MPs. Popolo Person-like; carries wikidata_qid + lobbywatch_id (the join spine).",
       "layer": "record",
       "produced_by": null,
@@ -47,7 +47,7 @@
     {
       "path": "mandates.json",
       "format": "json",
-      "rowCount": 7578,
+      "rowCount": 7654,
       "description": "Interest ties (Lobbywatch-primary, register fallback). Popolo Membership-like; each row carries source + source_document URL. The classification fields describe the ORGANISATION as Lobbywatch classifies it, not the member: they are no statement about what the member does or intends.",
       "schema": {
         "fields": [
@@ -96,7 +96,7 @@
     {
       "path": "organizations.json",
       "format": "json",
-      "rowCount": 2668,
+      "rowCount": 2701,
       "description": "Organizations behind the ties (Lobbywatch). Popolo Organization-like; uid = CHE/UID where known (Zefix join key).",
       "schema": {
         "fields": [
@@ -157,7 +157,7 @@
     {
       "path": "committee_memberships.json",
       "format": "json",
-      "rowCount": 932,
+      "rowCount": 923,
       "description": "Committee seats (Popolo Membership-like).",
       "layer": "record",
       "produced_by": null,
@@ -166,7 +166,7 @@
     {
       "path": "parliamentary_votes.json",
       "format": "json",
-      "rowCount": 1203,
+      "rowCount": 1200,
       "description": "Per-vote tallies, current term, National Council.",
       "layer": "record",
       "produced_by": null,
@@ -176,7 +176,7 @@
       "path": "vote_records_full.csv.gz",
       "format": "csv",
       "compression": "gz",
-      "bytes": 4544512,
+      "bytes": 6262784,
       "description": "FULL per-member vote matrix (current term, complete) — the file findings are reproduced from.",
       "layer": "record",
       "produced_by": "scripts/build_local_data.mjs",
@@ -245,7 +245,7 @@
     {
       "path": "person_party_history.json",
       "format": "json",
-      "rowCount": 6366,
+      "rowCount": 6372,
       "description": "Faction membership stints per person (parlament.ch MemberParlGroupHistory) — era-correct party labels for historical analyses.",
       "layer": "record",
       "produced_by": null,
@@ -263,7 +263,7 @@
     {
       "path": "person_committee_history.json",
       "format": "json",
-      "rowCount": 10645,
+      "rowCount": 10689,
       "description": "Committee membership stints per person since 1995 (parlament.ch MemberCommitteeHistory).",
       "layer": "record",
       "produced_by": null,
@@ -272,7 +272,7 @@
     {
       "path": "consultations.json",
       "format": "json",
-      "rowCount": 2567,
+      "rowCount": 2591,
       "description": "Every federal consultation since 1992 harvested from Fedlex: dates, responsible institution, status, and links to the legal acts it fed into.",
       "layer": "record",
       "produced_by": "scripts/build_consultation_findings.mjs",
@@ -317,7 +317,7 @@
     {
       "path": "person_interest.json",
       "format": "json",
-      "rowCount": 1980,
+      "rowCount": 2000,
       "description": "The OFFICIAL parliamentary register of interests (PersonInterest), with the statutory Paid flag and per-row modification dates.",
       "layer": "record",
       "produced_by": "scripts/build_access_findings.mjs",
@@ -344,7 +344,7 @@
     {
       "path": "preconsultations.json",
       "format": "json",
-      "rowCount": 35261,
+      "rowCount": 36161,
       "description": "Every recorded committee preconsultation sitting since 1990 — which committee took which item of business, on which day. The only public index to the closed committee stage.",
       "layer": "record",
       "produced_by": null,
@@ -353,7 +353,7 @@
     {
       "path": "occupations.json",
       "format": "json",
-      "rowCount": 239,
+      "rowCount": 244,
       "description": "The parliamentary occupation register (PersonOccupation): declared job, employer and job title — the employer field that the register of interests does not carry.",
       "layer": "record",
       "produced_by": null,
@@ -398,7 +398,7 @@
     {
       "path": "former_members.json",
       "format": "json",
-      "rowCount": 6753,
+      "rowCount": 6757,
       "description": "Official name, council, canton, faction and membership period for every PersonNumber in the faction history, committee history or Wikidata spine (parlament.ch MemberCouncilHistory, German rows).",
       "layer": "record",
       "produced_by": null,
@@ -408,8 +408,8 @@
       "path": "simap_awards.json.gz",
       "format": "json",
       "compression": "gz",
-      "bytes": 2157568,
-      "rowCount": 22221,
+      "bytes": 2222080,
+      "rowCount": 22889,
       "description": "Award and direct-award notices of cantons, municipalities and carriers of cantonal or communal tasks from the public simap.ch API (since the 2024-07-01 relaunch): authority, canton, procedure, CPV, value, supplier organisation, stated legal ground. Supplier names are kept only for legal persons. Not an official publication; the notices on www.simap.ch are authoritative.",
       "layer": "record",
       "produced_by": null,
@@ -570,6 +570,7 @@
     "lead_register.json",
     "slate_attribution.json",
     "watch_digest.json",
+    "register_changes.json",
     "disclosure_findings.json"
   ],
   "layers": {

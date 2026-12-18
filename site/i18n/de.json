@@ -1234,5 +1234,41 @@
  "574ebea03117f289": {
   "src": "Parliamentary Services terms: source «Parlamentsdienste der Bundesversammlung, Bern», content unaltered, download date shown, not presented as an official publication",
   "de": "Nutzungsbedingungen der Parlamentsdienste: Quelle «Parlamentsdienste der Bundesversammlung, Bern», Inhalt unverändert, Datum des Downloads angegeben, nicht als amtliche Veröffentlichung dargestellt"
+ },
+ "f6af9c497c8fc148": {
+  "src": "59 awarding units with >= 20 contracts (all contracts count, whether or not the supplier name is published)",
+  "de": "59 Vergabestellen mit mindestens 20 Verträgen (alle Verträge zählen, unabhängig davon, ob der Lieferantenname veröffentlicht ist)"
+ },
+ "c923f43f3820e813": {
+  "src": "In 3’015 of 51’929 contracts (5.8 %, worth CHF 906’620’684, 1.9 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier.",
+  "de": "Bei 3’015 von 51’929 Verträgen (5,8 %, im Wert von CHF 906’620’684, 1,9 % des Werts) wird der Name des Lieferanten nicht veröffentlicht, weil der Lieferant eine natürliche Person ist oder nicht als juristische Person erkennbar ist. Diese Verträge zählen hier in jedem Anteil nach Verfahren und Wert mit, lassen sich aber keinem Lieferanten zuordnen."
+ },
+ "1dab86d5a3735d1b": {
+  "src": "57 units with >= 20 contracts that carry a published supplier name; 59 units reach that number when contracts without a supplier name are counted too, which is the base of the direct-award measure",
+  "de": "57 Einheiten mit mindestens 20 Verträgen, bei denen ein Lieferantenname veröffentlicht ist; 59 Einheiten erreichen diese Zahl, wenn auch die Verträge ohne Lieferantennamen mitgezählt werden, was die Grundlage der Messung zu den freihändigen Vergaben ist"
+ },
+ "07c1cb605eb8e1de": {
+  "src": "Observed unit-supplier pairs with direct awards in two or more years (3058) are 0.92x the all-federal shuffle mean (3306.1) and below the department-level shuffle mean (3895.5), which keeps each unit's direct-award count and the supplier popularity in its department. 200 of 200 all-federal and 200 of 200 department-level simulations reach or exceed the observed count. Repetition is what chance plus domain specialisation produce; it does not exceed that, so it cannot by itself show a relationship beyond ordinary continuity.",
+  "de": "Die beobachteten Paare aus Einheit und Lieferant mit freihändigen Vergaben in zwei oder mehr Jahren (3058) liegen beim 0,92-Fachen des Mittelwerts der bundesweiten Mischung (3306,1) und unter dem Mittelwert der Mischung auf Departementsebene (3895,5), die für jede Einheit die Zahl der freihändigen Vergaben und die Beliebtheit der Lieferanten im Departement beibehält. 200 von 200 bundesweiten und 200 von 200 Simulationen auf Departementsebene erreichen oder übertreffen die beobachtete Zahl. Die Wiederholung entspricht dem, was Zufall und fachliche Spezialisierung erzeugen; sie geht nicht darüber hinaus und kann daher für sich allein keine Beziehung belegen, die über gewöhnliche Kontinuität hinausgeht."
+ },
+ "cfb8fc84729f0189": {
+  "src": "Concentration and repeat pairs are computed on named suppliers only. In 3’015 of 51’929 contracts (5.8 %, worth CHF 906’620’684, 1.9 % of the value) the supplier name is not published, because the supplier is a natural person or cannot be identified as a legal entity. These contracts count in every share by procedure and value here, but they cannot be assigned to a supplier. Small suppliers are therefore under-represented, and a unit whose large contracts are withheld looks less concentrated than it may be.",
+  "de": "Konzentration und wiederholte Paare werden nur über Lieferanten mit veröffentlichtem Namen berechnet. Bei 3’015 von 51’929 Verträgen (5,8 %, im Wert von CHF 906’620’684, 1,9 % des Werts) wird der Name des Lieferanten nicht veröffentlicht, weil der Lieferant eine natürliche Person ist oder nicht als juristische Person erkennbar ist. Diese Verträge zählen hier in jedem Anteil nach Verfahren und Wert mit, lassen sich aber keinem Lieferanten zuordnen. Kleine Lieferanten sind deshalb untervertreten, und eine Einheit, deren grosse Verträge zurückgehalten werden, wirkt weniger konzentriert, als sie sein könnte."
+ },
+ "2426051e2121d165": {
+  "src": "`data/ledger_public.json.gz`: the observation ledger, public export. 225’495 observations and 114’960 entity observations. Each observation keeps its provenance (source id, document URI, content hash, retrieval time, source record id) and drops the raw source payload.",
+  "de": "`data/ledger_public.json.gz`: das Beobachtungsregister, öffentlicher Export. 225’495 Beobachtungen und 114’960 Entitätsbeobachtungen. Jede Beobachtung behält ihre Herkunft (Quellenkennung, Dokument-URI, Inhalts-Hash, Abrufzeit, Kennung des Quelldatensatzes) und lässt die rohen Quelldaten weg."
+ },
+ "755465ce67a1beaf": {
+  "src": "Names of natural-person donors: replaced by the pseudonym `individual:<12 hex>`, which this project derives from a hash of the name. It keeps the names out of these files but does not make the donors anonymous: the Federal Audit Office publishes the names, and place, date and amount identify each entry there (151 distinct pseudonymous donors, mentioned 475 times across the exported observations).",
+  "de": "Namen von Spenderinnen und Spendern, die natürliche Personen sind: ersetzt durch das Pseudonym `individual:<12 hex>`, das dieses Projekt aus einem Hashwert des Namens bildet. Es hält die Namen aus diesen Dateien heraus, macht die Spenderinnen und Spender aber nicht anonym: Die Eidgenössische Finanzkontrolle veröffentlicht die Namen, und Ort, Datum und Betrag bezeichnen jeden Eintrag dort eindeutig (151 verschiedene pseudonyme Spenderinnen und Spender, 475-mal in den exportierten Beobachtungen genannt)."
+ },
+ "3faacb0740d6a6a0": {
+  "src": "Sample: 300 observations drawn uniformly without replacement (fixed random seed, given in the command below) from 169’572 observations in the public ledger whose cited file has a checker. The draw sorts by observation id first, so it does not depend on file order.",
+  "de": "Stichprobe: 300 Beobachtungen, gleichverteilt ohne Zurücklegen gezogen (fester Zufallsstartwert, im Befehl unten angegeben) aus 169’572 Beobachtungen im öffentlichen Register, deren zitierte Datei eine Prüfroutine hat. Die Ziehung sortiert zuerst nach Beobachtungskennung und hängt daher nicht von der Reihenfolge in der Datei ab."
+ },
+ "6a95f4a21127cbda": {
+  "src": "Only five years are observed (2021-2025); a long relationship that started earlier or continues later shows as at most five yearly observations.",
+  "de": "Es sind nur fünf Jahre beobachtet (2021-2025); eine längere Beziehung, die früher begann oder später fortdauert, erscheint als höchstens fünf Jahresbeobachtungen."
  }
 }

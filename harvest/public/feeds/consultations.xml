@@ -3,7 +3,1438 @@
   <id>tag:swiss-transparency,2026:feed:consultations</id>
   <title>Swiss Transparency: Vernehmlassungen</title>
   <subtitle>Änderungen in öffentlichen Registern. Keine Bewertung; eine Änderung ist kein Befund.</subtitle>
-  <updated>1970-01-01T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <link rel="self" href="consultations.xml"/>
-
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-0492ffc08981d719</id>
+    <title>Vernehmlassung geändert (end): Teilrevision von sieben Verordnungen des Strassenverkehrsrechts</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/81/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-03-31). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-05b359f5eef3af40</id>
+    <title>Vernehmlassung geändert (status): Teilrevision des Bundesgesetzes über die Produktesicherheit (PrSG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/9/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-076fa658d428a4e9</id>
+    <title>Vernehmlassung geändert (status): Neuordnung der ausserparlamentarischen Kommissionen im Rahmen der Überprüfung 2025</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/97/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-07ce5b4e19575fe3</id>
+    <title>Neue Vernehmlassung eröffnet: 26.425 s pa. Iv. SPK-S. Verfassungsanpassung betreffend die Bilateralen III, Entwurf 2: Schubert-Praxis</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/102/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/102/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-08214ca24e70b55c</id>
+    <title>Vernehmlassung geändert (start): Verordnungen zum Bundesgesetz über die Unterstützung der institutionellen familienergänzenden Kinderbetreuung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/82/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-12-18). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-0b0890e8bf5dee4d</id>
+    <title>Vernehmlassung geändert (status): Sicherheitspolitische Strategie der Schweiz 2026</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/83/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-1022e2572b5e2a7b</id>
+    <title>Vernehmlassung geändert (status): Entwurf zur Flugpassagierdatenverordnung und Änderung weitere Verordnungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/34/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-1177b9698b829395</id>
+    <title>Vernehmlassung geändert (status): Revision des CO2-Gesetzes im Bereich Fahrzeuge für die Zeit ab 2030 und des Energiegesetzes (Fahrzeug-Label)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/83/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-11eabc234ef62293</id>
+    <title>Vernehmlassung geändert (status): 22.448 s Pa. Iv. Einen Pacs für die Schweiz</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/51/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-12d6316d5344b3f3</id>
+    <title>Vernehmlassung geändert (status): Teilrevision von fünf Verordnungen des Strassenverkehrsrechts zur Umsetzung der Motionen 16.3066 und 17.3924 Nantermod sowie 16.3068 Derder in Sachen berufsmässige Personentransporte</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/122/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-132e2f2b234a1442</id>
+    <title>Vernehmlassung geändert (end): Genehmigung und Umsetzung der Änderung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über zusätzliche Regeln in Bezug auf das Instrument für finanzielle Hilfe im Bereich Grenzverwaltung und Visumpolitik im Rahmen des Fonds für integrierte Grenzverwaltung für den Zeitraum 2021 bis 2027; Abschluss des Briefwechsels</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/87/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-25). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-13c3c08199e51244</id>
+    <title>Neue Vernehmlassung eröffnet: Änderung der Verordnung über die Einfuhr von nachhaltig produziertem Palmöl aus Indonesien zum Präferenz-Zollansatz (Ausdehnung des Geltungsbereichs auf Malaysia und Anpassung der zugelassenen Zertifizierungssysteme)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/108/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/108/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-14ee36db90779de0</id>
+    <title>Vernehmlassung geändert (status): Indirekter Gegenvorschlag (Bundesgesetz über die nachhaltige Unternehmensführung) zur Volksinitiative «Für verantwortungsvolle Grossunternehmen – zum Schutz von Mensch und Umwelt»</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/116/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-1509e41c4fd4d9e3</id>
+    <title>Vernehmlassung geändert (status): Verordnung über den Marktzugang von in den Vereinigten Staaten von Amerika vermarkteten Medizinprodukten</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/85/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-15e59faa6c78b752</id>
+    <title>Vernehmlassung geändert (status): Verordnung über das Informationssystem Strassenverkehrskontrollen (ISKV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2024/19/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-1674b60b18a23a27</id>
+    <title>Neue Vernehmlassung eröffnet: PFAS-Härtefallgesetz</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/109/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/109/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-1b042bb864ff3295</id>
+    <title>Vernehmlassung geändert (status): Neue nationale Eurodac Verordnung aufgrund der Übernahme und Umsetzung des EU-Migrationspaktes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/102/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-1c7138aa0ce7156f</id>
+    <title>Vernehmlassung geändert (status): Teilrevision des Fernmeldegesetzes (FMG) im Bereich Mobilfunk</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/99/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-1c77a2130d8f3785</id>
+    <title>Vernehmlassung geändert (end): Verordnungen zum Bundesgesetz über die Unterstützung der institutionellen familienergänzenden Kinderbetreuung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/82/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-04-08). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-2101bf8faea8689a</id>
+    <title>Neue Vernehmlassung eröffnet: Teilrevision des Raumplanungsgesetzes (RPG; Verfahrensbeschleunigung im Wohnungsbau)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/111/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/111/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-2545736bd701a11d</id>
+    <title>Neue Vernehmlassung eröffnet: Totalrevision des Bundesgesetzes zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/89/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/89/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-2619a8c84c9c3c21</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verkehrsregelnverordnung und der Verkehrszulassungsverordnung sowie Erlass einer Departementsverordnung zur einheitlichen Regelung privater Ausnahmetransportbegleitung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/80/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-28b9fc28553d9c5b</id>
+    <title>Vernehmlassung geändert (end): Änderung des Bundesgesetzes gegen den unlauteren Wettbewerb (UWG): Transparenz bei den Händlerentgelten für bargeldlose Zahlungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/77/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-292b27977cf8450a</id>
+    <title>Neue Vernehmlassung eröffnet: Änderung der Verordnung über die Krankenversicherung sowie der Krankenpflege-Leistungsverordnung (Pflegende Angehörige)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/106/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/106/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-2b8779b68dc1b1da</id>
+    <title>Vernehmlassung geändert (status): Bundesgesetz über die separate Besteuerung von Geldspielgewinnen am steuerrechtlichen Wohnsitz im Zeitpunkt der Resultatermittlung (Umsetzung Mo. Zanetti 23.3701)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/42/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-2dc93fcb8874c13b</id>
+    <title>Vernehmlassung geändert (start): Genehmigung des Vertrags betreffend das Recht von Mustern und Modellen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/75/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-12-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-2f3b4deb5332d9e1</id>
+    <title>Vernehmlassung geändert (status): Abkommen über Klimawandel, Handel und Nachhaltigkeit</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/30/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-2fe1e50a8bfe1571</id>
+    <title>Neue Vernehmlassung eröffnet: Vorentwurf zum BG über Systeme und Modelle der künstlichen Intelligenz</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/110/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/110/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-310c1983a536c089</id>
+    <title>Neue Vernehmlassung eröffnet: ENERGIE: Verordnung über die Organisation zur Sicherstellung der wirtschaftlichen Landesversorgung im Bereich der Gaswirtschaft; Eröffnung Vernehmlassungsverfahren</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/95/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/95/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-3294feefc9be4931</id>
+    <title>Vernehmlassung geändert (start): Politische Rechte für Menschen mit Behinderungen: Änderung der Bundesverfassung und Bundesgesetz über die politischen Rechte von Menschen mit Behinderungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/59/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-14). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-32e69d2d053389ad</id>
+    <title>Vernehmlassung abgeschlossen: Verordnungsänderungen im Bereich des Bundesamts für Energie (BFE) mit In-krafttreten am 1. Juli 2027</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_closed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/74/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2026-12-18). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-346d26a8fb36f29a</id>
+    <title>Vernehmlassung geändert (status): Verordnung über die Änderung verschiedener Verordnungen der beruflichen Vorsorge zur Umsetzung der Motionen SGK-S 22.3389, 24.3372 und Silberschmidt 24.3067</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/68/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-358a2a037d8befaa</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über die Integrität und Transparenz im Heilmittelbereich (VITH) (Erweiterung der Integrität auf Medizinprodukte)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/10/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-35b0cb37249ea8b4</id>
+    <title>Vernehmlassung geändert (status): Änderung des Bundesgesetzes über die Mehrwertsteuer (MWSTG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/41/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-37255d982d83f371</id>
+    <title>Neue Vernehmlassung eröffnet: Abschaffung umfassende Beistandschaft - Änderung des ZGB</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/92/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/92/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-38ebaef58b695cfa</id>
+    <title>Vernehmlassung geändert (end): Bundesgesetz über die Änderungen von Bundesgesetzen im Rahmen der Umsetzung des Schengen-Acquis im Bereich des Datenschutzes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/61/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-04-02). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-3a78dc524b4040cf</id>
+    <title>Vernehmlassung geändert (status): Änderung des Wasserrechtsgesetzes (Umsetzung Motion 23.3498)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/32/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-3bfbc70c6404baf3</id>
+    <title>Vernehmlassung geändert (status): Änderung des Postgesetzes (Aufhebung der Wettbewerbsverzerrung bei der Mitgliedschafts- und Stiftungspresse)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/98/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-3c4a5ad0838b61e0</id>
+    <title>Vernehmlassung geändert (start): Bundesgesetz über die Änderungen von Bundesgesetzen im Rahmen der Umsetzung des Schengen-Acquis im Bereich des Datenschutzes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/61/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-12-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-3f1c30797979feda</id>
+    <title>Vernehmlassung geändert (status): Genehmigung und Umsetzung der Änderung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über zusätzliche Regeln in Bezug auf das Instrument für finanzielle Hilfe im Bereich Grenzverwaltung und Visumpolitik im Rahmen des Fonds für integrierte Grenzverwaltung für den Zeitraum 2021 bis 2027; Abschluss des Briefwechsels</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/87/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-3f964d066f51969c</id>
+    <title>Vernehmlassung geändert (status): MG/AO-Revision 2029</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/65/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-41826445224628ea</id>
+    <title>Vernehmlassung geändert (status): Änderung des Ausländer- und Integrationsgesetzes (Sonderregelung für Reisen ins Ausland für Personen aus der Ukraine mit Schutzstatus S)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2024/82/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-4463cc44dc1d2f9c</id>
+    <title>Vernehmlassung geändert (status): Änderung des Energiegesetzes: Pflicht zur Erstellung einer Grundinstallation zum Laden elektrischer Fahrzeuge (Umsetzung Motion 23.3936)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/43/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-44a7ee802b1751b4</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnungen über die Verrechnungssteuer, über die Stempelabgaben, über die Steuerentlastung schweizerischer Dividenden aus wesentlichen Beteiligungen ausländischer Gesellschaften und zum schweizerisch-amerikanischen Doppel-besteuerungsabkommen vom 2. Oktober 1996 (Wettbewerbsfähigkeit der Schweizer Wirtschaft stärken)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/6/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-45ca9f7116635989</id>
+    <title>Vernehmlassung geändert (start): Schaffung der rechtlichen Grundlagen für die Beteiligung des Bundes an der Beyond Gravity Holding AG</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/79/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2027-12-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-46362d2fad209f9e</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr (VST) und Totalrevision der Verordnung über die Videoüberwachung im öffentlichen Verkehr (VüV-ÖV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/26/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-468a21c6c2f40888</id>
+    <title>Vernehmlassung geändert (status): Bundesgesetz über die Förderung des Ausbaus von Breitbandinfrastrukturen (Breitbandfördergesetz, BBFG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/4/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-46c9e85ff378299f</id>
+    <title>Vernehmlassung geändert (status): Teilrevision der Radio- und Fernsehverordnung (RTVV) – Anpassung der Tarifkategorien bei der Unternehmensabgabe</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/29/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-4c4b8dc76c2147f1</id>
+    <title>Vernehmlassung geändert (status): Verordnung über die Prüfung ausländischer Investitionen (IPV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/13/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-4c87a3ae7c16b3f6</id>
+    <title>Vernehmlassung geändert (status): Totalrevision von drei Verordnungen zum Kartellgesetz</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/12/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-4ed1af73b06c3009</id>
+    <title>Vernehmlassung geändert (status): Änderung der Mindestbesteuerungsverordnung (MindStV; Umsetzung der Motionen 25.4392 und 25. 4399)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/33/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-4f210288f9922598</id>
+    <title>Vernehmlassung geändert (status): Neues Bundesgesetz über Kommunikationsplattformen und Suchmaschinen (KomPG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2024/65/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-53213fa91541aa1b</id>
+    <title>Vernehmlassung geändert (status): Genehmigung des Dritten Zusatzprotokolls zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/31/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-53d74e28500c2858</id>
+    <title>Vernehmlassung geändert (status): Verordnung über das Plangenehmigungsverfahren für Bauten und Anlagen des CERN (VBAC)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/3/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-543c11446b71281c</id>
+    <title>Vernehmlassung geändert (status): Verordnung über den Betrieb der Reservekraftwerke zur Erzeugung elektrischer Energie für den Markt in einer schweren Strommangellage</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2024/33/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-55249ccf3192c883</id>
+    <title>Vernehmlassung geändert (status): Änderung des Bundesgesetzes über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/124/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-565d8cc7d57b3cdb</id>
+    <title>Vernehmlassung geändert (status): Teilrevision von sieben Verordnungen des Strassenverkehrsrechts</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/81/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-5a45f8185cfb930c</id>
+    <title>Vernehmlassung geändert (status): Erhöhung der Netzsicherheit und Schutz vor Cyberbedrohungen (Teilrevision der Verordnungen im Fernmeldebereich)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/39/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-5d564a0efd7487e0</id>
+    <title>Vernehmlassung geändert (status): Revision der Verordnung des EDI über die Länderlisten nach der Lebensmittel- und Gebrauchsgegenständeverordnung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/15/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-5e004f84d48528fb</id>
+    <title>Vernehmlassung geändert (start): Änderung der Energieverordnung im Zusammenhang mit dem Entlastungspaket 27 zur Neukonzipierung der Förderung im Gebäudebereich</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/119/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-28). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-5fa3b43c206c17af</id>
+    <title>Vernehmlassung geändert (status): ENERGIE: Überarbeitung Bewirtschaftungsmassnahmen für eine schwere Gasmangellage</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/27/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-5fea3da0a82c7703</id>
+    <title>Vernehmlassung geändert (status): Änderung des Geoinformationsgesetzes – Leitungskataster Schweiz</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2023/85/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-6074f7d0ecbf3beb</id>
+    <title>Neue Vernehmlassung eröffnet: Verordnungsänderungen aufgrund der Änderung des Bundesgesetzes über Schuldbetreibung und Konkurs (Sanierungsverfahren für natürliche Personen)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/107/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/107/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-60dcff60fd69a369</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über die Schweizerische Nationalbibliothek (Dépôt légal numérique)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/54/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-60e259df91a1f034</id>
+    <title>Vernehmlassung geändert (end): Revision des CO2-Gesetzes im Bereich Fahrzeuge für die Zeit ab 2030 und des Energiegesetzes (Fahrzeug-Label)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/83/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-18). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-611f9da957ad643c</id>
+    <title>Vernehmlassung geändert (start): Teilrevision von sieben Verordnungen des Strassenverkehrsrechts</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/81/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-12-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-627fc1dcad930b64</id>
+    <title>Vernehmlassung geändert (status): Teilrevision der Verordnung über die Gebühren im Zivilstandswesen (ZStGV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/32/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-629e3b8ec1343e0b</id>
+    <title>Vernehmlassung geändert (end): Verordnung über den Marktzugang von in den Vereinigten Staaten von Amerika vermarkteten Medizinprodukten</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/85/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-03-25). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-66310b65f7e7fa38</id>
+    <title>Vernehmlassung geändert (status): Revision des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHV 2030)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/45/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-66a78336c23db1e2</id>
+    <title>Vernehmlassung geändert (status): Vorentwurf der Revision des Bundesgesetzes über die Erfindungspatente</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2023/63/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-6b8aa8df5336d07c</id>
+    <title>Vernehmlassung geändert (status): Änderung des Sprachengesetzes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/55/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-6d0e97994b8702e0</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über das Bundesinventar der schützenswerten Ortsbilder der Schweiz ISOS (VISOS) und der Raumplanungsverordnung (RPV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/4/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-6df78a682cad05f5</id>
+    <title>Vernehmlassung geändert (status): Teilrevision der Bundesverfassung und Änderung des Bundesgesetzes über die polizeilichen Informationssysteme des Bundes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/49/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-7275a09cf9f290dd</id>
+    <title>Vernehmlassung geändert (status): Revision von Verordnungen des Lebensmittelrechts</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/14/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-72897983ffd43716</id>
+    <title>Vernehmlassung geändert (status): Änderung der Asylverordnung 2 über Finanzierungsfragen (AsylV 2)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/53/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-734859cb0373e4ee</id>
+    <title>Vernehmlassung geändert (status): Plurilaterales Abkommen über den elektronischen Geschäftsverkehr</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/76/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-756408a56de0eb82</id>
+    <title>Neue Vernehmlassung eröffnet: Totalrevision der Verordnung über die schweizerische Maturitätsprüfung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/96/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/96/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-75b821b9bca75b9a</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung 2 zum Arbeitsgesetz: Sonderbestimmung für Arbeitnehmende mit Unternehmensbeteiligung in Jungunternehmen (Art. 32c ArGV 2)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/1/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-785bde51c94444f4</id>
+    <title>Vernehmlassung geändert (status): Politische Rechte für Menschen mit Behinderungen: Änderung der Bundesverfassung und Bundesgesetz über die politischen Rechte von Menschen mit Behinderungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/59/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-78a5200129f3d53a</id>
+    <title>Vernehmlassung geändert (end): Änderung des Chemikaliengesetzes (ChemG) und des Heilmittelgesetzes (HMG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/24/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-08). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-78a5e13432e182df</id>
+    <title>Vernehmlassung geändert (status): Anpassung der Klimaschutz-Verordnung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/89/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-7986ff3d6124a02f</id>
+    <title>Vernehmlassung geändert (status): Einführung eines obligatorischen Orientierungstags für Schweizerinnen: Teilrevision der Bundesverfassung sowie der dazugehörigen Gesetzesbestimmungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/84/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-7be1e41493bd8484</id>
+    <title>Vernehmlassung geändert (status): Änderung des Bundesgesetzes gegen den unlauteren Wettbewerb (UWG): Transparenz bei den Händlerentgelten für bargeldlose Zahlungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/77/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-7bf5102e81a683bc</id>
+    <title>Neue Vernehmlassung eröffnet: Asylstrategie 2027: Bundesgesetz über die Stärkung der Sicherheit und der Integration sowie über die Beschleunigung der Verfahren im Asyl- und Ausländerbereich und Änderung der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/91/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/91/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-7c0576b38fd0a020</id>
+    <title>Vernehmlassung geändert (status): Revision des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/66/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-7c439d8e4042972b</id>
+    <title>Vernehmlassung geändert (status): Änderung des Ausländer- und Integrationsgesetzes (Meldung von Personen mit besonderem Beratungsbedarf bei der Berufs-, Studien- und Laufbahnberatung)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/100/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-7ec0fb3b675bd6dc</id>
+    <title>Vernehmlassung geändert (status): Verordnungsänderungen im Bereich des Bundesamtes für Energie (BFE) mit Inkrafttreten am 1. Januar 2027</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/11/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-82056a400a71aada</id>
+    <title>Vernehmlassung geändert (status): Landwirtschaftliches Verordnungspaket 2026</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/88/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-87763f968d1e29bc</id>
+    <title>Vernehmlassung geändert (status): Änderung der Postverordnung: Einbezug der Frühzustellung in die indirekte Presseförderung (Umsetzung Pa. Iv. 22.423, zweiter Teil)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/125/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-893e9d705af786ca</id>
+    <title>Vernehmlassung geändert (status): Revision des Bundesgesetzes über die Krankenversicherung (KVG): Anpassung der Franchise</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/103/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-895f611fec36044b</id>
+    <title>Vernehmlassung geändert (status): Teilrevision des Bundesgesetzes über die Schweizerische Exportrisikoversicherung (Exportrisikoversicherungsgesetz, SERVG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/72/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-898b069dffca3e7d</id>
+    <title>Vernehmlassung geändert (status): Zollrechtsrevision, Verordnungspaket I (BAZG-Vollzugsaufgabenverordnung, Zollabgabenverordnung und weitere abgabe- bzw. nichtabgaberechtliche Erlasse)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/101/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-89c9d94b7f1b7bac</id>
+    <title>Vernehmlassung geändert (end): Verordnung über die Änderung verschiedener Verordnungen der beruflichen Vorsorge zur Umsetzung der Motionen SGK-S 22.3389, 24.3372 und Silberschmidt 24.3067</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/68/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-17). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-8d2813c9aa2af271</id>
+    <title>Vernehmlassung geändert (status): Änderung des Mehrwertsteuergesetzes und Änderung der Verordnung über die Unternehmens-Identifikationsnummer</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2021/111/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-8e2c337497d0302a</id>
+    <title>Neue Vernehmlassung eröffnet: Verordnungspaket Umwelt Frühling 2027</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/90/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/90/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-8e94de37d3aef479</id>
+    <title>Vernehmlassung geändert (status): Agrarpolitik 2030+</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/71/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-8ece292d7cd2ca93</id>
+    <title>Vernehmlassung geändert (status): Änderung des Bundesgesetzes über die Unfallversicherung (UVG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/20/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-8f4c9b7a4b056623</id>
+    <title>Neue Vernehmlassung eröffnet: Landwirtschaftliches Verordnungspaket 2027</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/97/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/97/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-902e424544ee76e8</id>
+    <title>Neue Vernehmlassung eröffnet: Änderung der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE); Eröffnung des Vernehmlassungsverfahrens</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/101/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/101/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-9213b525c7c58d10</id>
+    <title>Vernehmlassung geändert (status): Bundesgesetz über die Änderungen von Bundesgesetzen im Rahmen der Umsetzung des Schengen-Acquis im Bereich des Datenschutzes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/61/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-937ccd1e29685e5b</id>
+    <title>Neue Vernehmlassung eröffnet: Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit bei der behördlich angeordneten Unterbringung von Personen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/98/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/98/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-93abb93a893ea059</id>
+    <title>Vernehmlassung geändert (status): Änderung des Bundesgesetzes gegen die Schwarzarbeit (Umsetzung Motion 24.3202)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/37/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-948559f79dedc828</id>
+    <title>Vernehmlassung geändert (end): Zollrechtsrevision, Verordnungspaket I (BAZG-Vollzugsaufgabenverordnung, Zollabgabenverordnung und weitere abgabe- bzw. nichtabgaberechtliche Erlasse)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/101/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-01-28). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-95e9f573aad66d00</id>
+    <title>Vernehmlassung geändert (status): Änderung des Bankengesetzes (Umsetzung der Massnahmen aus dem Bericht des Bundesrates zur Bankenstabilität und des Berichts der parlamentarischen Untersuchungskommission)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/49/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-975d58e3e39cdedf</id>
+    <title>Vernehmlassung geändert (status): 23.443 n Pa. Iv. Ausweisung krimineller Ausländerinnen und Ausländer. Interessenabwägung mit gesundem Menschenverstand</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/58/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-98e58f75c0ac1565</id>
+    <title>Vernehmlassung geändert (status): Totalrevision des Bundesgesetzes über Rüstungsunternehmen des Bundes (BGRB) und Überführung der RUAG MRO in eine spezialgesetzliche Aktiengesellschaft</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/92/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-9927a7e161466b7b</id>
+    <title>Vernehmlassung geändert (end): Revision von Verordnungen des Lebensmittelrechts</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/14/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-01-27). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-99433772fa5a70b4</id>
+    <title>Vernehmlassung geändert (start): Teilrevision des Bundesgesetzes über die Schweizerische Exportrisikoversicherung (Exportrisikoversicherungsgesetz, SERVG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/72/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-21). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-99a1c0fb1265e871</id>
+    <title>Vernehmlassung geändert (status): Verordnung über die zentrale Bewirtschaftung des Angebots an elektrischer Energie und Verordnung über die Änderung einer Bestimmung des Landesversorgungsgesetzes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2024/90/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-9c878280eb7c09de</id>
+    <title>Vernehmlassung geändert (status): Teilrevision des Bundesgesetzes über die technischen Handelshemmnisse (THG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/10/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-9f1394c3f435540f</id>
+    <title>Vernehmlassung abgeschlossen: MG/AO-Revision 2029</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_closed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/65/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2026-12-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-9fd1edf255cd12aa</id>
+    <title>Vernehmlassung geändert (status): Genehmigung des Vertrags betreffend das Recht von Mustern und Modellen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/75/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-9ff4976499545b66</id>
+    <title>Vernehmlassung geändert (status): Änderung der Grundbuchverordnung (Rechtsgrundausweis in Erb- und Trustsachen)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/46/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a0507240c363b3e4</id>
+    <title>Vernehmlassung geändert (start): Verordnung über den Marktzugang von in den Vereinigten Staaten von Amerika vermarkteten Medizinprodukten</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/85/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-12-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a08205128e498c6e</id>
+    <title>Vernehmlassung geändert (start): Revision des CO2-Gesetzes im Bereich Fahrzeuge für die Zeit ab 2030 und des Energiegesetzes (Fahrzeug-Label)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/83/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-11-04). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a2197db0e151fe00</id>
+    <title>Neue Vernehmlassung eröffnet: Bundesgesetz über die Stärkung des Schutzes vor häuslicher Gewalt im Zivilrecht und im Zivilprozessrecht</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/94/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/94/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a566aa08eaa2828e</id>
+    <title>Vernehmlassung geändert (status): Schaffung der rechtlichen Grundlagen für die Beteiligung des Bundes an der Beyond Gravity Holding AG</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/79/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a74b94bc4f9ebeb6</id>
+    <title>Vernehmlassung geändert (status): 20.445 n Neuer Straftatbestand Cybermobbing</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/52/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a88cc047484f20c7</id>
+    <title>Vernehmlassung geändert (status): Änderung des Chemikaliengesetzes (ChemG) und des Heilmittelgesetzes (HMG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/24/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a92d8cfe982f9dd5</id>
+    <title>Vernehmlassung geändert (status): Verordnung über die Aufsicht und Transparenz in den Energiegrosshandelsmärkten (VATE)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/90/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-a960a540aa9a29a5</id>
+    <title>Neue Vernehmlassung eröffnet: Tempolimit 80 km/h: befristete Änderung der Verkehrsregelnverordnung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/103/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/103/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-af21967dd594e87b</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE): Digitalisierung des Meldewesens in der Beherbergung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/34/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-afa1e2fc17ba032e</id>
+    <title>Vernehmlassung geändert (status): Änderung des Güterverkehrsverlagerungsgesetzes und Bundesbeschluss über den Zahlungsrahmen für die Förderung des alpenquerenden Schienengüterverkehrs</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/40/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b08bf08167961dda</id>
+    <title>Vernehmlassung geändert (status): Hisbollah-Verbot: Änderung des Bundesgesetzes über das Verbot der Hamas sowie verwandter Organisationen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/48/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b0f15ae78d65ecc3</id>
+    <title>Vernehmlassung geändert (end): Änderung des Bundesgesetzes über die Invalidenversicherung (Integrationsreform)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/67/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-04). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b3e7e803108f33b1</id>
+    <title>Vernehmlassung geändert (status): Totalrevision der Verordnung des EJPD über Messmittel für ionisierende Strahlung (StMmV) und Teilrevision der Verordnung über die Eich- und Kontrollgebühren im Messwesen (EichGebV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/36/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b52834653dcf600c</id>
+    <title>Vernehmlassung geändert (status): Anpassung der Waffenverordnung (WV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/52/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b5ad3050157ead2f</id>
+    <title>Vernehmlassung geändert (status): Genehmigung des Bundesbeschlusses über die Einführung des automatischen Informationsaustauschs über Finanzkonten mit weiteren Partnerstaaten ab 2027</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/66/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b5ba2cb55bfcfa27</id>
+    <title>Vernehmlassung geändert (status): Pa.Iv. 18.434 Cybergrooming mit Minderjährigen endlich unter Strafe stellen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/73/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b660d04b87be7765</id>
+    <title>Vernehmlassung geändert (end): Verordnung über die Meldestelle für lebenswichtige Medizinprodukte</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/69/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-01-28). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-b7117b18bbc9527f</id>
+    <title>Vernehmlassung geändert (start): Änderung des Bundesgesetzes gegen den unlauteren Wettbewerb (UWG): Transparenz bei den Händlerentgelten für bargeldlose Zahlungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/77/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-28). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-bc3980021e6f4ae4</id>
+    <title>Vernehmlassung geändert (status): Änderung Obligationenrecht (Stimmrechtsberater)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/7/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-bc75201dea3763a3</id>
+    <title>Vernehmlassung geändert (status): 25.434 Urheberrechte. Für eine klare Rechteverwertung bei Konzerten</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/17/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-bc871f41be3749bc</id>
+    <title>Vernehmlassung geändert (start): Änderung des Chemikaliengesetzes (ChemG) und des Heilmittelgesetzes (HMG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/24/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-21). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-bc889d88c4892b5a</id>
+    <title>Neue Vernehmlassung eröffnet: Änderung der Zinssatzverordnung EFD</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/104/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/104/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-bda2266c5984db5e</id>
+    <title>Vernehmlassung geändert (status): Änderung des Bundesgesetzes über die Invalidenversicherung (Integrationsreform)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/67/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-bf68a98f4eed3569</id>
+    <title>Vernehmlassung geändert (start): MG/AO-Revision 2029</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/65/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-09-09). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c0949859c0b1751a</id>
+    <title>Vernehmlassung geändert (status): Verordnungsänderungen im Bereich des Bundesamts für Energie (BFE) mit In-krafttreten am 1. Juli 2027</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/74/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c3226f1fc7335f1d</id>
+    <title>Vernehmlassung geändert (status): Änderung der Liquiditätsverordnung (Vorbereitungsanforderungen für den Bezug von Liquiditätsunterstützung bei Zentralbanken)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/50/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c35991edbedc5274</id>
+    <title>Vernehmlassung geändert (start): Revision von Verordnungen des Lebensmittelrechts</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/14/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-13). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c4a21892cf637c05</id>
+    <title>Vernehmlassung geändert (status): Änderung des Heilmittelgesetzes 3b</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/21/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c521924914fb7aba</id>
+    <title>Neue Vernehmlassung eröffnet: Umsetzung der Wohneigentumsbesteuerungsreform: Totalrevision der Liegenschaftskostenverordnung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/88/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/88/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c5b5163a5bd77134</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über den Rebbau und die Einfuhr von Wein; Verteilung des Zollkontingents Wein</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/25/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-c7d861c14708f2bc</id>
+    <title>Vernehmlassung geändert (end): Politische Rechte für Menschen mit Behinderungen: Änderung der Bundesverfassung und Bundesgesetz über die politischen Rechte von Menschen mit Behinderungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/59/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-01-28). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-cd2a1d9efbdadca8</id>
+    <title>Vernehmlassung geändert (status): Vorlage zur verkehrsträgerübergreifenden Bewältigung der Mobilitätsbedürfnisse: Verkehr ’45</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/64/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-ced6a37e5bc2567b</id>
+    <title>Neue Vernehmlassung eröffnet: Änderung des Landwirtschaftsgesetzes (LwG) zur Vereinfachung der Strukturverbesserungen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/105/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/105/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-d0672bcab5e9a6b2</id>
+    <title>Vernehmlassung geändert (status): Änderung der Zivilschutzverordnung (inklusive der Änderung der Zivildienstverordnung, der Verordnung über die Datenbearbeitung im automatisierten Informationssystem des Zivildiensts und der Verordnung über militärische und andere Informationssysteme im VBS)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/87/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-d1b3c51a2b0af47b</id>
+    <title>Vernehmlassung geändert (end): Plurilaterales Abkommen über den elektronischen Geschäftsverkehr</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/76/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-01-28). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-d4dd537032efa8e5</id>
+    <title>Vernehmlassung geändert (status): Beteiligung des Bundes an den Kosten der Kantone Graubünden, Tessin und Wallis in Zusammenhang mit den Unwetterschäden im Sommer 2024</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/114/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-d5b9ce4e423b8fe0</id>
+    <title>Vernehmlassung geändert (status): Teilrevision Postgesetz (PG) und Teilrevision Postorganisationsgesetz (POG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/28/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-d746e80a6df50874</id>
+    <title>Vernehmlassung geändert (start): Zollrechtsrevision, Verordnungspaket I (BAZG-Vollzugsaufgabenverordnung, Zollabgabenverordnung und weitere abgabe- bzw. nichtabgaberechtliche Erlasse)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/101/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-14). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-d8649dfc3d8c4717</id>
+    <title>Vernehmlassung geändert (start): Verordnungsänderungen im Bereich des Bundesamts für Energie (BFE) mit In-krafttreten am 1. Juli 2027</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/74/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-09-14). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-dad8c3c9ee60e0a1</id>
+    <title>Vernehmlassung geändert (status): Verordnung über die Meldestelle für lebenswichtige Medizinprodukte</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/69/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-dadf658c87631f76</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über die Krankenversicherung (Massnahmen Kostendämpfungspaket 2 – Leistungen Krankenversicherung)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/77/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-dafacb45a2da1f58</id>
+    <title>Vernehmlassung geändert (end): Schaffung der rechtlichen Grundlagen für die Beteiligung des Bundes an der Beyond Gravity Holding AG</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/79/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-03-25). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-dc1984414e2168f6</id>
+    <title>Vernehmlassung geändert (end): Änderung der Energieverordnung im Zusammenhang mit dem Entlastungspaket 27 zur Neukonzipierung der Förderung im Gebäudebereich</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/119/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-ddf335f01f7745f5</id>
+    <title>Neue Vernehmlassung eröffnet: Übernahme und Umsetzung der V(EU) 2025/12 über die Erhebung und Übermittlung vorab übermittelter Fluggastdaten (API) zur Verbesserung und Erleichterung der Kontrollen an den Aussengrenzen, zur Änderung der V (EU) 2018/1726 und (EU) 2019/817 sowie zur Aufhebung der Richtlinie 2004/82/EG des Rates (Weiterentwicklung des Schengen-Besitzstands)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/99/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/99/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-df4af43e570511ea</id>
+    <title>Vernehmlassung geändert (status): Teilrevision des Fernmeldegesetzes (FMG) im Bereich Sicherheit</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/38/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-e04bdcaaaded62de</id>
+    <title>Vernehmlassung geändert (start): Genehmigung des Dritten Zusatzprotokolls zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/31/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-02). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-e2609c4de79f34af</id>
+    <title>Vernehmlassung geändert (start): Genehmigung und Umsetzung der Änderung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über zusätzliche Regeln in Bezug auf das Instrument für finanzielle Hilfe im Bereich Grenzverwaltung und Visumpolitik im Rahmen des Fonds für integrierte Grenzverwaltung für den Zeitraum 2021 bis 2027; Abschluss des Briefwechsels</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/87/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-11-11). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-e94ea45555929932</id>
+    <title>Vernehmlassung geändert (start): Verordnung über die Änderung verschiedener Verordnungen der beruflichen Vorsorge zur Umsetzung der Motionen SGK-S 22.3389, 24.3372 und Silberschmidt 24.3067</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/68/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-28). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-eb4f1a34789ce3b6</id>
+    <title>Vernehmlassung geändert (status): Ratifikation und Umsetzung des internationalen Übereinkommens im Rahmen des Seerechtsübereinkommens der Vereinten Nationen über die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt der Meere ausserhalb nationaler Hoheitsbefugnisse (Hochseeschutzabkommen)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/60/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-ee470cefc394216f</id>
+    <title>Vernehmlassung geändert (end): Teilrevision des Bundesgesetzes über die Schweizerische Exportrisikoversicherung (Exportrisikoversicherungsgesetz, SERVG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/72/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-02-04). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-ef959f1481270807</id>
+    <title>Vernehmlassung geändert (status): Verordnungen zum Bundesgesetz über die Unterstützung der institutionellen familienergänzenden Kinderbetreuung</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/82/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f1efbfd883a0a221</id>
+    <title>Vernehmlassung geändert (status): Befristete Revision von Verordnungen des Lebensmittelrechts betreffend PFAS in Lebensmitteln und Aktualisierung der Höchstwerte im Trinkwasser</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/47/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f3cab41ece9e5d06</id>
+    <title>Vernehmlassung geändert (status): Änderung der Energieverordnung im Zusammenhang mit dem Entlastungspaket 27 zur Neukonzipierung der Förderung im Gebäudebereich</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2025/119/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/1 → https://fedlex.data.admin.ch/vocabulary/consultation-status/2). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f4ae35ba582cdb04</id>
+    <title>Neue Vernehmlassung eröffnet: Änderung der Stromversorgungsverordnung (Rahmen für Portfoliobewirtschaf-tung in der Grundversorgung inkl. Tarifanrechnung von Verkäufen im Kontext der Gesamtbeschaffung)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/93/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/93/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f4fd09485f0fd017</id>
+    <title>Vernehmlassung geändert (end): Genehmigung des Dritten Zusatzprotokolls zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/31/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-01-19). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f5cdb4a089474727</id>
+    <title>Vernehmlassung geändert (status): Änderung des Mehrwertsteuergesetzes (MWSTG) und des Bundesgesetzes über die Stempelabgaben (StG) (Wettbewerbsfähigkeit der Schweizer Wirtschaft stärken)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/5/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f656798c6735938f</id>
+    <title>Neue Vernehmlassung eröffnet: Änderung des Waffengesetzes (WG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_opened"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/100/cons_1"/>
+    <summary type="text">Feld: consultation.uri (– → https://fedlex.data.admin.ch/eli/dl/proj/2026/100/cons_1). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f6ab079fdf6d9efa</id>
+    <title>Vernehmlassung geändert (status): Pa. Iv. 25.403. Änderung des Schweizerschulengesetzes</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/70/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/3). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f7e9928119994a23</id>
+    <title>Vernehmlassung geändert (status): Teilrevision der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/3/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/4 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f8f39862aaea96c1</id>
+    <title>Vernehmlassung geändert (status): Änderung der Preisbekanntgabeverordnung (PBV); Verordnung über die wettbewerbsrechtliche Behandlung von vertikalen Abreden im Kraftfahrzeugsektor (KFZ-Verordnung, KFZV; SR 251.6)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/41/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/3 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-f94e4149406ebe0b</id>
+    <title>Vernehmlassung geändert (start): Änderung des Bundesgesetzes über die Invalidenversicherung (Integrationsreform)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/67/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-11-04). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-fca29778ce22226a</id>
+    <title>Vernehmlassung geändert (status): Bundesgesetz zur Reform der Bundesanwaltschaft und ihrer Aufsicht und zu Änderungen der Bundesgerichtsbarkeit</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/8/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/4). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-fcab55aaf63d1af9</id>
+    <title>Vernehmlassung geändert (end): Genehmigung des Vertrags betreffend das Recht von Mustern und Modellen</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/75/cons_1"/>
+    <summary type="text">Feld: consultation.end (– → 2027-03-25). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-fce5cbe1f1e4545a</id>
+    <title>Vernehmlassung geändert (start): Verordnung über die Meldestelle für lebenswichtige Medizinprodukte</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/69/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-14). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-fd5579d414905777</id>
+    <title>Vernehmlassung geändert (status): Änderung der Verordnung über die Unfallversicherung (UVV)</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/19/cons_1"/>
+    <summary type="text">Feld: consultation.status (https://fedlex.data.admin.ch/vocabulary/consultation-status/2 → https://fedlex.data.admin.ch/vocabulary/consultation-status/5). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
+  <entry>
+    <id>tag:swiss-transparency,2026:alert:ev-fe606b2bb7d6de9b</id>
+    <title>Vernehmlassung geändert (start): Plurilaterales Abkommen über den elektronischen Geschäftsverkehr</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="consultation_changed"/>
+    <link rel="related" href="https://fedlex.data.admin.ch/eli/dl/proj/2026/76/cons_1"/>
+    <summary type="text">Feld: consultation.start (– → 2026-10-14). Quelle: fedlex/consultations. Eine Änderung markiert, wann die Quelle aktualisiert wurde, nicht wann sich die Tatsache geändert hat. Register werden korrigiert und rückwirkend ergänzt.</summary>
+  </entry>
 </feed>

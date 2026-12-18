@@ -1,27 +1,27 @@
 {
   "schema": "lead_extracts@1",
-  "generated_at": "2026-12-04T00:28:47Z",
+  "generated_at": "2026-12-18T15:13:24Z",
   "note": "Scalars the register gaps cite from local-only lead files; no names. Refresh with python -m st_measures.lead_extracts.",
   "files": {
     "cantonal_findings.json": {
-      "sha256": "204564423a09f62428c5e1359ce210260743433dd4583fb44cb4714be38db289",
+      "sha256": "ec8781d635d3e8fda637f54d7b2e225f70fcf36513ca7b1c98cde64e42aefaaa",
       "values": {
         "coverage.cantons_publishing_a_machine_readable_register": 3,
         "coverage.of_cantons": 26
       }
     },
     "group_findings.json": {
-      "sha256": "00d28e072a9d38bbdf57383903bf3d2642bc1a81e1bbda27e0e14bedcd4b94be",
+      "sha256": "c91d72fddcec3f6b485a247a0f23f9929e5ac8ef3255750c4f8b536d9acd4d41",
       "values": {
-        "census.subject_groups": 132,
-        "census.groups_with_an_identified_host": 112,
+        "census.subject_groups": 137,
+        "census.groups_with_an_identified_host": 115,
         "findings.secretariats_provided_by_a_company.count": 5,
         "findings.secretariats_provided_by_a_company.groups|sum_len_groups": 13,
-        "findings.host_also_holds_building_access.count": 22
+        "findings.host_also_holds_building_access.count": 16
       }
     },
     "leads.json": {
-      "sha256": "6161fa3664ff9bf3e89586ac1ca7f175303db1d8faca85e2a875763c4d8c6258",
+      "sha256": "7576186a22e10b7d56575e5e7ed7d2e2e5081285123f61668bd537f51acf801a",
       "values": {
         "three_things_no_swiss_federal_register_records[0].fact": "Who drafted a parliamentary intervention",
         "three_things_no_swiss_federal_register_records[0].registers_record": "the submitting member and any co-signatories — never the author",
@@ -33,16 +33,16 @@
       }
     },
     "occupation_findings.json": {
-      "sha256": "2f0886f88434ccd2db9b7f1ca281b7840f4a562689ad8c81fb067acd73284c3d",
+      "sha256": "dd49e3f49209181ae83ba130239ac6d55d65fb4326d899b26cf0e7dd4a6f6af9",
       "values": {
-        "findings.employer_invisible_in_the_interest_register.share_invisible": 0.669,
-        "census.rows_carrying_an_end_date": 3,
-        "census.rows": 235,
+        "findings.employer_invisible_in_the_interest_register.share_invisible": 0.671,
+        "census.rows_carrying_an_end_date": 7,
+        "census.rows": 239,
         "findings.revolving_door.answerable": false
       }
     },
     "pre_draft.json": {
-      "sha256": "4ab1dd78f692e64030877c0163c64d712c090a3c48f506fb4c1adc2ae32e1970",
+      "sha256": "398378cc39ca0f6f35623b2f18c819804631e19262e7ae8be78ba2b98a6e6a94",
       "values": {
         "coverage.share": 0.077,
         "coverage.messages_disclosing_external_participation": 23,
@@ -51,10 +51,10 @@
       }
     },
     "refutations.json": {
-      "sha256": "049e99efd160738dd11dd947fb2497d66d36928790e9477afccca507092ede7a",
+      "sha256": "7002c532f127fee128be01749016dcf2e203b6e09ebf65dc2524b8aedccd39bd",
       "values": {
-        "refutations[0].base_rate": 0.82,
-        "refutations[1].base_rate": 0.817,
+        "refutations[0].base_rate": 0.813,
+        "refutations[1].base_rate": 0.82,
         "refutations[0].kills.claimed": "In all 23 attributed slates the group's secretariat is provided by an outside organisation"
       }
     }

@@ -141,3 +141,39 @@ and the release bundle and site with their tests. It never publishes: read the n
 translations for new strings if the site tests ask for them (`site/i18n/extract.py`), then publish with
 `release/publish_public.sh`. A stopped run leaves the working tree changed and nothing committed; undo it with
 `git checkout -- harvest/public measures/st_measures/data`.
+
+### When a refresh stops
+
+The December 2026 refresh stopped eight times; each stop was a real finding. What was learned:
+
+- **Resume, don't restart.** Fix the cause, commit the fix (code, tests or a reviewed list only), then run
+  `release/refresh.sh --resume`: it keeps today's downloads and reruns from step 2. Restarting would download
+  everything again and consume the alert state a second time.
+- **Members, committees and mandates** come from the local parliament dump. Step 1 runs
+  `harvest/scripts/build_local_data.mjs` before the harvest; without it these files silently stay at the
+  previous dump. Their download date is the dump's `generated_at` (`FROM_META` in `st_release/retrieved.py`),
+  not the day a later script patched them.
+- **A schema stop** (a field the schema does not list) needs a decision, not a bypass: a public identifier of
+  an organisation or a member's office (a Wikidata item, a register id) may be added to `schemas.json` with a
+  description of where it comes from; anything that describes a private person (address, phone, email, a
+  person's role outside office) is removed at the producer instead.
+- **Contact data in leads or feeds** (a phone number, an email, "Frau …" as a host) is dropped by `orgOnly()` in
+  `harvest/scripts/lib/alerts.mjs`; names next to a business number in consultation titles by `noPersons()`.
+  If a site or rules test finds one, extend those filters and rebuild events from the committed state
+  (`git checkout -- harvest/public/feeds`), never patch the output.
+- **Alert and watch state** (`harvest/db/alerts`, `harvest/db/watch-state.json`) is consumed by each run. If a
+  run had to be repeated, restore both from the newest cache backup before the next run, so changes are not
+  reported twice or lost.
+- **Per-organisation feeds** (`harvest/public/feeds/org-*.xml`) and `register_changes.json` stay local (gitignored,
+  layer LEAD); only the national feeds ship.
+- **Tests that pin a count** from an earlier month fail on every refresh. Write them against the data file
+  (the count a file states, or a range) and note the month's value in a comment. Hand-written counts in
+  `harvest/README.md` are updated in the same commit as the data (step 6 adds that file).
+- **Source format changes:** the federal procurement list switched to Excel serial dates in 2025; the
+  reader (`cellDate` in `harvest/scripts/lib/xlsx.mjs`) takes both. When a year suddenly has no dates or a new
+  "no year" group appears, check the raw cells before writing it up.
+- **New public-law organisations with mandates** must be classified in
+  `measures/st_measures/data/soe_candidates.json` (the test lists them all at once if you run it alone); use the
+  existing reasons, and `unresolved` with "Nicht recherchiert" when ownership is not documented.
+- **Translations:** most new strings are earlier sentences with new numbers. Reuse the earlier translation and
+  check thousands separators and decimal commas by hand; translate only sentences whose wording changed.

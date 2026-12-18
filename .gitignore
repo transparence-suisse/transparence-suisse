@@ -88,8 +88,12 @@ harvest/public/data/sectors.json
 harvest/public/data/slate_attribution.json
 harvest/public/data/text_reuse.json
 harvest/public/data/watch_digest.json
+harvest/public/data/register_changes.json
 .claude/launch.json
 .claude/settings.local.json
 
 # notes for the maintainer, never published
 private/
+
+# per-organisation alert feeds: built locally, not part of the release or the site (topic feeds stay tracked)
+harvest/public/feeds/org-*.xml

@@ -103,6 +103,13 @@ def _published_files(root: Path) -> list[tuple[Path, bool]]:
     return out
 
 
+def _inside_number(low: str, i: int, n: int) -> bool:
+    """A forbidden phrase that starts or ends with a digit only matches as whole numbers."""
+    before = low[i - 1] if i > 0 else ""
+    after = low[i + n] if i + n < len(low) else ""
+    return (low[i].isdigit() and before.isdigit()) or (low[i + n - 1].isdigit() and after.isdigit())
+
+
 def _scan(text: str, patterns: list[tuple[str, str]], honour_marker: bool):
     low = text.lower()
     lines = text.split("\n")
@@ -111,6 +118,8 @@ def _scan(text: str, patterns: list[tuple[str, str]], honour_marker: bool):
         start, n = 0, 0
         while (i := low.find(needle, start)) != -1:
             start = i + len(needle)
+            if _inside_number(low, i, len(needle)):
+                continue  # "4 of 15" is not retracted inside "104 of 155"
             ln = line_of(text, i)
             if honour_marker and (
                 MARKER in lines[ln - 1] or (ln >= 2 and MARKER in lines[ln - 2])

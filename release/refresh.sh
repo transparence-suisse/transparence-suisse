@@ -3,6 +3,7 @@
 #
 #   release/refresh.sh            full refresh (network; the harvest phase can take hours)
 #   release/refresh.sh --no-fetch re-derive and check from the data already on disk
+#   release/refresh.sh --resume   after a stopped run and a reviewed fix: keep today's downloads, rerun from step 2
 #
 # Run it from the working repository on the machine that holds the local cache (harvest/db).
 # Each step stops the run on failure. Nothing is committed before every check has passed, and nothing is
@@ -13,7 +14,14 @@
 set -euo pipefail
 ROOT=$(git rev-parse --show-toplevel)
 cd "$ROOT"
-[[ -z $(git status --porcelain) ]] || { echo "working tree not clean: commit or stash first"; exit 1; }
+MODE=${1:-}
+# --resume continues on the downloads of a stopped run, so only the data folders may differ from the last commit
+if [[ $MODE == --resume ]]; then
+  [[ -z $(git status --porcelain | grep -vE '^( M|\?\?) harvest/public/(data|feeds)/|^ M docs/gaps/|^ M measures/st_measures/data/') ]] || {
+    echo "--resume: commit the reviewed fix first; only data folders may be uncommitted"; git status --porcelain | grep -vE 'harvest/public/(data|feeds)/|docs/gaps/|measures/st_measures/data/'; exit 1; }
+else
+  [[ -z $(git status --porcelain) ]] || { echo "working tree not clean: commit or stash first"; exit 1; }
+fi
 PY=${PY:-$ROOT/core/.venv/bin/python}
 export PYTHONPATH=$ROOT/release:$ROOT/rules:$ROOT/measures
 STAMP=$(date -u +%Y-%m-%d)
@@ -23,17 +31,22 @@ LOG=$ROOT/build/refresh-$STAMP.log
 step() { print -P "%B$1%b"; }
 run() { "$@" >>"$LOG" 2>&1 || { echo "  failed: $* (log: $LOG)"; tail -15 "$LOG"; exit 1; }; }
 
-if [[ ${1:-} != --no-fetch ]]; then
+if [[ $MODE == --resume ]]; then
+  step "1/7 resume: keep the downloads on disk, re-derive"
+  (cd harvest && run node scripts/build_all.mjs)
+elif [[ $MODE != --no-fetch ]]; then
   step "1/7 harvest and derive (network)"
-  (cd harvest && run node scripts/build_all.mjs --harvest)
+  # build_local_data.mjs is the Parliament dump (members, committees, mandates, votes): an opt-in export in
+  # build_all, so it runs here first; without it the member list stays at its last download
+  (cd harvest && run node scripts/build_local_data.mjs && run node scripts/build_all.mjs --harvest)
 else
   step "1/7 derive only (no network)"
   (cd harvest && run node scripts/build_all.mjs)
 fi
 (cd harvest && run node scripts/build_datapackage.mjs)
 # the download date of every rewritten file (shown per source in the datasheet; required by the Parliament's terms)
-if [[ ${1:-} != --no-fetch ]]; then run "$PY" -m st_release.retrieved --update
-else run "$PY" -m st_release.retrieved --update --note "rebuilt from earlier downloads"; fi
+if [[ $MODE == --no-fetch ]]; then run "$PY" -m st_release.retrieved --update --note "rebuilt from earlier downloads"
+else run "$PY" -m st_release.retrieved --update; fi
 
 step "2/7 guard against data loss, table schemas"
 "$PY" -m st_release.refresh_guard --repo "$ROOT" || {
@@ -62,7 +75,7 @@ if [[ -z $(git status --porcelain) ]]; then
   echo "no data changed; nothing to commit or build"; exit 0
 fi
 step "6/7 commit"
-git add -A harvest/public/data harvest/public/feeds measures/st_measures/data docs/gaps
+git add -A harvest/public/data harvest/public/feeds measures/st_measures/data docs/gaps harvest/README.md
 git status --porcelain | grep -v '^[AMDR] ' && { echo "  stopped: files outside the data folders changed (listed above)"; exit 1; }
 git commit -qm "Data refresh $STAMP"
 
